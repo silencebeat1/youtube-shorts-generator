@@ -1,0 +1,128 @@
+{
+  "video_meta": {
+    "id": "studless_tire_lifespan_and_summer",
+    "title": "溝があるのに滑る！？冬タイヤの寿命と「夏まで履き潰し」の真実【3D図解】 #Shorts",
+    "description": "「まだ溝が残っているから大丈夫」——実はスタッドレスタイヤには、車検基準（1.6mm）とは別の「冬タイヤの寿命」があります。\n新品時と経年劣化時のゴムの違い、そして劣化した冬タイヤを夏まで履き潰すメリット・デメリットを中立的に解説します。\n\n※本動画は一般的なタイヤ構造・劣化メカニズムに基づく解説です。実際の摩耗・硬化状態や交換時期は走行環境・保管状況により異なりますので、タイヤ専門店や整備工場での点検をおすすめします。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#スタッドレスタイヤ #冬タイヤ #タイヤ交換 #車メンテナンス #カーライフ #雑学 #Shorts",
+    "tags": [
+      "スタッドレスタイヤ",
+      "冬タイヤ",
+      "タイヤ寿命",
+      "履き潰し",
+      "車メンテナンス",
+      "安全運転",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.06,
+    "postPhonemeLength": 0.12,
+    "padding_sec": 0.2
+  },
+  "scenes": [
+    {
+      "id": "s01_hook",
+      "badge": "冬タイヤの落とし穴",
+      "narration": "溝が残っているのに氷で滑る冬タイヤ。その理由と、夏まで履き潰す落とし穴を解説します。",
+      "telop": "溝があるのに滑る！？\n冬タイヤの寿命と夏履き潰しの真実",
+      "highlight": "冬タイヤの寿命",
+      "visual_type": "hook_ice",
+      "image": "images/tire_hook_ice.jpg"
+    },
+    {
+      "id": "s02_new_tire",
+      "badge": "新品スタッドレスの構造",
+      "narration": "新品は低温でも柔らかいゴムと細かい切れ目、サイプが氷の水膜を吸い取り、ピタッと止まります。",
+      "telop": "新品は柔らかいゴム＆細かい溝が\n氷の上の「水膜」を除去して密着",
+      "highlight": "水膜",
+      "visual_type": "cross_section_new",
+      "image": "images/tire_cross_section_compare.jpg",
+      "hud": {
+        "label": "新品スタッドレス",
+        "hardness": 45,
+        "status": "柔軟・高グリップ"
+      }
+    },
+    {
+      "id": "s03_aged_tire",
+      "badge": "3〜5年後の経年劣化",
+      "narration": "ところが3年から5年経つと、溝があってもゴムが硬化。氷に密着できず、水膜の上を滑ります。",
+      "telop": "3〜5年でゴムが硬化\n溝があっても氷の上でスリップ",
+      "highlight": "ゴムが硬化",
+      "visual_type": "cross_section_old",
+      "image": "images/tire_cross_section_compare.jpg",
+      "hud": {
+        "label": "経年劣化（3〜5年）",
+        "hardness": 65,
+        "status": "硬化・氷上スリップ注意"
+      }
+    },
+    {
+      "id": "s04_platform",
+      "badge": "冬タイヤ50%の壁",
+      "narration": "車検に通る溝は1.6ミリですが、冬タイヤの限界は新品の50パーセント、プラットホームまでです。",
+      "telop": "車検OKの1.6mmは別物！\n冬タイヤの限界は「残り溝50%」",
+      "highlight": "残り溝50%",
+      "visual_type": "groove_gauge",
+      "image": "images/tire_hook_ice.jpg"
+    },
+    {
+      "id": "s05_summer_pros",
+      "badge": "夏まで履き潰すメリット",
+      "narration": "では夏まで履き潰すのはどうか。メリットは交換工賃や保管の手間が省け、使い切れる点です。",
+      "telop": "【メリット】交換工賃・保管不要\nタイヤを無駄なく使い切れる",
+      "highlight": "【メリット】",
+      "visual_type": "summer_pros",
+      "image": "images/tire_summer_wear.jpg",
+      "points": [
+        "タイヤ交換の工賃・手間がかからない",
+        "オフシーズンの保管場所が不要",
+        "冬に使えないタイヤを最後まで活用"
+      ]
+    },
+    {
+      "id": "s06_summer_cons_rain",
+      "badge": "夏履き潰しのデメリット①",
+      "narration": "一方デメリットは深刻。柔らかいゴムは雨の排水性が低く、制動距離が伸びてスリップしやすくなります。",
+      "telop": "【デメリット①】雨の日に止まりにくい\n制動距離が伸びてスリップ危険",
+      "highlight": "雨の日に止まりにくい",
+      "visual_type": "summer_cons_rain",
+      "image": "images/tire_summer_wear.jpg",
+      "points": [
+        "濡れた路面で制動距離が伸びる",
+        "ハイドロプレーニング現象が起きやすい"
+      ]
+    },
+    {
+      "id": "s07_summer_cons_heat",
+      "badge": "夏履き潰しのデメリット②",
+      "narration": "さらに高温路面では急激に摩耗し、燃費も悪化。高速走行では発熱によるバーストリスクも高まります。",
+      "telop": "【デメリット②】高温で急激に摩耗\n燃費悪化＆高速バーストのリスク",
+      "highlight": "バーストのリスク",
+      "visual_type": "summer_cons_heat",
+      "image": "images/tire_summer_wear.jpg",
+      "points": [
+        "高温のアスファルトで急激に偏摩耗",
+        "転がり抵抗が増えて燃費が悪化",
+        "高速走行時は発熱によるバースト注意"
+      ]
+    },
+    {
+      "id": "s08_conclusion",
+      "badge": "まとめ・安全な判断基準",
+      "narration": "結論。近所の街乗りで雨に注意するなら選択肢ですが、高速や長距離は夏タイヤへの交換が安全です。",
+      "telop": "街乗り慎重派なら選択肢\n高速・長距離は夏タイヤへ交換を！",
+      "highlight": "夏タイヤへ交換",
+      "visual_type": "conclusion",
+      "image": "images/tire_safe_drive.jpg"
+    }
+  ]
+}
