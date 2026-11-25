@@ -7,7 +7,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from 'remotion';
-import type { TimelineScene } from './types';
+import type { TimelineScene, TitleCardData } from './types';
 
 interface Props {
   scene: TimelineScene;
@@ -55,7 +55,9 @@ export const SceneVisual: React.FC<Props> = ({ scene }) => {
             filter:
               scene.visual_type === 'groove_gauge'
                 ? 'brightness(0.35) blur(3px)'
-                : 'brightness(0.78)',
+                : scene.visual_type === 'hook_ice'
+                  ? 'brightness(0.62)'
+                  : 'brightness(0.75)',
           }}
         />
       ) : (
@@ -145,6 +147,9 @@ export const SceneVisual: React.FC<Props> = ({ scene }) => {
         }}
       />
 
+      {/* YouTubeショート用インパクトタイトル画面（オープニング） */}
+      {scene.title_card && <ShortsTitleCard titleCard={scene.title_card} />}
+
       {/* ゴム硬度メーターHUD（新品 vs 経年劣化） */}
       {scene.hud && (
         <HardnessHud
@@ -168,6 +173,9 @@ export const SceneVisual: React.FC<Props> = ({ scene }) => {
 
       {/* 結論の比較サマリーカード */}
       {scene.visual_type === 'conclusion' && <ConclusionCard />}
+
+      {/* 元気なエンディングCTAカード */}
+      {scene.visual_type === 'outro_cta' && <OutroCtaCard />}
     </div>
   );
 };
@@ -484,3 +492,180 @@ const ConclusionCard: React.FC = () => {
     </div>
   );
 };
+
+const ShortsTitleCard: React.FC<{ titleCard: TitleCardData }> = ({ titleCard }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const pop = spring({
+    frame,
+    fps,
+    config: { damping: 14, stiffness: 150 },
+  });
+
+  // 0フレーム目からすでに読める状態にし、YouTubeショートのサムネにも映えるようにする
+  const scale = interpolate(pop, [0, 1], [0.92, 1]);
+
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        top: 255,
+        left: 52,
+        right: 120,
+        display: 'flex',
+        flexDirection: 'column',
+        alignItems: 'center',
+        textAlign: 'center',
+        transform: `scale(${scale})`,
+      }}
+    >
+      {/* 警告ピルバッジ */}
+      <div
+        style={{
+          padding: '12px 34px',
+          borderRadius: 999,
+          background: 'linear-gradient(90deg, #dc2626, #f59e0b)',
+          color: '#ffffff',
+          fontSize: 36,
+          fontWeight: 900,
+          letterSpacing: 2,
+          marginBottom: 24,
+          boxShadow: '0 10px 30px rgba(220, 38, 38, 0.55)',
+        }}
+      >
+        {titleCard.eyebrow}
+      </div>
+
+      {/* メインインパクトタイトルカード */}
+      <div
+        style={{
+          width: '100%',
+          padding: '38px 30px',
+          borderRadius: 32,
+          backgroundColor: 'rgba(6, 13, 26, 0.82)',
+          border: '3px solid rgba(56, 189, 248, 0.78)',
+          boxShadow: '0 24px 70px rgba(0, 0, 0, 0.72)',
+        }}
+      >
+        <div
+          style={{
+            fontSize: 74,
+            lineHeight: 1.18,
+            fontWeight: 900,
+            color: '#ffffff',
+            textShadow: '0 6px 20px rgba(0, 0, 0, 0.95)',
+            marginBottom: 14,
+          }}
+        >
+          {titleCard.line1}
+        </div>
+        <div
+          style={{
+            fontSize: 64,
+            lineHeight: 1.2,
+            fontWeight: 900,
+            color: '#e0f2fe',
+            textShadow: '0 5px 16px rgba(0, 0, 0, 0.95)',
+            marginBottom: 20,
+          }}
+        >
+          {titleCard.line2}
+        </div>
+        <div
+          style={{
+            display: 'inline-block',
+            padding: '12px 30px',
+            borderRadius: 18,
+            background: 'linear-gradient(90deg, #f59e0b, #fbbf24)',
+            color: '#0f172a',
+            fontSize: 66,
+            lineHeight: 1.15,
+            fontWeight: 900,
+            boxShadow: '0 10px 32px rgba(251, 191, 36, 0.45)',
+          }}
+        >
+          {titleCard.accent}
+        </div>
+      </div>
+    </div>
+  );
+};
+
+const OutroCtaCard: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const pop = spring({ frame, fps, config: { damping: 14, stiffness: 140 } });
+  const pulse = 1 + Math.sin(frame / 6) * 0.035;
+
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        top: 390,
+        left: 56,
+        right: 120,
+        display: 'flex',
+        flexDirection: 'column',
+        alignItems: 'center',
+        gap: 28,
+        opacity: interpolate(pop, [0, 1], [0, 1]),
+        transform: `scale(${interpolate(pop, [0, 1], [0.9, 1])})`,
+      }}
+    >
+      <div
+        style={{
+          width: '100%',
+          padding: '38px 34px',
+          borderRadius: 30,
+          backgroundColor: 'rgba(15, 23, 42, 0.9)',
+          border: '3px solid #22d3ee',
+          boxShadow: '0 24px 60px rgba(0, 0, 0, 0.65)',
+          textAlign: 'center',
+        }}
+      >
+        <div
+          style={{
+            color: '#22d3ee',
+            fontSize: 36,
+            fontWeight: 900,
+            marginBottom: 14,
+            letterSpacing: 1.5,
+          }}
+        >
+          ✔ 溝の深さ ＆ ゴムの硬さをチェック！
+        </div>
+        <div
+          style={{
+            color: '#ffffff',
+            fontSize: 52,
+            lineHeight: 1.32,
+            fontWeight: 900,
+            textShadow: '0 4px 16px rgba(0,0,0,0.85)',
+          }}
+        >
+          安全で快適なカーライフを
+          <br />
+          <span style={{ color: '#fbbf24' }}>楽しんでいきましょう！</span>
+        </div>
+      </div>
+
+      {/* 高評価・チャンネル登録の元気なCTAピル */}
+      <div
+        style={{
+          padding: '22px 42px',
+          borderRadius: 999,
+          background: 'linear-gradient(90deg, #06b6d4, #22d3ee, #fbbf24)',
+          color: '#060d1a',
+          fontSize: 38,
+          fontWeight: 900,
+          letterSpacing: 1,
+          boxShadow: '0 14px 36px rgba(34, 211, 238, 0.45)',
+          transform: `scale(${pulse})`,
+        }}
+      >
+        👍 高評価・チャンネル登録もよろしく！
+      </div>
+    </div>
+  );
+};
+
