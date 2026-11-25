@@ -139,10 +139,11 @@ def generate_voice(script_path: str, voicevox_url: str, speaker_override: int | 
         wav_path = os.path.join(OUTPUT_AUDIO_DIR, f"{scene_id}.wav")
 
         try:
+            scene_config = {**config, **(scene.get("voice_override") or {})}
             if mock:
-                audio_sec = synthesize_mock_wav(text, config.get("speedScale", 1.12), wav_path)
+                audio_sec = synthesize_mock_wav(text, scene_config.get("speedScale", 1.18), wav_path)
             else:
-                audio_sec = synthesize_voicevox(voicevox_url, text, speaker_id, config, wav_path)
+                audio_sec = synthesize_voicevox(voicevox_url, text, speaker_id, scene_config, wav_path)
         except urllib.error.URLError as e:
             print(
                 f"\n[エラー] VOICEVOX Engine ({voicevox_url}) に接続できませんでした: {e}\n"
@@ -167,6 +168,7 @@ def generate_voice(script_path: str, voicevox_url: str, speaker_override: int | 
             "image": scene.get("image", ""),
             "telop": scene["telop"],
             "highlight": scene.get("highlight", ""),
+            "title_card": scene.get("title_card"),
             "hud": scene.get("hud"),
             "points": scene.get("points", []),
         })
