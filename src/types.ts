@@ -24,6 +24,8 @@ export interface TimelineScene {
     | 'cross_section_new'
     | 'cross_section_old'
     | 'groove_gauge'
+    | 'downsize_diagram'
+    | 'cost_comparison'
     | 'summer_pros'
     | 'summer_cons_rain'
     | 'summer_cons_heat'
