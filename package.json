@@ -1,0 +1,24 @@
+{
+  "name": "youtube-shorts-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VOICEVOX + Remotion + Google Drive YouTube Shorts automated generator",
+  "scripts": {
+    "voice": "python3 generate_voice.py",
+    "voice:mock": "python3 generate_voice.py --mock",
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts StudlessTireShorts out/studless_tire_shorts.mp4 --codec=h264 --pixel-format=yuv420p",
+    "upload": "python3 upload_to_drive.py",
+    "build:all": "npm run voice && npm run render && npm run upload"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.240",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.240"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "typescript": "^5.7.2"
+  }
+}
