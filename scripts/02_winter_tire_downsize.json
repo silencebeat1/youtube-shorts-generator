@@ -1,0 +1,121 @@
+{
+  "video_meta": {
+    "id": "winter_tire_downsize_reasons",
+    "title": "冬タイヤはあえて「インチダウン」すべき3つの理由！注意点も解説【図解】 #Shorts",
+    "description": "スタッドレスタイヤに履き替えるとき、純正サイズそのままにしていませんか？\n実はタイヤの外径を変えずにホイールを小さくする「インチダウン」には、費用・雪道性能・ホイール保護の3つの大きなメリットがあります。\nあわせて車検や安全面で絶対に外せない注意点も中立的に解説します。\n\n※車種やグレード（大型ブレーキ装着車など）によってはインチダウンできない場合があります。適合サイズ・ブレーキ干渉・ロードインデックス（耐荷重）は必ずタイヤ専門店やディーラーでご確認ください。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#スタッドレスタイヤ #冬タイヤ #インチダウン #タイヤ交換 #雪道 #車メンテナンス #カーライフ #Shorts",
+    "tags": [
+      "スタッドレスタイヤ",
+      "冬タイヤ",
+      "インチダウン",
+      "タイヤ交換",
+      "雪道運転",
+      "車メンテナンス",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.2,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "d01_hook",
+      "badge": "冬タイヤの賢い選び方",
+      "narration": "冬タイヤを買うとき、純正サイズそのままにしていませんか？実はあえてサイズを下げるインチダウンに、大きなメリットがあるんです。",
+      "telop": "冬タイヤは純正サイズそのままNG？\n「インチダウン」すべき3つの理由",
+      "highlight": "インチダウン",
+      "visual_type": "hook_ice",
+      "image": "images/photo_winter_icy_road.jpg",
+      "title_card": {
+        "eyebrow": "⚠ 知らないと損！",
+        "line1": "冬タイヤはあえて",
+        "line2": "インチダウンすべき",
+        "accent": "3つの理由とは？"
+      }
+    },
+    {
+      "id": "d02_mechanism",
+      "badge": "インチダウンの仕組み",
+      "narration": "インチダウンとは、タイヤ全体の大きさは変えずにホイールを小さくし、そのぶんゴムの厚みを増やすことです。",
+      "telop": "外径は変えずにホイールを小さく\nそのぶん「ゴムの厚み」を増やす！",
+      "highlight": "ゴムの厚み",
+      "visual_type": "downsize_diagram",
+      "image": "images/photo_tire_tread_closeup.jpg"
+    },
+    {
+      "id": "d03_cost",
+      "badge": "理由① コスト大幅ダウン",
+      "narration": "理由の1つ目は価格。1インチ下げるだけで、4本セットが数万円も安くなることがあり、浮いた予算で性能重視のタイヤも選べます。",
+      "telop": "【理由①】価格がグッと安くなる\n1インチ下げて数万円の節約も！",
+      "highlight": "数万円の節約",
+      "visual_type": "cost_comparison",
+      "image": "images/photo_tire_tread_closeup.jpg"
+    },
+    {
+      "id": "d04_snow_grip",
+      "badge": "理由② 雪道・わだち性能UP",
+      "narration": "2つ目は雪道性能。少し細身のタイヤは雪面への接地圧が高まり、厚いゴムがガタガタの雪道や段差の衝撃もしなやかに吸収します。",
+      "telop": "【理由②】雪道＆乗り心地が向上\n接地圧UP＋厚いゴムが衝撃吸収",
+      "highlight": "接地圧UP",
+      "visual_type": "summer_pros",
+      "image": "images/photo_winter_icy_road.jpg",
+      "points": [
+        "タイヤ幅が細くなり雪をしっかり噛む",
+        "厚いサイドウォールが雪道の段差を吸収",
+        "わだちでもハンドルが取られにくい"
+      ]
+    },
+    {
+      "id": "d05_protection",
+      "badge": "理由③ ホイール保護＆安心感",
+      "narration": "3つ目は安心感。雪に隠れた縁石にこすってもホイールが傷つきにくく、チェーンを巻くときの隙間も確保しやすくなります。",
+      "telop": "【理由③】ホイールを守りやすい\n縁石の傷防止＆チェーンも安心",
+      "highlight": "ホイールを守りやすい",
+      "visual_type": "summer_pros",
+      "image": "images/photo_tire_tread_closeup.jpg",
+      "points": [
+        "雪に隠れた縁石からホイールを保護",
+        "タイヤハウス内のクリアランスに余裕",
+        "パンク・バーストのリスク軽減にも貢献"
+      ]
+    },
+    {
+      "id": "d06_caution",
+      "badge": "絶対に守るべき注意点",
+      "narration": "ただし注意点も3つ。ブレーキに干渉しないこと、タイヤ外径を揃えること、耐荷重を満たすこと。必ず専門店で適合を確認してください。",
+      "telop": "【注意】ブレーキ干渉・外径・耐荷重\n適合サイズは必ず専門店で確認を！",
+      "highlight": "ブレーキ干渉・外径・耐荷重",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_summer_highway.jpg",
+      "points": [
+        "ブレーキキャリパーにホイールが当たらないか",
+        "タイヤ外径が純正と同等か（車検・速度誤差）",
+        "ロードインデックス（耐荷重）が足りているか"
+      ]
+    },
+    {
+      "id": "d07_outro",
+      "badge": "まとめ・安全な冬支度",
+      "narration": "適合サイズをしっかり確認して、賢くお得に冬の安全ドライブを楽しんでいきましょう！参考になったら高評価とチャンネル登録もよろしくお願いします！",
+      "telop": "適合サイズを確認して賢くお得に\n冬の安全ドライブを楽しんでいきましょう！",
+      "highlight": "楽しんでいきましょう！",
+      "visual_type": "outro_cta",
+      "image": "images/photo_winter_icy_road.jpg",
+      "voice_override": {
+        "speedScale": 1.24,
+        "pitchScale": 0.03,
+        "intonationScale": 1.28
+      }
+    }
+  ]
+}
