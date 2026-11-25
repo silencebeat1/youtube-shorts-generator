@@ -25,17 +25,19 @@
     "intonationScale": 1.1,
     "prePhonemeLength": 0.05,
     "postPhonemeLength": 0.1,
-    "padding_sec": 0.18
+    "padding_sec": 0.16
   },
   "scenes": [
     {
       "id": "s01_hook",
-      "badge": "3D構造解説",
+      "badge": "実写＋3D構造解説",
       "narration": "溝が残っているのに氷で滑る冬タイヤ。その理由と、夏まで履き潰す落とし穴を解説します。",
       "telop": "溝があるのに滑る！？\n冬タイヤの寿命と夏履き潰しの真実",
       "highlight": "冬タイヤの寿命",
       "visual_type": "hook_ice",
       "image": "images/tire_hook_ice.jpg",
+      "pexels_query": "winter snowy road car driving",
+      "pexels_orientation": "portrait",
       "title_card": {
         "eyebrow": "⚠ 知らないと危険！",
         "line1": "溝があるのに滑る！？",
@@ -78,7 +80,9 @@
       "telop": "車検OKの1.6mmは別物！\n冬タイヤの限界は「残り溝50%」",
       "highlight": "残り溝50%",
       "visual_type": "groove_gauge",
-      "image": "images/tire_hook_ice.jpg"
+      "image": "images/tire_hook_ice.jpg",
+      "pexels_query": "car tire tread close up",
+      "pexels_orientation": "portrait"
     },
     {
       "id": "s05_summer_pros",
@@ -88,6 +92,8 @@
       "highlight": "【メリット】",
       "visual_type": "summer_pros",
       "image": "images/tire_summer_wear.jpg",
+      "pexels_query": "car wheel tire garage service",
+      "pexels_orientation": "portrait",
       "points": [
         "タイヤ交換の工賃・手間がかからない",
         "オフシーズンの保管場所が不要",
@@ -102,6 +108,8 @@
       "highlight": "雨の日に止まりにくい",
       "visual_type": "summer_cons_rain",
       "image": "images/tire_summer_wear.jpg",
+      "pexels_query": "car driving rainy wet road",
+      "pexels_orientation": "portrait",
       "points": [
         "濡れた路面で制動距離が伸びる",
         "ハイドロプレーニング現象が起きやすい"
@@ -115,6 +123,8 @@
       "highlight": "バーストのリスク",
       "visual_type": "summer_cons_heat",
       "image": "images/tire_summer_wear.jpg",
+      "pexels_query": "summer highway asphalt road driving",
+      "pexels_orientation": "portrait",
       "points": [
         "高温のアスファルトで急激に偏摩耗",
         "転がり抵抗が増えて燃費が悪化",
@@ -128,18 +138,22 @@
       "telop": "街乗り慎重派なら選択肢\n高速・長距離は夏タイヤへ交換を！",
       "highlight": "夏タイヤへ交換",
       "visual_type": "conclusion",
-      "image": "images/tire_safe_drive.jpg"
+      "image": "images/tire_safe_drive.jpg",
+      "pexels_query": "car driving open road sunny",
+      "pexels_orientation": "portrait"
     },
     {
       "id": "s09_outro",
       "badge": "安全運転のポイント",
-      "narration": "溝と硬さをこまめにチェックして、安全なカーライフを楽しんでいきましょう！高評価もよろしくお願いします！",
+      "narration": "溝と硬さをチェックして、安全なカーライフを楽しんでいきましょう！高評価とチャンネル登録もよろしくお願いします！",
       "telop": "溝と硬さをチェックして\n安全なカーライフを楽しんでいきましょう！",
       "highlight": "楽しんでいきましょう！",
       "visual_type": "outro_cta",
       "image": "images/tire_safe_drive.jpg",
+      "pexels_query": "car driving scenic road sunset",
+      "pexels_orientation": "portrait",
       "voice_override": {
-        "speedScale": 1.22,
+        "speedScale": 1.24,
         "pitchScale": 0.03,
         "intonationScale": 1.28
       }
