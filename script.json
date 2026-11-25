@@ -35,7 +35,7 @@
       "telop": "溝があるのに滑る！？\n冬タイヤの寿命と夏履き潰しの真実",
       "highlight": "冬タイヤの寿命",
       "visual_type": "hook_ice",
-      "image": "images/tire_hook_ice.jpg",
+      "image": "images/photo_winter_icy_road.jpg",
       "pexels_query": "winter snowy road car driving",
       "pexels_orientation": "portrait",
       "title_card": {
@@ -80,7 +80,7 @@
       "telop": "車検OKの1.6mmは別物！\n冬タイヤの限界は「残り溝50%」",
       "highlight": "残り溝50%",
       "visual_type": "groove_gauge",
-      "image": "images/tire_hook_ice.jpg",
+      "image": "images/photo_tire_tread_closeup.jpg",
       "pexels_query": "car tire tread close up",
       "pexels_orientation": "portrait"
     },
@@ -91,7 +91,7 @@
       "telop": "【メリット】交換工賃・保管不要\nタイヤを無駄なく使い切れる",
       "highlight": "【メリット】",
       "visual_type": "summer_pros",
-      "image": "images/tire_summer_wear.jpg",
+      "image": "images/photo_tire_tread_closeup.jpg",
       "pexels_query": "car wheel tire garage service",
       "pexels_orientation": "portrait",
       "points": [
@@ -122,7 +122,7 @@
       "telop": "【デメリット②】高温で急激に摩耗\n燃費悪化＆高速バーストのリスク",
       "highlight": "バーストのリスク",
       "visual_type": "summer_cons_heat",
-      "image": "images/tire_summer_wear.jpg",
+      "image": "images/photo_summer_highway.jpg",
       "pexels_query": "summer highway asphalt road driving",
       "pexels_orientation": "portrait",
       "points": [
@@ -138,7 +138,7 @@
       "telop": "街乗り慎重派なら選択肢\n高速・長距離は夏タイヤへ交換を！",
       "highlight": "夏タイヤへ交換",
       "visual_type": "conclusion",
-      "image": "images/tire_safe_drive.jpg",
+      "image": "images/photo_summer_highway.jpg",
       "pexels_query": "car driving open road sunny",
       "pexels_orientation": "portrait"
     },
@@ -149,7 +149,7 @@
       "telop": "溝と硬さをチェックして\n安全なカーライフを楽しんでいきましょう！",
       "highlight": "楽しんでいきましょう！",
       "visual_type": "outro_cta",
-      "image": "images/tire_safe_drive.jpg",
+      "image": "images/photo_summer_highway.jpg",
       "pexels_query": "car driving scenic road sunset",
       "pexels_orientation": "portrait",
       "voice_override": {
