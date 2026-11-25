@@ -3,6 +3,10 @@ name: Generate YouTube Shorts (VOICEVOX + Remotion)
 on:
   workflow_dispatch:
     inputs:
+      script_file:
+        description: "台本JSONパス（例: script.json / scripts/02_winter_tire_downsize.json）"
+        required: false
+        default: "scripts/02_winter_tire_downsize.json"
       speaker_id:
         description: "VOICEVOX 話者ID（デフォルト 52: 雀松朱司・ノーマル）"
         required: false
@@ -53,11 +57,14 @@ jobs:
       - name: Fetch commercial-use real photos from Pexels (if API key configured)
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-        run: python3 fetch_pexels_media.py
+          SCRIPT_FILE: ${{ github.event.inputs.script_file || 'scripts/02_winter_tire_downsize.json' }}
+        run: python3 fetch_pexels_media.py "$SCRIPT_FILE"
 
       - name: Generate VOICEVOX narration & timeline
+        env:
+          SCRIPT_FILE: ${{ github.event.inputs.script_file || 'scripts/02_winter_tire_downsize.json' }}
         run: |
-          python3 generate_voice.py --speaker "${{ github.event.inputs.speaker_id || '52' }}"
+          python3 generate_voice.py --script "$SCRIPT_FILE" --speaker "${{ github.event.inputs.speaker_id || '52' }}"
 
       - name: Render YouTube Shorts MP4 with Remotion
         run: npm run render
