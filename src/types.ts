@@ -1,0 +1,47 @@
+export interface HudData {
+  label: string;
+  hardness: number;
+  status: string;
+}
+
+export interface TimelineScene {
+  id: string;
+  badge: string;
+  audio_file: string;
+  audio_duration_sec: number;
+  duration_sec: number;
+  start_frame: number;
+  duration_frames: number;
+  visual_type:
+    | 'hook_ice'
+    | 'cross_section_new'
+    | 'cross_section_old'
+    | 'groove_gauge'
+    | 'summer_pros'
+    | 'summer_cons_rain'
+    | 'summer_cons_heat'
+    | 'conclusion';
+  image: string;
+  telop: string;
+  highlight?: string;
+  hud?: HudData | null;
+  points?: string[];
+}
+
+export interface TimelineMeta {
+  id: string;
+  title: string;
+  fps: number;
+  width: number;
+  height: number;
+  total_frames: number;
+  total_duration_sec: number;
+  speaker_id: number;
+  speaker_name: string;
+  is_mock_audio: boolean;
+}
+
+export interface TimelineData {
+  meta: TimelineMeta;
+  scenes: TimelineScene[];
+}
