@@ -50,6 +50,11 @@ jobs:
       - name: Install Remotion dependencies
         run: npm install
 
+      - name: Fetch commercial-use real photos from Pexels (if API key configured)
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: python3 fetch_pexels_media.py
+
       - name: Generate VOICEVOX narration & timeline
         run: |
           python3 generate_voice.py --speaker "${{ github.event.inputs.speaker_id || '52' }}"
@@ -64,6 +69,8 @@ jobs:
           path: |
             out/studless_tire_shorts.mp4
             out/youtube_metadata.txt
+            out/media_credits.txt
+          if-no-files-found: ignore
           retention-days: 14
 
       - name: Upload to Google Drive via rclone (if configured)
