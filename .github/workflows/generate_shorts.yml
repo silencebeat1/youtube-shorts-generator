@@ -1,0 +1,81 @@
+name: Generate YouTube Shorts (VOICEVOX + Remotion)
+
+on:
+  workflow_dispatch:
+    inputs:
+      speaker_id:
+        description: "VOICEVOX 話者ID（デフォルト 52: 雀松朱司・ノーマル）"
+        required: false
+        default: "52"
+      gdrive_folder:
+        description: "Google Drive 保存先フォルダ名（rclone設定時）"
+        required: false
+        default: "YouTube_Shorts_Output"
+
+jobs:
+  build-shorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Japanese fonts (Noto Sans CJK)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk
+          fc-cache -fv
+
+      - name: Start VOICEVOX Engine (CPU Docker)
+        run: |
+          docker run -d --name voicevox -p 50021:50021 voicevox/voicevox_engine:cpu-latest
+          echo "Waiting for VOICEVOX Engine..."
+          for i in $(seq 1 60); do
+            if curl -sf http://localhost:50021/version > /dev/null; then
+              echo "VOICEVOX Engine is ready!"
+              curl -s http://localhost:50021/version
+              echo ""
+              break
+            fi
+            sleep 3
+          done
+          curl -sf http://localhost:50021/version
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Remotion dependencies
+        run: npm install
+
+      - name: Generate VOICEVOX narration & timeline
+        run: |
+          python3 generate_voice.py --speaker "${{ github.event.inputs.speaker_id || '52' }}"
+
+      - name: Render YouTube Shorts MP4 with Remotion
+        run: npm run render
+
+      - name: Upload video & metadata as GitHub Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: youtube-shorts-output
+          path: |
+            out/studless_tire_shorts.mp4
+            out/youtube_metadata.txt
+          retention-days: 14
+
+      - name: Upload to Google Drive via rclone (if configured)
+        if: ${{ secrets.RCLONE_CONF != '' }}
+        env:
+          RCLONE_CONF: ${{ secrets.RCLONE_CONF }}
+          TARGET_FOLDER: ${{ github.event.inputs.gdrive_folder || 'YouTube_Shorts_Output' }}
+        run: |
+          sudo apt-get install -y rclone
+          mkdir -p ~/.config/rclone
+          printf '%s' "$RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          STAMP=$(date +%Y%m%d_%H%M%S)
+          rclone copy out/studless_tire_shorts.mp4 "gdrive:${TARGET_FOLDER}/${STAMP}/"
+          rclone copy out/youtube_metadata.txt "gdrive:${TARGET_FOLDER}/${STAMP}/"
+          echo "Google Drive への保存が完了しました: ${TARGET_FOLDER}/${STAMP}/"
