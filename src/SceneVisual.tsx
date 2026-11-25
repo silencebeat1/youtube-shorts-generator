@@ -1,0 +1,486 @@
+import React from 'react';
+import {
+  Img,
+  interpolate,
+  spring,
+  staticFile,
+  useCurrentFrame,
+  useVideoConfig,
+} from 'remotion';
+import type { TimelineScene } from './types';
+
+interface Props {
+  scene: TimelineScene;
+}
+
+export const SceneVisual: React.FC<Props> = ({ scene }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+
+  const zoom = interpolate(frame, [0, scene.duration_frames], [1.0, 1.07], {
+    extrapolateRight: 'clamp',
+  });
+
+  const enter = spring({
+    frame,
+    fps,
+    config: { damping: 16, stiffness: 120 },
+  });
+
+  const isSquareDiagram =
+    scene.visual_type === 'cross_section_new' ||
+    scene.visual_type === 'cross_section_old' ||
+    scene.visual_type === 'summer_pros' ||
+    scene.visual_type === 'summer_cons_rain' ||
+    scene.visual_type === 'summer_cons_heat';
+
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        inset: 0,
+        backgroundColor: '#060d1a',
+        overflow: 'hidden',
+      }}
+    >
+      {/* 背景ビジュアル */}
+      {!isSquareDiagram ? (
+        <Img
+          src={staticFile(scene.image)}
+          style={{
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
+            transform: `scale(${zoom})`,
+            filter:
+              scene.visual_type === 'groove_gauge'
+                ? 'brightness(0.35) blur(3px)'
+                : 'brightness(0.78)',
+          }}
+        />
+      ) : (
+        <>
+          {/* ぼかし背景 */}
+          <Img
+            src={staticFile(scene.image)}
+            style={{
+              width: '100%',
+              height: '100%',
+              objectFit: 'cover',
+              filter: 'brightness(0.22) blur(24px)',
+              transform: 'scale(1.15)',
+            }}
+          />
+          {/* 中央上部の3D断面カード */}
+          <div
+            style={{
+              position: 'absolute',
+              top: 240,
+              left: 60,
+              right: 120,
+              height: 620,
+              borderRadius: 28,
+              overflow: 'hidden',
+              border:
+                scene.visual_type === 'cross_section_old' ||
+                scene.visual_type === 'summer_cons_rain' ||
+                scene.visual_type === 'summer_cons_heat'
+                  ? '3px solid rgba(245, 158, 11, 0.7)'
+                  : '3px solid rgba(34, 211, 238, 0.7)',
+              boxShadow: '0 24px 60px rgba(0, 0, 0, 0.65)',
+              transform: `scale(${interpolate(enter, [0, 1], [0.94, 1])})`,
+            }}
+          >
+            <Img
+              src={staticFile(scene.image)}
+              style={{
+                width: '100%',
+                height: '100%',
+                objectFit: 'cover',
+                transform:
+                  scene.visual_type === 'cross_section_new'
+                    ? `scale(${zoom * 1.12}) translateX(10%)`
+                    : scene.visual_type === 'cross_section_old'
+                      ? `scale(${zoom * 1.12}) translateX(-10%)`
+                      : `scale(${zoom})`,
+              }}
+            />
+
+            {/* 新品 vs 劣化のラベルオーバーレイ */}
+            {(scene.visual_type === 'cross_section_new' ||
+              scene.visual_type === 'cross_section_old') && (
+              <div
+                style={{
+                  position: 'absolute',
+                  top: 24,
+                  left: 24,
+                  padding: '10px 22px',
+                  borderRadius: 999,
+                  background:
+                    scene.visual_type === 'cross_section_new'
+                      ? 'rgba(8, 145, 178, 0.92)'
+                      : 'rgba(217, 119, 6, 0.92)',
+                  color: '#ffffff',
+                  fontSize: 30,
+                  fontWeight: 800,
+                  letterSpacing: 1,
+                }}
+              >
+                {scene.visual_type === 'cross_section_new'
+                  ? '◀ 新品：柔軟ゴム＋深いサイプ'
+                  : '経年劣化：硬化＋浅い溝 ▶'}
+              </div>
+            )}
+          </div>
+        </>
+      )}
+
+      {/* 上下グラデーション（文字の視認性向上） */}
+      <div
+        style={{
+          position: 'absolute',
+          inset: 0,
+          background:
+            'linear-gradient(180deg, rgba(6,13,26,0.78) 0%, rgba(6,13,26,0.12) 28%, rgba(6,13,26,0.22) 58%, rgba(6,13,26,0.92) 84%, rgba(6,13,26,0.98) 100%)',
+        }}
+      />
+
+      {/* ゴム硬度メーターHUD（新品 vs 経年劣化） */}
+      {scene.hud && (
+        <HardnessHud
+          label={scene.hud.label}
+          hardness={scene.hud.hardness}
+          status={scene.hud.status}
+          danger={scene.visual_type === 'cross_section_old'}
+        />
+      )}
+
+      {/* 残り溝50% vs 車検1.6mm 比較ゲージ */}
+      {scene.visual_type === 'groove_gauge' && <GrooveDepthGauge />}
+
+      {/* メリット・デメリットのチェックリストカード */}
+      {scene.points && scene.points.length > 0 && (
+        <PointsCard
+          points={scene.points}
+          isPros={scene.visual_type === 'summer_pros'}
+        />
+      )}
+
+      {/* 結論の比較サマリーカード */}
+      {scene.visual_type === 'conclusion' && <ConclusionCard />}
+    </div>
+  );
+};
+
+const HardnessHud: React.FC<{
+  label: string;
+  hardness: number;
+  status: string;
+  danger: boolean;
+}> = ({ label, hardness, status, danger }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const progress = spring({ frame: frame - 6, fps, config: { damping: 18 } });
+  const animatedVal = Math.round(interpolate(progress, [0, 1], [30, hardness]));
+  const barWidth = interpolate(animatedVal, [30, 75], [10, 100], {
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+  });
+
+  const accent = danger ? '#f59e0b' : '#22d3ee';
+
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        top: 890,
+        left: 60,
+        right: 120,
+        padding: '26px 32px',
+        borderRadius: 24,
+        backgroundColor: 'rgba(15, 23, 42, 0.88)',
+        border: `2px solid ${accent}`,
+        boxShadow: '0 14px 36px rgba(0,0,0,0.5)',
+      }}
+    >
+      <div
+        style={{
+          display: 'flex',
+          justifyContent: 'space-between',
+          alignItems: 'baseline',
+          marginBottom: 14,
+        }}
+      >
+        <span style={{ color: '#e2e8f0', fontSize: 32, fontWeight: 700 }}>
+          {label}｜ゴム硬度目安
+        </span>
+        <span style={{ color: accent, fontSize: 44, fontWeight: 900 }}>
+          {animatedVal}
+        </span>
+      </div>
+
+      {/* メーターバー（60の壁ライン付き） */}
+      <div
+        style={{
+          position: 'relative',
+          height: 22,
+          borderRadius: 11,
+          backgroundColor: 'rgba(255,255,255,0.14)',
+          overflow: 'hidden',
+        }}
+      >
+        <div
+          style={{
+            width: `${barWidth}%`,
+            height: '100%',
+            borderRadius: 11,
+            background: danger
+              ? 'linear-gradient(90deg, #f59e0b, #ef4444)'
+              : 'linear-gradient(90deg, #06b6d4, #22d3ee)',
+          }}
+        />
+        {/* 硬度60の危険ライン */}
+        <div
+          style={{
+            position: 'absolute',
+            left: '66.6%',
+            top: 0,
+            bottom: 0,
+            width: 4,
+            backgroundColor: '#ffffff',
+          }}
+        />
+      </div>
+
+      <div
+        style={{
+          display: 'flex',
+          justifyContent: 'space-between',
+          marginTop: 12,
+          fontSize: 24,
+          color: '#94a3b8',
+          fontWeight: 600,
+        }}
+      >
+        <span>柔らかい（氷に密着）</span>
+        <span style={{ color: '#fca5a5' }}>▲ 硬度60の壁</span>
+        <span style={{ color: accent, fontWeight: 800 }}>{status}</span>
+      </div>
+    </div>
+  );
+};
+
+const GrooveDepthGauge: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const anim = spring({ frame: frame - 4, fps, config: { damping: 18 } });
+
+  const bars = [
+    {
+      label: '新品スタッドレス（100%）',
+      mm: '約 9〜10 mm',
+      pct: 100,
+      color: '#22d3ee',
+      note: '氷雪性能 MAX',
+    },
+    {
+      label: '冬タイヤの使用限界（50%）',
+      mm: '約 4.5〜5 mm',
+      pct: 50,
+      color: '#f59e0b',
+      note: 'プラットホーム露出＝冬は終了！',
+    },
+    {
+      label: '車検の法的基準（スリップサイン）',
+      mm: '1.6 mm',
+      pct: 18,
+      color: '#ef4444',
+      note: '夏タイヤとしての限界（冬は超危険）',
+    },
+  ];
+
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        top: 290,
+        left: 60,
+        right: 120,
+        padding: '38px 36px',
+        borderRadius: 28,
+        backgroundColor: 'rgba(10, 18, 34, 0.9)',
+        border: '2px solid rgba(56, 189, 248, 0.5)',
+        boxShadow: '0 24px 60px rgba(0,0,0,0.6)',
+      }}
+    >
+      <div
+        style={{
+          color: '#38bdf8',
+          fontSize: 34,
+          fontWeight: 800,
+          marginBottom: 30,
+          letterSpacing: 1,
+        }}
+      >
+        溝の深さ：車検基準と冬タイヤ限界の差
+      </div>
+
+      {bars.map((b, idx) => {
+        const w = interpolate(anim, [0, 1], [0, b.pct]);
+        return (
+          <div key={idx} style={{ marginBottom: idx === bars.length - 1 ? 0 : 34 }}>
+            <div
+              style={{
+                display: 'flex',
+                justifyContent: 'space-between',
+                marginBottom: 10,
+                color: '#f8fafc',
+                fontSize: 28,
+                fontWeight: 700,
+              }}
+            >
+              <span>{b.label}</span>
+              <span style={{ color: b.color, fontWeight: 900 }}>{b.mm}</span>
+            </div>
+            <div
+              style={{
+                height: 28,
+                borderRadius: 14,
+                backgroundColor: 'rgba(255,255,255,0.12)',
+                overflow: 'hidden',
+              }}
+            >
+              <div
+                style={{
+                  width: `${w}%`,
+                  height: '100%',
+                  backgroundColor: b.color,
+                  borderRadius: 14,
+                }}
+              />
+            </div>
+            <div
+              style={{
+                marginTop: 8,
+                color: '#cbd5e1',
+                fontSize: 24,
+                fontWeight: 600,
+              }}
+            >
+              → {b.note}
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+
+const PointsCard: React.FC<{ points: string[]; isPros: boolean }> = ({
+  points,
+  isPros,
+}) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const accent = isPros ? '#22d3ee' : '#f59e0b';
+  const icon = isPros ? '✔' : '⚠';
+
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        top: 890,
+        left: 60,
+        right: 120,
+        display: 'flex',
+        flexDirection: 'column',
+        gap: 16,
+      }}
+    >
+      {points.map((pt, i) => {
+        const pop = spring({
+          frame: frame - i * 8,
+          fps,
+          config: { damping: 16, stiffness: 140 },
+        });
+        return (
+          <div
+            key={i}
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: 18,
+              padding: '20px 26px',
+              borderRadius: 20,
+              backgroundColor: 'rgba(15, 23, 42, 0.9)',
+              borderLeft: `8px solid ${accent}`,
+              opacity: interpolate(pop, [0, 1], [0, 1]),
+              transform: `translateY(${interpolate(pop, [0, 1], [24, 0])}px)`,
+            }}
+          >
+            <span style={{ color: accent, fontSize: 34, fontWeight: 900 }}>
+              {icon}
+            </span>
+            <span style={{ color: '#f8fafc', fontSize: 30, fontWeight: 700 }}>
+              {pt}
+            </span>
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+
+const ConclusionCard: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const pop = spring({ frame: frame - 6, fps, config: { damping: 16 } });
+
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        top: 460,
+        left: 60,
+        right: 120,
+        display: 'flex',
+        flexDirection: 'column',
+        gap: 24,
+        opacity: interpolate(pop, [0, 1], [0, 1]),
+        transform: `translateY(${interpolate(pop, [0, 1], [30, 0])}px)`,
+      }}
+    >
+      <div
+        style={{
+          padding: '28px 32px',
+          borderRadius: 24,
+          backgroundColor: 'rgba(15, 23, 42, 0.88)',
+          border: '2px solid #22d3ee',
+        }}
+      >
+        <div style={{ color: '#22d3ee', fontSize: 30, fontWeight: 900, marginBottom: 8 }}>
+          △ 履き潰しが選択肢になるケース
+        </div>
+        <div style={{ color: '#f1f5f9', fontSize: 28, fontWeight: 700 }}>
+          近所の街乗り中心・雨の日は車間距離をしっかり取れる場合
+        </div>
+      </div>
+
+      <div
+        style={{
+          padding: '28px 32px',
+          borderRadius: 24,
+          backgroundColor: 'rgba(15, 23, 42, 0.88)',
+          border: '2px solid #f59e0b',
+        }}
+      >
+        <div style={{ color: '#f59e0b', fontSize: 30, fontWeight: 900, marginBottom: 8 }}>
+          ◎ 夏タイヤへ交換すべきケース
+        </div>
+        <div style={{ color: '#f1f5f9', fontSize: 28, fontWeight: 700 }}>
+          高速道路・長距離ドライブ・雨天走行が多い場合は交換が安全
+        </div>
+      </div>
+    </div>
+  );
+};
