@@ -20,22 +20,28 @@
     "speaker_id": 52,
     "speaker_name": "雀松朱司",
     "style_name": "ノーマル",
-    "speedScale": 1.18,
+    "speedScale": 1.2,
     "pitchScale": 0.0,
-    "intonationScale": 1.08,
-    "prePhonemeLength": 0.06,
-    "postPhonemeLength": 0.12,
-    "padding_sec": 0.2
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.18
   },
   "scenes": [
     {
       "id": "s01_hook",
-      "badge": "冬タイヤの落とし穴",
+      "badge": "3D構造解説",
       "narration": "溝が残っているのに氷で滑る冬タイヤ。その理由と、夏まで履き潰す落とし穴を解説します。",
       "telop": "溝があるのに滑る！？\n冬タイヤの寿命と夏履き潰しの真実",
       "highlight": "冬タイヤの寿命",
       "visual_type": "hook_ice",
-      "image": "images/tire_hook_ice.jpg"
+      "image": "images/tire_hook_ice.jpg",
+      "title_card": {
+        "eyebrow": "⚠ 知らないと危険！",
+        "line1": "溝があるのに滑る！？",
+        "line2": "冬タイヤの寿命と",
+        "accent": "夏履き潰しの真実"
+      }
     },
     {
       "id": "s02_new_tire",
@@ -123,6 +129,20 @@
       "highlight": "夏タイヤへ交換",
       "visual_type": "conclusion",
       "image": "images/tire_safe_drive.jpg"
+    },
+    {
+      "id": "s09_outro",
+      "badge": "安全運転のポイント",
+      "narration": "溝と硬さをこまめにチェックして、安全なカーライフを楽しんでいきましょう！高評価もよろしくお願いします！",
+      "telop": "溝と硬さをチェックして\n安全なカーライフを楽しんでいきましょう！",
+      "highlight": "楽しんでいきましょう！",
+      "visual_type": "outro_cta",
+      "image": "images/tire_safe_drive.jpg",
+      "voice_override": {
+        "speedScale": 1.22,
+        "pitchScale": 0.03,
+        "intonationScale": 1.28
+      }
     }
   ]
 }
