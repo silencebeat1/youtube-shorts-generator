@@ -53,8 +53,10 @@ export const SceneVisual: React.FC<Props> = ({ scene }) => {
             objectFit: 'cover',
             transform: `scale(${zoom})`,
             filter:
-              scene.visual_type === 'groove_gauge'
-                ? 'brightness(0.35) blur(3px)'
+              scene.visual_type === 'groove_gauge' ||
+              scene.visual_type === 'downsize_diagram' ||
+              scene.visual_type === 'cost_comparison'
+                ? 'brightness(0.32) blur(4px)'
                 : scene.visual_type === 'hook_ice'
                   ? 'brightness(0.62)'
                   : 'brightness(0.75)',
@@ -162,6 +164,12 @@ export const SceneVisual: React.FC<Props> = ({ scene }) => {
 
       {/* 残り溝50% vs 車検1.6mm 比較ゲージ */}
       {scene.visual_type === 'groove_gauge' && <GrooveDepthGauge />}
+
+      {/* インチダウン構造図解（外径そのまま＋ホイール小＋ゴム厚UP） */}
+      {scene.visual_type === 'downsize_diagram' && <DownsizeDiagram />}
+
+      {/* インチダウンの価格比較グラフ */}
+      {scene.visual_type === 'cost_comparison' && <CostComparisonCard />}
 
       {/* メリット・デメリットのチェックリストカード */}
       {scene.points && scene.points.length > 0 && (
@@ -668,4 +676,176 @@ const OutroCtaCard: React.FC = () => {
     </div>
   );
 };
+
+const DownsizeDiagram: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const pop = spring({ frame: frame - 4, fps, config: { damping: 16 } });
+
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        top: 290,
+        left: 56,
+        right: 120,
+        padding: '34px 30px',
+        borderRadius: 28,
+        backgroundColor: 'rgba(10, 18, 34, 0.92)',
+        border: '2px solid rgba(56, 189, 248, 0.65)',
+        boxShadow: '0 24px 60px rgba(0, 0, 0, 0.65)',
+        opacity: interpolate(pop, [0, 1], [0, 1]),
+        transform: `scale(${interpolate(pop, [0, 1], [0.94, 1])})`,
+      }}
+    >
+      <div
+        style={{
+          color: '#38bdf8',
+          fontSize: 34,
+          fontWeight: 900,
+          textAlign: 'center',
+          marginBottom: 24,
+        }}
+      >
+        タイヤ外径は同じ！ホイールだけ小さく
+      </div>
+
+      {/* 外径が同じことを示す上下ガイドライン＋2つのタイヤSVG */}
+      <div style={{ position: 'relative', display: 'flex', justifyContent: 'space-around', alignItems: 'center', padding: '18px 0' }}>
+        <div style={{ position: 'absolute', top: 18, left: 20, right: 20, borderTop: '2px dashed rgba(251,191,36,0.7)' }} />
+        <div style={{ position: 'absolute', bottom: 18, left: 20, right: 20, borderTop: '2px dashed rgba(251,191,36,0.7)' }} />
+
+        {/* 純正（例: 18インチ・薄いゴム） */}
+        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 14 }}>
+          <svg width="260" height="260" viewBox="0 0 260 260">
+            <circle cx="130" cy="130" r="120" fill="#1e293b" stroke="#64748b" strokeWidth="10" />
+            <circle cx="130" cy="130" r="88" fill="#cbd5e1" stroke="#94a3b8" strokeWidth="6" />
+            <circle cx="130" cy="130" r="26" fill="#334155" />
+            <text x="130" y="138" textAnchor="middle" fill="#0f172a" fontSize="24" fontWeight="900">大</text>
+          </svg>
+          <div style={{ color: '#cbd5e1', fontSize: 30, fontWeight: 800 }}>純正サイズ</div>
+          <div style={{ color: '#94a3b8', fontSize: 24, fontWeight: 700 }}>ゴム薄い・高価</div>
+        </div>
+
+        <div style={{ color: '#fbbf24', fontSize: 54, fontWeight: 900 }}>▶</div>
+
+        {/* インチダウン（例: 16インチ・厚いゴム） */}
+        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 14 }}>
+          <svg width="260" height="260" viewBox="0 0 260 260">
+            <circle cx="130" cy="130" r="120" fill="#0f172a" stroke="#22d3ee" strokeWidth="12" />
+            <circle cx="130" cy="130" r="64" fill="#e2e8f0" stroke="#38bdf8" strokeWidth="6" />
+            <circle cx="130" cy="130" r="22" fill="#0f172a" />
+            <text x="130" y="138" textAnchor="middle" fill="#0f172a" fontSize="22" fontWeight="900">小</text>
+          </svg>
+          <div style={{ color: '#22d3ee', fontSize: 30, fontWeight: 900 }}>インチダウン</div>
+          <div style={{ color: '#fbbf24', fontSize: 24, fontWeight: 800 }}>ゴム厚い・お得！</div>
+        </div>
+      </div>
+
+      <div
+        style={{
+          marginTop: 18,
+          textAlign: 'center',
+          color: '#fbbf24',
+          fontSize: 28,
+          fontWeight: 800,
+        }}
+      >
+        ▲ 外径（全体の高さ）はほぼ同じに揃えるのが鉄則
+      </div>
+    </div>
+  );
+};
+
+const CostComparisonCard: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const anim = spring({ frame: frame - 4, fps, config: { damping: 16 } });
+
+  const items = [
+    {
+      label: '純正サイズ（例：18インチ）',
+      price: '高め（100%）',
+      pct: 100,
+      color: '#ef4444',
+      note: '大径タイヤ＆ホイールは価格が跳ね上がりやすい',
+    },
+    {
+      label: '1〜2インチダウン（例：16〜17インチ）',
+      price: '約 20〜40% OFF',
+      pct: 64,
+      color: '#22d3ee',
+      note: '4本セットで数万円単位の節約になることも！',
+    },
+  ];
+
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        top: 320,
+        left: 56,
+        right: 120,
+        padding: '38px 34px',
+        borderRadius: 28,
+        backgroundColor: 'rgba(10, 18, 34, 0.92)',
+        border: '2px solid rgba(34, 211, 238, 0.65)',
+        boxShadow: '0 24px 60px rgba(0, 0, 0, 0.65)',
+      }}
+    >
+      <div
+        style={{
+          color: '#fbbf24',
+          fontSize: 34,
+          fontWeight: 900,
+          marginBottom: 32,
+        }}
+      >
+        冬タイヤ4本セットの費用イメージ
+      </div>
+
+      {items.map((item, idx) => {
+        const w = interpolate(anim, [0, 1], [0, item.pct]);
+        return (
+          <div key={idx} style={{ marginBottom: idx === 0 ? 38 : 0 }}>
+            <div
+              style={{
+                display: 'flex',
+                justifyContent: 'space-between',
+                marginBottom: 12,
+                color: '#f8fafc',
+                fontSize: 28,
+                fontWeight: 800,
+              }}
+            >
+              <span>{item.label}</span>
+              <span style={{ color: item.color, fontWeight: 900 }}>{item.price}</span>
+            </div>
+            <div
+              style={{
+                height: 34,
+                borderRadius: 17,
+                backgroundColor: 'rgba(255,255,255,0.12)',
+                overflow: 'hidden',
+              }}
+            >
+              <div
+                style={{
+                  width: `${w}%`,
+                  height: '100%',
+                  backgroundColor: item.color,
+                  borderRadius: 17,
+                }}
+              />
+            </div>
+            <div style={{ marginTop: 10, color: '#cbd5e1', fontSize: 24, fontWeight: 700 }}>
+              → {item.note}
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+
 
