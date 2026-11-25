@@ -4,6 +4,13 @@ export interface HudData {
   status: string;
 }
 
+export interface TitleCardData {
+  eyebrow: string;
+  line1: string;
+  line2: string;
+  accent: string;
+}
+
 export interface TimelineScene {
   id: string;
   badge: string;
@@ -20,10 +27,12 @@ export interface TimelineScene {
     | 'summer_pros'
     | 'summer_cons_rain'
     | 'summer_cons_heat'
-    | 'conclusion';
+    | 'conclusion'
+    | 'outro_cta';
   image: string;
   telop: string;
   highlight?: string;
+  title_card?: TitleCardData | null;
   hud?: HudData | null;
   points?: string[];
 }
