@@ -67,11 +67,14 @@ jobs:
           retention-days: 14
 
       - name: Upload to Google Drive via rclone (if configured)
-        if: ${{ secrets.RCLONE_CONF != '' }}
         env:
           RCLONE_CONF: ${{ secrets.RCLONE_CONF }}
           TARGET_FOLDER: ${{ github.event.inputs.gdrive_folder || 'YouTube_Shorts_Output' }}
         run: |
+          if [ -z "$RCLONE_CONF" ]; then
+            echo "RCLONE_CONF secret is not set; skipping automatic rclone upload."
+            exit 0
+          fi
           sudo apt-get install -y rclone
           mkdir -p ~/.config/rclone
           printf '%s' "$RCLONE_CONF" > ~/.config/rclone/rclone.conf
