@@ -1,0 +1,155 @@
+{
+  "meta": {
+    "id": "studless_tire_lifespan_and_summer",
+    "title": "溝があるのに滑る！？冬タイヤの寿命と「夏まで履き潰し」の真実【3D図解】 #Shorts",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "total_frames": 1536,
+    "total_duration_sec": 51.2,
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "is_mock_audio": true
+  },
+  "scenes": [
+    {
+      "id": "s01_hook",
+      "badge": "冬タイヤの落とし穴",
+      "audio_file": "audio/s01_hook.wav",
+      "audio_duration_sec": 5.74,
+      "duration_sec": 5.94,
+      "start_frame": 0,
+      "duration_frames": 179,
+      "visual_type": "hook_ice",
+      "image": "images/tire_hook_ice.jpg",
+      "telop": "溝があるのに滑る！？\n冬タイヤの寿命と夏履き潰しの真実",
+      "highlight": "冬タイヤの寿命",
+      "hud": null,
+      "points": []
+    },
+    {
+      "id": "s02_new_tire",
+      "badge": "新品スタッドレスの構造",
+      "audio_file": "audio/s02_new_tire.wav",
+      "audio_duration_sec": 6.15,
+      "duration_sec": 6.35,
+      "start_frame": 179,
+      "duration_frames": 191,
+      "visual_type": "cross_section_new",
+      "image": "images/tire_cross_section_compare.jpg",
+      "telop": "新品は柔らかいゴム＆細かい溝が\n氷の上の「水膜」を除去して密着",
+      "highlight": "水膜",
+      "hud": {
+        "label": "新品スタッドレス",
+        "hardness": 45,
+        "status": "柔軟・高グリップ"
+      },
+      "points": []
+    },
+    {
+      "id": "s03_aged_tire",
+      "badge": "3〜5年後の経年劣化",
+      "audio_file": "audio/s03_aged_tire.wav",
+      "audio_duration_sec": 6.01,
+      "duration_sec": 6.21,
+      "start_frame": 370,
+      "duration_frames": 187,
+      "visual_type": "cross_section_old",
+      "image": "images/tire_cross_section_compare.jpg",
+      "telop": "3〜5年でゴムが硬化\n溝があっても氷の上でスリップ",
+      "highlight": "ゴムが硬化",
+      "hud": {
+        "label": "経年劣化（3〜5年）",
+        "hardness": 65,
+        "status": "硬化・氷上スリップ注意"
+      },
+      "points": []
+    },
+    {
+      "id": "s04_platform",
+      "badge": "冬タイヤ50%の壁",
+      "audio_file": "audio/s04_platform.wav",
+      "audio_duration_sec": 6.42,
+      "duration_sec": 6.62,
+      "start_frame": 557,
+      "duration_frames": 199,
+      "visual_type": "groove_gauge",
+      "image": "images/tire_hook_ice.jpg",
+      "telop": "車検OKの1.6mmは別物！\n冬タイヤの限界は「残り溝50%」",
+      "highlight": "残り溝50%",
+      "hud": null,
+      "points": []
+    },
+    {
+      "id": "s05_summer_pros",
+      "badge": "夏まで履き潰すメリット",
+      "audio_file": "audio/s05_summer_pros.wav",
+      "audio_duration_sec": 5.88,
+      "duration_sec": 6.08,
+      "start_frame": 756,
+      "duration_frames": 183,
+      "visual_type": "summer_pros",
+      "image": "images/tire_summer_wear.jpg",
+      "telop": "【メリット】交換工賃・保管不要\nタイヤを無駄なく使い切れる",
+      "highlight": "【メリット】",
+      "hud": null,
+      "points": [
+        "タイヤ交換の工賃・手間がかからない",
+        "オフシーズンの保管場所が不要",
+        "冬に使えないタイヤを最後まで活用"
+      ]
+    },
+    {
+      "id": "s06_summer_cons_rain",
+      "badge": "夏履き潰しのデメリット①",
+      "audio_file": "audio/s06_summer_cons_rain.wav",
+      "audio_duration_sec": 6.56,
+      "duration_sec": 6.76,
+      "start_frame": 939,
+      "duration_frames": 203,
+      "visual_type": "summer_cons_rain",
+      "image": "images/tire_summer_wear.jpg",
+      "telop": "【デメリット①】雨の日に止まりにくい\n制動距離が伸びてスリップ危険",
+      "highlight": "雨の日に止まりにくい",
+      "hud": null,
+      "points": [
+        "濡れた路面で制動距離が伸びる",
+        "ハイドロプレーニング現象が起きやすい"
+      ]
+    },
+    {
+      "id": "s07_summer_cons_heat",
+      "badge": "夏履き潰しのデメリット②",
+      "audio_file": "audio/s07_summer_cons_heat.wav",
+      "audio_duration_sec": 6.42,
+      "duration_sec": 6.62,
+      "start_frame": 1142,
+      "duration_frames": 199,
+      "visual_type": "summer_cons_heat",
+      "image": "images/tire_summer_wear.jpg",
+      "telop": "【デメリット②】高温で急激に摩耗\n燃費悪化＆高速バーストのリスク",
+      "highlight": "バーストのリスク",
+      "hud": null,
+      "points": [
+        "高温のアスファルトで急激に偏摩耗",
+        "転がり抵抗が増えて燃費が悪化",
+        "高速走行時は発熱によるバースト注意"
+      ]
+    },
+    {
+      "id": "s08_conclusion",
+      "badge": "まとめ・安全な判断基準",
+      "audio_file": "audio/s08_conclusion.wav",
+      "audio_duration_sec": 6.29,
+      "duration_sec": 6.49,
+      "start_frame": 1341,
+      "duration_frames": 195,
+      "visual_type": "conclusion",
+      "image": "images/tire_safe_drive.jpg",
+      "telop": "街乗り慎重派なら選択肢\n高速・長距離は夏タイヤへ交換を！",
+      "highlight": "夏タイヤへ交換",
+      "hud": null,
+      "points": []
+    }
+  ]
+}
