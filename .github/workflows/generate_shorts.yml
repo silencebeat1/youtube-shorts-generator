@@ -102,9 +102,11 @@ jobs:
               return 0
             fi
             echo "Uploading ${filepath} -> Google Drive (${SUBFOLDER}/${outname})..."
-            RESP=$(curl -sS -L --data-binary "@${filepath}" \
-              -H "Content-Type: ${mime}" \
-              "${GAS_UPLOAD_URL}?filename=${outname}&subfolder=${SUBFOLDER}&mime=${mime}&token=${TOKEN}")
+            base64 -w0 "${filepath}" > /tmp/upload_payload.b64
+            RESP=$(curl -sS -L --data-binary @/tmp/upload_payload.b64 \
+              -H "Content-Type: text/plain" \
+              "${GAS_UPLOAD_URL}?filename=${outname}&subfolder=${SUBFOLDER}&mime=${mime}&encoding=base64&token=${TOKEN}")
+            rm -f /tmp/upload_payload.b64
             echo "Response: ${RESP}"
             echo "$RESP" | grep -q '"ok":true'
           }
