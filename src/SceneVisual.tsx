@@ -405,12 +405,12 @@ const PointsCard: React.FC<{ points: string[]; isPros: boolean }> = ({
     <div
       style={{
         position: 'absolute',
-        top: 890,
+        top: 875,
         left: 60,
-        right: 120,
+        right: 148,
         display: 'flex',
         flexDirection: 'column',
-        gap: 16,
+        gap: 12,
       }}
     >
       {points.map((pt, i) => {
@@ -425,19 +425,19 @@ const PointsCard: React.FC<{ points: string[]; isPros: boolean }> = ({
             style={{
               display: 'flex',
               alignItems: 'center',
-              gap: 18,
-              padding: '20px 26px',
-              borderRadius: 20,
+              gap: 16,
+              padding: '16px 24px',
+              borderRadius: 18,
               backgroundColor: 'rgba(15, 23, 42, 0.9)',
               borderLeft: `8px solid ${accent}`,
               opacity: interpolate(pop, [0, 1], [0, 1]),
               transform: `translateY(${interpolate(pop, [0, 1], [24, 0])}px)`,
             }}
           >
-            <span style={{ color: accent, fontSize: 34, fontWeight: 900 }}>
+            <span style={{ color: accent, fontSize: 32, fontWeight: 900 }}>
               {icon}
             </span>
-            <span style={{ color: '#f8fafc', fontSize: 30, fontWeight: 700 }}>
+            <span style={{ color: '#f8fafc', fontSize: 28, fontWeight: 700 }}>
               {pt}
             </span>
           </div>
@@ -721,7 +721,7 @@ const DownsizeDiagram: React.FC = () => {
             <circle cx="130" cy="130" r="120" fill="#1e293b" stroke="#64748b" strokeWidth="10" />
             <circle cx="130" cy="130" r="88" fill="#cbd5e1" stroke="#94a3b8" strokeWidth="6" />
             <circle cx="130" cy="130" r="26" fill="#334155" />
-            <text x="130" y="138" textAnchor="middle" fill="#0f172a" fontSize="24" fontWeight="900">大</text>
+            <text x="130" y="138" textAnchor="middle" fill="#ffffff" fontSize="24" fontWeight="900">大</text>
           </svg>
           <div style={{ color: '#cbd5e1', fontSize: 30, fontWeight: 800 }}>純正サイズ</div>
           <div style={{ color: '#94a3b8', fontSize: 24, fontWeight: 700 }}>ゴム薄い・高価</div>
@@ -735,7 +735,7 @@ const DownsizeDiagram: React.FC = () => {
             <circle cx="130" cy="130" r="120" fill="#0f172a" stroke="#22d3ee" strokeWidth="12" />
             <circle cx="130" cy="130" r="64" fill="#e2e8f0" stroke="#38bdf8" strokeWidth="6" />
             <circle cx="130" cy="130" r="22" fill="#0f172a" />
-            <text x="130" y="138" textAnchor="middle" fill="#0f172a" fontSize="22" fontWeight="900">小</text>
+            <text x="130" y="138" textAnchor="middle" fill="#ffffff" fontSize="22" fontWeight="900">小</text>
           </svg>
           <div style={{ color: '#22d3ee', fontSize: 30, fontWeight: 900 }}>インチダウン</div>
           <div style={{ color: '#fbbf24', fontSize: 24, fontWeight: 800 }}>ゴム厚い・お得！</div>
