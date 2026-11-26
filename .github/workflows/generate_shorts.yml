@@ -148,7 +148,7 @@ jobs:
               "videoId": meta.get("id", "shorts"),
               "title": meta.get("title", ""),
               "description": meta.get("description", ""),
-              "tags": ",".join(meta.get("tags", [])),
+              "tags": meta.get("tags", []),
               "privacyStatus": "public"
           }
           print(json.dumps(payload, ensure_ascii=False))
