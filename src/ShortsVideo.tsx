@@ -224,13 +224,13 @@ const TelopOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
         </div>
       )}
 
-      {/* 下部テロップ（YouTube Shorts 下部UI 360px・右側UI 130px のセーフゾーンを確保） */}
+      {/* 下部テロップ（YouTube Shorts 下部UI・チャンネル名・AIラベルを完全に避けるセーフゾーン bottom: 530） */}
       <div
         style={{
           position: 'absolute',
-          bottom: 370,
-          left: 52,
-          right: 130,
+          bottom: 530,
+          left: 48,
+          right: 148,
           display: 'flex',
           flexDirection: 'column',
           alignItems: 'center',
@@ -241,11 +241,11 @@ const TelopOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
         <div
           style={{
             width: '100%',
-            padding: '24px 30px',
+            padding: '22px 26px',
             borderRadius: 22,
-            backgroundColor: 'rgba(6, 13, 26, 0.86)',
-            border: '2px solid rgba(255, 255, 255, 0.16)',
-            boxShadow: '0 14px 40px rgba(0, 0, 0, 0.6)',
+            backgroundColor: 'rgba(6, 13, 26, 0.88)',
+            border: '2px solid rgba(255, 255, 255, 0.18)',
+            boxShadow: '0 14px 40px rgba(0, 0, 0, 0.65)',
             textAlign: 'center',
             fontFamily: FONT_FAMILY,
           }}
@@ -254,8 +254,8 @@ const TelopOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
             <div
               key={idx}
               style={{
-                fontSize: 44,
-                lineHeight: 1.38,
+                fontSize: 42,
+                lineHeight: 1.36,
                 fontWeight: 900,
                 color: '#ffffff',
                 textShadow: '0 4px 14px rgba(0, 0, 0, 0.95)',
@@ -336,14 +336,14 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
         </div>
       )}
 
-      {/* 右下の控えめな免責・音声クレジット表記（サムネカバー中は非表示） */}
+      {/* 控えめな免責・音声クレジット表記（下部UIに被らない位置） */}
       {!isCoverActive && (
         <div
           style={{
             position: 'absolute',
-            bottom: 318,
+            bottom: 482,
             left: 52,
-            color: 'rgba(203, 213, 225, 0.72)',
+            color: 'rgba(203, 213, 225, 0.78)',
             fontSize: 20,
             fontWeight: 600,
             fontFamily: FONT_FAMILY,
