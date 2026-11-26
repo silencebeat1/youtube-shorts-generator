@@ -66,8 +66,10 @@ jobs:
         run: |
           python3 generate_voice.py --script "$SCRIPT_FILE" --speaker "${{ github.event.inputs.speaker_id || '52' }}"
 
-      - name: Render YouTube Shorts MP4 with Remotion
-        run: npm run render
+      - name: Render YouTube Shorts MP4 & Thumbnail with Remotion
+        run: |
+          npm run render
+          npm run thumb
 
       - name: Upload video & metadata as GitHub Artifact
         uses: actions/upload-artifact@v4
@@ -75,6 +77,7 @@ jobs:
           name: youtube-shorts-output
           path: |
             out/studless_tire_shorts.mp4
+            out/thumbnail.png
             out/youtube_metadata.txt
             out/media_credits.txt
           if-no-files-found: ignore
@@ -112,6 +115,7 @@ jobs:
           }
 
           upload_file "out/studless_tire_shorts.mp4" "${VIDEO_ID}.mp4" "video/mp4"
+          upload_file "out/thumbnail.png" "${VIDEO_ID}_thumbnail.png" "image/png"
           upload_file "out/youtube_metadata.txt" "youtube_metadata.txt" "text/plain"
           upload_file "out/media_credits.txt" "media_credits.txt" "text/plain"
           echo "Google Drive への自動保存が完了しました！フォルダ: YouTube_Shorts_Output/${SUBFOLDER}"
