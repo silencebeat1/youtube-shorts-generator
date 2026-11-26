@@ -80,6 +80,40 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
 
+      - name: Upload to Google Drive via GAS Web App (if configured)
+        env:
+          GAS_UPLOAD_URL: ${{ secrets.GAS_UPLOAD_URL }}
+          GAS_UPLOAD_TOKEN: ${{ secrets.GAS_UPLOAD_TOKEN }}
+        run: |
+          if [ -z "$GAS_UPLOAD_URL" ]; then
+            echo "GAS_UPLOAD_URL secret is not set; skipping GAS Google Drive upload."
+            exit 0
+          fi
+          TOKEN="${GAS_UPLOAD_TOKEN:-shorts-upload-secret-2026}"
+          VIDEO_ID=$(python3 -c 'import json; d=json.load(open("public/timeline.json")); print(d.get("meta",{}).get("id","shorts"))')
+          STAMP=$(TZ=Asia/Tokyo date +%Y%m%d_%H%M)
+          SUBFOLDER="${STAMP}_${VIDEO_ID}"
+
+          upload_file() {
+            local filepath="$1"
+            local outname="$2"
+            local mime="$3"
+            if [ ! -f "$filepath" ]; then
+              return 0
+            fi
+            echo "Uploading ${filepath} -> Google Drive (${SUBFOLDER}/${outname})..."
+            RESP=$(curl -sS -L --data-binary "@${filepath}" \
+              -H "Content-Type: ${mime}" \
+              "${GAS_UPLOAD_URL}?filename=${outname}&subfolder=${SUBFOLDER}&mime=${mime}&token=${TOKEN}")
+            echo "Response: ${RESP}"
+            echo "$RESP" | grep -q '"ok":true'
+          }
+
+          upload_file "out/studless_tire_shorts.mp4" "${VIDEO_ID}.mp4" "video/mp4"
+          upload_file "out/youtube_metadata.txt" "youtube_metadata.txt" "text/plain"
+          upload_file "out/media_credits.txt" "media_credits.txt" "text/plain"
+          echo "Google Drive への自動保存が完了しました！フォルダ: YouTube_Shorts_Output/${SUBFOLDER}"
+
       - name: Upload to Google Drive via rclone (if configured)
         env:
           RCLONE_CONF: ${{ secrets.RCLONE_CONF }}
@@ -92,7 +126,7 @@ jobs:
           sudo apt-get install -y rclone
           mkdir -p ~/.config/rclone
           printf '%s' "$RCLONE_CONF" > ~/.config/rclone/rclone.conf
-          STAMP=$(date +%Y%m%d_%H%M%S)
+          STAMP=$(TZ=Asia/Tokyo date +%Y%m%d_%H%M%S)
           rclone copy out/studless_tire_shorts.mp4 "gdrive:${TARGET_FOLDER}/${STAMP}/"
           rclone copy out/youtube_metadata.txt "gdrive:${TARGET_FOLDER}/${STAMP}/"
           echo "Google Drive への保存が完了しました: ${TARGET_FOLDER}/${STAMP}/"
