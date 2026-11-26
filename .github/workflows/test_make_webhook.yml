@@ -1,0 +1,50 @@
+name: Test Make.com Webhook (10s)
+
+on:
+  workflow_dispatch:
+    inputs:
+      file_id:
+        description: "Google Drive MP4 File ID"
+        required: false
+        default: "19HQwxEmszcDcIIAtYPdEwlwPtJDwqyQv"
+      script_file:
+        description: "台本JSONパス"
+        required: false
+        default: "scripts/02_winter_tire_downsize.json"
+      privacy_status:
+        description: "公開設定 (public / unlisted / private)"
+        required: false
+        default: "unlisted"
+
+jobs:
+  test-make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Send sample payload to Make.com Webhook
+        env:
+          MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
+          MP4_FILE_ID: ${{ github.event.inputs.file_id || '19HQwxEmszcDcIIAtYPdEwlwPtJDwqyQv' }}
+          SCRIPT_FILE: ${{ github.event.inputs.script_file || 'scripts/02_winter_tire_downsize.json' }}
+          PRIVACY_STATUS: ${{ github.event.inputs.privacy_status || 'unlisted' }}
+        run: |
+          python3 - <<'PY' > /tmp/make_payload.json
+          import json, os
+          with open(os.environ["SCRIPT_FILE"], "r", encoding="utf-8") as f:
+              meta = json.load(f).get("video_meta", {})
+          payload = {
+              "fileId": os.environ["MP4_FILE_ID"],
+              "videoId": meta.get("id", "shorts"),
+              "title": meta.get("title", ""),
+              "description": meta.get("description", ""),
+              "tags": meta.get("tags", []),
+              "privacyStatus": os.environ["PRIVACY_STATUS"]
+          }
+          print(json.dumps(payload, ensure_ascii=False))
+          PY
+          curl -sS -X POST -H "Content-Type: application/json" \
+            --data-binary @/tmp/make_payload.json \
+            "$MAKE_WEBHOOK_URL"
+          echo ""
+          echo "Sent payload to Make.com Webhook!"
