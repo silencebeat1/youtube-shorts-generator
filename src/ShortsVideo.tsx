@@ -22,9 +22,16 @@ const FONT_FAMILY =
 
 const COVER_FRAMES = 10; // 冒頭 0.33秒（YouTubeアプリの鉛筆マークで一番選びやすいサムネ専用フレーム）
 
-const ThumbnailCover: React.FC<{ scene: TimelineScene; compareImage?: string }> = ({
+const ThumbnailCover: React.FC<{
+  scene: TimelineScene;
+  compareImage?: string;
+  leftLabel?: string;
+  rightLabel?: string;
+}> = ({
   scene,
   compareImage,
+  leftLabel = '新品（柔軟）',
+  rightLabel = '経年劣化（硬化）',
 }) => {
   const titleCard = scene.title_card;
   if (!titleCard) return null;
@@ -162,7 +169,7 @@ const ThumbnailCover: React.FC<{ scene: TimelineScene; compareImage?: string }> 
                 fontWeight: 900,
               }}
             >
-              新品（柔軟）
+              {leftLabel}
             </div>
             <div
               style={{
@@ -177,7 +184,7 @@ const ThumbnailCover: React.FC<{ scene: TimelineScene; compareImage?: string }> 
                 fontWeight: 900,
               }}
             >
-              経年劣化（硬化）
+              {rightLabel}
             </div>
           </div>
         )}
@@ -289,6 +296,12 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
   const compareScene = timeline.scenes.find(
     (s) => s.visual_type === 'cross_section_new'
   );
+  const isWiperEpisode = timeline.scenes.some(
+    (s) => s.visual_type === 'wiper_comparison'
+  );
+  const wiperCompareScene = isWiperEpisode
+    ? timeline.scenes.find((s) => s.image.includes('wiper_cross_section'))
+    : undefined;
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#060d1a', fontFamily: FONT_FAMILY }}>
@@ -308,7 +321,9 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
       {isCoverActive && firstScene && (
         <ThumbnailCover
           scene={firstScene}
-          compareImage={compareScene?.image}
+          compareImage={wiperCompareScene?.image || compareScene?.image}
+          leftLabel={isWiperEpisode ? 'ノーマル（凍結）' : '新品（柔軟）'}
+          rightLabel={isWiperEpisode ? 'スノー（密閉）' : '経年劣化（硬化）'}
         />
       )}
 
