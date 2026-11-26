@@ -55,7 +55,8 @@ export const SceneVisual: React.FC<Props> = ({ scene }) => {
             filter:
               scene.visual_type === 'groove_gauge' ||
               scene.visual_type === 'downsize_diagram' ||
-              scene.visual_type === 'cost_comparison'
+              scene.visual_type === 'cost_comparison' ||
+              scene.visual_type === 'wiper_comparison'
                 ? 'brightness(0.32) blur(4px)'
                 : scene.visual_type === 'hook_ice'
                   ? 'brightness(0.62)'
@@ -170,6 +171,9 @@ export const SceneVisual: React.FC<Props> = ({ scene }) => {
 
       {/* インチダウンの価格比較グラフ */}
       {scene.visual_type === 'cost_comparison' && <CostComparisonCard />}
+
+      {/* ノーマル vs スノーワイパー 性能比較表 */}
+      {scene.visual_type === 'wiper_comparison' && <WiperComparisonCard />}
 
       {/* メリット・デメリットのチェックリストカード */}
       {scene.points && scene.points.length > 0 && (
@@ -847,5 +851,88 @@ const CostComparisonCard: React.FC = () => {
     </div>
   );
 };
+
+const WiperComparisonCard: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+
+  const rows = [
+    {
+      item: '骨組み構造',
+      normal: '金属むき出し（凍結しやすい）',
+      snow: 'ゴムカバー密閉（凍結防止）',
+    },
+    {
+      item: 'ゴムの性能',
+      normal: '低温で硬化・ビビり発生',
+      snow: '氷点下でも柔軟な専用ゴム',
+    },
+    {
+      item: '重い雪の除去',
+      normal: '押し負けて浮きやすい',
+      snow: '厚ブレードでしっかり払う',
+    },
+  ];
+
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        top: 295,
+        left: 52,
+        right: 138,
+        padding: '32px 28px',
+        borderRadius: 28,
+        backgroundColor: 'rgba(10, 18, 34, 0.93)',
+        border: '2px solid rgba(56, 189, 248, 0.65)',
+        boxShadow: '0 24px 60px rgba(0, 0, 0, 0.65)',
+      }}
+    >
+      <div
+        style={{
+          color: '#38bdf8',
+          fontSize: 34,
+          fontWeight: 900,
+          textAlign: 'center',
+          marginBottom: 24,
+        }}
+      >
+        ノーマル vs スノーワイパー 徹底比較
+      </div>
+
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
+        {rows.map((row, idx) => {
+          const pop = spring({
+            frame: frame - idx * 8,
+            fps,
+            config: { damping: 16, stiffness: 140 },
+          });
+          return (
+            <div
+              key={idx}
+              style={{
+                padding: '18px 20px',
+                borderRadius: 20,
+                backgroundColor: 'rgba(30, 41, 59, 0.85)',
+                border: '1px solid rgba(148, 163, 184, 0.25)',
+                opacity: interpolate(pop, [0, 1], [0, 1]),
+                transform: `translateY(${interpolate(pop, [0, 1], [22, 0])}px)`,
+              }}
+            >
+              <div style={{ color: '#fbbf24', fontSize: 26, fontWeight: 900, marginBottom: 10 }}>
+                ■ {row.item}
+              </div>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 6, fontSize: 25, fontWeight: 700 }}>
+                <div style={{ color: '#fca5a5' }}>✕ ノーマル：{row.normal}</div>
+                <div style={{ color: '#67e8f9' }}>◎ スノー　：{row.snow}</div>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
+
 
 
