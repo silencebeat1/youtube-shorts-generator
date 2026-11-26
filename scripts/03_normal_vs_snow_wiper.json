@@ -1,0 +1,125 @@
+{
+  "video_meta": {
+    "id": "normal_vs_snow_wiper",
+    "title": "雪の日に普通のワイパーは危険！？スノーワイパーの必要性を1分で解説【3D図解】 #Shorts",
+    "description": "雪の日、ノーマルワイパーのまま走ってフロントガラスが筋だらけになったことはありませんか？\n実はノーマルワイパーと冬用スノーワイパーには、骨組みの構造・ゴムの硬さ・雪への強さに大きな違いがあります。\nスノーワイパーが必要な人・注意点まで、特定メーカーに偏らず中立的に解説します。\n\n※車種や年式によって適合するワイパーの長さ・取り付け形状が異なります。交換時はカー用品店や整備工場で適合表をご確認ください。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#スノーワイパー #冬ワイパー #ワイパー交換 #雪道運転 #冬支度 #車メンテナンス #カーライフ #Shorts",
+    "tags": [
+      "スノーワイパー",
+      "冬ワイパー",
+      "ノーマルワイパー",
+      "雪道運転",
+      "車メンテナンス",
+      "冬支度",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "w01_hook",
+      "badge": "実写＋3D構造解説",
+      "narration": "雪の日、普通のワイパーのまま走って前が見えなくなったことはありませんか？冬用スノーワイパーの必要性を1分で解説します。",
+      "telop": "雪の日に前が見えない！？\n冬用スノーワイパーが必要な理由",
+      "highlight": "スノーワイパー",
+      "visual_type": "hook_ice",
+      "image": "images/photo_snow_windshield_jp.jpg",
+      "title_card": {
+        "eyebrow": "⚠ 雪の日の視界不良！",
+        "line1": "普通のワイパーは",
+        "line2": "雪道で危険！？",
+        "accent": "冬ワイパーの必要性"
+      }
+    },
+    {
+      "id": "w02_normal_problem",
+      "badge": "ノーマルワイパーの弱点",
+      "narration": "ノーマルワイパーは金属の骨組みがむき出し。雪や氷が詰まって凍りつくと、ガラスに密着できず筋だらけになります。",
+      "telop": "ノーマルは金属の骨組みがむき出し\n雪が詰まって凍結→拭き残し発生！",
+      "highlight": "雪が詰まって凍結",
+      "visual_type": "summer_cons_rain",
+      "image": "images/wiper_cross_section_compare.jpg",
+      "points": [
+        "金属の関節に雪が詰まって凍りつく",
+        "低温でゴムが硬くなりビビり・拭き残し",
+        "湿った重い雪に押し負けて浮きやすい"
+      ]
+    },
+    {
+      "id": "w03_snow_structure",
+      "badge": "スノーワイパーの構造",
+      "narration": "一方スノーワイパーは、骨組み全体をゴムカバーで完全密閉。凍結を防ぎ、氷点下でも柔らかい専用ゴムで雪を払います。",
+      "telop": "スノーワイパーはゴムカバーで密閉\n氷点下でも柔軟に雪を払い落とす！",
+      "highlight": "ゴムカバーで密閉",
+      "visual_type": "summer_pros",
+      "image": "images/wiper_cross_section_compare.jpg",
+      "points": [
+        "防水ゴムカバーで骨組みの凍結をブロック",
+        "氷点下でも硬くなりにくい低温専用ゴム",
+        "厚みのあるブレードで重い雪もしっかり払う"
+      ]
+    },
+    {
+      "id": "w04_comparison",
+      "badge": "ひと目でわかる性能比較",
+      "narration": "構造とゴムの違いで、吹雪や湿った雪での視界のクリアさは別物。冬の事故リスクを大きく減らせます。",
+      "telop": "構造もゴムも雪道専用設計\n吹雪でもクリアな視界をキープ！",
+      "highlight": "クリアな視界",
+      "visual_type": "wiper_comparison",
+      "image": "images/photo_snow_windshield_jp.jpg"
+    },
+    {
+      "id": "w05_caution",
+      "badge": "スノーワイパーの注意点",
+      "narration": "ただし注意点も。風の抵抗が大きく高速走行で浮きやすいうえ、夏は劣化が早いため春になったら通常用へ戻すのが鉄則です。",
+      "telop": "【注意】高速で浮きやすく夏は劣化早\n春になったらノーマルへ戻すのが鉄則！",
+      "highlight": "春になったらノーマルへ",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_summer_highway.jpg",
+      "points": [
+        "カバーが大きく高速道路では浮きやすい",
+        "夏の高温・紫外線でゴムが劣化しやすい",
+        "春先のタイヤ交換と一緒に戻すのがベスト"
+      ]
+    },
+    {
+      "id": "w06_who_needs",
+      "badge": "交換すべき人の目安",
+      "narration": "降雪地域やスキー場へ行く方は交換が必須。年に数回の雪なら、事前の除雪と解氷スプレーの準備を徹底しましょう。",
+      "telop": "雪国・スキー場へ行くなら交換必須\n都会派も除雪＆解氷スプレーを備えよう",
+      "highlight": "交換必須",
+      "visual_type": "summer_pros",
+      "image": "images/photo_snow_windshield_jp.jpg",
+      "points": [
+        "降雪地域・スキーやスノボへ行く方 → 交換必須",
+        "年に数回の降雪地域 → 除雪・解氷対策を徹底"
+      ]
+    },
+    {
+      "id": "w07_outro",
+      "badge": "まとめ・安全な冬支度",
+      "narration": "冬タイヤと一緒にワイパーも見直して、クリアな視界で安全な冬ドライブを楽しんでいきましょう！高評価とチャンネル登録もよろしくお願いします！",
+      "telop": "冬タイヤと一緒にワイパーも見直して\n安全な冬ドライブを楽しんでいきましょう！",
+      "highlight": "楽しんでいきましょう！",
+      "visual_type": "outro_cta",
+      "image": "images/photo_snow_windshield_jp.jpg",
+      "voice_override": {
+        "speedScale": 1.24,
+        "pitchScale": 0.03,
+        "intonationScale": 1.28
+      }
+    }
+  ]
+}
