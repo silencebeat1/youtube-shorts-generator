@@ -26,6 +26,7 @@ export interface TimelineScene {
     | 'groove_gauge'
     | 'downsize_diagram'
     | 'cost_comparison'
+    | 'wiper_comparison'
     | 'summer_pros'
     | 'summer_cons_rain'
     | 'summer_cons_heat'
