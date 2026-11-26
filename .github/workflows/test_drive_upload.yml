@@ -1,0 +1,27 @@
+name: Test Google Drive Upload (10s)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test-drive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Test GAS Google Drive upload
+        env:
+          GAS_UPLOAD_URL: ${{ secrets.GAS_UPLOAD_URL }}
+          GAS_UPLOAD_TOKEN: ${{ secrets.GAS_UPLOAD_TOKEN }}
+        run: |
+          if [ -z "$GAS_UPLOAD_URL" ]; then
+            echo "GAS_UPLOAD_URL is not set"
+            exit 1
+          fi
+          TOKEN="${GAS_UPLOAD_TOKEN:-shorts-upload-secret-2026}"
+          echo "Google Drive 自動保存テスト成功！" > /tmp/test_ok.txt
+          base64 -w0 /tmp/test_ok.txt > /tmp/test_ok.b64
+          RESP=$(curl -sS -L --data-binary @/tmp/test_ok.b64 \
+            -H "Content-Type: text/plain" \
+            "${GAS_UPLOAD_URL}?filename=drive_test_ok.txt&subfolder=test_check&mime=text/plain&encoding=base64&token=${TOKEN}")
+          echo "Response: ${RESP}"
+          echo "$RESP" | grep -q '"ok":true'
