@@ -7,7 +7,7 @@
     "voice": "python3 generate_voice.py",
     "voice:mock": "python3 generate_voice.py --mock",
     "studio": "remotion studio src/index.ts",
-    "render": "remotion render src/index.ts StudlessTireShorts out/studless_tire_shorts.mp4 --codec=h264 --pixel-format=yuv420p",
+    "render": "remotion render src/index.ts StudlessTireShorts out/studless_tire_shorts.mp4 --codec=h264 --pixel-format=yuv420p --crf=23",
     "upload": "python3 upload_to_drive.py",
     "build:all": "npm run voice && npm run render && npm run upload"
   },
