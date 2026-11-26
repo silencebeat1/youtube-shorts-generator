@@ -84,6 +84,7 @@ jobs:
           retention-days: 14
 
       - name: Upload to Google Drive via GAS Web App (if configured)
+        id: gas_upload
         env:
           GAS_UPLOAD_URL: ${{ secrets.GAS_UPLOAD_URL }}
           GAS_UPLOAD_TOKEN: ${{ secrets.GAS_UPLOAD_TOKEN }}
@@ -104,21 +105,59 @@ jobs:
             if [ ! -f "$filepath" ]; then
               return 0
             fi
-            echo "Uploading ${filepath} -> Google Drive (${SUBFOLDER}/${outname})..."
+            echo "Uploading ${filepath} -> Google Drive (${SUBFOLDER}/${outname})..." >&2
             base64 -w0 "${filepath}" > /tmp/upload_payload.b64
             RESP=$(curl -sS -L --data-binary @/tmp/upload_payload.b64 \
               -H "Content-Type: text/plain" \
               "${GAS_UPLOAD_URL}?filename=${outname}&subfolder=${SUBFOLDER}&mime=${mime}&encoding=base64&token=${TOKEN}")
             rm -f /tmp/upload_payload.b64
-            echo "Response: ${RESP}"
+            echo "Response: ${RESP}" >&2
             echo "$RESP" | grep -q '"ok":true'
+            echo "$RESP"
           }
 
-          upload_file "out/studless_tire_shorts.mp4" "${VIDEO_ID}.mp4" "video/mp4"
-          upload_file "out/thumbnail.png" "${VIDEO_ID}_thumbnail.png" "image/png"
-          upload_file "out/youtube_metadata.txt" "youtube_metadata.txt" "text/plain"
-          upload_file "out/media_credits.txt" "media_credits.txt" "text/plain"
-          echo "Google Drive への自動保存が完了しました！フォルダ: YouTube_Shorts_Output/${SUBFOLDER}"
+          MP4_RESP=$(upload_file "out/studless_tire_shorts.mp4" "${VIDEO_ID}.mp4" "video/mp4")
+          MP4_FILE_ID=$(printf '%s' "$MP4_RESP" | python3 -c 'import sys,json; print(json.load(sys.stdin).get("fileId",""))')
+          echo "mp4_file_id=${MP4_FILE_ID}" >> "$GITHUB_OUTPUT"
+
+          upload_file "out/thumbnail.png" "${VIDEO_ID}_thumbnail.png" "image/png" > /dev/null
+          upload_file "out/youtube_metadata.txt" "youtube_metadata.txt" "text/plain" > /dev/null
+          upload_file "out/media_credits.txt" "media_credits.txt" "text/plain" > /dev/null
+          echo "Google Drive への自動保存が完了しました！フォルダ: YouTube_Shorts_Output/${SUBFOLDER} (MP4 ID: ${MP4_FILE_ID})"
+
+      - name: Trigger Make.com Webhook for YouTube Auto-Upload (if configured)
+        env:
+          MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
+          SCRIPT_FILE: ${{ github.event.inputs.script_file || 'scripts/02_winter_tire_downsize.json' }}
+          MP4_FILE_ID: ${{ steps.gas_upload.outputs.mp4_file_id }}
+        run: |
+          if [ -z "$MAKE_WEBHOOK_URL" ]; then
+            echo "MAKE_WEBHOOK_URL secret is not set; skipping Make.com YouTube auto-upload."
+            exit 0
+          fi
+          if [ -z "$MP4_FILE_ID" ]; then
+            echo "MP4_FILE_ID is empty; skipping Make.com trigger."
+            exit 0
+          fi
+          python3 - <<'PY' > /tmp/make_payload.json
+          import json, os
+          with open(os.environ["SCRIPT_FILE"], "r", encoding="utf-8") as f:
+              meta = json.load(f).get("video_meta", {})
+          payload = {
+              "fileId": os.environ["MP4_FILE_ID"],
+              "videoId": meta.get("id", "shorts"),
+              "title": meta.get("title", ""),
+              "description": meta.get("description", ""),
+              "tags": ",".join(meta.get("tags", [])),
+              "privacyStatus": "public"
+          }
+          print(json.dumps(payload, ensure_ascii=False))
+          PY
+          curl -sS -X POST -H "Content-Type: application/json" \
+            --data-binary @/tmp/make_payload.json \
+            "$MAKE_WEBHOOK_URL"
+          echo ""
+          echo "Make.com へ YouTube 自動アップロード指示を送信しました！"
 
       - name: Upload to Google Drive via rclone (if configured)
         env:
