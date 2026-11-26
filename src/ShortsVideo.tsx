@@ -2,6 +2,7 @@ import React from 'react';
 import {
   AbsoluteFill,
   Audio,
+  Img,
   Sequence,
   interpolate,
   spring,
@@ -18,6 +19,172 @@ interface Props {
 
 const FONT_FAMILY =
   '"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif';
+
+const COVER_FRAMES = 10; // 冒頭 0.33秒（YouTubeアプリの鉛筆マークで一番選びやすいサムネ専用フレーム）
+
+const ThumbnailCover: React.FC<{ scene: TimelineScene; compareImage?: string }> = ({
+  scene,
+  compareImage,
+}) => {
+  const titleCard = scene.title_card;
+  if (!titleCard) return null;
+
+  return (
+    <AbsoluteFill style={{ backgroundColor: '#050b16', fontFamily: FONT_FAMILY }}>
+      {/* 背景実写写真（コントラスト強め） */}
+      <Img
+        src={staticFile(scene.image)}
+        style={{
+          width: '100%',
+          height: '100%',
+          objectFit: 'cover',
+          filter: 'brightness(0.45) contrast(1.15)',
+        }}
+      />
+
+      {/* 放射状ビネット＆上下の濃い帯で文字を極限まで目立たせる */}
+      <div
+        style={{
+          position: 'absolute',
+          inset: 0,
+          background:
+            'linear-gradient(180deg, rgba(5,11,22,0.88) 0%, rgba(5,11,22,0.38) 38%, rgba(5,11,22,0.55) 68%, rgba(5,11,22,0.95) 100%)',
+        }}
+      />
+
+      {/* 中央セーフゾーンに超特大サムネ構成を配置 */}
+      <div
+        style={{
+          position: 'absolute',
+          top: 150,
+          left: 44,
+          right: 44,
+          bottom: 240,
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+          justifyContent: 'center',
+          gap: 28,
+          textAlign: 'center',
+        }}
+      >
+        {/* 超目立つ赤〜オレンジの警告リボン */}
+        <div
+          style={{
+            padding: '16px 48px',
+            borderRadius: 999,
+            background: 'linear-gradient(90deg, #ef4444, #f97316)',
+            border: '4px solid #ffffff',
+            color: '#ffffff',
+            fontSize: 46,
+            fontWeight: 900,
+            letterSpacing: 3,
+            boxShadow: '0 14px 40px rgba(239, 68, 68, 0.7)',
+          }}
+        >
+          {titleCard.eyebrow}
+        </div>
+
+        {/* 1行目：超特大白文字＋極太黒フチ */}
+        <div
+          style={{
+            fontSize: 96,
+            lineHeight: 1.12,
+            fontWeight: 900,
+            color: '#ffffff',
+            WebkitTextStroke: '4px #020617',
+            textShadow:
+              '0 10px 28px rgba(0, 0, 0, 0.98), 0 0 18px rgba(56, 189, 248, 0.45)',
+          }}
+        >
+          {titleCard.line1}
+        </div>
+
+        {/* 2行目：明るい水色の大見出し */}
+        <div
+          style={{
+            fontSize: 82,
+            lineHeight: 1.15,
+            fontWeight: 900,
+            color: '#38bdf8',
+            WebkitTextStroke: '3px #020617',
+            textShadow: '0 8px 24px rgba(0, 0, 0, 0.98)',
+          }}
+        >
+          {titleCard.line2}
+        </div>
+
+        {/* 3行目：イエローの超インパクト強調プレート */}
+        <div
+          style={{
+            padding: '18px 44px',
+            borderRadius: 24,
+            background: 'linear-gradient(90deg, #f59e0b, #facc15, #f59e0b)',
+            border: '5px solid #ffffff',
+            color: '#020617',
+            fontSize: 86,
+            lineHeight: 1.12,
+            fontWeight: 900,
+            boxShadow: '0 18px 50px rgba(250, 204, 21, 0.6)',
+          }}
+        >
+          {titleCard.accent}
+        </div>
+
+        {/* 比較3D断面インセット（存在する場合） */}
+        {compareImage && (
+          <div
+            style={{
+              marginTop: 14,
+              width: 780,
+              height: 410,
+              borderRadius: 28,
+              overflow: 'hidden',
+              border: '5px solid #22d3ee',
+              boxShadow: '0 20px 60px rgba(0, 0, 0, 0.85)',
+              position: 'relative',
+            }}
+          >
+            <Img
+              src={staticFile(compareImage)}
+              style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+            />
+            <div
+              style={{
+                position: 'absolute',
+                bottom: 16,
+                left: 20,
+                padding: '8px 22px',
+                borderRadius: 12,
+                backgroundColor: 'rgba(8, 145, 178, 0.95)',
+                color: '#ffffff',
+                fontSize: 32,
+                fontWeight: 900,
+              }}
+            >
+              新品（柔軟）
+            </div>
+            <div
+              style={{
+                position: 'absolute',
+                bottom: 16,
+                right: 20,
+                padding: '8px 22px',
+                borderRadius: 12,
+                backgroundColor: 'rgba(220, 38, 38, 0.95)',
+                color: '#ffffff',
+                fontSize: 32,
+                fontWeight: 900,
+              }}
+            >
+              経年劣化（硬化）
+            </div>
+          </div>
+        )}
+      </div>
+    </AbsoluteFill>
+  );
+};
 
 const TelopOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
   const frame = useCurrentFrame();
@@ -116,6 +283,12 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
   const frame = useCurrentFrame();
   const totalFrames = Math.max(1, timeline.meta.total_frames);
   const progressPct = Math.min(100, (frame / totalFrames) * 100);
+  const firstScene = timeline.scenes[0];
+  const hasCover = Boolean(firstScene?.title_card);
+  const isCoverActive = hasCover && frame < COVER_FRAMES;
+  const compareScene = timeline.scenes.find(
+    (s) => s.visual_type === 'cross_section_new'
+  );
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#060d1a', fontFamily: FONT_FAMILY }}>
@@ -131,42 +304,54 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
         </Sequence>
       ))}
 
-      {/* 最上部の全体進捗バー */}
-      <div
-        style={{
-          position: 'absolute',
-          top: 96,
-          left: 52,
-          right: 52,
-          height: 8,
-          borderRadius: 4,
-          backgroundColor: 'rgba(255, 255, 255, 0.18)',
-          overflow: 'hidden',
-        }}
-      >
+      {/* 冒頭 0.33秒のサムネイル専用インパクトカバー */}
+      {isCoverActive && firstScene && (
+        <ThumbnailCover
+          scene={firstScene}
+          compareImage={compareScene?.image}
+        />
+      )}
+
+      {/* 最上部の全体進捗バー（サムネカバー中は非表示） */}
+      {!isCoverActive && (
         <div
           style={{
-            width: `${progressPct}%`,
-            height: '100%',
-            background: 'linear-gradient(90deg, #22d3ee, #38bdf8, #fbbf24)',
+            position: 'absolute',
+            top: 96,
+            left: 52,
+            right: 52,
+            height: 8,
+            borderRadius: 4,
+            backgroundColor: 'rgba(255, 255, 255, 0.18)',
+            overflow: 'hidden',
           }}
-        />
-      </div>
+        >
+          <div
+            style={{
+              width: `${progressPct}%`,
+              height: '100%',
+              background: 'linear-gradient(90deg, #22d3ee, #38bdf8, #fbbf24)',
+            }}
+          />
+        </div>
+      )}
 
-      {/* 右下の控えめな免責・音声クレジット表記 */}
-      <div
-        style={{
-          position: 'absolute',
-          bottom: 318,
-          left: 52,
-          color: 'rgba(203, 213, 225, 0.72)',
-          fontSize: 20,
-          fontWeight: 600,
-          fontFamily: FONT_FAMILY,
-        }}
-      >
-        ※一般的な構造解説です｜VOICEVOX:{timeline.meta.speaker_name}
-      </div>
+      {/* 右下の控えめな免責・音声クレジット表記（サムネカバー中は非表示） */}
+      {!isCoverActive && (
+        <div
+          style={{
+            position: 'absolute',
+            bottom: 318,
+            left: 52,
+            color: 'rgba(203, 213, 225, 0.72)',
+            fontSize: 20,
+            fontWeight: 600,
+            fontFamily: FONT_FAMILY,
+          }}
+        >
+          ※一般的な構造解説です｜VOICEVOX:{timeline.meta.speaker_name}
+        </div>
+      )}
     </AbsoluteFill>
   );
 };
