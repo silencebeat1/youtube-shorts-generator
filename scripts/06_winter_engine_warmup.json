@@ -1,0 +1,88 @@
+{
+  "video_meta": {
+    "id": "winter_engine_warmup_truth",
+    "title": "冬の「暖機運転」はもう不要！？今の車でやるべき正しい温め方【図解】 #Shorts",
+    "description": "「冬はエンジンをかけて10分暖機運転しないと壊れる」——実は今の車では、長時間のアイドリング暖機は逆効果になることがあります。\nエンジンに優しく燃費も守る、現代の車に合った正しい「暖機走行」のコツを1分で解説します。\n\n※車種・極寒冷地（氷点下10℃以下など）やフロントガラスが凍結している場合は、安全視界を確保してから発進してください。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#暖機運転 #アイドリング #冬の車 #燃費改善 #車メンテナンス #カーライフ #Shorts",
+    "tags": [
+      "暖機運転",
+      "アイドリング",
+      "冬ドライブ",
+      "燃費",
+      "車メンテナンス",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "e01_hook",
+      "badge": "冬の車の常識",
+      "narration": "冬は10分くらい暖機運転してから出発するべき？実は今の車では、長時間のアイドリングは逆効果になることがあるんです。",
+      "telop": "冬の10分暖機運転はもう古い！？\n今の車でやるべき正しい温め方",
+      "highlight": "もう古い！？",
+      "visual_type": "hook_ice",
+      "image": "images/photo_snow_windshield_jp.jpg",
+      "title_card": {
+        "eyebrow": "⚠ 実は逆効果！？",
+        "line1": "冬の「暖機運転」",
+        "line2": "まだ10分やってる？",
+        "accent": "正しい温め方の結論"
+      }
+    },
+    {
+      "id": "e02_why_old",
+      "badge": "長時間アイドリングのデメリット",
+      "narration": "今の車は電子制御とオイル性能が進化し、始動から数十秒で潤滑が完了。長時間の停車暖機はガソリンを無駄にし、ミッションや足回りも温まりません。",
+      "telop": "今の車は数十秒でオイルが循環！\n長時間アイドリングは燃費悪化のもと",
+      "highlight": "数十秒でオイルが循環",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_winter_icy_road.jpg",
+      "points": [
+        "ガソリン消費が増え、近隣への騒音・排ガスにも",
+        "停車したままではミッションやタイヤが温まらない",
+        "水温が上がるのが遅く逆にエンジンに負担"
+      ]
+    },
+    {
+      "id": "e03_correct_way",
+      "badge": "正解は「ゆっくり暖機走行」",
+      "narration": "正解は、始動後30秒から1分ほど待って回転数が落ち着いたら出発し、水温警告灯が消えるまでアクセルを優しく踏む暖機走行です。",
+      "telop": "正解は30秒〜1分でゆっくり出発！\n水温ランプが消えるまで優しく運転",
+      "highlight": "ゆっくり出発",
+      "visual_type": "summer_pros",
+      "image": "images/photo_summer_highway.jpg",
+      "points": [
+        "エンジン始動後、30秒〜1分で回転数が安定",
+        "急加速を避けて穏やかに走れば全体が早く温まる",
+        "※ガラス凍結時は視界がクリアになってから発進"
+      ]
+    },
+    {
+      "id": "e04_outro",
+      "badge": "まとめ・愛車に優しい冬運転",
+      "narration": "正しい暖機走行でガソリンも愛車も守りながら、冬の快適ドライブを楽しんでいきましょう！高評価とチャンネル登録もよろしくお願いします！",
+      "telop": "正しい暖機走行で愛車も燃費も守って\n冬のドライブを楽しんでいきましょう！",
+      "highlight": "楽しんでいきましょう！",
+      "visual_type": "outro_cta",
+      "image": "images/photo_summer_highway.jpg",
+      "voice_override": {
+        "speedScale": 1.24,
+        "pitchScale": 0.03,
+        "intonationScale": 1.28
+      }
+    }
+  ]
+}
