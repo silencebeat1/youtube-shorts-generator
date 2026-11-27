@@ -205,6 +205,7 @@ const TelopOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
 
   const lines = scene.telop.split('\n');
   const highlight = scene.highlight || '';
+  const line2Delay = Math.max(12, Math.floor(scene.duration_frames * 0.34));
 
   return (
     <>
@@ -214,13 +215,13 @@ const TelopOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
           style={{
             position: 'absolute',
             top: 135,
-            left: 60,
-            padding: '12px 28px',
+            left: 52,
+            padding: '12px 26px',
             borderRadius: 14,
             backgroundColor: 'rgba(15, 23, 42, 0.88)',
             border: '2px solid rgba(56, 189, 248, 0.75)',
             color: '#38bdf8',
-            fontSize: 32,
+            fontSize: 30,
             fontWeight: 900,
             letterSpacing: 1.5,
             fontFamily: FONT_FAMILY,
@@ -257,29 +258,44 @@ const TelopOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
             fontFamily: FONT_FAMILY,
           }}
         >
-          {lines.map((line, idx) => (
-            <div
-              key={idx}
-              style={{
-                fontSize: 42,
-                lineHeight: 1.36,
-                fontWeight: 900,
-                color: '#ffffff',
-                textShadow: '0 4px 14px rgba(0, 0, 0, 0.95)',
-              }}
-            >
-              {highlight && line.includes(highlight)
-                ? line.split(highlight).map((part, pIdx, arr) => (
-                    <React.Fragment key={pIdx}>
-                      {part}
-                      {pIdx < arr.length - 1 && (
-                        <span style={{ color: '#fbbf24' }}>{highlight}</span>
-                      )}
-                    </React.Fragment>
-                  ))
-                : line}
-            </div>
-          ))}
+          {lines.map((line, idx) => {
+            const linePop =
+              idx === 0
+                ? 1
+                : spring({
+                    frame: Math.max(0, frame - line2Delay),
+                    fps,
+                    config: { damping: 16, stiffness: 180 },
+                  });
+            return (
+              <div
+                key={idx}
+                style={{
+                  fontSize: 42,
+                  lineHeight: 1.36,
+                  fontWeight: 900,
+                  color: '#ffffff',
+                  textShadow: '0 4px 14px rgba(0, 0, 0, 0.95)',
+                  opacity: idx === 0 ? 1 : interpolate(linePop, [0, 1], [0.22, 1]),
+                  transform:
+                    idx === 0
+                      ? 'none'
+                      : `translateY(${interpolate(linePop, [0, 1], [10, 0])}px)`,
+                }}
+              >
+                {highlight && line.includes(highlight)
+                  ? line.split(highlight).map((part, pIdx, arr) => (
+                      <React.Fragment key={pIdx}>
+                        {part}
+                        {pIdx < arr.length - 1 && (
+                          <span style={{ color: '#fbbf24' }}>{highlight}</span>
+                        )}
+                      </React.Fragment>
+                    ))
+                  : line}
+              </div>
+            );
+          })}
         </div>
       </div>
     </>
@@ -363,6 +379,46 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
           leftLabel={isWiperEpisode ? 'ノーマル（凍結）' : '新品（柔軟）'}
           rightLabel={isWiperEpisode ? 'スノー（密閉）' : '経年劣化（硬化）'}
         />
+      )}
+
+      {/* 右上の Meritor ブランドバッジ（チャンネル認知・YPP独自性アピール） */}
+      {!isCoverActive && (
+        <div
+          style={{
+            position: 'absolute',
+            top: 132,
+            right: 52,
+            display: 'flex',
+            alignItems: 'center',
+            gap: 10,
+            padding: '8px 18px 8px 10px',
+            borderRadius: 999,
+            backgroundColor: 'rgba(15, 23, 42, 0.86)',
+            border: '2px solid rgba(251, 191, 36, 0.65)',
+            boxShadow: '0 8px 20px rgba(0, 0, 0, 0.45)',
+          }}
+        >
+          <Img
+            src={staticFile('images/meritor_dog_icon.jpg')}
+            style={{
+              width: 44,
+              height: 44,
+              borderRadius: '50%',
+              objectFit: 'cover',
+            }}
+          />
+          <span
+            style={{
+              color: '#f8fafc',
+              fontSize: 24,
+              fontWeight: 900,
+              letterSpacing: 1,
+              fontFamily: FONT_FAMILY,
+            }}
+          >
+            Meritor
+          </span>
+        </div>
       )}
 
       {/* 最上部の全体進捗バー（サムネカバー中は非表示） */}
