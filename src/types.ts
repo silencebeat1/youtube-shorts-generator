@@ -27,6 +27,7 @@ export interface TimelineScene {
     | 'downsize_diagram'
     | 'cost_comparison'
     | 'wiper_comparison'
+    | 'law_fines_table'
     | 'summer_pros'
     | 'summer_cons_rain'
     | 'summer_cons_heat'
