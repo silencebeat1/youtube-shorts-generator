@@ -1,0 +1,102 @@
+{
+  "video_meta": {
+    "id": "winter_battery_dead_prevention",
+    "title": "冬に車のバッテリーが突然上がる本当の理由と3つの予防策【図解】 #Shorts",
+    "description": "寒い朝、いきなりエンジンがかからない——実は冬のロードサービス出動理由のトップクラスが「バッテリー上がり」です。\n気温が下がるとバッテリーの性能が落ちる仕組みと、今すぐできる予防策を1分でわかりやすく解説します。\n\n※バッテリーの寿命は使用環境（ちょい乗りの頻度・車種・アイドリングストップの有無など）により異なります。点検は整備工場やカー用品店へご相談ください。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#バッテリー上がり #冬トラブル #車メンテナンス #カーライフ #安全運転 #雑学 #Shorts",
+    "tags": [
+      "バッテリー上がり",
+      "冬トラブル",
+      "車メンテナンス",
+      "カーライフ",
+      "ロードサービス",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "b01_hook",
+      "badge": "冬のトラブル対策",
+      "narration": "寒い朝、いきなりエンジンがかからない。冬のロードサービス出動理由トップのバッテリー上がり、その原因と予防策を解説します。",
+      "telop": "寒い朝に突然エンジンがかからない！？\n冬にバッテリーが上がる本当の理由",
+      "highlight": "バッテリーが上がる",
+      "visual_type": "hook_ice",
+      "image": "images/photo_winter_icy_road.jpg",
+      "title_card": {
+        "eyebrow": "⚠ 冬の朝に要注意！",
+        "line1": "冬にバッテリーが",
+        "line2": "突然上がる理由と",
+        "accent": "3つの予防策"
+      }
+    },
+    {
+      "id": "b02_why_cold",
+      "badge": "低温で性能が急低下",
+      "narration": "バッテリー内部の化学反応は寒さに弱く、気温が0度になると25度のときに比べて本来の性能が大きく低下します。",
+      "telop": "気温0℃でバッテリー性能が急低下\n寒さで内部の化学反応が鈍くなる！",
+      "highlight": "性能が急低下",
+      "visual_type": "summer_cons_rain",
+      "image": "images/photo_winter_icy_road.jpg",
+      "points": [
+        "気温が下がるほど放電能力が低下",
+        "冷えたエンジン始動には普段以上の電力が必要",
+        "暖房・シートヒーター・ライトで消費も急増"
+      ]
+    },
+    {
+      "id": "b03_danger_sign",
+      "badge": "交換直前の危険サイン",
+      "narration": "エンジン始動時のセルの回りが重い、ライトが暗く感じる、そして購入から3年以上経過しているなら交換のサインです。",
+      "telop": "始動が重い・ライトが暗い・3年以上\n当てはまったら突然死の危険サイン！",
+      "highlight": "3年以上",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_snow_windshield_jp.jpg",
+      "points": [
+        "エンジン始動時の「キュルキュル」が弱い",
+        "アイドリングストップが作動しにくくなった",
+        "前回の交換から3年以上経過している"
+      ]
+    },
+    {
+      "id": "b04_prevention",
+      "badge": "今すぐできる3つの予防策",
+      "narration": "予防策は3つ。週末に30分ほど走って充電する、降車前に電装品を切る、そして本格的な寒波の前に無料点検を受けることです。",
+      "telop": "週1回の30分走行＋無料電圧点検\n寒波が来る前の早めチェックが安心！",
+      "highlight": "無料電圧点検",
+      "visual_type": "summer_pros",
+      "image": "images/photo_summer_highway.jpg",
+      "points": [
+        "ちょい乗り続きなら週1回30分ほど走行充電",
+        "エンジン停止時はライト・エアコンを切る",
+        "ガソリンスタンドや整備工場で無料点検"
+      ]
+    },
+    {
+      "id": "b05_outro",
+      "badge": "まとめ・冬の安心ドライブ",
+      "narration": "早めのバッテリー点検で、寒い朝もトラブルゼロで快適なドライブを楽しんでいきましょう！高評価とチャンネル登録もよろしくお願いします！",
+      "telop": "早めのバッテリー点検で\n冬の安心ドライブを楽しんでいきましょう！",
+      "highlight": "楽しんでいきましょう！",
+      "visual_type": "outro_cta",
+      "image": "images/photo_summer_highway.jpg",
+      "voice_override": {
+        "speedScale": 1.24,
+        "pitchScale": 0.03,
+        "intonationScale": 1.28
+      }
+    }
+  ]
+}
