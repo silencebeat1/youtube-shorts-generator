@@ -79,8 +79,16 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Install Remotion dependencies
+      - name: Cache node_modules (speed up & save free minutes)
         if: steps.pick.outputs.script_file != ''
+        id: npm-cache
+        uses: actions/cache@v4
+        with:
+          path: node_modules
+          key: ${{ runner.os }}-node-modules-${{ hashFiles('package.json') }}
+
+      - name: Install Remotion dependencies
+        if: steps.pick.outputs.script_file != '' && steps.npm-cache.outputs.cache-hit != 'true'
         run: npm install
 
       - name: Fetch commercial-use real photos from Pexels (if API key configured)
@@ -179,11 +187,15 @@ jobs:
           import json, os
           with open(os.environ["SCRIPT_FILE"], "r", encoding="utf-8") as f:
               meta = json.load(f).get("video_meta", {})
+          desc = meta.get("description", "")
+          prompt = "\n\n💬 みなさんの体験談や「これも解説してほしい！」という車の疑問があれば、ぜひコメント欄で教えてください！"
+          if "コメント欄" not in desc:
+              desc = desc + prompt
           payload = {
               "fileId": os.environ["MP4_FILE_ID"],
               "videoId": meta.get("id", "shorts"),
               "title": meta.get("title", ""),
-              "description": meta.get("description", ""),
+              "description": desc,
               "tags": meta.get("tags", []),
               "privacyStatus": "public"
           }
