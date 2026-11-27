@@ -34,7 +34,7 @@
       "telop": "寒い朝に突然エンジンがかからない！？\n冬にバッテリーが上がる本当の理由",
       "highlight": "バッテリーが上がる",
       "visual_type": "hook_ice",
-      "image": "images/photo_winter_icy_road.jpg",
+      "image": "images/photo_car_battery_jp.jpg",
       "title_card": {
         "eyebrow": "⚠ 冬の朝に要注意！",
         "line1": "冬にバッテリーが",
@@ -49,7 +49,7 @@
       "telop": "気温0℃でバッテリー性能が急低下\n寒さで内部の化学反応が鈍くなる！",
       "highlight": "性能が急低下",
       "visual_type": "summer_cons_rain",
-      "image": "images/photo_winter_icy_road.jpg",
+      "image": "images/photo_car_battery_jp.jpg",
       "points": [
         "気温が下がるほど放電能力が低下",
         "冷えたエンジン始動には普段以上の電力が必要",
@@ -63,7 +63,7 @@
       "telop": "始動が重い・ライトが暗い・3年以上\n当てはまったら突然死の危険サイン！",
       "highlight": "3年以上",
       "visual_type": "summer_cons_heat",
-      "image": "images/photo_snow_windshield_jp.jpg",
+      "image": "images/photo_dashboard_warmup_jp.jpg",
       "points": [
         "エンジン始動時の「キュルキュル」が弱い",
         "アイドリングストップが作動しにくくなった",
@@ -77,7 +77,7 @@
       "telop": "週1回の30分走行＋無料電圧点検\n寒波が来る前の早めチェックが安心！",
       "highlight": "無料電圧点検",
       "visual_type": "summer_pros",
-      "image": "images/photo_summer_highway.jpg",
+      "image": "images/photo_car_battery_jp.jpg",
       "points": [
         "ちょい乗り続きなら週1回30分ほど走行充電",
         "エンジン停止時はライト・エアコンを切る",
@@ -91,7 +91,7 @@
       "telop": "早めのバッテリー点検で\n冬の安心ドライブを楽しんでいきましょう！",
       "highlight": "楽しんでいきましょう！",
       "visual_type": "outro_cta",
-      "image": "images/photo_summer_highway.jpg",
+      "image": "images/photo_car_battery_jp.jpg",
       "voice_override": {
         "speedScale": 1.24,
         "pitchScale": 0.03,
