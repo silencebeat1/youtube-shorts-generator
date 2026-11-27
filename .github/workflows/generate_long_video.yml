@@ -1,0 +1,185 @@
+name: Generate Long YouTube Video (16:9 Horizontal)
+
+on:
+  workflow_dispatch:
+    inputs:
+      script_file:
+        description: "横動画用台本JSONパス"
+        required: false
+        default: "scripts/long_01_winter_tire_complete_guide.json"
+      speaker_id:
+        description: "VOICEVOX 話者ID（デフォルト 52: 雀松朱司・ノーマル）"
+        required: false
+        default: "52"
+
+jobs:
+  build-long-video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Japanese fonts (Noto Sans CJK)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk
+          fc-cache -fv
+
+      - name: Start VOICEVOX Engine (CPU Docker)
+        run: |
+          docker run -d --name voicevox -p 50021:50021 voicevox/voicevox_engine:cpu-latest
+          for i in $(seq 1 60); do
+            if curl -sf http://localhost:50021/version > /dev/null; then
+              echo "VOICEVOX Engine is ready!"
+              break
+            fi
+            sleep 3
+          done
+          curl -sf http://localhost:50021/version
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Cache node_modules
+        id: npm-cache
+        uses: actions/cache@v4
+        with:
+          path: node_modules
+          key: ${{ runner.os }}-node-modules-${{ hashFiles('package.json') }}
+
+      - name: Install Remotion dependencies
+        if: steps.npm-cache.outputs.cache-hit != 'true'
+        run: npm install
+
+      - name: Generate VOICEVOX narration, BGM/SE & timeline
+        env:
+          SCRIPT_FILE: ${{ github.event.inputs.script_file || 'scripts/long_01_winter_tire_complete_guide.json' }}
+        run: |
+          python3 generate_voice.py --script "$SCRIPT_FILE" --speaker "${{ github.event.inputs.speaker_id || '52' }}"
+          python3 generate_sfx_bgm.py
+
+      - name: Render 16:9 Horizontal MP4 & Thumbnail with Remotion
+        run: |
+          npm run render:long
+          npm run thumb:long
+          ls -lh out/long_video.mp4 out/thumbnail_16x9.png
+
+      - name: Append auto-generated YouTube chapters to metadata
+        run: |
+          python3 - <<'PY'
+          import json
+          with open("public/timeline.json", "r", encoding="utf-8") as f:
+              tl = json.load(f)
+          fps = tl["meta"].get("fps", 30)
+          chapters = ["\n▼ 目次（チャプター）"]
+          seen = set()
+          for sc in tl["scenes"]:
+              badge = sc.get("badge", "")
+              if not badge or badge in seen:
+                  continue
+              seen.add(badge)
+              sec = int(sc["start_frame"] / fps)
+              mm, ss = divmod(sec, 60)
+              chapters.append(f"{mm:02d}:{ss:02d} {badge}")
+          with open("out/youtube_metadata.txt", "a", encoding="utf-8") as mf:
+              mf.write("\n".join(chapters) + "\n")
+          print("\n".join(chapters))
+          PY
+
+      - name: Upload 16:9 video & thumbnail as GitHub Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: youtube-long-video-output
+          path: |
+            out/long_video.mp4
+            out/thumbnail_16x9.png
+            out/youtube_metadata.txt
+          retention-days: 14
+
+      - name: Upload to Google Drive via GAS Web App (if <= 35MB)
+        id: gas_upload
+        env:
+          GAS_UPLOAD_URL: ${{ secrets.GAS_UPLOAD_URL }}
+          GAS_UPLOAD_TOKEN: ${{ secrets.GAS_UPLOAD_TOKEN }}
+        run: |
+          if [ -z "$GAS_UPLOAD_URL" ]; then
+            echo "GAS_UPLOAD_URL not set; skipping."
+            exit 0
+          fi
+          TOKEN="${GAS_UPLOAD_TOKEN:-shorts-upload-secret-2026}"
+          VIDEO_ID=$(python3 -c 'import json; d=json.load(open("public/timeline.json")); print(d.get("meta",{}).get("id","long_video"))')
+          STAMP=$(TZ=Asia/Tokyo date +%Y%m%d_%H%M)
+          SUBFOLDER="${STAMP}_${VIDEO_ID}"
+
+          upload_file() {
+            local filepath="$1"
+            local outname="$2"
+            local mime="$3"
+            if [ ! -f "$filepath" ]; then return 0; fi
+            echo "Uploading ${filepath} -> Google Drive (${SUBFOLDER}/${outname})..." >&2
+            base64 -w0 "${filepath}" > /tmp/upload_payload.b64
+            RESP=$(curl -sS -L --data-binary @/tmp/upload_payload.b64 \
+              -H "Content-Type: text/plain" \
+              "${GAS_UPLOAD_URL}?filename=${outname}&subfolder=${SUBFOLDER}&mime=${mime}&encoding=base64&token=${TOKEN}")
+            rm -f /tmp/upload_payload.b64
+            echo "Response: ${RESP}" >&2
+            echo "$RESP" | grep -q '"ok":true'
+            echo "$RESP"
+          }
+
+          SIZE_BYTES=$(stat -c%s out/long_video.mp4)
+          echo "MP4 size: ${SIZE_BYTES} bytes"
+          if [ "$SIZE_BYTES" -le 36000000 ]; then
+            MP4_RESP=$(upload_file "out/long_video.mp4" "${VIDEO_ID}.mp4" "video/mp4")
+            MP4_FILE_ID=$(printf '%s' "$MP4_RESP" | python3 -c 'import sys,json; print(json.load(sys.stdin).get("fileId",""))')
+            echo "mp4_file_id=${MP4_FILE_ID}" >> "$GITHUB_OUTPUT"
+          else
+            echo "MP4が35MBを超えているためGAS送信はスキップします（GitHub Artifactsからダウンロード可能です）。"
+          fi
+          upload_file "out/thumbnail_16x9.png" "${VIDEO_ID}_thumbnail_16x9.png" "image/png" > /dev/null
+          upload_file "out/youtube_metadata.txt" "youtube_metadata.txt" "text/plain" > /dev/null
+
+      - name: Trigger Make.com Webhook for YouTube Auto-Upload (if uploaded to Drive)
+        env:
+          MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
+          SCRIPT_FILE: ${{ github.event.inputs.script_file || 'scripts/long_01_winter_tire_complete_guide.json' }}
+          MP4_FILE_ID: ${{ steps.gas_upload.outputs.mp4_file_id }}
+        run: |
+          if [ -z "$MAKE_WEBHOOK_URL" ] || [ -z "$MP4_FILE_ID" ]; then
+            echo "Skipping Make.com trigger (no webhook or MP4 not on Drive)."
+            exit 0
+          fi
+          python3 - <<'PY' > /tmp/make_payload.json
+          import json, os
+          with open(os.environ["SCRIPT_FILE"], "r", encoding="utf-8") as f:
+              meta = json.load(f).get("video_meta", {})
+          with open("public/timeline.json", "r", encoding="utf-8") as f:
+              tl = json.load(f)
+          fps = tl["meta"].get("fps", 30)
+          chapters = ["\n\n▼ 目次（チャプター）"]
+          seen = set()
+          for sc in tl["scenes"]:
+              badge = sc.get("badge", "")
+              if badge and badge not in seen:
+                  seen.add(badge)
+                  mm, ss = divmod(int(sc["start_frame"] / fps), 60)
+                  chapters.append(f"{mm:02d}:{ss:02d} {badge}")
+          payload = {
+              "fileId": os.environ["MP4_FILE_ID"],
+              "videoId": meta.get("id", "long_video"),
+              "title": meta.get("title", ""),
+              "description": meta.get("description", "") + "\n".join(chapters),
+              "tags": meta.get("tags", []),
+              "privacyStatus": "unlisted"
+          }
+          print(json.dumps(payload, ensure_ascii=False))
+          PY
+          curl -sS -X POST -H "Content-Type: application/json" \
+            --data-binary @/tmp/make_payload.json \
+            "$MAKE_WEBHOOK_URL"
+          echo ""
+          echo "Make.com へ通常横動画の自動アップロード指示を送信しました！"
