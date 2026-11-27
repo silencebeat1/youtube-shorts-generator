@@ -56,7 +56,8 @@ export const SceneVisual: React.FC<Props> = ({ scene }) => {
               scene.visual_type === 'groove_gauge' ||
               scene.visual_type === 'downsize_diagram' ||
               scene.visual_type === 'cost_comparison' ||
-              scene.visual_type === 'wiper_comparison'
+              scene.visual_type === 'wiper_comparison' ||
+              scene.visual_type === 'law_fines_table'
                 ? 'brightness(0.32) blur(4px)'
                 : scene.visual_type === 'hook_ice'
                   ? 'brightness(0.62)'
@@ -174,6 +175,9 @@ export const SceneVisual: React.FC<Props> = ({ scene }) => {
 
       {/* ノーマル vs スノーワイパー 性能比較表 */}
       {scene.visual_type === 'wiper_comparison' && <WiperComparisonCard />}
+
+      {/* 雪道の違反・反則金一覧表 */}
+      {scene.visual_type === 'law_fines_table' && <LawFinesTable />}
 
       {/* メリット・デメリットのチェックリストカード */}
       {scene.points && scene.points.length > 0 && (
@@ -933,6 +937,94 @@ const WiperComparisonCard: React.FC = () => {
     </div>
   );
 };
+
+const LawFinesTable: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+
+  const items = [
+    {
+      title: '① ノーマルタイヤで雪道・凍結路走行',
+      penalty: '普通車 6,000円',
+      sub: '滑り止め義務違反（大型7,000円 / 沖縄除く全国）',
+      color: '#f59e0b',
+    },
+    {
+      title: '② チェーン規制区間に未装着で進入',
+      penalty: '普通車 7,000円＋2点',
+      sub: '通行禁止違反（冬タイヤでもチェーン必須！）',
+      color: '#ef4444',
+    },
+    {
+      title: '③ 残り溝50%未満の冬タイヤで走行',
+      penalty: '違反対象・事故リスク大',
+      sub: 'プラットホーム露出は滑り止め不十分とみなされる恐れ',
+      color: '#fb923c',
+    },
+  ];
+
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        top: 295,
+        left: 52,
+        right: 138,
+        padding: '30px 26px',
+        borderRadius: 28,
+        backgroundColor: 'rgba(10, 18, 34, 0.93)',
+        border: '2px solid rgba(245, 158, 11, 0.7)',
+        boxShadow: '0 24px 60px rgba(0, 0, 0, 0.68)',
+      }}
+    >
+      <div
+        style={{
+          color: '#fbbf24',
+          fontSize: 34,
+          fontWeight: 900,
+          textAlign: 'center',
+          marginBottom: 22,
+        }}
+      >
+        雪道の主な交通違反と反則金（目安）
+      </div>
+
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
+        {items.map((row, idx) => {
+          const pop = spring({
+            frame: frame - idx * 8,
+            fps,
+            config: { damping: 16, stiffness: 140 },
+          });
+          return (
+            <div
+              key={idx}
+              style={{
+                padding: '18px 20px',
+                borderRadius: 20,
+                backgroundColor: 'rgba(30, 41, 59, 0.88)',
+                borderLeft: `8px solid ${row.color}`,
+                opacity: interpolate(pop, [0, 1], [0, 1]),
+                transform: `translateY(${interpolate(pop, [0, 1], [22, 0])}px)`,
+              }}
+            >
+              <div style={{ color: '#f8fafc', fontSize: 26, fontWeight: 800, marginBottom: 6 }}>
+                {row.title}
+              </div>
+              <div style={{ color: row.color, fontSize: 34, fontWeight: 900, marginBottom: 4 }}>
+                {row.penalty}
+              </div>
+              <div style={{ color: '#cbd5e1', fontSize: 22, fontWeight: 600 }}>
+                {row.sub}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
+
 
 
 
