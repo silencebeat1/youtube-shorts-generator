@@ -1,12 +1,16 @@
 name: Generate YouTube Shorts (VOICEVOX + Remotion)
 
 on:
+  # 毎日 お昼前（日本時間 11:15 = UTC 02:15）に自動実行し、未公開の次の台本を1本生成→Drive保存→YouTube自動アップロード
+  schedule:
+    - cron: "15 2 * * *"
+
   workflow_dispatch:
     inputs:
       script_file:
-        description: "台本JSONパス（例: script.json / scripts/02_winter_tire_downsize.json）"
+        description: "台本JSONパス（空欄なら未公開の次の台本を自動選択）"
         required: false
-        default: "scripts/02_winter_tire_downsize.json"
+        default: ""
       speaker_id:
         description: "VOICEVOX 話者ID（デフォルト 52: 雀松朱司・ノーマル）"
         required: false
@@ -15,6 +19,9 @@ on:
         description: "Google Drive 保存先フォルダ名（rclone設定時）"
         required: false
         default: "YouTube_Shorts_Output"
+
+permissions:
+  contents: write
 
 jobs:
   build-shorts:
@@ -25,13 +32,30 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Select script file (manual input or next unpublished in queue)
+        id: pick
+        run: |
+          MANUAL="${{ github.event.inputs.script_file }}"
+          if [ -n "$MANUAL" ]; then
+            SCRIPT_FILE="$MANUAL"
+          else
+            SCRIPT_FILE=$(python3 select_next_script.py)
+          fi
+          echo "Selected script: ${SCRIPT_FILE}"
+          echo "script_file=${SCRIPT_FILE}" >> "$GITHUB_OUTPUT"
+          if [ -z "$SCRIPT_FILE" ]; then
+            echo "未公開の台本がキューに残っていないため、本日の自動生成をスキップします。scripts/ に新しい台本を追加してください。"
+          fi
+
       - name: Install Japanese fonts (Noto Sans CJK)
+        if: steps.pick.outputs.script_file != ''
         run: |
           sudo apt-get update
           sudo apt-get install -y fonts-noto-cjk
           fc-cache -fv
 
       - name: Start VOICEVOX Engine (CPU Docker)
+        if: steps.pick.outputs.script_file != ''
         run: |
           docker run -d --name voicevox -p 50021:50021 voicevox/voicevox_engine:cpu-latest
           echo "Waiting for VOICEVOX Engine..."
@@ -47,31 +71,37 @@ jobs:
           curl -sf http://localhost:50021/version
 
       - name: Setup Node.js
+        if: steps.pick.outputs.script_file != ''
         uses: actions/setup-node@v4
         with:
           node-version: "22"
 
       - name: Install Remotion dependencies
+        if: steps.pick.outputs.script_file != ''
         run: npm install
 
       - name: Fetch commercial-use real photos from Pexels (if API key configured)
+        if: steps.pick.outputs.script_file != ''
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-          SCRIPT_FILE: ${{ github.event.inputs.script_file || 'scripts/02_winter_tire_downsize.json' }}
+          SCRIPT_FILE: ${{ steps.pick.outputs.script_file }}
         run: python3 fetch_pexels_media.py "$SCRIPT_FILE"
 
       - name: Generate VOICEVOX narration & timeline
+        if: steps.pick.outputs.script_file != ''
         env:
-          SCRIPT_FILE: ${{ github.event.inputs.script_file || 'scripts/02_winter_tire_downsize.json' }}
+          SCRIPT_FILE: ${{ steps.pick.outputs.script_file }}
         run: |
           python3 generate_voice.py --script "$SCRIPT_FILE" --speaker "${{ github.event.inputs.speaker_id || '52' }}"
 
       - name: Render YouTube Shorts MP4 & Thumbnail with Remotion
+        if: steps.pick.outputs.script_file != ''
         run: |
           npm run render
           npm run thumb
 
       - name: Upload video & metadata as GitHub Artifact
+        if: steps.pick.outputs.script_file != ''
         uses: actions/upload-artifact@v4
         with:
           name: youtube-shorts-output
@@ -84,6 +114,7 @@ jobs:
           retention-days: 14
 
       - name: Upload to Google Drive via GAS Web App (if configured)
+        if: steps.pick.outputs.script_file != ''
         id: gas_upload
         env:
           GAS_UPLOAD_URL: ${{ secrets.GAS_UPLOAD_URL }}
@@ -126,9 +157,10 @@ jobs:
           echo "Google Drive への自動保存が完了しました！フォルダ: YouTube_Shorts_Output/${SUBFOLDER} (MP4 ID: ${MP4_FILE_ID})"
 
       - name: Trigger Make.com Webhook for YouTube Auto-Upload (if configured)
+        if: steps.pick.outputs.script_file != ''
         env:
           MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
-          SCRIPT_FILE: ${{ github.event.inputs.script_file || 'scripts/02_winter_tire_downsize.json' }}
+          SCRIPT_FILE: ${{ steps.pick.outputs.script_file }}
           MP4_FILE_ID: ${{ steps.gas_upload.outputs.mp4_file_id }}
         run: |
           if [ -z "$MAKE_WEBHOOK_URL" ]; then
@@ -159,19 +191,16 @@ jobs:
           echo ""
           echo "Make.com へ YouTube 自動アップロード指示を送信しました！"
 
-      - name: Upload to Google Drive via rclone (if configured)
+      - name: Mark script as published in queue
+        if: steps.pick.outputs.script_file != ''
         env:
-          RCLONE_CONF: ${{ secrets.RCLONE_CONF }}
-          TARGET_FOLDER: ${{ github.event.inputs.gdrive_folder || 'YouTube_Shorts_Output' }}
+          SCRIPT_FILE: ${{ steps.pick.outputs.script_file }}
         run: |
-          if [ -z "$RCLONE_CONF" ]; then
-            echo "RCLONE_CONF secret is not set; skipping automatic rclone upload."
-            exit 0
+          python3 select_next_script.py --mark "$SCRIPT_FILE"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/published.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Mark ${SCRIPT_FILE} as published"
+            git push
           fi
-          sudo apt-get install -y rclone
-          mkdir -p ~/.config/rclone
-          printf '%s' "$RCLONE_CONF" > ~/.config/rclone/rclone.conf
-          STAMP=$(TZ=Asia/Tokyo date +%Y%m%d_%H%M%S)
-          rclone copy out/studless_tire_shorts.mp4 "gdrive:${TARGET_FOLDER}/${STAMP}/"
-          rclone copy out/youtube_metadata.txt "gdrive:${TARGET_FOLDER}/${STAMP}/"
-          echo "Google Drive への保存が完了しました: ${TARGET_FOLDER}/${STAMP}/"
