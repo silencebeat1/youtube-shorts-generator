@@ -1,0 +1,88 @@
+{
+  "video_meta": {
+    "id": "snow_salt_underbody_rust",
+    "title": "雪道の融雪剤（塩カリ）を放置すると愛車がサビだらけ！？冬洗車の鉄則【図解】 #Shorts",
+    "description": "雪道を走ったあと、ボディが白っぽくなっていませんか？その正体は塩分を含む「融雪剤（塩化カルシウム）」です。\n放置すると下回りやマフラーが急激にサビる理由と、簡単な洗車対策を1分で解説します。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#融雪剤 #塩カリ #下回り洗車 #サビ対策 #雪道 #車メンテナンス #Shorts",
+    "tags": [
+      "融雪剤",
+      "塩カリ",
+      "下回り洗車",
+      "サビ対策",
+      "車メンテナンス",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "sr01_hook",
+      "badge": "雪道走行後の落とし穴",
+      "narration": "雪道やスキー場へ行ったあと、車をそのまま放置していませんか？道路に撒かれた融雪剤は、愛車の下回りを急激にサビさせます。",
+      "telop": "雪道走行後に洗車しないと愛車がサビる！？\n融雪剤（塩カリ）の怖さと対策法",
+      "highlight": "愛車がサビる",
+      "visual_type": "hook_ice",
+      "image": "images/photo_snow_chain_jp.jpg",
+      "title_card": {
+        "eyebrow": "⚠ 放置は超危険！",
+        "line1": "雪道の融雪剤を",
+        "line2": "放置するとどうなる？",
+        "accent": "下回り洗車の鉄則"
+      }
+    },
+    {
+      "id": "sr02_danger",
+      "badge": "なぜサビが急激に進むのか？",
+      "narration": "融雪剤の主成分は塩化カルシウムなどの塩分。金属に付着したまま放置すると、マフラーやブレーキ周り、フレームの腐食が一気に進みます。",
+      "telop": "融雪剤の正体は強い「塩分」！\nマフラーや足回りの腐食が一気に進行",
+      "highlight": "強い「塩分」",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_winter_icy_road.jpg",
+      "points": [
+        "主成分の塩化カルシウムが金属を強力に腐食",
+        "マフラーに穴が空いたり車検に通らなくなることも",
+        "普段見えない車体の裏側ほどダメージが蓄積"
+      ]
+    },
+    {
+      "id": "sr03_wash",
+      "badge": "簡単で確実なサビ対策",
+      "narration": "対策はシンプル。雪道を走ったらなるべく早めに洗車機の下部洗浄コースを使うか、高圧洗浄機でタイヤハウスと車体の裏側を洗い流しましょう。",
+      "telop": "雪道のあとは早めに「下部洗浄」！\nタイヤハウスと車体裏を水で流すだけでOK",
+      "highlight": "下部洗浄",
+      "visual_type": "summer_pros",
+      "image": "images/photo_summer_highway.jpg",
+      "points": [
+        "洗車機のオプション「下部洗浄（下回り洗車）」を活用",
+        "コイン洗車場の高圧洗浄機でタイヤハウス内を流す",
+        "雪国在住なら整備工場での防錆コーティングも有効"
+      ]
+    },
+    {
+      "id": "sr04_outro",
+      "badge": "まとめ・愛車をサビから守ろう",
+      "narration": "雪道ドライブの締めくくりに下回り洗車を習慣にして、大切な愛車を長く守っていきましょう！高評価とチャンネル登録もよろしくお願いします！",
+      "telop": "雪道ドライブの後は下回り洗車で\n大切な愛車を長く守っていきましょう！",
+      "highlight": "守っていきましょう！",
+      "visual_type": "outro_cta",
+      "image": "images/photo_snow_chain_jp.jpg",
+      "voice_override": {
+        "speedScale": 1.24,
+        "pitchScale": 0.03,
+        "intonationScale": 1.28
+      }
+    }
+  ]
+}
