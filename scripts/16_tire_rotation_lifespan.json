@@ -1,0 +1,88 @@
+{
+  "video_meta": {
+    "id": "tire_rotation_lifespan",
+    "title": "タイヤの寿命がグンと伸びる！「ローテーション」の目安と正しいやり方【図解】 #Shorts",
+    "description": "「前輪だけツルツルで、後輪はまだ溝たっぷり…」——そんな偏摩耗を防いでタイヤ代を節約できるのが「タイヤローテーション」です。\nベストな実施タイミングと駆動方式ごとの入れ替え方を1分で解説します。\n\n※回転方向指定タイヤや前後異サイズ車両はローテーション方法が異なります。整備工場やタイヤ専門店へご相談ください。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#タイヤローテーション #タイヤ寿命 #節約 #車メンテナンス #カーライフ #Shorts",
+    "tags": [
+      "タイヤローテーション",
+      "タイヤ寿命",
+      "偏摩耗",
+      "車メンテナンス",
+      "節約",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "tr01_hook",
+      "badge": "タイヤ代を節約するコツ",
+      "narration": "前のタイヤだけ早くすり減って交換になった経験はありませんか？タイヤの寿命をグンと伸ばすローテーションの目安を解説します。",
+      "telop": "タイヤの寿命がグンと伸びる！\n「ローテーション」の目安と正しい方法",
+      "highlight": "寿命がグンと伸びる",
+      "visual_type": "hook_ice",
+      "image": "images/photo_tire_tread_closeup.jpg",
+      "title_card": {
+        "eyebrow": "💰 タイヤ代を節約！",
+        "line1": "タイヤ寿命を伸ばす",
+        "line2": "ローテーションの",
+        "accent": "正しいタイミング"
+      }
+    },
+    {
+      "id": "tr02_why",
+      "badge": "なぜ前後で減り方が違う？",
+      "narration": "一般的なFF車では、前輪がエンジンを支え、駆動もハンドルも担うため、後輪の約2倍から3倍のスピードですり減ります。",
+      "telop": "FF車は前輪が後輪の約2〜3倍すり減る！\n放置すると前輪だけ早く寿命を迎えて損",
+      "highlight": "約2〜3倍",
+      "visual_type": "summer_cons_rain",
+      "image": "images/photo_tire_tread_closeup.jpg",
+      "points": [
+        "FF車は前輪に負荷が集中して偏摩耗しやすい",
+        "FR車や4WDでも前後左右で減り方に差が出る",
+        "4本均等に減らせば交換サイクルを大きく延ばせる"
+      ]
+    },
+    {
+      "id": "tr03_when",
+      "badge": "ベストな実施タイミング",
+      "narration": "目安は走行5,000キロごと、または夏冬のタイヤ履き替えのタイミングで前後を入れ替えるのが一番ラク。回転方向指定タイヤは左右を入れ替えないよう注意しましょう。",
+      "telop": "目安は「5,000kmごと」または「履き替え時」\n夏冬の交換ついでに前後入れ替えが一番ラク！",
+      "highlight": "5,000kmごと",
+      "visual_type": "summer_pros",
+      "image": "images/photo_summer_highway.jpg",
+      "points": [
+        "目安：5,000kmごと（または年1〜2回の履き替え時）",
+        "タイヤに装着位置のシールやチョークで印をつけておく",
+        "※回転方向指定タイヤは前後のみ入れ替え（左右NG）"
+      ]
+    },
+    {
+      "id": "tr04_outro",
+      "badge": "まとめ・賢いタイヤ管理",
+      "narration": "定期的なローテーションでタイヤを最後まで無駄なく使い切り、お得にカーライフを楽しんでいきましょう！高評価とチャンネル登録もよろしくお願いします！",
+      "telop": "定期的なローテーションでタイヤを長持ち！\nお得にカーライフを楽しんでいきましょう！",
+      "highlight": "楽しんでいきましょう！",
+      "visual_type": "outro_cta",
+      "image": "images/photo_summer_highway.jpg",
+      "voice_override": {
+        "speedScale": 1.24,
+        "pitchScale": 0.03,
+        "intonationScale": 1.28
+      }
+    }
+  ]
+}
