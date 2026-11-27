@@ -1,0 +1,121 @@
+{
+  "video_meta": {
+    "id": "snow_road_law_and_fines",
+    "title": "雪道でスタックしたら罰金！？スタッドレス規制とチェーン規制の落とし穴【図解】 #Shorts",
+    "description": "「スタッドレスを履いているから法律上は絶対に大丈夫」——実は雪道には、知らずに違反してしまう大きな落とし穴があります。\nノーマルタイヤ走行の反則金、スタッドレスでもNGになる「チェーン規制」、そして残り溝50%未満でのスタック時の扱いまで、日本の道路交通法ルールをわかりやすく解説します。\n\n※反則金・規制対象区間・細則は各都道府県の道路交通規則や最新の国土交通省・警察発表により異なる場合があります。大雪時の走行前には必ず最新の交通規制情報をご確認ください。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#スタッドレスタイヤ #チェーン規制 #雪道 #道路交通法 #罰金 #冬タイヤ #安全運転 #Shorts",
+    "tags": [
+      "スタッドレスタイヤ",
+      "チェーン規制",
+      "雪道",
+      "道路交通法",
+      "反則金",
+      "スタック",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "l01_hook",
+      "badge": "雪道の法律ルール",
+      "narration": "雪道でスタックして立ち往生すると罰金になる？実は冬タイヤを履いていても違反になる落とし穴があるんです。",
+      "telop": "雪道でスタックしたら罰金！？\n冬タイヤでも違反になる落とし穴",
+      "highlight": "冬タイヤでも違反",
+      "visual_type": "hook_ice",
+      "image": "images/photo_snow_chain_jp.jpg",
+      "title_card": {
+        "eyebrow": "⚠ 知らないと罰金！",
+        "line1": "雪道でスタックは",
+        "line2": "法律違反になる？",
+        "accent": "冬タイヤ規制の真実"
+      }
+    },
+    {
+      "id": "l02_normal_fine",
+      "badge": "① 滑り止め義務違反",
+      "narration": "まず積雪や凍結した道路をノーマルタイヤで走ると、沖縄を除く全国で滑り止め義務違反。普通車で6,000円の反則金が科されます。",
+      "telop": "ノーマルタイヤで雪道走行は違反！\n普通車で反則金「6,000円」",
+      "highlight": "6,000円",
+      "visual_type": "law_fines_table",
+      "image": "images/photo_winter_icy_road.jpg"
+    },
+    {
+      "id": "l03_chain_regulation",
+      "badge": "② チェーン規制の罠",
+      "narration": "さらに大雪時に発令されるチェーン規制区間では、スタッドレスタイヤでもチェーン未装着なら通行禁止。違反すると普通車7,000円と減点2点です。",
+      "telop": "チェーン規制区間は冬タイヤでもNG！\n違反で「反則金7,000円＋2点」",
+      "highlight": "冬タイヤでもNG",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_snow_chain_jp.jpg",
+      "points": [
+        "大雪時のチェーン規制区間は全車チェーン必須",
+        "スタッドレス＋4WDでも未装着は通行禁止",
+        "通行禁止違反：普通車7,000円＋違反点数2点"
+      ]
+    },
+    {
+      "id": "l04_studless_stack",
+      "badge": "③ 冬タイヤでスタックしたら？",
+      "narration": "では普通の雪道でスタッドレスがスタックした場合はどうか。適切に装着していれば即罰金ではありませんが、溝が50パーセント未満だと滑り止め不十分とみなされる恐れがあります。",
+      "telop": "残り溝50%未満の冬タイヤは危険！\n滑り止め不十分で違反対象になる恐れ",
+      "highlight": "残り溝50%未満",
+      "visual_type": "groove_gauge",
+      "image": "images/photo_tire_tread_closeup.jpg"
+    },
+    {
+      "id": "l05_abandon_risk",
+      "badge": "放置・立ち往生のリスク",
+      "narration": "また、スタックした車を道路に放置すれば放置駐車違反やレッカー費用の負担に。後続車を巻き込む大規模な立ち往生の原因にもなります。",
+      "telop": "道路への放置は駐車違反＆レッカー代\n大渋滞や追突事故の大きな原因に",
+      "highlight": "駐車違反＆レッカー代",
+      "visual_type": "summer_cons_rain",
+      "image": "images/photo_winter_icy_road.jpg",
+      "points": [
+        "無理な進入で立ち往生 → 高額レッカー代",
+        "道路上に放置すると放置駐車違反の対象",
+        "事故時は過失割合が大きく跳ね上がる"
+      ]
+    },
+    {
+      "id": "l06_safe_rule",
+      "badge": "最強の安全対策",
+      "narration": "対策は3つ。溝50パーセント以上の冬タイヤ、念のためのチェーン携行、そして大雪予報の日は無理に出かけないことです。",
+      "telop": "溝50%以上の冬タイヤ＋チェーン携行\n大雪予報の日は無理に出かけない！",
+      "highlight": "チェーン携行",
+      "visual_type": "summer_pros",
+      "image": "images/photo_snow_chain_jp.jpg",
+      "points": [
+        "出発前に冬タイヤの残り溝50%以上を確認",
+        "山間部・遠出はタイヤチェーンをトランクへ",
+        "大雪特別警報・チェーン規制時は外出を控える"
+      ]
+    },
+    {
+      "id": "l07_outro",
+      "badge": "まとめ・安全な冬ドライブ",
+      "narration": "雪道のルールと装備をしっかり整えて、違反もスタックもゼロで安全運転を楽しんでいきましょう！高評価とチャンネル登録もよろしくお願いします！",
+      "telop": "ルールと装備をしっかり整えて\n安全運転を楽しんでいきましょう！",
+      "highlight": "楽しんでいきましょう！",
+      "visual_type": "outro_cta",
+      "image": "images/photo_snow_chain_jp.jpg",
+      "voice_override": {
+        "speedScale": 1.24,
+        "pitchScale": 0.03,
+        "intonationScale": 1.28
+      }
+    }
+  ]
+}
