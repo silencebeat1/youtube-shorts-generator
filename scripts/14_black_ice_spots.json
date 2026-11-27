@@ -1,0 +1,87 @@
+{
+  "video_meta": {
+    "id": "black_ice_dangerous_spots",
+    "title": "見た目はただの濡れた路面！？一番怖いブラックアイスバーンが出る3つの場所【図解】 #Shorts",
+    "description": "雪が積もっていないのに突然ツルッと滑る——冬道で最も事故が多い「ブラックアイスバーン」。\n見た目では気づきにくい凍結路面が発生しやすい3つの危険スポットを1分で解説します。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#ブラックアイスバーン #路面凍結 #冬道 #安全運転 #雪道運転 #Shorts",
+    "tags": [
+      "ブラックアイスバーン",
+      "路面凍結",
+      "冬道",
+      "安全運転",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "bi01_hook",
+      "badge": "冬の最恐トラップ",
+      "narration": "雪がないから安心と思って走ったら突然ツルッと滑る。冬道で一番怖いブラックアイスバーンが出やすい3つの場所を解説します。",
+      "telop": "見た目はただの濡れたアスファルト！？\nブラックアイスバーンが出る3つの場所",
+      "highlight": "3つの場所",
+      "visual_type": "hook_ice",
+      "image": "images/photo_winter_icy_road.jpg",
+      "title_card": {
+        "eyebrow": "⚠ 見た目は濡れ路面！",
+        "line1": "冬道で一番怖い",
+        "line2": "ブラックアイスバーン",
+        "accent": "出やすい3つの場所"
+      }
+    },
+    {
+      "id": "bi02_spots",
+      "badge": "発生しやすい3大スポット",
+      "narration": "特に危険なのは、橋の上、トンネルの出入り口、そして交差点の手前。橋は上下から冷やされ、交差点はブレーキ熱で溶けた雪が再凍結します。",
+      "telop": "①橋の上 ②トンネル出入口 ③交差点手前\nここは雪がなくても凍結を疑って減速！",
+      "highlight": "橋の上・トンネル・交差点",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_winter_icy_road.jpg",
+      "points": [
+        "① 橋の上・高架道路（上下から冷風で真っ先に凍結）",
+        "② トンネルの出入り口（温度差と吹き込む風で凍結）",
+        "③ 交差点の手前（発進・停止で磨かれミラーバーン化）"
+      ]
+    },
+    {
+      "id": "bi03_sign",
+      "badge": "見分け方と走り方",
+      "narration": "気温が3度以下で路面が黒くツヤツヤ光っていたら要注意。急ブレーキ・急ハンドル・急加速の3つの『急』を封印して通過しましょう。",
+      "telop": "気温3℃以下＋黒くツヤツヤは凍結サイン！\n「急」のつく操作を封印してゆっくり通過",
+      "highlight": "気温3℃以下",
+      "visual_type": "summer_pros",
+      "image": "images/photo_snow_chain_jp.jpg",
+      "points": [
+        "外気温計が3℃以下になったら凍結警戒モード",
+        "前の車のタイヤから水しぶきが上がらないと凍結の恐れ",
+        "急ブレーキ・急ハンドル・急アクセルを絶対避ける"
+      ]
+    },
+    {
+      "id": "bi04_outro",
+      "badge": "まとめ・危険スポットを予測しよう",
+      "narration": "3つの危険スポットを頭に入れて、冬の夜道も落ち着いて安全に走っていきましょう！高評価とチャンネル登録もよろしくお願いします！",
+      "telop": "3つの危険スポットを意識して\n冬の夜道も安全に走っていきましょう！",
+      "highlight": "走っていきましょう！",
+      "visual_type": "outro_cta",
+      "image": "images/photo_winter_icy_road.jpg",
+      "voice_override": {
+        "speedScale": 1.24,
+        "pitchScale": 0.03,
+        "intonationScale": 1.28
+      }
+    }
+  ]
+}
