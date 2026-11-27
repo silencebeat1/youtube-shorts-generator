@@ -668,11 +668,11 @@ const OutroCtaCard: React.FC = () => {
       {/* 高評価・チャンネル登録の元気なCTAピル */}
       <div
         style={{
-          padding: '22px 42px',
+          padding: '20px 38px',
           borderRadius: 999,
           background: 'linear-gradient(90deg, #06b6d4, #22d3ee, #fbbf24)',
           color: '#060d1a',
-          fontSize: 38,
+          fontSize: 36,
           fontWeight: 900,
           letterSpacing: 1,
           boxShadow: '0 14px 36px rgba(34, 211, 238, 0.45)',
@@ -680,6 +680,21 @@ const OutroCtaCard: React.FC = () => {
         }}
       >
         👍 高評価・チャンネル登録もよろしく！
+      </div>
+
+      {/* コメント誘発バッジ（アルゴリズム評価UP） */}
+      <div
+        style={{
+          padding: '14px 30px',
+          borderRadius: 18,
+          backgroundColor: 'rgba(15, 23, 42, 0.88)',
+          border: '2px solid rgba(251, 191, 36, 0.7)',
+          color: '#fde68a',
+          fontSize: 28,
+          fontWeight: 800,
+        }}
+      >
+        💬 あなたの体験や疑問もコメントで教えてね！
       </div>
     </div>
   );
