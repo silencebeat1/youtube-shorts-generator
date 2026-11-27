@@ -4,6 +4,7 @@
     "scripts/02_winter_tire_downsize.json",
     "scripts/03_normal_vs_snow_wiper.json",
     "scripts/04_snow_road_law_fines.json",
-    "scripts/05_winter_battery_dead.json"
+    "scripts/05_winter_battery_dead.json",
+    "scripts/06_winter_engine_warmup.json"
   ]
 }
