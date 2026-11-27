@@ -34,7 +34,7 @@
       "telop": "ウォッシャー液を水で薄めるのはNG！\n冬に凍結して大惨事になる理由",
       "highlight": "冬に凍結",
       "visual_type": "hook_ice",
-      "image": "images/photo_snow_windshield_jp.jpg",
+      "image": "images/photo_washer_fluid_jp.jpg",
       "title_card": {
         "eyebrow": "⚠ 冬のうっかりNG！",
         "line1": "ウォッシャー液を",
@@ -63,7 +63,7 @@
       "telop": "冬は「寒冷地用・原液タイプ」を使用\n水道水で薄めずそのまま入れるのが鉄則！",
       "highlight": "原液タイプ",
       "visual_type": "summer_pros",
-      "image": "images/photo_winter_icy_road.jpg",
+      "image": "images/photo_washer_fluid_jp.jpg",
       "points": [
         "寒冷地用（-30℃〜-40℃対応）を選ぶ",
         "冬場は水で薄めず「原液」のまま補充",
@@ -77,7 +77,7 @@
       "telop": "ウォッシャー液も冬仕様にして\n安全なドライブを楽しんでいきましょう！",
       "highlight": "楽しんでいきましょう！",
       "visual_type": "outro_cta",
-      "image": "images/photo_snow_windshield_jp.jpg",
+      "image": "images/photo_washer_fluid_jp.jpg",
       "voice_override": {
         "speedScale": 1.24,
         "pitchScale": 0.03,
