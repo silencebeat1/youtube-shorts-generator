@@ -1,0 +1,7 @@
+{
+  "published": [
+    "script.json",
+    "scripts/02_winter_tire_downsize.json",
+    "scripts/03_normal_vs_snow_wiper.json"
+  ]
+}
