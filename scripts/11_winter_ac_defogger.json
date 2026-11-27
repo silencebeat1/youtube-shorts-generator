@@ -34,7 +34,7 @@
       "telop": "冬の窓の曇りを最速で消す方法！\n冬でも「A/Cボタン」はONが正解？",
       "highlight": "A/Cボタン",
       "visual_type": "hook_ice",
-      "image": "images/photo_snow_windshield_jp.jpg",
+      "image": "images/photo_ac_defogger_jp.jpg",
       "title_card": {
         "eyebrow": "💡 知っておきたい裏ワザ",
         "line1": "冬の窓の曇りを",
@@ -49,7 +49,7 @@
       "telop": "A/Cは冷房ではなく「除湿スイッチ」\n暖房＋A/Cオンで車内の湿気を一気に除去！",
       "highlight": "除湿スイッチ",
       "visual_type": "summer_pros",
-      "image": "images/photo_snow_windshield_jp.jpg",
+      "image": "images/photo_ac_defogger_jp.jpg",
       "points": [
         "① 吹き出し口をフロントガラス（デフロスター）へ",
         "② A/CスイッチをON（強力除湿がスタート）",
@@ -63,7 +63,7 @@
       "telop": "曇りが消えたらA/Cオフで燃費節約！\nガラス内側の拭き掃除も効果バツグン",
       "highlight": "燃費節約",
       "visual_type": "conclusion",
-      "image": "images/photo_summer_highway.jpg"
+      "image": "images/photo_ac_defogger_jp.jpg"
     },
     {
       "id": "ac04_outro",
@@ -72,7 +72,7 @@
       "telop": "A/Cと外気導入を上手に使い分けて\nクリアな視界で走っていきましょう！",
       "highlight": "走っていきましょう！",
       "visual_type": "outro_cta",
-      "image": "images/photo_snow_windshield_jp.jpg",
+      "image": "images/photo_ac_defogger_jp.jpg",
       "voice_override": {
         "speedScale": 1.24,
         "pitchScale": 0.03,
