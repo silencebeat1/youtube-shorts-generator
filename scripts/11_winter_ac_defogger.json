@@ -1,0 +1,83 @@
+{
+  "video_meta": {
+    "id": "winter_ac_defogger",
+    "title": "冬の窓の曇りを最速で消す方法！冬でもA/CボタンはONが正解？【図解】 #Shorts",
+    "description": "寒い冬のドライブ中、フロントガラスが急に曇って前が見えない！\n実は「A/Cボタン＝冷房」ではありません。除湿の仕組みを使って最速で曇りを消すエアコン設定を1分で解説します。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#窓の曇り #エアコン #デフロスター #冬ドライブ #車豆知識 #カーライフ #Shorts",
+    "tags": [
+      "窓の曇り",
+      "エアコン",
+      "デフロスター",
+      "冬ドライブ",
+      "車豆知識",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "ac01_hook",
+      "badge": "冬のエアコン豆知識",
+      "narration": "冬に車の窓が真っ白に曇って困ったことはありませんか？実はA/Cボタンの使い方ひとつで、曇りは一瞬で消せるんです。",
+      "telop": "冬の窓の曇りを最速で消す方法！\n冬でも「A/Cボタン」はONが正解？",
+      "highlight": "A/Cボタン",
+      "visual_type": "hook_ice",
+      "image": "images/photo_snow_windshield_jp.jpg",
+      "title_card": {
+        "eyebrow": "💡 知っておきたい裏ワザ",
+        "line1": "冬の窓の曇りを",
+        "line2": "最速で消す設定！",
+        "accent": "A/CはONが正解？"
+      }
+    },
+    {
+      "id": "ac02_reason",
+      "badge": "A/Cボタンの本当の役割",
+      "narration": "A/Cは冷房ではなく除湿のスイッチ。暖房中でもA/CをONにすることで車内の湿気を取り除き、ガラスの結露を一気に乾かしてくれます。",
+      "telop": "A/Cは冷房ではなく「除湿スイッチ」\n暖房＋A/Cオンで車内の湿気を一気に除去！",
+      "highlight": "除湿スイッチ",
+      "visual_type": "summer_pros",
+      "image": "images/photo_snow_windshield_jp.jpg",
+      "points": [
+        "① 吹き出し口をフロントガラス（デフロスター）へ",
+        "② A/CスイッチをON（強力除湿がスタート）",
+        "③ 内気循環ではなく「外気導入」に切り替える"
+      ]
+    },
+    {
+      "id": "ac03_tip",
+      "badge": "普段の燃費とのバランス",
+      "narration": "なお、曇りが取れて視界がクリアになったらA/CをOFFにすれば燃費の悪化も防げます。内側の油膜汚れを拭いておくとさらに曇りにくくなります。",
+      "telop": "曇りが消えたらA/Cオフで燃費節約！\nガラス内側の拭き掃除も効果バツグン",
+      "highlight": "燃費節約",
+      "visual_type": "conclusion",
+      "image": "images/photo_summer_highway.jpg"
+    },
+    {
+      "id": "ac04_outro",
+      "badge": "まとめ・視界クリアで安全運転",
+      "narration": "A/Cと外気導入を上手に使い分けて、冬もクリアな視界で快適に走っていきましょう！高評価とチャンネル登録もよろしくお願いします！",
+      "telop": "A/Cと外気導入を上手に使い分けて\nクリアな視界で走っていきましょう！",
+      "highlight": "走っていきましょう！",
+      "visual_type": "outro_cta",
+      "image": "images/photo_snow_windshield_jp.jpg",
+      "voice_override": {
+        "speedScale": 1.24,
+        "pitchScale": 0.03,
+        "intonationScale": 1.28
+      }
+    }
+  ]
+}
