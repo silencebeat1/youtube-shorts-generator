@@ -1,0 +1,87 @@
+{
+  "video_meta": {
+    "id": "studless_storage_mistakes",
+    "title": "スタッドレスタイヤの寿命が激減するNG保管法3選！長持ちさせる正解【図解】 #Shorts",
+    "description": "せっかく買ったスタッドレスタイヤ、オフシーズンの保管方法で寿命が1〜2年も変わるのをご存じですか？\nゴムの硬化・ひび割れを防ぐ正しい洗い方・空気圧・置き方を1分で解説します。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#スタッドレスタイヤ #タイヤ保管 #タイヤ寿命 #車メンテナンス #カーライフ #Shorts",
+    "tags": [
+      "スタッドレスタイヤ",
+      "タイヤ保管",
+      "タイヤ寿命",
+      "車メンテナンス",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "st01_hook",
+      "badge": "タイヤ長持ちの秘訣",
+      "narration": "スタッドレスタイヤは、オフシーズンの保管方法ひとつで寿命が1年から2年も変わります。やりがちなNG保管法を3つ解説します。",
+      "telop": "タイヤの寿命が激減するNG保管法3選！\nゴムを長持ちさせる正しい保管術",
+      "highlight": "NG保管法3選",
+      "visual_type": "hook_ice",
+      "image": "images/photo_tire_tread_closeup.jpg",
+      "title_card": {
+        "eyebrow": "⚠ やってたら損！",
+        "line1": "冬タイヤの寿命が縮む",
+        "line2": "NG保管法3選！",
+        "accent": "長持ちさせる正解"
+      }
+    },
+    {
+      "id": "st02_ng",
+      "badge": "やりがちなNG保管法3選",
+      "narration": "NGは、直射日光や雨ざらし、融雪剤を洗わず放置、そしてホイール付きなのに空気圧パンパンのまま立てて置くことです。",
+      "telop": "直射日光・汚れ放置・空気圧そのまま\nこれらはゴム硬化と変形の大きな原因！",
+      "highlight": "ゴム硬化と変形",
+      "visual_type": "summer_cons_heat",
+      "image": "images/tire_cross_section_compare.jpg",
+      "points": [
+        "NG① 直射日光・雨・熱源の近くに置く（紫外線で硬化）",
+        "NG② 融雪剤や泥を洗わずにそのまま袋に入れる",
+        "NG③ 油性タイヤワックスを塗りすぎる（ひび割れ原因）"
+      ]
+    },
+    {
+      "id": "st03_ok",
+      "badge": "長持ちさせる正しい保管術",
+      "narration": "正解は、水洗いしてしっかり乾かし、ホイール付きなら空気圧を半分ほど抜いて横積み。風通しの良い日陰でカバーをかけて保管しましょう。",
+      "telop": "水洗い＆完全乾燥 → 空気圧を半分に\nホイール付きは横積み＋日陰保管が正解！",
+      "highlight": "空気圧を半分に",
+      "visual_type": "summer_pros",
+      "image": "images/photo_tire_tread_closeup.jpg",
+      "points": [
+        "水洗いして小石を取り、完全に乾かしてから収納",
+        "ホイール付きは空気圧を半分ほど抜いて負担軽減",
+        "ホイール付きは「横積み」、タイヤのみは「縦置き」"
+      ]
+    },
+    {
+      "id": "st04_outro",
+      "badge": "まとめ・タイヤを賢く長持ち",
+      "narration": "ちょっとした保管の工夫でタイヤ代をしっかり節約していきましょう！高評価とチャンネル登録もよろしくお願いします！",
+      "telop": "正しい保管で冬タイヤを長持ちさせて\n賢く節約していきましょう！",
+      "highlight": "節約していきましょう！",
+      "visual_type": "outro_cta",
+      "image": "images/photo_tire_tread_closeup.jpg",
+      "voice_override": {
+        "speedScale": 1.24,
+        "pitchScale": 0.03,
+        "intonationScale": 1.28
+      }
+    }
+  ]
+}
