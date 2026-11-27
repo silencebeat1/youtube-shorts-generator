@@ -1,0 +1,88 @@
+{
+  "video_meta": {
+    "id": "4wd_snow_road_myth",
+    "title": "「4WDなら雪道で止まれる」は大間違い！？2WDとの決定的な違い【図解】 #Shorts",
+    "description": "「うちの車は4WDだから雪道でも安心！」——実はこれ、冬の事故で非常に多い勘違いです。\n4WDが圧倒的に強い場面と、2WDとまったく変わらない「止まる性能」の真実を1分で解説します。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#4WD #雪道運転 #スタッドレスタイヤ #安全運転 #車豆知識 #カーライフ #Shorts",
+    "tags": [
+      "4WD",
+      "2WD",
+      "雪道運転",
+      "スタッドレスタイヤ",
+      "安全運転",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "fw01_hook",
+      "badge": "雪道のよくある誤解",
+      "narration": "4WDだから雪道でも安心と思っていませんか？実はブレーキで止まる性能は、2WDとまったく変わらないんです。",
+      "telop": "「4WDなら雪道で止まれる」は大間違い！？\n2WDとの決定的な違いを1分で解説",
+      "highlight": "止まる性能は同じ",
+      "visual_type": "hook_ice",
+      "image": "images/photo_snow_chain_jp.jpg",
+      "title_card": {
+        "eyebrow": "⚠ 危険な勘違い！",
+        "line1": "「4WDなら安心」は",
+        "line2": "大間違い！？",
+        "accent": "雪道で止まれない理由"
+      }
+    },
+    {
+      "id": "fw02_diff",
+      "badge": "4WDの強みと弱点",
+      "narration": "4WDは4輪すべてで地面を蹴るため、発進や上り坂では圧倒的に有利。しかしブレーキは2WDも4WDも同じく4輪でかけるため、止まる距離は同じです。",
+      "telop": "発進・坂道は4WDが圧倒的に強い！\nしかし「ブレーキで止まる力」は2WDと同じ",
+      "highlight": "ブレーキは2WDと同じ",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_winter_icy_road.jpg",
+      "points": [
+        "◎ 発進・上り坂・深雪の脱出：4WDが圧倒的に強い",
+        "✕ 急ブレーキ・下り坂の停止：2WDと変わらない",
+        "⚠ 車重が重いぶん下り坂ではむしろ滑りやすいことも"
+      ]
+    },
+    {
+      "id": "fw03_key",
+      "badge": "止まる力を決めるのは？",
+      "narration": "雪道で安全に止まる力を決めるのは駆動方式ではなく、タイヤの性能とスピード。4WDこそスムーズに加速できるぶん、スピードの出しすぎに注意が必要です。",
+      "telop": "止まる力を決めるのは「タイヤと速度」\n4WDこそスピードの出しすぎに要注意！",
+      "highlight": "スピードの出しすぎ",
+      "visual_type": "summer_pros",
+      "image": "images/photo_tire_tread_closeup.jpg",
+      "points": [
+        "4WDでも性能の良いスタッドレスタイヤは必須",
+        "加速が良いため気づかずスピードが出すぎる罠に注意",
+        "下り坂はエンジンブレーキを併用して慎重に減速"
+      ]
+    },
+    {
+      "id": "fw04_outro",
+      "badge": "まとめ・過信せず安全ドライブ",
+      "narration": "4WDの特性を正しく理解して、過信せずゆとりある冬ドライブを楽しんでいきましょう！高評価とチャンネル登録もよろしくお願いします！",
+      "telop": "4WDの特性を正しく理解して\n安全な冬ドライブを楽しんでいきましょう！",
+      "highlight": "楽しんでいきましょう！",
+      "visual_type": "outro_cta",
+      "image": "images/photo_snow_chain_jp.jpg",
+      "voice_override": {
+        "speedScale": 1.24,
+        "pitchScale": 0.03,
+        "intonationScale": 1.28
+      }
+    }
+  ]
+}
