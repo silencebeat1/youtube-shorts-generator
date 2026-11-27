@@ -1,0 +1,854 @@
+import React from 'react';
+import {
+  AbsoluteFill,
+  Audio,
+  Img,
+  Sequence,
+  interpolate,
+  spring,
+  staticFile,
+  useCurrentFrame,
+  useVideoConfig,
+} from 'remotion';
+import type { TimelineData, TimelineScene } from './types';
+
+interface Props {
+  timeline: TimelineData;
+}
+
+const FONT_FAMILY =
+  '"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif';
+
+const THUMB_FRAME_COUNT = 2; // 0〜1フレーム目（0.06秒）をYouTube横動画カスタムサムネイル専用にする
+
+const LongThumbnail16x9: React.FC<{ timeline: TimelineData }> = ({ timeline }) => {
+  const firstScene = timeline.scenes[0];
+  const titleCard = firstScene?.title_card;
+  const compareScene = timeline.scenes.find(
+    (s) => s.visual_type === 'cross_section_new'
+  );
+
+  return (
+    <AbsoluteFill style={{ backgroundColor: '#050b16', fontFamily: FONT_FAMILY }}>
+      <Img
+        src={staticFile(firstScene?.image || 'images/photo_winter_icy_road.jpg')}
+        style={{
+          width: '100%',
+          height: '100%',
+          objectFit: 'cover',
+          filter: 'brightness(0.36) contrast(1.15)',
+        }}
+      />
+      <div
+        style={{
+          position: 'absolute',
+          inset: 0,
+          background:
+            'linear-gradient(90deg, rgba(5,11,22,0.92) 0%, rgba(5,11,22,0.72) 55%, rgba(5,11,22,0.35) 100%)',
+        }}
+      />
+
+      {/* 左側：超特大見出し */}
+      <div
+        style={{
+          position: 'absolute',
+          top: 90,
+          bottom: 90,
+          left: 80,
+          width: 1020,
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'center',
+          gap: 28,
+        }}
+      >
+        <div
+          style={{
+            alignSelf: 'flex-start',
+            padding: '14px 40px',
+            borderRadius: 999,
+            background: 'linear-gradient(90deg, #ef4444, #f97316)',
+            border: '4px solid #ffffff',
+            color: '#ffffff',
+            fontSize: 44,
+            fontWeight: 900,
+            letterSpacing: 3,
+            boxShadow: '0 12px 32px rgba(239,68,68,0.65)',
+          }}
+        >
+          {titleCard?.eyebrow || '⚠ 保存版・完全解説'}
+        </div>
+
+        <div
+          style={{
+            fontSize: 108,
+            lineHeight: 1.12,
+            fontWeight: 900,
+            color: '#ffffff',
+            WebkitTextStroke: '4px #020617',
+            textShadow: '0 10px 28px rgba(0,0,0,0.98)',
+          }}
+        >
+          {titleCard?.line1 || '冬タイヤの真実'}
+        </div>
+
+        <div
+          style={{
+            fontSize: 82,
+            lineHeight: 1.15,
+            fontWeight: 900,
+            color: '#38bdf8',
+            WebkitTextStroke: '3px #020617',
+            textShadow: '0 8px 24px rgba(0,0,0,0.95)',
+          }}
+        >
+          {titleCard?.line2 || '寿命・履き潰し・法律'}
+        </div>
+
+        <div
+          style={{
+            alignSelf: 'flex-start',
+            padding: '18px 46px',
+            borderRadius: 22,
+            background: 'linear-gradient(90deg, #f59e0b, #facc15)',
+            border: '5px solid #ffffff',
+            color: '#020617',
+            fontSize: 84,
+            fontWeight: 900,
+            boxShadow: '0 16px 46px rgba(250,204,21,0.55)',
+          }}
+        >
+          {titleCard?.accent || 'これ1本で完全理解'}
+        </div>
+      </div>
+
+      {/* 右側：3D断面比較＋Meritorバッジ */}
+      <div
+        style={{
+          position: 'absolute',
+          top: 120,
+          right: 76,
+          width: 720,
+          bottom: 120,
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'center',
+          alignItems: 'center',
+          gap: 28,
+        }}
+      >
+        <div
+          style={{
+            width: 700,
+            height: 620,
+            borderRadius: 32,
+            overflow: 'hidden',
+            border: '6px solid #22d3ee',
+            boxShadow: '0 24px 70px rgba(0,0,0,0.85)',
+            position: 'relative',
+          }}
+        >
+          <Img
+            src={staticFile(
+              compareScene?.image || 'images/tire_cross_section_compare.jpg'
+            )}
+            style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+          />
+          <div
+            style={{
+              position: 'absolute',
+              bottom: 20,
+              left: 20,
+              padding: '10px 24px',
+              borderRadius: 14,
+              backgroundColor: 'rgba(8,145,178,0.95)',
+              color: '#ffffff',
+              fontSize: 34,
+              fontWeight: 900,
+            }}
+          >
+            新品（柔軟）
+          </div>
+          <div
+            style={{
+              position: 'absolute',
+              bottom: 20,
+              right: 20,
+              padding: '10px 24px',
+              borderRadius: 14,
+              backgroundColor: 'rgba(220,38,38,0.95)',
+              color: '#ffffff',
+              fontSize: 34,
+              fontWeight: 900,
+            }}
+          >
+            経年劣化（硬化）
+          </div>
+        </div>
+
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: 16,
+            padding: '12px 28px 12px 16px',
+            borderRadius: 999,
+            backgroundColor: 'rgba(15,23,42,0.92)',
+            border: '3px solid #fbbf24',
+          }}
+        >
+          <Img
+            src={staticFile('images/meritor_dog_icon.jpg')}
+            style={{ width: 64, height: 64, borderRadius: '50%', objectFit: 'cover' }}
+          />
+          <span style={{ color: '#ffffff', fontSize: 38, fontWeight: 900 }}>
+            Meritor 構造解説
+          </span>
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const LongSceneStage: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+
+  const zoom = interpolate(frame, [0, scene.duration_frames], [1.0, 1.06], {
+    extrapolateRight: 'clamp',
+  });
+  const enter = spring({ frame, fps, config: { damping: 16, stiffness: 130 } });
+
+  const hasRightPanel =
+    Boolean(scene.hud) ||
+    Boolean(scene.points && scene.points.length > 0) ||
+    scene.visual_type === 'groove_gauge' ||
+    scene.visual_type === 'downsize_diagram' ||
+    scene.visual_type === 'law_fines_table' ||
+    scene.visual_type === 'outro_cta';
+
+  const isWarning =
+    scene.visual_type === 'cross_section_old' ||
+    scene.visual_type === 'summer_cons_rain' ||
+    scene.visual_type === 'summer_cons_heat' ||
+    scene.visual_type === 'law_fines_table';
+
+  const accent = isWarning ? '#f59e0b' : '#22d3ee';
+
+  return (
+    <AbsoluteFill style={{ backgroundColor: '#060d1a', fontFamily: FONT_FAMILY }}>
+      {/* 背景のぼかし環境レイヤー */}
+      <Img
+        src={staticFile(scene.image)}
+        style={{
+          width: '100%',
+          height: '100%',
+          objectFit: 'cover',
+          filter: hasRightPanel
+            ? 'brightness(0.22) blur(22px)'
+            : 'brightness(0.62)',
+          transform: `scale(${hasRightPanel ? 1.12 : zoom})`,
+        }}
+      />
+
+      <div
+        style={{
+          position: 'absolute',
+          inset: 0,
+          background:
+            'linear-gradient(180deg, rgba(6,13,26,0.72) 0%, rgba(6,13,26,0.18) 22%, rgba(6,13,26,0.28) 72%, rgba(6,13,26,0.92) 100%)',
+        }}
+      />
+
+      {/* 2カラム・ドキュメンタリーステージ（左：写真/3D断面、右：解説パネル） */}
+      {hasRightPanel ? (
+        <div
+          style={{
+            position: 'absolute',
+            top: 124,
+            left: 64,
+            right: 64,
+            bottom: 224,
+            display: 'flex',
+            gap: 44,
+            alignItems: 'center',
+          }}
+        >
+          {/* 左側ビジュアル枠 */}
+          <div
+            style={{
+              flex: '0 0 52%',
+              height: '100%',
+              borderRadius: 28,
+              overflow: 'hidden',
+              border: `3px solid ${accent}`,
+              boxShadow: '0 24px 60px rgba(0,0,0,0.65)',
+              position: 'relative',
+              transform: `scale(${interpolate(enter, [0, 1], [0.96, 1])})`,
+            }}
+          >
+            <Img
+              src={staticFile(scene.image)}
+              style={{
+                width: '100%',
+                height: '100%',
+                objectFit: 'cover',
+                transform:
+                  scene.visual_type === 'cross_section_new'
+                    ? `scale(${zoom * 1.12}) translateX(10%)`
+                    : scene.visual_type === 'cross_section_old'
+                      ? `scale(${zoom * 1.12}) translateX(-10%)`
+                      : `scale(${zoom})`,
+              }}
+            />
+            {(scene.visual_type === 'cross_section_new' ||
+              scene.visual_type === 'cross_section_old') && (
+              <div
+                style={{
+                  position: 'absolute',
+                  top: 22,
+                  left: 22,
+                  padding: '10px 24px',
+                  borderRadius: 999,
+                  backgroundColor:
+                    scene.visual_type === 'cross_section_new'
+                      ? 'rgba(8,145,178,0.94)'
+                      : 'rgba(217,119,6,0.94)',
+                  color: '#ffffff',
+                  fontSize: 28,
+                  fontWeight: 900,
+                }}
+              >
+                {scene.visual_type === 'cross_section_new'
+                  ? '◀ 新品：柔軟ゴム＋深いサイプ'
+                  : '経年劣化：硬化＋浅い溝 ▶'}
+              </div>
+            )}
+          </div>
+
+          {/* 右側データ・解説パネル */}
+          <div
+            style={{
+              flex: 1,
+              height: '100%',
+              display: 'flex',
+              flexDirection: 'column',
+              justifyContent: 'center',
+              gap: 20,
+            }}
+          >
+            {scene.hud && (
+              <div
+                style={{
+                  padding: '32px 34px',
+                  borderRadius: 26,
+                  backgroundColor: 'rgba(15,23,42,0.92)',
+                  border: `2px solid ${accent}`,
+                }}
+              >
+                <div
+                  style={{
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    alignItems: 'baseline',
+                    marginBottom: 18,
+                  }}
+                >
+                  <span style={{ color: '#e2e8f0', fontSize: 32, fontWeight: 800 }}>
+                    {scene.hud.label}｜ゴム硬度目安
+                  </span>
+                  <span style={{ color: accent, fontSize: 54, fontWeight: 900 }}>
+                    {Math.round(interpolate(enter, [0, 1], [30, scene.hud.hardness]))}
+                  </span>
+                </div>
+                <div
+                  style={{
+                    position: 'relative',
+                    height: 26,
+                    borderRadius: 13,
+                    backgroundColor: 'rgba(255,255,255,0.14)',
+                    overflow: 'hidden',
+                  }}
+                >
+                  <div
+                    style={{
+                      width: `${interpolate(scene.hud.hardness, [30, 75], [10, 100], {
+                        extrapolateLeft: 'clamp',
+                        extrapolateRight: 'clamp',
+                      })}%`,
+                      height: '100%',
+                      background: isWarning
+                        ? 'linear-gradient(90deg, #f59e0b, #ef4444)'
+                        : 'linear-gradient(90deg, #06b6d4, #22d3ee)',
+                    }}
+                  />
+                  <div
+                    style={{
+                      position: 'absolute',
+                      left: '66.6%',
+                      top: 0,
+                      bottom: 0,
+                      width: 4,
+                      backgroundColor: '#ffffff',
+                    }}
+                  />
+                </div>
+                <div
+                  style={{
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    marginTop: 14,
+                    fontSize: 24,
+                    color: '#cbd5e1',
+                    fontWeight: 700,
+                  }}
+                >
+                  <span>柔らかい（密着）</span>
+                  <span style={{ color: '#fca5a5' }}>▲ 硬度60の壁</span>
+                  <span style={{ color: accent, fontWeight: 900 }}>
+                    {scene.hud.status}
+                  </span>
+                </div>
+              </div>
+            )}
+
+            {scene.visual_type === 'groove_gauge' && (
+              <div
+                style={{
+                  padding: '30px 32px',
+                  borderRadius: 26,
+                  backgroundColor: 'rgba(15,23,42,0.92)',
+                  border: '2px solid rgba(56,189,248,0.65)',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: 24,
+                }}
+              >
+                <div style={{ color: '#38bdf8', fontSize: 32, fontWeight: 900 }}>
+                  溝の深さ：車検基準と冬タイヤ限界の差
+                </div>
+                {[
+                  { label: '新品（100%）', mm: '約9〜10mm', pct: 100, c: '#22d3ee' },
+                  { label: '冬タイヤ限界（50%）', mm: '約4.5〜5mm', pct: 50, c: '#f59e0b' },
+                  { label: '車検基準（スリップサイン）', mm: '1.6mm', pct: 18, c: '#ef4444' },
+                ].map((b, i) => (
+                  <div key={i}>
+                    <div
+                      style={{
+                        display: 'flex',
+                        justifyContent: 'space-between',
+                        color: '#f8fafc',
+                        fontSize: 26,
+                        fontWeight: 800,
+                        marginBottom: 8,
+                      }}
+                    >
+                      <span>{b.label}</span>
+                      <span style={{ color: b.c }}>{b.mm}</span>
+                    </div>
+                    <div
+                      style={{
+                        height: 24,
+                        borderRadius: 12,
+                        backgroundColor: 'rgba(255,255,255,0.12)',
+                      }}
+                    >
+                      <div
+                        style={{
+                          width: `${interpolate(enter, [0, 1], [0, b.pct])}%`,
+                          height: '100%',
+                          borderRadius: 12,
+                          backgroundColor: b.c,
+                        }}
+                      />
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
+
+            {scene.visual_type === 'downsize_diagram' && (
+              <div
+                style={{
+                  padding: '30px 32px',
+                  borderRadius: 26,
+                  backgroundColor: 'rgba(15,23,42,0.92)',
+                  border: '2px solid rgba(34,211,238,0.65)',
+                  textAlign: 'center',
+                }}
+              >
+                <div style={{ color: '#38bdf8', fontSize: 32, fontWeight: 900, marginBottom: 20 }}>
+                  外径は変えずホイールを小さく＝ゴム厚UP！
+                </div>
+                <div style={{ display: 'flex', justifyContent: 'space-around', alignItems: 'center' }}>
+                  <div>
+                    <svg width="200" height="200" viewBox="0 0 260 260">
+                      <circle cx="130" cy="130" r="120" fill="#1e293b" stroke="#64748b" strokeWidth="10" />
+                      <circle cx="130" cy="130" r="88" fill="#cbd5e1" stroke="#94a3b8" strokeWidth="6" />
+                      <circle cx="130" cy="130" r="26" fill="#334155" />
+                      <text x="130" y="138" textAnchor="middle" fill="#ffffff" fontSize="24" fontWeight="900">大</text>
+                    </svg>
+                    <div style={{ color: '#cbd5e1', fontSize: 26, fontWeight: 800 }}>純正サイズ</div>
+                  </div>
+                  <div style={{ color: '#fbbf24', fontSize: 48, fontWeight: 900 }}>▶</div>
+                  <div>
+                    <svg width="200" height="200" viewBox="0 0 260 260">
+                      <circle cx="130" cy="130" r="120" fill="#0f172a" stroke="#22d3ee" strokeWidth="12" />
+                      <circle cx="130" cy="130" r="64" fill="#e2e8f0" stroke="#38bdf8" strokeWidth="6" />
+                      <circle cx="130" cy="130" r="22" fill="#0f172a" />
+                      <text x="130" y="138" textAnchor="middle" fill="#ffffff" fontSize="22" fontWeight="900">小</text>
+                    </svg>
+                    <div style={{ color: '#22d3ee', fontSize: 26, fontWeight: 900 }}>インチダウン</div>
+                  </div>
+                </div>
+              </div>
+            )}
+
+            {scene.visual_type === 'law_fines_table' && (
+              <div
+                style={{
+                  padding: '28px 30px',
+                  borderRadius: 26,
+                  backgroundColor: 'rgba(15,23,42,0.92)',
+                  border: '2px solid rgba(245,158,11,0.7)',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: 16,
+                }}
+              >
+                <div style={{ color: '#fbbf24', fontSize: 30, fontWeight: 900 }}>
+                  雪道の主な交通違反と反則金（普通車目安）
+                </div>
+                {[
+                  { t: 'ノーマルタイヤで雪道走行', v: '反則金 6,000円（滑り止め義務違反）', c: '#f59e0b' },
+                  { t: 'チェーン規制区間で未装着', v: '反則金 7,000円＋2点（冬タイヤでもNG）', c: '#ef4444' },
+                  { t: '残り溝50%未満で走行', v: '滑り止め不十分・違反対象リスク', c: '#fb923c' },
+                ].map((r, i) => (
+                  <div
+                    key={i}
+                    style={{
+                      padding: '16px 20px',
+                      borderRadius: 16,
+                      backgroundColor: 'rgba(30,41,59,0.88)',
+                      borderLeft: `8px solid ${r.c}`,
+                    }}
+                  >
+                    <div style={{ color: '#f8fafc', fontSize: 24, fontWeight: 800 }}>{r.t}</div>
+                    <div style={{ color: r.c, fontSize: 28, fontWeight: 900 }}>{r.v}</div>
+                  </div>
+                ))}
+              </div>
+            )}
+
+            {scene.points && scene.points.length > 0 && (
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
+                {scene.points.map((pt, i) => {
+                  const pop = spring({
+                    frame: frame - i * 8,
+                    fps,
+                    config: { damping: 16, stiffness: 140 },
+                  });
+                  return (
+                    <div
+                      key={i}
+                      style={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        gap: 18,
+                        padding: '22px 26px',
+                        borderRadius: 20,
+                        backgroundColor: 'rgba(15,23,42,0.92)',
+                        borderLeft: `8px solid ${accent}`,
+                        opacity: interpolate(pop, [0, 1], [0, 1]),
+                        transform: `translateX(${interpolate(pop, [0, 1], [24, 0])}px)`,
+                      }}
+                    >
+                      <span style={{ color: accent, fontSize: 32, fontWeight: 900 }}>
+                        {isWarning ? '⚠' : '✔'}
+                      </span>
+                      <span style={{ color: '#f8fafc', fontSize: 28, fontWeight: 700, lineHeight: 1.35 }}>
+                        {pt}
+                      </span>
+                    </div>
+                  );
+                })}
+              </div>
+            )}
+
+            {scene.visual_type === 'outro_cta' && (
+              <div
+                style={{
+                  padding: '36px 34px',
+                  borderRadius: 28,
+                  backgroundColor: 'rgba(15,23,42,0.92)',
+                  border: '3px solid #22d3ee',
+                  textAlign: 'center',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  alignItems: 'center',
+                  gap: 22,
+                }}
+              >
+                <div style={{ color: '#22d3ee', fontSize: 34, fontWeight: 900 }}>
+                  ご視聴ありがとうございました！
+                </div>
+                <div style={{ color: '#ffffff', fontSize: 44, fontWeight: 900, lineHeight: 1.3 }}>
+                  安全で快適な冬ドライブを
+                  <br />
+                  <span style={{ color: '#fbbf24' }}>楽しんでいきましょう！</span>
+                </div>
+                <div
+                  style={{
+                    padding: '18px 36px',
+                    borderRadius: 999,
+                    background: 'linear-gradient(90deg, #06b6d4, #22d3ee, #fbbf24)',
+                    color: '#060d1a',
+                    fontSize: 32,
+                    fontWeight: 900,
+                  }}
+                >
+                  👍 高評価・チャンネル登録もよろしく！
+                </div>
+                <div style={{ color: '#fde68a', fontSize: 26, fontWeight: 800 }}>
+                  💬 体験談や疑問はコメント欄で教えてください！
+                </div>
+              </div>
+            )}
+          </div>
+        </div>
+      ) : (
+        /* フルスクリーン・タイトルオープニング */
+        scene.title_card && (
+          <div
+            style={{
+              position: 'absolute',
+              top: 160,
+              left: 120,
+              right: 120,
+              bottom: 240,
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              justifyContent: 'center',
+              gap: 22,
+              textAlign: 'center',
+            }}
+          >
+            <div
+              style={{
+                padding: '12px 36px',
+                borderRadius: 999,
+                background: 'linear-gradient(90deg, #dc2626, #f59e0b)',
+                color: '#ffffff',
+                fontSize: 36,
+                fontWeight: 900,
+                letterSpacing: 2,
+              }}
+            >
+              {scene.title_card.eyebrow}
+            </div>
+            <div
+              style={{
+                padding: '38px 54px',
+                borderRadius: 30,
+                backgroundColor: 'rgba(6,13,26,0.84)',
+                border: '3px solid rgba(56,189,248,0.8)',
+              }}
+            >
+              <div style={{ fontSize: 78, fontWeight: 900, color: '#ffffff', marginBottom: 12 }}>
+                {scene.title_card.line1}
+              </div>
+              <div style={{ fontSize: 60, fontWeight: 900, color: '#e0f2fe', marginBottom: 18 }}>
+                {scene.title_card.line2}
+              </div>
+              <div
+                style={{
+                  display: 'inline-block',
+                  padding: '10px 34px',
+                  borderRadius: 16,
+                  background: 'linear-gradient(90deg, #f59e0b, #fbbf24)',
+                  color: '#0f172a',
+                  fontSize: 64,
+                  fontWeight: 900,
+                }}
+              >
+                {scene.title_card.accent}
+              </div>
+            </div>
+          </div>
+        )
+      )}
+
+      {/* 下部シネマ字幕バー（16:9最適化） */}
+      <div
+        style={{
+          position: 'absolute',
+          bottom: 42,
+          left: 120,
+          right: 120,
+          padding: '20px 36px',
+          borderRadius: 20,
+          backgroundColor: 'rgba(6,13,26,0.9)',
+          border: '2px solid rgba(255,255,255,0.18)',
+          textAlign: 'center',
+          boxShadow: '0 14px 40px rgba(0,0,0,0.65)',
+        }}
+      >
+        {scene.telop.split('\n').map((line, idx) => (
+          <div
+            key={idx}
+            style={{
+              fontSize: 42,
+              lineHeight: 1.38,
+              fontWeight: 900,
+              color: '#ffffff',
+              textShadow: '0 4px 12px rgba(0,0,0,0.95)',
+            }}
+          >
+            {scene.highlight && line.includes(scene.highlight)
+              ? line.split(scene.highlight).map((part, pIdx, arr) => (
+                  <React.Fragment key={pIdx}>
+                    {part}
+                    {pIdx < arr.length - 1 && (
+                      <span style={{ color: '#fbbf24' }}>{scene.highlight}</span>
+                    )}
+                  </React.Fragment>
+                ))
+              : line}
+          </div>
+        ))}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+export const LongVideo: React.FC<Props> = ({ timeline }) => {
+  const frame = useCurrentFrame();
+  const totalFrames = Math.max(1, timeline.meta.total_frames);
+  const progressPct = Math.min(100, (frame / totalFrames) * 100);
+  const isThumbFrame = frame < THUMB_FRAME_COUNT;
+
+  const currentScene =
+    timeline.scenes.find(
+      (s) => frame >= s.start_frame && frame < s.start_frame + s.duration_frames
+    ) || timeline.scenes[0];
+
+  const pickSceneSe = (scene: TimelineScene, idx: number): { file: string; vol: number } => {
+    if (idx === 0) return { file: 'audio/se_impact.wav', vol: 0.28 };
+    if (
+      scene.visual_type === 'summer_cons_rain' ||
+      scene.visual_type === 'summer_cons_heat' ||
+      scene.visual_type === 'cross_section_old' ||
+      scene.visual_type === 'law_fines_table'
+    ) {
+      return { file: 'audio/se_alert.wav', vol: 0.18 };
+    }
+    if (
+      scene.visual_type === 'summer_pros' ||
+      scene.visual_type === 'conclusion' ||
+      scene.visual_type === 'outro_cta'
+    ) {
+      return { file: 'audio/se_chime.wav', vol: 0.20 };
+    }
+    return { file: 'audio/se_whoosh.wav', vol: 0.18 };
+  };
+
+  return (
+    <AbsoluteFill style={{ backgroundColor: '#060d1a', fontFamily: FONT_FAMILY }}>
+      <Audio
+        src={staticFile('audio/bgm_documentary.wav')}
+        loop
+        volume={(f) =>
+          interpolate(
+            f,
+            [0, 20, Math.max(21, totalFrames - 45), totalFrames],
+            [0, 0.11, 0.11, 0],
+            { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }
+          )
+        }
+      />
+
+      {timeline.scenes.map((scene, idx) => {
+        const se = pickSceneSe(scene, idx);
+        return (
+          <Sequence
+            key={scene.id}
+            from={scene.start_frame}
+            durationInFrames={scene.duration_frames}
+          >
+            <LongSceneStage scene={scene} />
+            <Audio src={staticFile(scene.audio_file)} volume={1.0} />
+            <Audio src={staticFile(se.file)} volume={se.vol} />
+          </Sequence>
+        );
+      })}
+
+      {/* 0〜1フレーム目：16:9カスタムサムネイル専用 */}
+      {isThumbFrame && <LongThumbnail16x9 timeline={timeline} />}
+
+      {/* 上部チャプターヘッダー＆Meritorブランドバッジ */}
+      {!isThumbFrame && (
+        <>
+          <div
+            style={{
+              position: 'absolute',
+              top: 0,
+              left: 0,
+              right: 0,
+              height: 8,
+              backgroundColor: 'rgba(255,255,255,0.16)',
+            }}
+          >
+            <div
+              style={{
+                width: `${progressPct}%`,
+                height: '100%',
+                background: 'linear-gradient(90deg, #22d3ee, #38bdf8, #fbbf24)',
+              }}
+            />
+          </div>
+
+          <div
+            style={{
+              position: 'absolute',
+              top: 28,
+              left: 64,
+              padding: '10px 26px',
+              borderRadius: 12,
+              backgroundColor: 'rgba(15,23,42,0.9)',
+              border: '2px solid rgba(56,189,248,0.75)',
+              color: '#38bdf8',
+              fontSize: 30,
+              fontWeight: 900,
+            }}
+          >
+            {currentScene?.badge || 'Meritor 完全解説'}
+          </div>
+
+          <div
+            style={{
+              position: 'absolute',
+              top: 24,
+              right: 64,
+              display: 'flex',
+              alignItems: 'center',
+              gap: 12,
+              padding: '8px 20px 8px 10px',
+              borderRadius: 999,
+              backgroundColor: 'rgba(15,23,42,0.9)',
+              border: '2px solid rgba(251,191,36,0.7)',
+            }}
+          >
+            <Img
+              src={staticFile('images/meritor_dog_icon.jpg')}
+              style={{ width: 44, height: 44, borderRadius: '50%', objectFit: 'cover' }}
+            />
+            <span style={{ color: '#f8fafc', fontSize: 24, fontWeight: 900 }}>
+              Meritor｜VOICEVOX:{timeline.meta.speaker_name}
+            </span>
+          </div>
+        </>
+      )}
+    </AbsoluteFill>
+  );
+};
