@@ -90,12 +90,13 @@ jobs:
           SCRIPT_FILE: ${{ steps.pick.outputs.script_file }}
         run: python3 fetch_pexels_media.py "$SCRIPT_FILE"
 
-      - name: Generate VOICEVOX narration & timeline
+      - name: Generate VOICEVOX narration, BGM/SE & timeline
         if: steps.pick.outputs.script_file != ''
         env:
           SCRIPT_FILE: ${{ steps.pick.outputs.script_file }}
         run: |
           python3 generate_voice.py --script "$SCRIPT_FILE" --speaker "${{ github.event.inputs.speaker_id || '52' }}"
+          python3 generate_sfx_bgm.py
 
       - name: Render YouTube Shorts MP4 & Thumbnail with Remotion
         if: steps.pick.outputs.script_file != ''
