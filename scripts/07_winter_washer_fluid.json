@@ -1,0 +1,88 @@
+{
+  "video_meta": {
+    "id": "winter_washer_fluid_freeze",
+    "title": "冬のウォッシャー液を水で薄めると大惨事！？寒冷地用との違い【図解】 #Shorts",
+    "description": "「どうせすぐ減るから水道水で薄めよう」——実は冬にウォッシャー液を薄めると、タンクやノズルが凍結して破損するリスクがあります。\n夏用と寒冷地用の違い、安全な濃度の選び方を1分でわかりやすく解説します。\n\n※対応温度や希釈率は使用する製品ラベルをご確認ください。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#ウォッシャー液 #冬トラブル #雪道運転 #車メンテナンス #カーライフ #Shorts",
+    "tags": [
+      "ウォッシャー液",
+      "凍結",
+      "冬トラブル",
+      "車メンテナンス",
+      "雪道運転",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "wf01_hook",
+      "badge": "冬のうっかりNG",
+      "narration": "ウォッシャー液を水道水で薄めていませんか？冬にそれをやると、視界が真っ白になって大惨事になる恐れがあるんです。",
+      "telop": "ウォッシャー液を水で薄めるのはNG！\n冬に凍結して大惨事になる理由",
+      "highlight": "冬に凍結",
+      "visual_type": "hook_ice",
+      "image": "images/photo_snow_windshield_jp.jpg",
+      "title_card": {
+        "eyebrow": "⚠ 冬のうっかりNG！",
+        "line1": "ウォッシャー液を",
+        "line2": "水で薄めると危険？",
+        "accent": "凍結トラブルの真実"
+      }
+    },
+    {
+      "id": "wf02_risk",
+      "badge": "凍結するとどうなる？",
+      "narration": "気温が氷点下になると、薄めた液はタンクやホースの中で凍結。噴射できなくなるだけでなく、氷の膨張でタンクやモーターが破損します。",
+      "telop": "氷点下でタンク・ノズルが凍結！\n最悪モーターやタンクが破損する恐れ",
+      "highlight": "タンクが破損",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_snow_windshield_jp.jpg",
+      "points": [
+        "ノズルが凍って雪道の泥汚れが落とせない",
+        "ガラスに噴射した瞬間に凍って視界ゼロに",
+        "氷の膨張でタンクやポンプが破損するリスク"
+      ]
+    },
+    {
+      "id": "wf03_solution",
+      "badge": "冬前の正しい対策",
+      "narration": "対策はシンプル。冬前に寒冷地用の原液タイプへ入れ替え、薄めずにそのまま使うこと。最低気温マイナス30度対応なら安心です。",
+      "telop": "冬は「寒冷地用・原液タイプ」を使用\n水道水で薄めずそのまま入れるのが鉄則！",
+      "highlight": "原液タイプ",
+      "visual_type": "summer_pros",
+      "image": "images/photo_winter_icy_road.jpg",
+      "points": [
+        "寒冷地用（-30℃〜-40℃対応）を選ぶ",
+        "冬場は水で薄めず「原液」のまま補充",
+        "補充後、数秒噴射してホース内も入れ替える"
+      ]
+    },
+    {
+      "id": "wf04_outro",
+      "badge": "まとめ・クリアな視界で安全運転",
+      "narration": "寒波が来る前にウォッシャー液も冬仕様にして、快適なドライブを楽しんでいきましょう！高評価とチャンネル登録もよろしくお願いします！",
+      "telop": "ウォッシャー液も冬仕様にして\n安全なドライブを楽しんでいきましょう！",
+      "highlight": "楽しんでいきましょう！",
+      "visual_type": "outro_cta",
+      "image": "images/photo_snow_windshield_jp.jpg",
+      "voice_override": {
+        "speedScale": 1.24,
+        "pitchScale": 0.03,
+        "intonationScale": 1.28
+      }
+    }
+  ]
+}
