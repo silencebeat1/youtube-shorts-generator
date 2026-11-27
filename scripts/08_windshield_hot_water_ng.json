@@ -1,0 +1,88 @@
+{
+  "video_meta": {
+    "id": "windshield_hot_water_ng",
+    "title": "凍ったフロントガラスにお湯は絶対NG！割れる理由と最速の溶かし方【図解】 #Shorts",
+    "description": "寒い朝、カチカチに凍ったフロントガラスを早く溶かしたくて熱湯をかけていませんか？\n実は温度差でガラスが一瞬でひび割れる危険があります。車に優しい正しい解氷方法を1分で解説します。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#フロントガラス凍結 #解氷 #冬の朝 #車メンテナンス #カーライフ #Shorts",
+    "tags": [
+      "フロントガラス凍結",
+      "解氷",
+      "お湯NG",
+      "冬の朝",
+      "車メンテナンス",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "hw01_hook",
+      "badge": "冬の朝の危険行為",
+      "narration": "凍ったフロントガラスにお湯をかけると一瞬で溶ける。そう思ってやっていませんか？実はそれ、ガラスが割れる一番の原因なんです。",
+      "telop": "凍ったガラスにお湯は絶対NG！\n一瞬でヒビが入る理由と正しい溶かし方",
+      "highlight": "お湯は絶対NG",
+      "visual_type": "hook_ice",
+      "image": "images/photo_snow_windshield_jp.jpg",
+      "title_card": {
+        "eyebrow": "⚠ 修理費10万円超も！",
+        "line1": "凍ったガラスに",
+        "line2": "お湯は絶対NG！",
+        "accent": "最速の正しい溶かし方"
+      }
+    },
+    {
+      "id": "hw02_why",
+      "badge": "なぜ割れるのか？",
+      "narration": "氷点下のガラスに熱いお湯をかけると、急激な温度差でガラスが膨張し、小さな飛び石傷から一気にヒビが広がります。交換費用は10万円以上になることも。",
+      "telop": "急激な温度差でガラスが一気に膨張\n小さな傷からヒビが伸びて交換10万円超！",
+      "highlight": "交換10万円超",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_snow_windshield_jp.jpg",
+      "points": [
+        "急激な温度差による「熱割れ」が発生",
+        "さらにすぐ再凍結して視界が真っ白に",
+        "安全ブレーキのカメラ付きガラスは修理超高額"
+      ]
+    },
+    {
+      "id": "hw03_how",
+      "badge": "正しい3つの解氷法",
+      "narration": "正解は、市販の解氷スプレーを使うか、エアコンのデフロスターで内側から温めること。前夜に凍結防止カバーをかけておくのも効果的です。",
+      "telop": "正解は「解氷スプレー」か「デフロスター」\nぬるま湯も再凍結するため避けるのが安全",
+      "highlight": "解氷スプレー",
+      "visual_type": "summer_pros",
+      "image": "images/photo_winter_icy_road.jpg",
+      "points": [
+        "① 市販の解氷スプレー（アルコール系）で素早く溶かす",
+        "② エアコンのデフロスター（扇形マーク）で内側から温める",
+        "③ 前夜にフロントガラス用カバーをかけておく"
+      ]
+    },
+    {
+      "id": "hw04_outro",
+      "badge": "まとめ・愛車を守る冬の習慣",
+      "narration": "正しい解氷方法でガラスと財布を守りながら、冬の朝も安全に出発していきましょう！高評価とチャンネル登録もよろしくお願いします！",
+      "telop": "正しい解氷でガラスも財布も守って\n安全に出発していきましょう！",
+      "highlight": "出発していきましょう！",
+      "visual_type": "outro_cta",
+      "image": "images/photo_snow_windshield_jp.jpg",
+      "voice_override": {
+        "speedScale": 1.24,
+        "pitchScale": 0.03,
+        "intonationScale": 1.28
+      }
+    }
+  ]
+}
