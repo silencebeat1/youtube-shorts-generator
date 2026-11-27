@@ -34,7 +34,7 @@
       "telop": "冬の10分暖機運転はもう古い！？\n今の車でやるべき正しい温め方",
       "highlight": "もう古い！？",
       "visual_type": "hook_ice",
-      "image": "images/photo_snow_windshield_jp.jpg",
+      "image": "images/photo_dashboard_warmup_jp.jpg",
       "title_card": {
         "eyebrow": "⚠ 実は逆効果！？",
         "line1": "冬の「暖機運転」",
@@ -49,7 +49,7 @@
       "telop": "今の車は数十秒でオイルが循環！\n長時間アイドリングは燃費悪化のもと",
       "highlight": "数十秒でオイルが循環",
       "visual_type": "summer_cons_heat",
-      "image": "images/photo_winter_icy_road.jpg",
+      "image": "images/photo_dashboard_warmup_jp.jpg",
       "points": [
         "ガソリン消費が増え、近隣への騒音・排ガスにも",
         "停車したままではミッションやタイヤが温まらない",
@@ -63,7 +63,7 @@
       "telop": "正解は30秒〜1分でゆっくり出発！\n水温ランプが消えるまで優しく運転",
       "highlight": "ゆっくり出発",
       "visual_type": "summer_pros",
-      "image": "images/photo_summer_highway.jpg",
+      "image": "images/photo_dashboard_warmup_jp.jpg",
       "points": [
         "エンジン始動後、30秒〜1分で回転数が安定",
         "急加速を避けて穏やかに走れば全体が早く温まる",
