@@ -303,19 +303,57 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
     ? timeline.scenes.find((s) => s.image.includes('wiper_cross_section'))
     : undefined;
 
+  const pickSceneSe = (scene: TimelineScene, idx: number): { file: string; vol: number } => {
+    if (idx === 0) return { file: 'audio/se_impact.wav', vol: 0.30 };
+    if (
+      scene.visual_type === 'summer_cons_rain' ||
+      scene.visual_type === 'summer_cons_heat' ||
+      scene.visual_type === 'cross_section_old' ||
+      scene.visual_type === 'law_fines_table'
+    ) {
+      return { file: 'audio/se_alert.wav', vol: 0.20 };
+    }
+    if (
+      scene.visual_type === 'summer_pros' ||
+      scene.visual_type === 'conclusion' ||
+      scene.visual_type === 'outro_cta'
+    ) {
+      return { file: 'audio/se_chime.wav', vol: 0.22 };
+    }
+    return { file: 'audio/se_whoosh.wav', vol: 0.20 };
+  };
+
   return (
     <AbsoluteFill style={{ backgroundColor: '#060d1a', fontFamily: FONT_FAMILY }}>
-      {timeline.scenes.map((scene) => (
-        <Sequence
-          key={scene.id}
-          from={scene.start_frame}
-          durationInFrames={scene.duration_frames}
-        >
-          <SceneVisual scene={scene} />
-          <TelopOverlay scene={scene} />
-          <Audio src={staticFile(scene.audio_file)} />
-        </Sequence>
-      ))}
+      {/* 著作権完全クリアの解説ドキュメンタリーBGM（声の邪魔をしない控えめ音量＋フェード） */}
+      <Audio
+        src={staticFile('audio/bgm_documentary.wav')}
+        loop
+        volume={(f) =>
+          interpolate(
+            f,
+            [0, 15, Math.max(16, totalFrames - 36), totalFrames],
+            [0, 0.13, 0.13, 0],
+            { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }
+          )
+        }
+      />
+
+      {timeline.scenes.map((scene, idx) => {
+        const se = pickSceneSe(scene, idx);
+        return (
+          <Sequence
+            key={scene.id}
+            from={scene.start_frame}
+            durationInFrames={scene.duration_frames}
+          >
+            <SceneVisual scene={scene} />
+            <TelopOverlay scene={scene} />
+            <Audio src={staticFile(scene.audio_file)} volume={1.0} />
+            <Audio src={staticFile(se.file)} volume={se.vol} />
+          </Sequence>
+        );
+      })}
 
       {/* 冒頭 0.33秒のサムネイル専用インパクトカバー */}
       {isCoverActive && firstScene && (
