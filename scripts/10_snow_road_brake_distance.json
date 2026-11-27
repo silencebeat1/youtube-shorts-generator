@@ -1,0 +1,88 @@
+{
+  "video_meta": {
+    "id": "snow_road_brake_distance",
+    "title": "凍結路のブレーキ距離は乾いた路面の何倍！？ABSの正しい踏み方【図解】 #Shorts",
+    "description": "「いつもの感覚でブレーキを踏んだら止まらない！」——凍結路（アイスバーン）では、スタッドレスタイヤでも制動距離が大幅に伸びます。\n正しい車間距離と、いざというときのABSの正しい踏み方を1分で解説します。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#雪道運転 #アイスバーン #ABS #制動距離 #安全運転 #スタッドレス #Shorts",
+    "tags": [
+      "雪道運転",
+      "アイスバーン",
+      "ABS",
+      "制動距離",
+      "安全運転",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "bd01_hook",
+      "badge": "雪道の安全知識",
+      "narration": "凍った道路のブレーキ距離は、乾いた道路の何倍になるか知っていますか？いざというときのABSの正しい踏み方も解説します。",
+      "telop": "凍結路の制動距離は乾いた路面の何倍！？\nいざという時のABS正しい踏み方",
+      "highlight": "何倍！？",
+      "visual_type": "hook_ice",
+      "image": "images/photo_winter_icy_road.jpg",
+      "title_card": {
+        "eyebrow": "⚠ いつもの感覚は危険！",
+        "line1": "凍結路の制動距離は",
+        "line2": "乾いた路面の何倍？",
+        "accent": "ABSの正しい踏み方"
+      }
+    },
+    {
+      "id": "bd02_distance",
+      "badge": "制動距離の衝撃データ",
+      "narration": "時速40キロから急ブレーキを踏むと、乾いた路面は約9メートルですが、圧雪路は約3倍、凍結路ではなんと約6倍から8倍も伸びてしまいます。",
+      "telop": "圧雪路は約3倍・凍結路は約6〜8倍！\n交差点の手前から早めの減速が命を守る",
+      "highlight": "約6〜8倍",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_winter_icy_road.jpg",
+      "points": [
+        "乾いた路面（時速40km）：約9mで停止",
+        "圧雪路：約25〜30m（乾いた路面の約3倍）",
+        "凍結路（アイスバーン）：約50〜80m（約6〜8倍！）"
+      ]
+    },
+    {
+      "id": "bd03_abs",
+      "badge": "ABS作動時の正しい操作",
+      "narration": "万が一滑ってABSが作動し、ペダルがガガガッと振動しても足を離さないでください。そのまま強く踏み続けるのが今の車の正解です。",
+      "telop": "ABSでペダルが振動しても離さない！\n強く踏み続けてハンドルで障害物を回避",
+      "highlight": "足を離さない",
+      "visual_type": "summer_pros",
+      "image": "images/photo_snow_chain_jp.jpg",
+      "points": [
+        "ペダルの振動や音はABSが正常に働いている証拠",
+        "驚いて足を離すと制動距離がさらに伸びて危険",
+        "ポンピングブレーキは不要、強く踏み続ける！"
+      ]
+    },
+    {
+      "id": "bd04_outro",
+      "badge": "まとめ・余裕を持った冬運転",
+      "narration": "車間距離を普段の3倍以上とって、ゆとりある安全運転を心がけていきましょう！高評価とチャンネル登録もよろしくお願いします！",
+      "telop": "車間距離を普段の3倍以上とって\nゆとりある安全運転をしていきましょう！",
+      "highlight": "していきましょう！",
+      "visual_type": "outro_cta",
+      "image": "images/photo_winter_icy_road.jpg",
+      "voice_override": {
+        "speedScale": 1.24,
+        "pitchScale": 0.03,
+        "intonationScale": 1.28
+      }
+    }
+  ]
+}
