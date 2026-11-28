@@ -1,0 +1,54 @@
+name: Preview Thumbnails Only (1 min)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  preview-thumbs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Japanese fonts (Noto Sans CJK)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk
+          fc-cache -fv
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - id: npm-cache
+        uses: actions/cache@v4
+        with:
+          path: node_modules
+          key: ${{ runner.os }}-node-modules-${{ hashFiles('package.json') }}
+
+      - if: steps.npm-cache.outputs.cache-hit != 'true'
+        run: npm install
+
+      - name: Render 9:16 EV Shorts thumbnail & 16:9 Long thumbnail
+        run: |
+          python3 generate_voice.py --script scripts/06b_ev_tire_wear_fast.json --mock
+          npm run thumb
+          mv out/thumbnail.png out/preview_ev_shorts_9x16.png
+
+          python3 generate_voice.py --script scripts/long_01_winter_tire_complete_guide.json --mock
+          npm run thumb:long
+          mv out/thumbnail_16x9.png out/preview_long_16x9.png
+
+      - name: Upload preview thumbnails to Google Drive
+        env:
+          GAS_UPLOAD_URL: ${{ secrets.GAS_UPLOAD_URL }}
+          GAS_UPLOAD_TOKEN: ${{ secrets.GAS_UPLOAD_TOKEN }}
+        run: |
+          TOKEN="${GAS_UPLOAD_TOKEN:-shorts-upload-secret-2026}"
+          for f in preview_ev_shorts_9x16.png preview_long_16x9.png; do
+            base64 -w0 "out/${f}" > /tmp/p.b64
+            curl -sS -L --data-binary @/tmp/p.b64 \
+              -H "Content-Type: text/plain" \
+              "${GAS_UPLOAD_URL}?filename=${f}&subfolder=thumbnail_preview&mime=image/png&encoding=base64&token=${TOKEN}"
+            echo ""
+          done
