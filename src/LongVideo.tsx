@@ -29,14 +29,14 @@ const LongThumbnail16x9: React.FC<{ timeline: TimelineData }> = ({ timeline }) =
   );
 
   return (
-    <AbsoluteFill style={{ backgroundColor: '#050b16', fontFamily: FONT_FAMILY }}>
+    <AbsoluteFill style={{ backgroundColor: '#04070f', fontFamily: FONT_FAMILY, overflow: 'hidden' }}>
       <Img
         src={staticFile(firstScene?.image || 'images/photo_winter_icy_road.jpg')}
         style={{
           width: '100%',
           height: '100%',
           objectFit: 'cover',
-          filter: 'brightness(0.36) contrast(1.15)',
+          filter: 'brightness(0.32) contrast(1.25) saturate(1.2)',
         }}
       />
       <div
@@ -44,36 +44,36 @@ const LongThumbnail16x9: React.FC<{ timeline: TimelineData }> = ({ timeline }) =
           position: 'absolute',
           inset: 0,
           background:
-            'linear-gradient(90deg, rgba(5,11,22,0.92) 0%, rgba(5,11,22,0.72) 55%, rgba(5,11,22,0.35) 100%)',
+            'radial-gradient(circle at 22% 30%, rgba(244,63,94,0.28) 0%, transparent 45%), radial-gradient(circle at 78% 70%, rgba(163,230,53,0.25) 0%, transparent 48%), linear-gradient(90deg, rgba(4,7,15,0.94) 0%, rgba(4,7,15,0.72) 55%, rgba(4,7,15,0.35) 100%)',
         }}
       />
 
-      {/* 左側：超特大見出し */}
+      {/* 左側：斜めネオンポップ超特大見出し */}
       <div
         style={{
           position: 'absolute',
-          top: 90,
-          bottom: 90,
-          left: 80,
-          width: 1020,
+          top: 70,
+          bottom: 70,
+          left: 70,
+          width: 1060,
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'center',
-          gap: 28,
+          gap: 18,
+          transform: 'rotate(-4.5deg) skewX(-5deg)',
         }}
       >
         <div
           style={{
             alignSelf: 'flex-start',
-            padding: '14px 40px',
-            borderRadius: 999,
-            background: 'linear-gradient(90deg, #ef4444, #f97316)',
-            border: '4px solid #ffffff',
+            padding: '12px 42px',
+            backgroundColor: 'rgba(5,8,18,0.95)',
+            border: '4px solid #a3e635',
+            boxShadow: '0 0 28px rgba(163,230,53,0.65)',
             color: '#ffffff',
             fontSize: 44,
             fontWeight: 900,
             letterSpacing: 3,
-            boxShadow: '0 12px 32px rgba(239,68,68,0.65)',
           }}
         >
           {titleCard?.eyebrow || '⚠ 保存版・完全解説'}
@@ -81,12 +81,13 @@ const LongThumbnail16x9: React.FC<{ timeline: TimelineData }> = ({ timeline }) =
 
         <div
           style={{
-            fontSize: 108,
-            lineHeight: 1.12,
+            fontSize: 112,
+            lineHeight: 1.08,
             fontWeight: 900,
-            color: '#ffffff',
-            WebkitTextStroke: '4px #020617',
-            textShadow: '0 10px 28px rgba(0,0,0,0.98)',
+            color: '#f43f5e',
+            WebkitTextStroke: '5px #ffffff',
+            paintOrder: 'stroke fill',
+            textShadow: '0 0 28px rgba(244,63,94,0.95), 0 12px 28px rgba(0,0,0,0.98)',
           }}
         >
           {titleCard?.line1 || '冬タイヤの真実'}
@@ -94,12 +95,13 @@ const LongThumbnail16x9: React.FC<{ timeline: TimelineData }> = ({ timeline }) =
 
         <div
           style={{
-            fontSize: 82,
-            lineHeight: 1.15,
+            fontSize: 128,
+            lineHeight: 1.05,
             fontWeight: 900,
-            color: '#38bdf8',
-            WebkitTextStroke: '3px #020617',
-            textShadow: '0 8px 24px rgba(0,0,0,0.95)',
+            color: '#d9f99d',
+            WebkitTextStroke: '6px #050812',
+            paintOrder: 'stroke fill',
+            textShadow: '0 0 36px rgba(163,230,53,0.95), 0 14px 32px rgba(0,0,0,0.98)',
           }}
         >
           {titleCard?.line2 || '寿命・履き潰し・法律'}
@@ -108,43 +110,43 @@ const LongThumbnail16x9: React.FC<{ timeline: TimelineData }> = ({ timeline }) =
         <div
           style={{
             alignSelf: 'flex-start',
-            padding: '18px 46px',
-            borderRadius: 22,
-            background: 'linear-gradient(90deg, #f59e0b, #facc15)',
-            border: '5px solid #ffffff',
-            color: '#020617',
-            fontSize: 84,
+            padding: '14px 44px',
+            backgroundColor: 'rgba(5,8,18,0.96)',
+            borderTop: '4px solid #22d3ee',
+            borderBottom: '4px solid #f43f5e',
+            color: '#facc15',
+            fontSize: 56,
             fontWeight: 900,
-            boxShadow: '0 16px 46px rgba(250,204,21,0.55)',
+            letterSpacing: 2,
           }}
         >
           {titleCard?.accent || 'これ1本で完全理解'}
         </div>
       </div>
 
-      {/* 右側：3D断面比較＋Meritorバッジ */}
+      {/* 右側：Meritor わんちゃんマスコット＋3D断面比較 */}
       <div
         style={{
           position: 'absolute',
-          top: 120,
-          right: 76,
-          width: 720,
-          bottom: 120,
+          top: 80,
+          right: 68,
+          width: 710,
+          bottom: 80,
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'center',
           alignItems: 'center',
-          gap: 28,
+          gap: 26,
         }}
       >
         <div
           style={{
-            width: 700,
-            height: 620,
+            width: 680,
+            height: 540,
             borderRadius: 32,
             overflow: 'hidden',
-            border: '6px solid #22d3ee',
-            boxShadow: '0 24px 70px rgba(0,0,0,0.85)',
+            border: '6px solid #a3e635',
+            boxShadow: '0 0 36px rgba(163,230,53,0.4), 0 24px 70px rgba(0,0,0,0.9)',
             position: 'relative',
           }}
         >
@@ -157,13 +159,13 @@ const LongThumbnail16x9: React.FC<{ timeline: TimelineData }> = ({ timeline }) =
           <div
             style={{
               position: 'absolute',
-              bottom: 20,
-              left: 20,
+              bottom: 18,
+              left: 18,
               padding: '10px 24px',
               borderRadius: 14,
               backgroundColor: 'rgba(8,145,178,0.95)',
               color: '#ffffff',
-              fontSize: 34,
+              fontSize: 32,
               fontWeight: 900,
             }}
           >
@@ -172,13 +174,13 @@ const LongThumbnail16x9: React.FC<{ timeline: TimelineData }> = ({ timeline }) =
           <div
             style={{
               position: 'absolute',
-              bottom: 20,
-              right: 20,
+              bottom: 18,
+              right: 18,
               padding: '10px 24px',
               borderRadius: 14,
-              backgroundColor: 'rgba(220,38,38,0.95)',
+              backgroundColor: 'rgba(225,29,72,0.95)',
               color: '#ffffff',
-              fontSize: 34,
+              fontSize: 32,
               fontWeight: 900,
             }}
           >
@@ -190,18 +192,19 @@ const LongThumbnail16x9: React.FC<{ timeline: TimelineData }> = ({ timeline }) =
           style={{
             display: 'flex',
             alignItems: 'center',
-            gap: 16,
-            padding: '12px 28px 12px 16px',
+            gap: 18,
+            padding: '12px 32px 12px 16px',
             borderRadius: 999,
-            backgroundColor: 'rgba(15,23,42,0.92)',
-            border: '3px solid #fbbf24',
+            backgroundColor: 'rgba(5,8,18,0.94)',
+            border: '4px solid #a3e635',
+            boxShadow: '0 0 24px rgba(163,230,53,0.5)',
           }}
         >
           <Img
             src={staticFile('images/meritor_dog_icon.jpg')}
-            style={{ width: 64, height: 64, borderRadius: '50%', objectFit: 'cover' }}
+            style={{ width: 84, height: 84, borderRadius: '50%', objectFit: 'cover' }}
           />
-          <span style={{ color: '#ffffff', fontSize: 38, fontWeight: 900 }}>
+          <span style={{ color: '#ffffff', fontSize: 42, fontWeight: 900 }}>
             Meritor 構造解説
           </span>
         </div>
