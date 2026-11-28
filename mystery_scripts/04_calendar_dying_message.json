@@ -1,0 +1,116 @@
+{
+  "video_meta": {
+    "id": "mystery_file04_calendar_dying_message",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "カレンダーの数字が示す犯人の名",
+    "title": "【1分ミステリー】ダイイングメッセージ「7・8・9・10・11」が示す犯人は誰だ！？ #Shorts",
+    "description": "【1分ミステリー File.04：血のカレンダーの暗号】\n被害者が最期にカレンダーへ残した印は「7月・8月・9月・10月・11月」。\n容疑者は3人。この5つの数字が指し示す犯人の名前とは？\nあなたは5秒以内に暗号を解けるか？\n\n💬 解けた方はコメント欄に答えを書いて教えてください！\n次回の事件（File.05）もお見逃しなく！チャンネル登録よろしくお願いします。\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #謎解き #ダイイングメッセージ #暗号 #1分ミステリー探偵局 #Shorts",
+    "tags": ["1分ミステリー", "推理", "謎解き", "ダイイングメッセージ", "暗号", "1分ミステリー探偵局", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.2
+  },
+  "scenes": [
+    {
+      "id": "m04_hook",
+      "badge": "File.04 血の暗号メッセージ",
+      "narration": "1分ミステリー、ファイル4。英語教師の男性が自宅で倒れているのが見つかった。被害者は最期の力を振り絞り、壁のカレンダーにある5つの数字に印を残していたのだ。",
+      "telop": "英語教師が残したダイイングメッセージ…\nカレンダーの「7・8・9・10・11」の意味とは！？",
+      "highlight": "7・8・9・10・11",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "被害者は英語教師の男性",
+        "カレンダーの「7月・8月・9月・10月・11月」に印",
+        "この5つの月が犯人の名前を示している！"
+      ],
+      "title_card": {
+        "eyebrow": "🔍 1分ミステリー File.04",
+        "line1": "7・8・9・10・11",
+        "line2": "犯人の名は誰だ！？",
+        "accent": "5秒で暗号を解けるか？"
+      }
+    },
+    {
+      "id": "m04_suspects",
+      "badge": "容疑者はこの3人",
+      "narration": "浮上した容疑者は3人。同僚の「サトウ」、教え子の「タカハシ」、そして友人の「ジェイソン」だ。なぜ被害者は7月から11月を選んだのか。被害者の職業が最大のヒントだ。さあ、5秒で考えてみてくれ。",
+      "telop": "容疑者：①サトウ ②タカハシ ③ジェイソン\n被害者の職業「英語教師」が最大のヒントだ！",
+      "highlight": "英語教師",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "容疑者①：サトウ（同僚）",
+        "容疑者②：タカハシ（教え子）",
+        "容疑者③：ジェイソン（友人）",
+        "ヒント：7月〜11月を「英語」で言うと…？"
+      ]
+    },
+    {
+      "id": "m04_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "「7・8・9・10・11」の暗号が解けたか？\n犯人の名前をコメント欄に書いてくれ！",
+      "highlight": "コメント欄に書いてくれ！",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "暗号を解け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m04_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。犯人は「ジェイソン」だ。7月から11月を英語で表すと、ジュライ、オーガスト、セプテンバー、オクトーバー、ノーベンバー。頭文字を順に並べると、J・A・S・O・N、ジェイソンになるのだ。",
+      "telop": "7〜11月の英語の頭文字を並べると…\nJ・A・S・O・N ＝ 犯人は「ジェイソン」だ！",
+      "highlight": "J・A・S・O・N",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人判明！",
+      "sub_text": "犯人は「ジェイソン」！",
+      "points": [
+        "7月 July (J) ／ 8月 August (A)",
+        "9月 September (S) ／ 10月 October (O)",
+        "11月 November (N) → つなげると JASON！"
+      ]
+    },
+    {
+      "id": "m04_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5秒以内に暗号を解けただろうか。次回の事件ファイル5もお見逃しなく。チャンネル登録で待っていてくれ。",
+      "telop": "あなたは5秒以内に暗号を解けただろうか？\n次回 File.05 もお見逃しなく！チャンネル登録よろしく",
+      "highlight": "チャンネル登録よろしく",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回 File.05 もお見逃しなく！",
+      "voice_override": {
+        "speedScale": 1.14,
+        "pitchScale": -0.01,
+        "intonationScale": 1.12
+      }
+    }
+  ]
+}
