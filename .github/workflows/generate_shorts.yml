@@ -22,6 +22,11 @@ on:
         description: "Google Drive 保存先フォルダ名（rclone設定時）"
         required: false
         default: "YouTube_Shorts_Output"
+      skip_youtube_upload:
+        description: "true にすると Google Drive 保存のみで終了（YouTube自動投稿・公開済み記録をスキップ）"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -169,7 +174,7 @@ jobs:
           echo "Google Drive への自動保存が完了しました！フォルダ: YouTube_Shorts_Output/${SUBFOLDER} (MP4 ID: ${MP4_FILE_ID})"
 
       - name: Trigger Make.com Webhook for YouTube Auto-Upload (if configured)
-        if: steps.pick.outputs.script_file != ''
+        if: steps.pick.outputs.script_file != '' && !inputs.skip_youtube_upload && !startsWith(steps.pick.outputs.script_file, 'samples/')
         env:
           MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
           SCRIPT_FILE: ${{ steps.pick.outputs.script_file }}
@@ -208,7 +213,7 @@ jobs:
           echo "Make.com へ YouTube 自動アップロード指示を送信しました！"
 
       - name: Mark script as published in queue
-        if: steps.pick.outputs.script_file != ''
+        if: steps.pick.outputs.script_file != '' && !inputs.skip_youtube_upload && !startsWith(steps.pick.outputs.script_file, 'samples/')
         env:
           SCRIPT_FILE: ${{ steps.pick.outputs.script_file }}
         run: |
