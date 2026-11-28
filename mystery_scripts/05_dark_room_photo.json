@@ -1,0 +1,115 @@
+{
+  "video_meta": {
+    "id": "mystery_file05_blackout_alibi_photo",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "停電の夜のアリバイ写真の矛盾",
+    "title": "【1分ミステリー】停電の夜9時に撮った完璧なアリバイ写真…探偵が一瞬で見抜いた嘘とは？ #Shorts",
+    "description": "【1分ミステリー File.05：停電マンションのアリバイ写真】\nマンション全体が停電した夜9時に起きた盗難事件。\n容疑者は「9時は自室にいた」とスマホの自撮り写真を提示したが、探偵は1秒で偽造を見抜いた！\n写真のどこに決定的な矛盾があったのか？\n\n💬 わかった方はコメント欄に答えを書いて教えてください！\n次回の事件（File.06）もお見逃しなく！チャンネル登録よろしくお願いします。\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #謎解き #ミステリー #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": ["1分ミステリー", "推理", "謎解き", "ミステリー", "クイズ", "1分ミステリー探偵局", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.2
+  },
+  "scenes": [
+    {
+      "id": "m05_hook",
+      "badge": "File.05 停電の夜の盗難事件",
+      "narration": "1分ミステリー、ファイル5。マンション全体が落雷で1時間ほど停電した夜9時、最上階の部屋から宝石が盗まれた。容疑者の男は完璧なアリバイ写真を出してきたが、私は一瞬で嘘を見抜いた。",
+      "telop": "マンション全体が停電した夜9時の盗難事件…\n容疑者の完璧なアリバイ写真に潜む嘘とは！？",
+      "highlight": "アリバイ写真に潜む嘘",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "夜8時45分〜9時45分までマンション全域が停電",
+        "犯行時刻の夜9時に宝石が盗まれた",
+        "容疑者は「9時に自室にいた証拠写真」を提示"
+      ],
+      "title_card": {
+        "eyebrow": "🔍 1分ミステリー File.05",
+        "line1": "停電の夜のアリバイ",
+        "line2": "写真の決定的な嘘",
+        "accent": "5秒で矛盾を見抜けるか？"
+      }
+    },
+    {
+      "id": "m05_clue",
+      "badge": "容疑者が見せた写真",
+      "narration": "男が差し出したスマホ写真には、暗がりの中で懐中電灯を当てた自分の顔と、後ろの壁掛け時計が「9時ちょうど」を指している様子が写っていた。さらにその隣のテレビ画面にはニュース速報が映っていたという。さあ、5秒で考えてみてくれ。",
+      "telop": "写真には懐中電灯、9時を指す壁掛け時計、\nそしてニュースが映るテレビ画面が写っていた…",
+      "highlight": "ニュースが映るテレビ画面",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 部屋は暗く、顔に懐中電灯を当てている",
+        "② 後ろの壁掛け時計は「9:00」を指している",
+        "③ その隣のテレビ画面にはニュース番組が映っている"
+      ]
+    },
+    {
+      "id": "m05_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "写真の中に絶対にあり得ない矛盾がある！\n気づいたらコメント欄へ書いてくれ！",
+      "highlight": "絶対にあり得ない矛盾",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "矛盾を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m05_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。矛盾は「テレビが点いていた」ことだ。マンション全域が停電していたはずなのに、コンセントで動くテレビが映るわけがない。つまり男は停電前か別の日、部屋の電気だけ消して時計の針を9時に合わせ、偽装写真を撮ったのだ。",
+      "telop": "全域が停電中なのに「テレビが映っている」のは不可能！\n部屋の電気だけ消して撮った偽装写真だったのだ！",
+      "highlight": "テレビが映っている",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "偽装アリバイ崩壊！",
+      "sub_text": "停電中にテレビは点かない！",
+      "points": [
+        "落雷でマンション全域が完全に停電していた",
+        "停電中にテレビ番組が映ることは絶対にあり得ない",
+        "結論：時計の針を細工して撮った偽装写真！"
+      ]
+    },
+    {
+      "id": "m05_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5秒以内に見抜けただろうか。次回の事件ファイル6もお見逃しなく。チャンネル登録で待っていてくれ。",
+      "telop": "あなたは5秒以内に見抜けただろうか？\n次回 File.06 もお見逃しなく！チャンネル登録よろしく",
+      "highlight": "チャンネル登録よろしく",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回 File.06 もお見逃しなく！",
+      "voice_override": {
+        "speedScale": 1.14,
+        "pitchScale": -0.01,
+        "intonationScale": 1.12
+      }
+    }
+  ]
+}
