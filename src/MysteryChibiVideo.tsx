@@ -26,6 +26,10 @@ const POSE_MAP: Record<string, string> = {
   magnify: 'images/mystery/detective_magnify.png',
   point: 'images/mystery/detective_point.png',
   solved: 'images/mystery/detective_solved.png',
+  cool_explain: 'images/mystery/cool_solved.png',
+  cool_think: 'images/mystery/cool_think.png',
+  cool_point: 'images/mystery/cool_think.png',
+  cool_solved: 'images/mystery/cool_solved.png',
 };
 
 const SpeedLinesOverlay: React.FC<{ color?: string; opacity?: number }> = ({
@@ -660,15 +664,19 @@ const MysteryThumbnailCover: React.FC<{ scene: TimelineScene; seriesHeader: stri
         </div>
       </div>
 
-      {/* 下部中央：ちび探偵キャラ＋懐中時計 */}
+      {/* 下部中央：探偵キャラ＋懐中時計 */}
       <Img
-        src={staticFile('images/mystery/detective_point.png')}
+        src={staticFile(
+          scene.pose?.startsWith('cool_')
+            ? 'images/mystery/cool_solved.png'
+            : 'images/mystery/detective_point.png'
+        )}
         style={{
           position: 'absolute',
-          bottom: 110,
-          right: 60,
-          width: 640,
-          height: 920,
+          bottom: scene.pose?.startsWith('cool_') ? 0 : 110,
+          right: scene.pose?.startsWith('cool_') ? 20 : 60,
+          width: scene.pose?.startsWith('cool_') ? 740 : 640,
+          height: scene.pose?.startsWith('cool_') ? 1060 : 920,
           objectFit: 'contain',
           filter: 'drop-shadow(0 22px 36px rgba(0,0,0,0.85))',
         }}
