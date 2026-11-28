@@ -90,34 +90,34 @@ const ThumbnailCover: React.FC<{
           {titleCard.eyebrow}
         </div>
 
-        {/* 1行目：ネオンマゼンタ〜ピンク発光の極太白フチ文字 */}
+        {/* 1行目：ネオンピンク発光＋極太ブラックアウトライン */}
         <div
           style={{
             fontSize: 98,
             lineHeight: 1.08,
             fontWeight: 900,
-            color: '#f43f5e',
-            WebkitTextStroke: '5px #ffffff',
+            color: '#ff3b7f',
+            WebkitTextStroke: '14px #020617',
             paintOrder: 'stroke fill',
             textShadow:
-              '0 0 26px rgba(244, 63, 94, 0.95), 0 10px 26px rgba(0, 0, 0, 0.98)',
+              '0 0 6px #020617, 4px 4px 0 #020617, -3px -3px 0 #020617, 0 0 28px rgba(255, 59, 127, 0.95), 0 12px 28px rgba(0, 0, 0, 0.98)',
             marginBottom: 8,
           }}
         >
           {titleCard.line1}
         </div>
 
-        {/* 2行目：超特大エレクトリックライム・イエローの主役見出し */}
+        {/* 2行目：超特大エレクトリックライム＋極太ブラックアウトライン */}
         <div
           style={{
             fontSize: 118,
             lineHeight: 1.05,
             fontWeight: 900,
             color: '#d9f99d',
-            WebkitTextStroke: '6px #050812',
+            WebkitTextStroke: '18px #020617',
             paintOrder: 'stroke fill',
             textShadow:
-              '0 0 34px rgba(163, 230, 53, 0.95), 0 12px 30px rgba(0, 0, 0, 0.98)',
+              '0 0 8px #020617, 5px 5px 0 #020617, -3px -3px 0 #020617, 0 0 36px rgba(163, 230, 53, 0.95), 0 14px 32px rgba(0, 0, 0, 0.98)',
             marginBottom: 18,
           }}
         >
@@ -128,11 +128,13 @@ const ThumbnailCover: React.FC<{
         <div
           style={{
             padding: '14px 42px',
-            backgroundColor: 'rgba(5, 8, 18, 0.95)',
+            backgroundColor: 'rgba(5, 8, 18, 0.96)',
             borderTop: '4px solid #22d3ee',
             borderBottom: '4px solid #f43f5e',
-            boxShadow: '0 14px 36px rgba(0,0,0,0.9)',
+            boxShadow: '0 14px 36px rgba(0,0,0,0.92)',
             color: '#facc15',
+            WebkitTextStroke: '6px #020617',
+            paintOrder: 'stroke fill',
             fontSize: 54,
             fontWeight: 900,
             letterSpacing: 2,
