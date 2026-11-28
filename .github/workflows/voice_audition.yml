@@ -15,26 +15,41 @@ jobs:
       - name: Start VOICEVOX Engine (CPU Docker)
         run: |
           docker run -d --name voicevox -p 50021:50021 voicevox/voicevox_engine:cpu-latest
-          for i in $(seq 1 60); do
-            if curl -s http://127.0.0.1:50021/version > /dev/null; then
+          for i in $(seq 1 90); do
+            if curl -s http://127.0.0.1:50021/speakers | grep -q "styles"; then
               echo "VOICEVOX ready!"
               break
             fi
             sleep 2
           done
 
-      - name: Generate 4-voice mystery audition WAVs
+      - name: Generate 4-voice mystery audition WAV
         run: |
           python3 - <<'PY'
           import json, os, urllib.parse, urllib.request, wave
 
           os.makedirs("audition_out", exist_ok=True)
           URL = "http://127.0.0.1:50021"
+
+          with urllib.request.urlopen(f"{URL}/speakers", timeout=30) as r:
+              speakers = json.loads(r.read().decode("utf-8"))
+
+          def find_id(name_part: str, fallback: int) -> int:
+              for sp in speakers:
+                  if name_part in sp.get("name", ""):
+                      styles = sp.get("styles", [])
+                      for st in styles:
+                          if "ノーマル" in st.get("name", ""):
+                              return int(st["id"])
+                      if styles:
+                          return int(styles[0]["id"])
+              return fallback
+
           CANDIDATES = [
-              (14, "A_meimei_himari", "A、冥鳴ひまりです。1分ミステリー！密室から消えた犯人は誰だ？君は5秒で見抜けるかな？"),
-              (11, "B_kurono_takehiro", "B、玄野武宏です。1分ミステリー！密室から消えた犯人は誰だ？君は5秒で見抜けるか？"),
-              (13, "C_aoyama_ryusei", "C、青山龍星です。1分ミステリー！密室から消えた犯人は誰だ？君は5秒で見抜けるか？"),
-              (21, "D_kenzaki_mesuo", "D、剣崎雌雄です。1分ミステリー！密室から消えた犯人は誰だ？君は5秒で見抜けるかな？"),
+              (find_id("冥鳴ひまり", 14), "A_meimei_himari", "エー、冥鳴ひまりです。1分ミステリー！密室から消えた犯人は誰だ？君は5秒で見抜けるかな？"),
+              (find_id("玄野武宏", 11), "B_kurono_takehiro", "ビー、玄野武宏です。1分ミステリー！密室から消えた犯人は誰だ？君は5秒で見抜けるか？"),
+              (find_id("青山龍星", 13), "C_aoyama_ryusei", "シー、青山龍星です。1分ミステリー！密室から消えた犯人は誰だ？君は5秒で見抜けるか？"),
+              (find_id("剣崎雌雄", 21), "D_kenzaki_mesuo", "ディー、剣崎雌雄です。1分ミステリー！密室から消えた犯人は誰だ？君は5秒で見抜けるかな？"),
           ]
 
           def synth(speaker_id: int, text: str, out_path: str):
@@ -55,26 +70,29 @@ jobs:
                       f.write(resp.read())
 
           combined_frames = bytearray()
-          params = None
+          nchannels, sampwidth, framerate = 1, 2, 24000
           for sid, name, text in CANDIDATES:
               path = f"audition_out/{name}.wav"
+              print(f"Synthesizing {name} (id={sid})...")
               synth(sid, text, path)
               with wave.open(path, "rb") as wf:
-                  if params is None:
-                      params = wf.getparams()
+                  nchannels = wf.getnchannels()
+                  sampwidth = wf.getsampwidth()
+                  framerate = wf.getframerate()
                   combined_frames.extend(wf.readframes(wf.getnframes()))
-                  # 0.8秒の無音区切り
-                  combined_frames.extend(b"\x00\x00" * int(params.framerate * 0.8))
-              print(f"Generated {path}")
+                  combined_frames.extend(b"\x00" * (nchannels * sampwidth * int(framerate * 0.9)))
+              print(f"OK: {path}")
 
-          with wave.open("audition_out/voice_audition_ABCD.wav", "wb") as out_wf:
-              out_wf.setparams(params)
+          out_wav = "audition_out/voice_audition_ABCD.wav"
+          with wave.open(out_wav, "wb") as out_wf:
+              out_wf.setnchannels(nchannels)
+              out_wf.setsampwidth(sampwidth)
+              out_wf.setframerate(framerate)
               out_wf.writeframes(bytes(combined_frames))
-          print("Generated audition_out/voice_audition_ABCD.wav")
+          print("Generated", out_wav, os.path.getsize(out_wav), "bytes")
           PY
-          ffmpeg -y -i audition_out/voice_audition_ABCD.wav -b:a 192k audition_out/voice_audition_ABCD.mp3
 
-      - name: Upload audition MP3 to Google Drive via GAS
+      - name: Upload audition audio to Google Drive via GAS
         env:
           GAS_UPLOAD_URL: ${{ secrets.GAS_UPLOAD_URL }}
         run: |
@@ -82,7 +100,17 @@ jobs:
             echo "GAS_UPLOAD_URL is not set"
             exit 1
           fi
-          base64 -w 0 audition_out/voice_audition_ABCD.mp3 > /tmp/audition.b64
+          if command -v ffmpeg >/dev/null 2>&1; then
+            ffmpeg -y -i audition_out/voice_audition_ABCD.wav -b:a 192k audition_out/voice_audition_ABCD.mp3
+            FILE="audition_out/voice_audition_ABCD.mp3"
+            FNAME="voice_audition_ABCD.mp3"
+            MIME="audio/mpeg"
+          else
+            FILE="audition_out/voice_audition_ABCD.wav"
+            FNAME="voice_audition_ABCD.wav"
+            MIME="audio/wav"
+          fi
+          base64 -w 0 "$FILE" > /tmp/audition.b64
           curl -sS -L --data-binary @/tmp/audition.b64 \
-            "${GAS_UPLOAD_URL}?filename=voice_audition_ABCD.mp3&subfolder=voice_audition&mimeType=audio/mpeg&encoding=base64"
+            "${GAS_UPLOAD_URL}?filename=${FNAME}&subfolder=voice_audition&mimeType=${MIME}&encoding=base64"
           echo ""
