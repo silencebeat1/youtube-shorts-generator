@@ -1,0 +1,103 @@
+{
+  "video_meta": {
+    "id": "ev_tire_wear_faster_reasons",
+    "title": "EV車のタイヤはなぜ早く減る！？ガソリン車より約20〜30%摩耗が早い3つの理由【3D断面図解】 #Shorts",
+    "description": "「電気自動車（EV）はエンジンオイル交換が不要で維持費が安い」——実はその一方で、ガソリン車よりタイヤの減りが20〜30%ほど早いという意外な落とし穴があります。\n床下バッテリーの重さ・モーター特有の瞬間最大トルク・回生ブレーキの3つの構造的理由と、タイヤを長持ちさせる対策を1分でわかりやすく解説します。\n\n※摩耗スピードは車種・走行環境・タイヤ銘柄により異なります。EVへのタイヤ交換時は必ず指定ロードインデックス（XL規格等）やEV対応タイヤを専門店でご確認ください。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n💬 EVやハイブリッド車にお乗りの方、タイヤの減りの体感はどうですか？ぜひコメント欄で教えてください！\n\n#EV #電気自動車 #タイヤ寿命 #タイヤ交換 #車メンテナンス #カーライフ #Meritor #Shorts",
+    "tags": [
+      "EV",
+      "電気自動車",
+      "タイヤ摩耗",
+      "タイヤ寿命",
+      "ガソリン車",
+      "車メンテナンス",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "ev01_hook",
+      "badge": "EV車の意外な落とし穴",
+      "narration": "電気自動車は維持費が安いと思われがちですが、実はガソリン車よりタイヤの減りが約20から30パーセントも早いんです。その3つの理由を解説します。",
+      "telop": "EV車はタイヤの減りが約20〜30%早い！？\nガソリン車と決定的に違う3つの理由",
+      "highlight": "約20〜30%早い",
+      "visual_type": "hook_ice",
+      "image": "images/photo_ev_charging_jp.jpg",
+      "title_card": {
+        "eyebrow": "⚡ EVの意外な弱点！",
+        "line1": "EV車のタイヤは",
+        "line2": "なぜ早く減る！？",
+        "accent": "ガソリン車との3つの差"
+      }
+    },
+    {
+      "id": "ev02_weight",
+      "badge": "理由① 床下バッテリーの重さ",
+      "narration": "1つ目は車体の重さ。EVは床下に巨大なバッテリーを積むため、同クラスのガソリン車より200から500キロも重く、タイヤに常に強い荷重がかかります。",
+      "telop": "【理由①】巨大バッテリーで車重が200〜500kg増\nタイヤの接地面に常に強い押し付け荷重がかかる！",
+      "highlight": "200〜500kg増",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ev_tire_wear_cutaway.jpg",
+      "points": [
+        "床下の大容量リチウムバッテリーが非常に重い",
+        "同クラスのガソリン車より車重が約20〜30%重い",
+        "カーブや停車時のタイヤへの負担が段違い"
+      ]
+    },
+    {
+      "id": "ev03_torque",
+      "badge": "理由② 発進0秒の最大トルク",
+      "narration": "2つ目はモーター特有の強烈な加速力。ガソリン車と違いアクセルを踏んだ瞬間から最大トルクが発生するため、発進のたびにタイヤ表面が強く削られます。",
+      "telop": "【理由②】アクセル直後から最大トルクが発生！\nスムーズな急加速ほどゴム表面が激しく削れる",
+      "highlight": "最大トルク",
+      "visual_type": "summer_cons_rain",
+      "image": "images/ev_tire_wear_cutaway.jpg",
+      "points": [
+        "モーターは発進0秒から一気に最大トルクを発揮",
+        "静かで滑らかなので気づかないうちに急加速しがち",
+        "さらに回生ブレーキによる減速負荷もタイヤに集中"
+      ]
+    },
+    {
+      "id": "ev04_countermeasure",
+      "badge": "タイヤを長持ちさせる対策",
+      "narration": "対策は3つ。発進を優しくする、耐荷重の高いEV専用タイヤやXL規格を選ぶ、そして空気圧チェックと5,000キロごとのローテーションを徹底することです。",
+      "telop": "優しい発進＋耐荷重の高いEV対応タイヤ選び\n空気圧管理＆こまめなローテーションが効果的！",
+      "highlight": "EV対応タイヤ",
+      "visual_type": "summer_pros",
+      "image": "images/photo_ev_charging_jp.jpg",
+      "points": [
+        "① アクセルはジワッと優しく踏む（エコモード活用）",
+        "② 剛性・耐荷重の高いEV専用タイヤ（XL規格等）を選ぶ",
+        "③ 月1回の空気圧チェック＆5,000kmごとのローテーション"
+      ]
+    },
+    {
+      "id": "ev05_outro",
+      "badge": "まとめ・賢いEVメンテナンス",
+      "narration": "EVの特性を知ってタイヤを上手に長持ちさせ、快適でお得なカーライフを楽しんでいきましょう！高評価とチャンネル登録もよろしくお願いします！",
+      "telop": "EVの特性を知ってタイヤ代をしっかり節約！\n快適なカーライフを楽しんでいきましょう！",
+      "highlight": "楽しんでいきましょう！",
+      "visual_type": "outro_cta",
+      "image": "images/photo_ev_charging_jp.jpg",
+      "voice_override": {
+        "speedScale": 1.24,
+        "pitchScale": 0.03,
+        "intonationScale": 1.28
+      }
+    }
+  ]
+}
