@@ -1,0 +1,103 @@
+{
+  "video_meta": {
+    "id": "sample_mystery_01_snow_window",
+    "title": "【1分ミステリー】真冬の密室事件…秘書の証言に潜む「たった1つの嘘」に気づけますか？ #Shorts",
+    "description": "【1分ミステリー File.01：雪の夜の書斎】\n真冬の深夜1時、高層マンション最上階の書斎で起きた不可解な事件。\n第一発見者である秘書の証言の中に、絶対にあり得ない「たった1つの致命的な嘘」が隠されています。\nあなたは3秒で気づけましたか？\n\n💬 わかった人はコメント欄に「解決！」と書いて教えてください！\n次回の事件（File.02）も見逃さないよう、ぜひチャンネル登録してお待ちください。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#ミステリー #推理 #謎解き #意味が分かると怖い話 #1分ミステリー #クイズ #Shorts",
+    "tags": [
+      "ミステリー",
+      "推理",
+      "謎解き",
+      "1分ミステリー",
+      "推理クイズ",
+      "サスペンス",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": -0.02,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.12,
+    "padding_sec": 0.22
+  },
+  "scenes": [
+    {
+      "id": "mys01_hook",
+      "badge": "1分ミステリー File.01",
+      "narration": "真冬の深夜1時、高層マンション最上階の書斎で資産家の男性が倒れているのが見つかりました。第一発見者である秘書の証言に、絶対にあり得ない嘘が1つあります。",
+      "telop": "真冬の密室で起きた不可解な事件…\n秘書の証言に潜む「たった1つの嘘」とは！？",
+      "highlight": "たった1つの嘘",
+      "visual_type": "hook_ice",
+      "image": "images/mystery_snow_window.jpg",
+      "title_card": {
+        "eyebrow": "🔍 1分ミステリー File.01",
+        "line1": "秘書の証言に潜む",
+        "line2": "たった1つの嘘",
+        "accent": "あなたは3秒で見抜けるか？"
+      }
+    },
+    {
+      "id": "mys02_testimony",
+      "badge": "第一発見者・秘書の証言",
+      "narration": "秘書はこう語りました。外は猛吹雪で、ドアを叩いても返事がなかったのでベランダに回りました。窓が真っ白に曇っていたため、手で窓の外側を拭いて中を覗くと、社長が倒れていたんです。",
+      "telop": "「ベランダに回り、曇った窓の“外側”を手で拭いて\n中を覗いたら、社長が倒れていたんです！」",
+      "highlight": "窓の“外側”を手で拭いて",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery_foggy_window_clue.jpg",
+      "points": [
+        "真冬の深夜、外は氷点下の猛吹雪だった",
+        "書斎の窓ガラスは真っ白に曇っていた",
+        "秘書は「窓の外側を手で拭いて中を覗いた」と証言"
+      ]
+    },
+    {
+      "id": "mys03_thinking",
+      "badge": "シンキングタイム！",
+      "narration": "さあ、この証言の中に決定的な矛盾があります。3、2、1。気づきましたか？",
+      "telop": "秘書の証言にある「絶対にあり得ない矛盾」…\n3・2・1 —— あなたは気づけましたか？",
+      "highlight": "3・2・1",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery_foggy_window_clue.jpg",
+      "points": [
+        "ヒント①：季節は氷点下の真冬、書斎は暖かい室内",
+        "ヒント②：窓ガラスが真っ白に曇る「結露」の仕組み",
+        "ヒント③：秘書はどこから窓を拭いたと言った？"
+      ]
+    },
+    {
+      "id": "mys04_solution",
+      "badge": "真相解明・決定的な矛盾",
+      "narration": "答えは、窓の外側を拭いたという一言です。真冬に結露で窓が曇るのは暖かい室内側だけ。外からいくら拭いても曇りは取れません。つまり秘書は、事件当時すでに部屋の中にいたのです。",
+      "telop": "真冬の結露は「暖かい室内側」にしか付かない！\nつまり秘書は“部屋の中”から窓を拭いていた…！",
+      "highlight": "“部屋の中”から",
+      "visual_type": "summer_pros",
+      "image": "images/mystery_condensation_diagram.jpg",
+      "points": [
+        "氷点下の外気×暖かい室内 → 結露は必ず「室内側」",
+        "ベランダ（外側）からいくら拭いても曇りは絶対に消えない",
+        "結論：秘書は犯行時、すでに書斎の中にいた！"
+      ]
+    },
+    {
+      "id": "mys05_outro",
+      "badge": "事件解決！次回 File.02 へ",
+      "narration": "あなたは時間内に見抜けましたか？わかった人はコメントで解決と書いてくださいね。次回の事件もお見逃しなく！チャンネル登録よろしくお願いします！",
+      "telop": "あなたは3秒で見抜けましたか？\nわかった人はコメントで「解決！」と教えてね！",
+      "highlight": "コメントで「解決！」",
+      "visual_type": "outro_cta",
+      "image": "images/mystery_snow_window.jpg",
+      "voice_override": {
+        "speedScale": 1.22,
+        "pitchScale": 0.02,
+        "intonationScale": 1.25
+      }
+    }
+  ]
+}
