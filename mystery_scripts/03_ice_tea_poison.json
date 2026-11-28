@@ -1,0 +1,130 @@
+{
+  "video_meta": {
+    "id": "mystery_file03_ice_tea_poison",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "同じアイスティーで1人だけ倒れた謎",
+    "title": "【1分ミステリー】同じピッチャーのアイスティーを2人で飲んだのに、なぜ1人だけ倒れた？ #Shorts",
+    "description": "【1分ミステリー File.03：高級カフェの毒殺トリック】\n同じピッチャーから注がれた氷入りアイスティーを2人で飲んだのに、被害者だけが倒れ、友人は全く無事だった。\nグラスにも毒は塗られていない。一体どこに毒が仕込まれていたのか？\nあなたは5秒以内に見抜けるか？\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n次回の事件（File.04）もお見逃しなく！チャンネル登録よろしくお願いします。\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #謎解き #ミステリー #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": ["1分ミステリー", "推理", "謎解き", "ミステリー", "クイズ", "1分ミステリー探偵局", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.2
+  },
+  "scenes": [
+    {
+      "id": "m03_hook",
+      "badge": "File.03 カフェの怪事件",
+      "narration": "1分ミステリー、ファイル3。高級カフェで2人の男が、同じピッチャーから注がれた氷入りのアイスティーを飲んだ。ところが数十分後、1人だけが毒で倒れ、もう1人は全く無事だったのだ。",
+      "telop": "同じピッチャーのアイスティーを2人で飲んだのに…\nなぜ被害者1人だけが毒で倒れたのか！？",
+      "highlight": "1人だけが毒で倒れた",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "同じピッチャーから2つのグラスへ注がれた",
+        "両方のグラスにたっぷりの「氷」が入っていた",
+        "グラスの縁にも毒は塗られていない"
+      ],
+      "title_card": {
+        "eyebrow": "🔍 1分ミステリー File.03",
+        "line1": "同じ飲み物なのに",
+        "line2": "1人だけ倒れた謎",
+        "accent": "5秒でトリックを見抜け！"
+      }
+    },
+    {
+      "id": "m03_clue",
+      "badge": "2人の飲み方の違い",
+      "narration": "目撃者によると、2人の違いはたった1つだけ。無事だった友人は喉が渇いていたのか、運ばれてすぐ一気に飲み干して店を出た。一方、倒れた被害者は、本を読みながら1時間かけてゆっくり飲んでいたという。",
+      "telop": "無事だった友人：運ばれてすぐ「一気に飲み干した」\n倒れた被害者：1時間かけて「ゆっくり飲んでいた」",
+      "highlight": "一気に飲み干した",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "無事な友人：数分で一気に飲み干した",
+        "倒れた被害者：1時間かけてゆっくり飲んだ",
+        "ヒント：時間が経つとグラスの中で変化するものは？"
+      ]
+    },
+    {
+      "id": "m03_hint",
+      "badge": "トリックの鍵",
+      "narration": "なぜ「一気に飲んだ友人」は助かり、「ゆっくり飲んだ被害者」だけが毒を摂取することになったのか。グラスの中に入っていたある物に注目して、5秒で考えてみてくれ。",
+      "telop": "時間が経つほど毒が溶け出す仕掛け…\n一体どこに毒が仕込まれていた！？",
+      "highlight": "どこに毒が仕込まれていた！？",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "液体そのものには最初は毒が混ざっていなかった",
+        "時間が経つと少しずつ液体に溶け出すもの…"
+      ]
+    },
+    {
+      "id": "m03_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "毒が仕込まれていた場所に気づいたか？\nわかったらコメント欄に書いてくれ！",
+      "highlight": "コメント欄に書いてくれ！",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "毒はどこだ！？",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m03_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。答えは「氷の中」だ。犯人である友人は、あらかじめ毒を凍らせた氷をグラスに入れていた。氷が溶ける前に一気に飲み干した自分は助かり、ゆっくり飲んだ被害者だけが溶け出した毒を飲んでしまったのだ。",
+      "telop": "毒は「氷の中」に仕込まれていた！\n氷が溶ける前に一気に飲んだ友人だけが助かったのだ！",
+      "highlight": "「氷の中」",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "トリック解明！",
+      "sub_text": "毒は「氷の中」にあった！",
+      "points": [
+        "毒を凍らせた「毒氷」を両方のグラスに投入",
+        "一気に飲んだ犯人は氷が溶ける前に完飲して無事",
+        "ゆっくり飲んだ被害者は溶け出した毒を摂取…"
+      ]
+    },
+    {
+      "id": "m03_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5秒以内に見抜けただろうか。次回の事件ファイル4もお見逃しなく。チャンネル登録で待っていてくれ。",
+      "telop": "あなたは5秒以内に見抜けただろうか？\n次回 File.04 もお見逃しなく！チャンネル登録よろしく",
+      "highlight": "チャンネル登録よろしく",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回 File.04 もお見逃しなく！",
+      "voice_override": {
+        "speedScale": 1.14,
+        "pitchScale": -0.01,
+        "intonationScale": 1.12
+      }
+    }
+  ]
+}
