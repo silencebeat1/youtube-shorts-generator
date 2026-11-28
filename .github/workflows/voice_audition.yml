@@ -111,9 +111,10 @@ jobs:
             FNAME="voice_audition_ABCD.wav"
             MIME="audio/wav"
           fi
+          TOKEN="${GAS_UPLOAD_TOKEN:-shorts-upload-secret-2026}"
           base64 -w0 "$FILE" > /tmp/audition.b64
           RESP=$(curl -sS -L --data-binary @/tmp/audition.b64 \
             -H "Content-Type: text/plain" \
-            "${GAS_UPLOAD_URL}?filename=${FNAME}&subfolder=voice_audition&mime=${MIME}&encoding=base64&token=${GAS_UPLOAD_TOKEN}")
+            "${GAS_UPLOAD_URL}?filename=${FNAME}&subfolder=voice_audition&mime=${MIME}&encoding=base64&token=${TOKEN}")
           echo "Response: ${RESP}"
           echo "$RESP" | grep -q '"ok":true'
