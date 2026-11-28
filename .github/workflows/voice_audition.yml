@@ -39,7 +39,7 @@ jobs:
 
           def synth(speaker_id: int, text: str, out_path: str):
               q_url = f"{URL}/audio_query?text={urllib.parse.quote(text)}&speaker={speaker_id}"
-              req = urllib.request.Request(q_url, method="POST")
+              req = urllib.request.Request(q_url, data=b"", method="POST")
               with urllib.request.urlopen(req, timeout=60) as resp:
                   query = json.loads(resp.read().decode("utf-8"))
               query["speedScale"] = 1.12
