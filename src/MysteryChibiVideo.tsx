@@ -387,12 +387,13 @@ const WatchClueCard: React.FC = () => {
   );
 };
 
-const CountdownTimerBadge: React.FC<{ durationFrames: number }> = ({ durationFrames }) => {
+const CountdownTimerBadge: React.FC<{ durationFrames: number }> = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const elapsedSec = frame / fps;
-  const remain = Math.max(0, Math.ceil(5 - elapsedSec * (5 / Math.max(4, durationFrames / fps - 1.2))));
-  const pulse = remain <= 2 ? 1 + 0.08 * Math.sin(frame * 0.6) : 1;
+  const elapsedSec = Math.floor(frame / fps);
+  const remain = Math.max(0, 5 - elapsedSec);
+  const subFrame = frame % fps;
+  const tickBounce = subFrame < 6 ? 1 + (6 - subFrame) * 0.025 : 1;
 
   return (
     <div
@@ -405,7 +406,7 @@ const CountdownTimerBadge: React.FC<{ durationFrames: number }> = ({ durationFra
         borderRadius: 18,
         padding: '10px 26px',
         boxShadow: '0 0 28px rgba(239, 68, 68, 0.7), 0 10px 24px rgba(0,0,0,0.8)',
-        transform: `scale(${pulse})`,
+        transform: `scale(${tickBounce})`,
         fontFamily: 'monospace',
         fontSize: 58,
         fontWeight: 900,
@@ -877,10 +878,11 @@ export const MysteryChibiVideo: React.FC<Props> = ({ timeline }) => {
           scene.stage === 'reveal' || scene.stage === 'solved'
             ? 'audio/se_chime.wav'
             : scene.stage === 'countdown'
-              ? 'audio/se_alert.wav'
+              ? 'audio/se_tick_5s.wav'
               : idx === 0
                 ? 'audio/se_impact.wav'
                 : 'audio/se_whoosh.wav';
+        const seVol = scene.stage === 'countdown' ? 0.62 : 0.32;
         return (
           <Sequence
             key={scene.id}
@@ -889,7 +891,7 @@ export const MysteryChibiVideo: React.FC<Props> = ({ timeline }) => {
           >
             <MysterySceneView scene={scene} />
             <Audio src={staticFile(scene.audio_file)} volume={1.0} />
-            <Audio src={staticFile(seFile)} volume={0.32} />
+            <Audio src={staticFile(seFile)} volume={seVol} />
           </Sequence>
         );
       })}
