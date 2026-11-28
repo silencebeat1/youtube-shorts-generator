@@ -664,7 +664,7 @@ const MysteryThumbnailCover: React.FC<{ scene: TimelineScene; seriesHeader: stri
         </div>
       </div>
 
-      {/* 下部中央：探偵キャラ＋懐中時計 */}
+      {/* 下部中央：探偵キャラ＋（File.01のみ懐中時計） */}
       <Img
         src={staticFile(
           scene.pose?.startsWith('cool_')
@@ -681,20 +681,130 @@ const MysteryThumbnailCover: React.FC<{ scene: TimelineScene; seriesHeader: stri
           filter: 'drop-shadow(0 22px 36px rgba(0,0,0,0.85))',
         }}
       />
-      <Img
-        src={staticFile('images/mystery/broken_watch.png')}
-        style={{
-          position: 'absolute',
-          bottom: 240,
-          left: 55,
-          width: 340,
-          height: 340,
-          objectFit: 'contain',
-          transform: 'rotate(-10deg)',
-          filter: 'drop-shadow(0 16px 32px rgba(250, 204, 21, 0.55))',
-        }}
-      />
+      {(scene.id.includes('watch') || scene.id.startsWith('m01_') || scene.id.startsWith('chibi01_') || scene.id.startsWith('cool01_')) ? (
+        <Img
+          src={staticFile('images/mystery/broken_watch.png')}
+          style={{
+            position: 'absolute',
+            bottom: 240,
+            left: 55,
+            width: 340,
+            height: 340,
+            objectFit: 'contain',
+            transform: 'rotate(-10deg)',
+            filter: 'drop-shadow(0 16px 32px rgba(250, 204, 21, 0.55))',
+          }}
+        />
+      ) : scene.image && !scene.image.includes('bg_office') ? (
+        <div
+          style={{
+            position: 'absolute',
+            bottom: 220,
+            left: 44,
+            width: 400,
+            height: 400,
+            borderRadius: 24,
+            overflow: 'hidden',
+            border: '5px solid #facc15',
+            boxShadow: '0 16px 36px rgba(0,0,0,0.85)',
+            transform: 'rotate(-4deg)',
+          }}
+        >
+          <Img
+            src={staticFile(scene.image)}
+            style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+          />
+        </div>
+      ) : null}
     </AbsoluteFill>
+  );
+};
+
+const ForensicClueBoard: React.FC<{ scene: TimelineScene; accent?: string }> = ({
+  scene,
+  accent = '#facc15',
+}) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const pop = spring({ frame, fps, config: { damping: 14, stiffness: 150 } });
+  const hasPhoto = Boolean(scene.image && !scene.image.includes('bg_office'));
+  const points = scene.points || [];
+
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        left: 32,
+        top: 390,
+        width: 575,
+        backgroundColor: 'rgba(15, 23, 42, 0.94)',
+        border: `5px solid ${accent}`,
+        borderRadius: 24,
+        padding: '18px 20px 22px',
+        boxShadow: '0 22px 50px rgba(0,0,0,0.82)',
+        transform: `scale(${pop})`,
+        fontFamily: FONT_FAMILY,
+        display: 'flex',
+        flexDirection: 'column',
+        gap: 14,
+        zIndex: 12,
+      }}
+    >
+      <div
+        style={{
+          alignSelf: 'flex-start',
+          backgroundColor: accent === '#ef4444' ? '#dc2626' : '#0f172a',
+          color: accent === '#ef4444' ? '#ffffff' : accent,
+          border: `3px solid ${accent}`,
+          borderRadius: 12,
+          padding: '6px 18px',
+          fontSize: 26,
+          fontWeight: 900,
+          letterSpacing: 1,
+        }}
+      >
+        🔎 {scene.badge || '事件ファイル'}
+      </div>
+
+      {hasPhoto && (
+        <div
+          style={{
+            width: '100%',
+            height: 290,
+            borderRadius: 16,
+            overflow: 'hidden',
+            border: '3px solid rgba(255,255,255,0.22)',
+          }}
+        >
+          <Img
+            src={staticFile(scene.image)}
+            style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+          />
+        </div>
+      )}
+
+      {points.length > 0 && (
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+          {points.map((pt, idx) => (
+            <div
+              key={idx}
+              style={{
+                backgroundColor: 'rgba(255, 255, 255, 0.08)',
+                borderLeft: `6px solid ${accent}`,
+                borderRadius: 10,
+                padding: '10px 14px',
+                fontSize: 26,
+                fontWeight: 800,
+                color: '#f8fafc',
+                lineHeight: 1.38,
+              }}
+            >
+              {pt}
+            </div>
+          ))}
+        </div>
+      )}
+    </div>
   );
 };
 
@@ -716,9 +826,13 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
   return (
     <AbsoluteFill style={{ fontFamily: FONT_FAMILY }}>
       {/* 集中線＆キラキラ */}
-      {(stage === 'countdown' || stage === 'reveal') && (
+      {(stage === 'countdown' || stage === 'reveal' || stage === 'reveal_board') && (
         <SpeedLinesOverlay
-          color={stage === 'reveal' ? 'rgba(239, 68, 68, 0.34)' : 'rgba(250, 204, 21, 0.32)'}
+          color={
+            stage === 'reveal' || stage === 'reveal_board'
+              ? 'rgba(239, 68, 68, 0.34)'
+              : 'rgba(250, 204, 21, 0.32)'
+          }
         />
       )}
       {stage === 'solved' && <SparklesOverlay />}
@@ -727,6 +841,9 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
       {stage === 'floorplan' && <FloorplanCard />}
       {stage === 'suspects' && <SuspectsCard />}
       {stage === 'watch_clue' && <WatchClueCard />}
+      {stage === 'clue_board' && <ForensicClueBoard scene={scene} accent="#facc15" />}
+      {stage === 'evidence_photo' && <ForensicClueBoard scene={scene} accent="#38bdf8" />}
+      {stage === 'reveal_board' && <ForensicClueBoard scene={scene} accent="#ef4444" />}
       {stage === 'countdown' && <CountdownTimerBadge durationFrames={scene.duration_frames} />}
       {stage === 'reveal' && <CulpritRevealStage />}
 
@@ -883,7 +1000,7 @@ export const MysteryChibiVideo: React.FC<Props> = ({ timeline }) => {
       {/* 各シーン */}
       {timeline.scenes.map((scene, idx) => {
         const seFile =
-          scene.stage === 'reveal' || scene.stage === 'solved'
+          scene.stage === 'reveal' || scene.stage === 'reveal_board' || scene.stage === 'solved'
             ? 'audio/se_chime.wav'
             : scene.stage === 'countdown'
               ? 'audio/se_tick_5s.wav'
