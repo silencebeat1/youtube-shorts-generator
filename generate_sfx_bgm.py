@@ -164,11 +164,41 @@ def generate_bgm(duration_sec: float = 65.0) -> None:
     write_wav(os.path.join(OUT_DIR, "bgm_documentary.wav"), out)
 
 
+def generate_tick_5s() -> None:
+    """5秒間の正確な時計チクタク音（1.0秒ごとにチッ・チッと鳴り、終了直前に合図音）"""
+    duration = 5.0
+    n = int(SAMPLE_RATE * duration)
+    out = [0.0] * n
+    for sec in range(5):
+        start_idx = int(sec * SAMPLE_RATE)
+        # 交互に少し音程を変えてリアルな時計音（チッ・タッ）にする
+        freq = 1480.0 if sec % 2 == 0 else 1180.0
+        for i in range(int(0.09 * SAMPLE_RATE)):
+            idx = start_idx + i
+            if idx >= n:
+                break
+            t = i / SAMPLE_RATE
+            env = math.exp(-t * 65.0)
+            click = (
+                math.sin(2 * math.pi * freq * t) * 0.65
+                + math.sin(2 * math.pi * (freq * 2.1) * t) * 0.35
+            ) * env
+            out[idx] += click * 0.85
+    # 4.82秒あたりに短いピーン合図
+    chime_start = int(4.82 * SAMPLE_RATE)
+    for i in range(n - chime_start):
+        t = i / SAMPLE_RATE
+        env = math.exp(-t * 14.0)
+        out[chime_start + i] += math.sin(2 * math.pi * 1760.0 * t) * env * 0.5
+    write_wav(os.path.join(OUT_DIR, "se_tick_5s.wav"), out)
+
+
 def main() -> None:
     generate_impact()
     generate_whoosh()
     generate_alert()
     generate_chime()
+    generate_tick_5s()
     generate_bgm()
     print("BGM & SE の生成が完了しました:", OUT_DIR)
 
