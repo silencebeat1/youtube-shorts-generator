@@ -95,6 +95,7 @@ jobs:
       - name: Upload audition audio to Google Drive via GAS
         env:
           GAS_UPLOAD_URL: ${{ secrets.GAS_UPLOAD_URL }}
+          GAS_UPLOAD_TOKEN: ${{ secrets.GAS_UPLOAD_TOKEN }}
         run: |
           if [ -z "$GAS_UPLOAD_URL" ]; then
             echo "GAS_UPLOAD_URL is not set"
@@ -110,7 +111,9 @@ jobs:
             FNAME="voice_audition_ABCD.wav"
             MIME="audio/wav"
           fi
-          base64 -w 0 "$FILE" > /tmp/audition.b64
-          curl -sS -L --data-binary @/tmp/audition.b64 \
-            "${GAS_UPLOAD_URL}?filename=${FNAME}&subfolder=voice_audition&mimeType=${MIME}&encoding=base64"
-          echo ""
+          base64 -w0 "$FILE" > /tmp/audition.b64
+          RESP=$(curl -sS -L --data-binary @/tmp/audition.b64 \
+            -H "Content-Type: text/plain" \
+            "${GAS_UPLOAD_URL}?filename=${FNAME}&subfolder=voice_audition&mime=${MIME}&encoding=base64&token=${GAS_UPLOAD_TOKEN}")
+          echo "Response: ${RESP}"
+          echo "$RESP" | grep -q '"ok":true'
