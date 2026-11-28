@@ -138,23 +138,35 @@ def generate_voice(script_path: str, voicevox_url: str, speaker_override: int | 
         text = scene["narration"]
         wav_path = os.path.join(OUTPUT_AUDIO_DIR, f"{scene_id}.wav")
 
-        try:
-            scene_config = {**config, **(scene.get("voice_override") or {})}
-            if mock:
-                audio_sec = synthesize_mock_wav(text, scene_config.get("speedScale", 1.18), wav_path)
-            else:
-                audio_sec = synthesize_voicevox(voicevox_url, text, speaker_id, scene_config, wav_path)
-        except urllib.error.URLError as e:
-            print(
-                f"\n[エラー] VOICEVOX Engine ({voicevox_url}) に接続できませんでした: {e}\n"
-                "  1) VOICEVOX アプリまたは VOICEVOX Engine を起動してください。\n"
-                "  2) テストだけ行いたい場合は `python3 generate_voice.py --mock` を実行してください。",
-                file=sys.stderr,
-            )
-            sys.exit(1)
+        silent_sec = scene.get("silent_sec")
+        if silent_sec is not None:
+            audio_sec = float(silent_sec)
+            sr = 24000
+            with wave.open(wav_path, "wb") as wf:
+                wf.setnchannels(1)
+                wf.setsampwidth(2)
+                wf.setframerate(sr)
+                wf.writeframes(b"\x00\x00" * int(round(audio_sec * sr)))
+            total_scene_sec = round(audio_sec, 3)
+            duration_frames = max(1, round(total_scene_sec * fps))
+        else:
+            try:
+                scene_config = {**config, **(scene.get("voice_override") or {})}
+                if mock:
+                    audio_sec = synthesize_mock_wav(text, scene_config.get("speedScale", 1.18), wav_path)
+                else:
+                    audio_sec = synthesize_voicevox(voicevox_url, text, speaker_id, scene_config, wav_path)
+            except urllib.error.URLError as e:
+                print(
+                    f"\n[エラー] VOICEVOX Engine ({voicevox_url}) に接続できませんでした: {e}\n"
+                    "  1) VOICEVOX アプリまたは VOICEVOX Engine を起動してください。\n"
+                    "  2) テストだけ行いたい場合は `python3 generate_voice.py --mock` を実行してください。",
+                    file=sys.stderr,
+                )
+                sys.exit(1)
 
-        total_scene_sec = round(audio_sec + padding_sec, 3)
-        duration_frames = max(1, math.ceil(total_scene_sec * fps))
+            total_scene_sec = round(audio_sec + padding_sec, 3)
+            duration_frames = max(1, math.ceil(total_scene_sec * fps))
 
         scenes_out.append({
             "id": scene_id,
