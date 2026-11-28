@@ -171,6 +171,10 @@ def generate_voice(script_path: str, voicevox_url: str, speaker_override: int | 
             "title_card": scene.get("title_card"),
             "hud": scene.get("hud"),
             "points": scene.get("points", []),
+            "pose": scene.get("pose", ""),
+            "stage": scene.get("stage", ""),
+            "burst_text": scene.get("burst_text", ""),
+            "sub_text": scene.get("sub_text", ""),
         })
         current_frame += duration_frames
         print(f"生成完了: {scene_id} (音声 {audio_sec:.2f}秒 / シーン {total_scene_sec:.2f}秒 / {duration_frames}f)")
@@ -180,6 +184,9 @@ def generate_voice(script_path: str, voicevox_url: str, speaker_override: int | 
         "meta": {
             "id": meta.get("id", "shorts_video"),
             "title": meta.get("title", ""),
+            "template": meta.get("template", "default"),
+            "series_header": meta.get("series_header", ""),
+            "episode_subtitle": meta.get("episode_subtitle", ""),
             "fps": fps,
             "width": int(meta.get("width", 1080)),
             "height": int(meta.get("height", 1920)),
