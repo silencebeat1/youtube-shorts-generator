@@ -31,6 +31,7 @@ jobs:
 
       - name: Render 9:16 EV Shorts thumbnail & 16:9 Long thumbnail
         run: |
+          python3 generate_sfx_bgm.py
           python3 generate_voice.py --script scripts/06b_ev_tire_wear_fast.json --mock
           npm run thumb
           mv out/thumbnail.png out/preview_ev_shorts_9x16.png
