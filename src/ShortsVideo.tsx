@@ -20,7 +20,7 @@ interface Props {
 const FONT_FAMILY =
   '"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif';
 
-const COVER_FRAMES = 10; // 冒頭 0.33秒（YouTubeアプリの鉛筆マークで一番選びやすいサムネ専用フレーム）
+const COVER_FRAMES = 45; // 冒頭 1.5秒（サムネ視認性・自動選出＆離脱防止の黄金バランス）
 
 const ThumbnailCover: React.FC<{
   scene: TimelineScene;
@@ -33,11 +33,28 @@ const ThumbnailCover: React.FC<{
   leftLabel = '新品（柔軟）',
   rightLabel = '経年劣化（硬化）',
 }) => {
+  const frame = useCurrentFrame();
   const titleCard = scene.title_card;
   if (!titleCard) return null;
 
+  const zoom = interpolate(frame, [0, COVER_FRAMES], [1, 1.035], {
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+  });
+  const fadeOut = interpolate(frame, [COVER_FRAMES - 6, COVER_FRAMES], [1, 0], {
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+  });
+
   return (
-    <AbsoluteFill style={{ backgroundColor: '#04070f', fontFamily: FONT_FAMILY, overflow: 'hidden' }}>
+    <AbsoluteFill
+      style={{
+        backgroundColor: '#04070f',
+        fontFamily: FONT_FAMILY,
+        overflow: 'hidden',
+        opacity: fadeOut,
+      }}
+    >
       {/* 背景実写写真（コントラスト強め・ダークシネマ加工） */}
       <Img
         src={staticFile(scene.image)}
@@ -45,6 +62,7 @@ const ThumbnailCover: React.FC<{
           width: '100%',
           height: '100%',
           objectFit: 'cover',
+          transform: `scale(${zoom})`,
           filter: 'brightness(0.38) contrast(1.25) saturate(1.2)',
         }}
       />
