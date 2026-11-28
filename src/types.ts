@@ -39,11 +39,18 @@ export interface TimelineScene {
   title_card?: TitleCardData | null;
   hud?: HudData | null;
   points?: string[];
+  pose?: string;
+  stage?: string;
+  burst_text?: string;
+  sub_text?: string;
 }
 
 export interface TimelineMeta {
   id: string;
   title: string;
+  template?: string;
+  series_header?: string;
+  episode_subtitle?: string;
   fps: number;
   width: number;
   height: number;
