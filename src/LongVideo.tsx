@@ -84,10 +84,11 @@ const LongThumbnail16x9: React.FC<{ timeline: TimelineData }> = ({ timeline }) =
             fontSize: 112,
             lineHeight: 1.08,
             fontWeight: 900,
-            color: '#f43f5e',
-            WebkitTextStroke: '5px #ffffff',
+            color: '#ff3b7f',
+            WebkitTextStroke: '16px #020617',
             paintOrder: 'stroke fill',
-            textShadow: '0 0 28px rgba(244,63,94,0.95), 0 12px 28px rgba(0,0,0,0.98)',
+            textShadow:
+              '0 0 6px #020617, 5px 5px 0 #020617, -3px -3px 0 #020617, 0 0 28px rgba(255,59,127,0.95), 0 12px 28px rgba(0,0,0,0.98)',
           }}
         >
           {titleCard?.line1 || '冬タイヤの真実'}
@@ -95,13 +96,14 @@ const LongThumbnail16x9: React.FC<{ timeline: TimelineData }> = ({ timeline }) =
 
         <div
           style={{
-            fontSize: 128,
-            lineHeight: 1.05,
+            fontSize: 124,
+            lineHeight: 1.06,
             fontWeight: 900,
             color: '#d9f99d',
-            WebkitTextStroke: '6px #050812',
+            WebkitTextStroke: '18px #020617',
             paintOrder: 'stroke fill',
-            textShadow: '0 0 36px rgba(163,230,53,0.95), 0 14px 32px rgba(0,0,0,0.98)',
+            textShadow:
+              '0 0 8px #020617, 6px 6px 0 #020617, -3px -3px 0 #020617, 0 0 36px rgba(163,230,53,0.95), 0 14px 32px rgba(0,0,0,0.98)',
           }}
         >
           {titleCard?.line2 || '寿命・履き潰し・法律'}
@@ -115,6 +117,8 @@ const LongThumbnail16x9: React.FC<{ timeline: TimelineData }> = ({ timeline }) =
             borderTop: '4px solid #22d3ee',
             borderBottom: '4px solid #f43f5e',
             color: '#facc15',
+            WebkitTextStroke: '6px #020617',
+            paintOrder: 'stroke fill',
             fontSize: 56,
             fontWeight: 900,
             letterSpacing: 2,
