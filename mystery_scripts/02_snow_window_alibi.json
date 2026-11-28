@@ -1,0 +1,129 @@
+{
+  "video_meta": {
+    "id": "mystery_file02_snow_window_alibi",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "雪の夜の書斎・たった1つの嘘",
+    "title": "【1分ミステリー】真冬の密室事件…秘書の証言に潜む「たった1つの嘘」に気づけるか？ #Shorts",
+    "description": "【1分ミステリー File.02：雪の夜の書斎】\n真冬の深夜1時、高層マンション最上階の書斎で資産家が倒れていた。\n第一発見者である秘書の証言の中に、物理的に絶対にあり得ない「たった1つの嘘」が隠されている。\nあなたは5秒以内に見抜けるか？\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n次回の事件（File.03）もお見逃しなく！チャンネル登録よろしくお願いします。\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #謎解き #ミステリー #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": ["1分ミステリー", "推理", "謎解き", "ミステリー", "クイズ", "1分ミステリー探偵局", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.2
+  },
+  "scenes": [
+    {
+      "id": "m02_hook",
+      "badge": "File.02 雪の夜の密室",
+      "narration": "1分ミステリー、ファイル2。真冬の深夜1時、高層マンション最上階の書斎で資産家が倒れているのが見つかった。第一発見者である秘書の証言に、絶対にあり得ない嘘が1つ潜んでいる。",
+      "telop": "真冬の深夜、高層マンション書斎で起きた事件…\n第一発見者・秘書の証言に「たった1つの嘘」が！",
+      "highlight": "たった1つの嘘",
+      "visual_type": "hook_ice",
+      "image": "images/mystery_snow_window.jpg",
+      "pose": "cool_explain",
+      "stage": "evidence_photo",
+      "points": [
+        "真冬の深夜1時、外は氷点下の猛吹雪",
+        "暖かい書斎の中で資産家が倒れていた",
+        "第一発見者は長年仕える秘書の男"
+      ],
+      "title_card": {
+        "eyebrow": "🔍 1分ミステリー File.02",
+        "line1": "秘書の証言に潜む",
+        "line2": "たった1つの嘘",
+        "accent": "5秒で矛盾を見抜けるか？"
+      }
+    },
+    {
+      "id": "m02_testimony",
+      "badge": "秘書の証言",
+      "narration": "秘書はこう語った。外は猛吹雪で、ドアを叩いても返事がなかったのでベランダに回りました。窓が真っ白に曇っていたので、手で窓の外側を拭いて中を覗くと、社長が倒れていたんです。",
+      "telop": "秘書「ベランダから曇った窓の“外側”を手で拭いて\n中を覗いたら、社長が倒れていたんです！」",
+      "highlight": "窓の“外側”を手で拭いて",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery_foggy_window_clue.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① ドアに返事がなく外（ベランダ）へ回った",
+        "② 書斎の窓ガラスは真っ白に曇っていた",
+        "③ 「窓の外側を手で拭いて中を覗いた」と証言"
+      ]
+    },
+    {
+      "id": "m02_hint",
+      "badge": "決定的な違和感",
+      "narration": "今の証言、聞き逃さなかっただろうか。真冬の氷点下の外気と、暖房の効いた暖かい室内。窓ガラスの曇り方に注目して、さあ5秒で考えてみてくれ。",
+      "telop": "氷点下の外気 × 暖かい書斎…\n窓ガラスの「曇り」に隠された矛盾とは？",
+      "highlight": "「曇り」に隠された矛盾",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery_foggy_window_clue.jpg",
+      "pose": "cool_think",
+      "stage": "evidence_photo",
+      "points": [
+        "ヒント：冬に窓が真っ白に曇る「結露」はどちら側？"
+      ]
+    },
+    {
+      "id": "m02_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "秘書の証言の致命的な嘘に気づいたか？\n答えがわかったらコメント欄へ！",
+      "highlight": "致命的な嘘",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "嘘を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m02_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。嘘は「窓の外側を拭いた」という一言。真冬に結露で窓が曇るのは暖かい室内側だけだ。外からいくら拭いても曇りは絶対に取れない。つまり秘書は、事件当時すでに部屋の中にいたのだ。",
+      "telop": "真冬の結露は「暖かい室内側」にしか付かない！\nつまり秘書は“部屋の中”から窓を拭いていたのだ！",
+      "highlight": "“部屋の中”から",
+      "visual_type": "summer_pros",
+      "image": "images/mystery_condensation_diagram.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人判明！",
+      "sub_text": "犯人は第一発見者の秘書！",
+      "points": [
+        "冬の結露は必ず「暖かい室内側」に発生する",
+        "ベランダ（外側）から拭いても曇りは絶対に消えない",
+        "結論：秘書は犯行時、書斎の中にいた！"
+      ]
+    },
+    {
+      "id": "m02_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5秒で見抜けただろうか。次回の事件ファイル3もお見逃しなく。チャンネル登録で待っていてくれ。",
+      "telop": "あなたは5秒で見抜けただろうか？\n次回 File.03 もお見逃しなく！チャンネル登録よろしく",
+      "highlight": "チャンネル登録よろしく",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回 File.03 もお見逃しなく！",
+      "voice_override": {
+        "speedScale": 1.14,
+        "pitchScale": -0.01,
+        "intonationScale": 1.12
+      }
+    }
+  ]
+}
