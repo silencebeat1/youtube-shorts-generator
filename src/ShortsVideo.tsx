@@ -37,118 +37,133 @@ const ThumbnailCover: React.FC<{
   if (!titleCard) return null;
 
   return (
-    <AbsoluteFill style={{ backgroundColor: '#050b16', fontFamily: FONT_FAMILY }}>
-      {/* 背景実写写真（コントラスト強め） */}
+    <AbsoluteFill style={{ backgroundColor: '#04070f', fontFamily: FONT_FAMILY, overflow: 'hidden' }}>
+      {/* 背景実写写真（コントラスト強め・ダークシネマ加工） */}
       <Img
         src={staticFile(scene.image)}
         style={{
           width: '100%',
           height: '100%',
           objectFit: 'cover',
-          filter: 'brightness(0.45) contrast(1.15)',
+          filter: 'brightness(0.38) contrast(1.25) saturate(1.2)',
         }}
       />
 
-      {/* 放射状ビネット＆上下の濃い帯で文字を極限まで目立たせる */}
+      {/* ネオンアクセントの放射状グラデーション＋濃いビネット */}
       <div
         style={{
           position: 'absolute',
           inset: 0,
           background:
-            'linear-gradient(180deg, rgba(5,11,22,0.88) 0%, rgba(5,11,22,0.38) 38%, rgba(5,11,22,0.55) 68%, rgba(5,11,22,0.95) 100%)',
+            'radial-gradient(circle at 20% 25%, rgba(236,72,153,0.28) 0%, transparent 48%), radial-gradient(circle at 82% 68%, rgba(163,230,53,0.22) 0%, transparent 52%), linear-gradient(180deg, rgba(4,7,15,0.86) 0%, rgba(4,7,15,0.35) 38%, rgba(4,7,15,0.58) 70%, rgba(4,7,15,0.96) 100%)',
         }}
       />
 
-      {/* 中央セーフゾーンに超特大サムネ構成を配置 */}
+      {/* 斜めダイナミック・ネオンポップ タイポグラフィブロック */}
       <div
         style={{
           position: 'absolute',
-          top: 150,
-          left: 44,
-          right: 44,
-          bottom: 240,
+          top: 155,
+          left: 36,
+          right: 36,
           display: 'flex',
           flexDirection: 'column',
           alignItems: 'center',
-          justifyContent: 'center',
-          gap: 28,
           textAlign: 'center',
+          transform: 'rotate(-4.5deg) skewX(-5deg)',
         }}
       >
-        {/* 超目立つ赤〜オレンジの警告リボン */}
+        {/* 上部・斜め黒帯＋ネオンライム枠リボン */}
         <div
           style={{
-            padding: '16px 48px',
-            borderRadius: 999,
-            background: 'linear-gradient(90deg, #ef4444, #f97316)',
-            border: '4px solid #ffffff',
+            padding: '12px 44px',
+            backgroundColor: 'rgba(5, 8, 18, 0.94)',
+            border: '4px solid #a3e635',
+            boxShadow: '0 0 28px rgba(163, 230, 53, 0.65), 0 10px 26px rgba(0,0,0,0.9)',
             color: '#ffffff',
-            fontSize: 46,
+            fontSize: 44,
             fontWeight: 900,
             letterSpacing: 3,
-            boxShadow: '0 14px 40px rgba(239, 68, 68, 0.7)',
+            marginBottom: 18,
           }}
         >
           {titleCard.eyebrow}
         </div>
 
-        {/* 1行目：超特大白文字＋極太黒フチ */}
+        {/* 1行目：ネオンマゼンタ〜ピンク発光の極太白フチ文字 */}
         <div
           style={{
-            fontSize: 96,
-            lineHeight: 1.12,
+            fontSize: 98,
+            lineHeight: 1.08,
             fontWeight: 900,
-            color: '#ffffff',
-            WebkitTextStroke: '4px #020617',
+            color: '#f43f5e',
+            WebkitTextStroke: '5px #ffffff',
+            paintOrder: 'stroke fill',
             textShadow:
-              '0 10px 28px rgba(0, 0, 0, 0.98), 0 0 18px rgba(56, 189, 248, 0.45)',
+              '0 0 26px rgba(244, 63, 94, 0.95), 0 10px 26px rgba(0, 0, 0, 0.98)',
+            marginBottom: 8,
           }}
         >
           {titleCard.line1}
         </div>
 
-        {/* 2行目：明るい水色の大見出し */}
+        {/* 2行目：超特大エレクトリックライム・イエローの主役見出し */}
         <div
           style={{
-            fontSize: 82,
-            lineHeight: 1.15,
+            fontSize: 118,
+            lineHeight: 1.05,
             fontWeight: 900,
-            color: '#38bdf8',
-            WebkitTextStroke: '3px #020617',
-            textShadow: '0 8px 24px rgba(0, 0, 0, 0.98)',
+            color: '#d9f99d',
+            WebkitTextStroke: '6px #050812',
+            paintOrder: 'stroke fill',
+            textShadow:
+              '0 0 34px rgba(163, 230, 53, 0.95), 0 12px 30px rgba(0, 0, 0, 0.98)',
+            marginBottom: 18,
           }}
         >
           {titleCard.line2}
         </div>
 
-        {/* 3行目：イエローの超インパクト強調プレート */}
+        {/* 下部・斜め黒帯ハイライトバー */}
         <div
           style={{
-            padding: '18px 44px',
-            borderRadius: 24,
-            background: 'linear-gradient(90deg, #f59e0b, #facc15, #f59e0b)',
-            border: '5px solid #ffffff',
-            color: '#020617',
-            fontSize: 86,
-            lineHeight: 1.12,
+            padding: '14px 42px',
+            backgroundColor: 'rgba(5, 8, 18, 0.95)',
+            borderTop: '4px solid #22d3ee',
+            borderBottom: '4px solid #f43f5e',
+            boxShadow: '0 14px 36px rgba(0,0,0,0.9)',
+            color: '#facc15',
+            fontSize: 54,
             fontWeight: 900,
-            boxShadow: '0 18px 50px rgba(250, 204, 21, 0.6)',
+            letterSpacing: 2,
           }}
         >
           {titleCard.accent}
         </div>
+      </div>
 
-        {/* 比較3D断面インセット（存在する場合） */}
+      {/* 下部：3D断面インセット＋Meritorわんちゃんキャラ */}
+      <div
+        style={{
+          position: 'absolute',
+          bottom: 220,
+          left: 44,
+          right: 44,
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+          gap: 20,
+        }}
+      >
         {compareImage && (
           <div
             style={{
-              marginTop: 14,
-              width: 780,
-              height: 410,
+              width: 820,
+              height: 440,
               borderRadius: 28,
               overflow: 'hidden',
-              border: '5px solid #22d3ee',
-              boxShadow: '0 20px 60px rgba(0, 0, 0, 0.85)',
+              border: '5px solid #a3e635',
+              boxShadow: '0 0 32px rgba(163, 230, 53, 0.35), 0 22px 60px rgba(0, 0, 0, 0.9)',
               position: 'relative',
             }}
           >
@@ -160,12 +175,12 @@ const ThumbnailCover: React.FC<{
               style={{
                 position: 'absolute',
                 bottom: 16,
-                left: 20,
+                left: 18,
                 padding: '8px 22px',
                 borderRadius: 12,
                 backgroundColor: 'rgba(8, 145, 178, 0.95)',
                 color: '#ffffff',
-                fontSize: 32,
+                fontSize: 30,
                 fontWeight: 900,
               }}
             >
@@ -175,12 +190,12 @@ const ThumbnailCover: React.FC<{
               style={{
                 position: 'absolute',
                 bottom: 16,
-                right: 20,
+                right: 18,
                 padding: '8px 22px',
                 borderRadius: 12,
-                backgroundColor: 'rgba(220, 38, 38, 0.95)',
+                backgroundColor: 'rgba(225, 29, 72, 0.95)',
                 color: '#ffffff',
-                fontSize: 32,
+                fontSize: 30,
                 fontWeight: 900,
               }}
             >
@@ -188,6 +203,28 @@ const ThumbnailCover: React.FC<{
             </div>
           </div>
         )}
+
+        {/* Meritor わんちゃんマスコットバッジ */}
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: 14,
+            padding: '10px 28px 10px 14px',
+            borderRadius: 999,
+            backgroundColor: 'rgba(5, 8, 18, 0.92)',
+            border: '3px solid #a3e635',
+            boxShadow: '0 0 20px rgba(163, 230, 53, 0.45)',
+          }}
+        >
+          <Img
+            src={staticFile('images/meritor_dog_icon.jpg')}
+            style={{ width: 64, height: 64, borderRadius: '50%', objectFit: 'cover' }}
+          />
+          <span style={{ color: '#ffffff', fontSize: 34, fontWeight: 900, letterSpacing: 1.5 }}>
+            Meritor｜1分構造解説
+          </span>
+        </div>
       </div>
     </AbsoluteFill>
   );
