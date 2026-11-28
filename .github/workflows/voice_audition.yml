@@ -1,0 +1,88 @@
+name: Voice Audition Sample (1.5 min)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  audition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Start VOICEVOX Engine (CPU Docker)
+        run: |
+          docker run -d --name voicevox -p 50021:50021 voicevox/voicevox_engine:cpu-latest
+          for i in $(seq 1 60); do
+            if curl -s http://127.0.0.1:50021/version > /dev/null; then
+              echo "VOICEVOX ready!"
+              break
+            fi
+            sleep 2
+          done
+
+      - name: Generate 4-voice mystery audition WAVs
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.parse, urllib.request, wave
+
+          os.makedirs("audition_out", exist_ok=True)
+          URL = "http://127.0.0.1:50021"
+          CANDIDATES = [
+              (14, "A_meimei_himari", "A、冥鳴ひまりです。1分ミステリー！密室から消えた犯人は誰だ？君は5秒で見抜けるかな？"),
+              (11, "B_kurono_takehiro", "B、玄野武宏です。1分ミステリー！密室から消えた犯人は誰だ？君は5秒で見抜けるか？"),
+              (13, "C_aoyama_ryusei", "C、青山龍星です。1分ミステリー！密室から消えた犯人は誰だ？君は5秒で見抜けるか？"),
+              (21, "D_kenzaki_mesuo", "D、剣崎雌雄です。1分ミステリー！密室から消えた犯人は誰だ？君は5秒で見抜けるかな？"),
+          ]
+
+          def synth(speaker_id: int, text: str, out_path: str):
+              q_url = f"{URL}/audio_query?text={urllib.parse.quote(text)}&speaker={speaker_id}"
+              req = urllib.request.Request(q_url, method="POST")
+              with urllib.request.urlopen(req, timeout=60) as resp:
+                  query = json.loads(resp.read().decode("utf-8"))
+              query["speedScale"] = 1.12
+              s_url = f"{URL}/synthesis?speaker={speaker_id}"
+              s_req = urllib.request.Request(
+                  s_url,
+                  data=json.dumps(query).encode("utf-8"),
+                  headers={"Content-Type": "application/json"},
+                  method="POST",
+              )
+              with urllib.request.urlopen(s_req, timeout=120) as resp:
+                  with open(out_path, "wb") as f:
+                      f.write(resp.read())
+
+          combined_frames = bytearray()
+          params = None
+          for sid, name, text in CANDIDATES:
+              path = f"audition_out/{name}.wav"
+              synth(sid, text, path)
+              with wave.open(path, "rb") as wf:
+                  if params is None:
+                      params = wf.getparams()
+                  combined_frames.extend(wf.readframes(wf.getnframes()))
+                  # 0.8秒の無音区切り
+                  combined_frames.extend(b"\x00\x00" * int(params.framerate * 0.8))
+              print(f"Generated {path}")
+
+          with wave.open("audition_out/voice_audition_ABCD.wav", "wb") as out_wf:
+              out_wf.setparams(params)
+              out_wf.writeframes(bytes(combined_frames))
+          print("Generated audition_out/voice_audition_ABCD.wav")
+          PY
+          ffmpeg -y -i audition_out/voice_audition_ABCD.wav -b:a 192k audition_out/voice_audition_ABCD.mp3
+
+      - name: Upload audition MP3 to Google Drive via GAS
+        env:
+          GAS_UPLOAD_URL: ${{ secrets.GAS_UPLOAD_URL }}
+        run: |
+          if [ -z "$GAS_UPLOAD_URL" ]; then
+            echo "GAS_UPLOAD_URL is not set"
+            exit 1
+          fi
+          base64 -w 0 audition_out/voice_audition_ABCD.mp3 > /tmp/audition.b64
+          curl -sS -L --data-binary @/tmp/audition.b64 \
+            "${GAS_UPLOAD_URL}?filename=voice_audition_ABCD.mp3&subfolder=voice_audition&mimeType=audio/mpeg&encoding=base64"
+          echo ""
