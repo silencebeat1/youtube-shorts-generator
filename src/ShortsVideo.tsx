@@ -318,6 +318,22 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
   const wiperCompareScene = isWiperEpisode
     ? timeline.scenes.find((s) => s.image.includes('wiper_cross_section'))
     : undefined;
+  const evCompareScene = timeline.scenes.find((s) =>
+    s.image.includes('ev_tire_wear_cutaway')
+  );
+
+  const coverCompareImage =
+    evCompareScene?.image || wiperCompareScene?.image || compareScene?.image;
+  const coverLeftLabel = evCompareScene
+    ? 'ガソリン車'
+    : isWiperEpisode
+      ? 'ノーマル（凍結）'
+      : '新品（柔軟）';
+  const coverRightLabel = evCompareScene
+    ? 'EV（高荷重・高トルク）'
+    : isWiperEpisode
+      ? 'スノー（密閉）'
+      : '経年劣化（硬化）';
 
   const pickSceneSe = (scene: TimelineScene, idx: number): { file: string; vol: number } => {
     if (idx === 0) return { file: 'audio/se_impact.wav', vol: 0.30 };
@@ -375,9 +391,9 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
       {isCoverActive && firstScene && (
         <ThumbnailCover
           scene={firstScene}
-          compareImage={wiperCompareScene?.image || compareScene?.image}
-          leftLabel={isWiperEpisode ? 'ノーマル（凍結）' : '新品（柔軟）'}
-          rightLabel={isWiperEpisode ? 'スノー（密閉）' : '経年劣化（硬化）'}
+          compareImage={coverCompareImage}
+          leftLabel={coverLeftLabel}
+          rightLabel={coverRightLabel}
         />
       )}
 
