@@ -1,0 +1,119 @@
+{
+  "video_meta": {
+    "id": "mystery_file01_broken_watch",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "消えた犯人と割れた懐中時計",
+    "title": "【1分ミステリー】密室から消えた犯人は誰だ？割れた懐中時計に隠された致命的な矛盾 #Shorts",
+    "description": "【1分ミステリー File.01：消えた犯人と割れた懐中時計】\n真夜中の洋館の書斎で起きた密室事件。容疑者は洋館の執事と謎の青年の2人だけ。\n現場に残された「割れた懐中時計」と証言の中に、絶対にあり得ない矛盾が潜んでいる。\nあなたは5秒以内に真相を見抜けるか？\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n次回の事件（File.02）も見逃さないよう、チャンネル登録してお待ちください。\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #謎解き #ミステリー #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": [
+      "1分ミステリー",
+      "推理",
+      "謎解き",
+      "ミステリー",
+      "推理クイズ",
+      "1分ミステリー探偵局",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.2
+  },
+  "scenes": [
+    {
+      "id": "m01_hook",
+      "badge": "事件発生",
+      "narration": "1分ミステリー。密室から消えた犯人は誰だ。真夜中の洋館の書斎で、主人が倒れているのが見つかった。しかも書斎は内側から施錠されていた。まずは現場の見取り図を確認しよう。",
+      "telop": "真夜中の洋館・書斎で密室事件が発生！\nまずは現場の見取り図を確認しよう",
+      "highlight": "密室事件が発生！",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_explain",
+      "stage": "floorplan",
+      "title_card": {
+        "eyebrow": "🔍 1分ミステリー File.01",
+        "line1": "密室から消えた",
+        "line2": "犯人は誰だ！？",
+        "accent": "5秒で真相を見抜けるか？"
+      }
+    },
+    {
+      "id": "m01_suspects",
+      "badge": "容疑者2人の証言",
+      "narration": "屋敷にいた容疑者は2人だけ。容疑者Aは洋館の執事。ドアの隙間から覗いて通報しただけで、9時55分はキッチンにいたと証言。容疑者Bは謎の青年。玄関で待っていただけだと言う。",
+      "telop": "執事「ドアの隙間から覗いただけ。9時55分はキッチンに」\n青年「玄関で待っていただけ。書斎には近づいていない」",
+      "highlight": "9時55分",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_think",
+      "stage": "suspects"
+    },
+    {
+      "id": "m01_watch",
+      "badge": "決定的な証拠",
+      "narration": "注目すべきは、床に落ちていた割れた懐中時計だ。警察の調べでは9時55分で止まっていたが、発見時は文字盤を下にして裏向きに倒れていた。外からは針が見えない。さあ、5秒で考えてみてくれ。",
+      "telop": "現場の懐中時計は【9時55分】で停止…\nだが発見時は“裏向き”で外から針は見えなかった",
+      "highlight": "“裏向き”",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_think",
+      "stage": "watch_clue"
+    },
+    {
+      "id": "m01_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "アリバイの致命的な矛盾に気づいたか？\n犯人は一体誰だ！？答えはコメント欄へ",
+      "highlight": "犯人は一体誰だ！？",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "犯人は誰だ！？",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m01_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。正解を発表しよう。犯人は…容疑者A、執事のあなただ。警察はまだ誰にも止まった時刻を明かしておらず、時計は裏向きだった。9時55分だと知っていたのは、現場で時計を割った犯人本人だからだ。",
+      "telop": "犯人は容疑者A（執事）！裏向きの時計の時刻\n「9時55分」を知っていたのは犯人本人だけだ！",
+      "highlight": "容疑者A（執事）",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_point",
+      "stage": "reveal",
+      "burst_text": "犯人判明！",
+      "sub_text": "犯人は容疑者A（執事）！"
+    },
+    {
+      "id": "m01_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5秒以内に見抜けただろうか。次回の事件もお見逃しなく。高評価とチャンネル登録で待っていてくれ。",
+      "telop": "あなたは5秒以内に見抜けただろうか？\n次回の事件もお見逃しなく！チャンネル登録よろしく",
+      "highlight": "チャンネル登録よろしく",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回 File.02 もお見逃しなく！",
+      "voice_override": {
+        "speedScale": 1.14,
+        "pitchScale": -0.01,
+        "intonationScale": 1.12
+      }
+    }
+  ]
+}
