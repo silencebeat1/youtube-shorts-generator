@@ -10,6 +10,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from 'remotion';
+import { MysteryChibiVideo } from './MysteryChibiVideo';
 import { SceneVisual } from './SceneVisual';
 import type { TimelineData, TimelineScene } from './types';
 
@@ -361,6 +362,9 @@ const TelopOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
 
 export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
   const frame = useCurrentFrame();
+  if (timeline.meta.template === 'mystery_chibi') {
+    return <MysteryChibiVideo timeline={timeline} />;
+  }
   const totalFrames = Math.max(1, timeline.meta.total_frames);
   const progressPct = Math.min(100, (frame / totalFrames) * 100);
   const firstScene = timeline.scenes[0];
