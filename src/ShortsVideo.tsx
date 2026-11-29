@@ -307,7 +307,7 @@ const TelopOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
         <div
           style={{
             width: '100%',
-            padding: '22px 26px',
+            padding: '22px 24px',
             borderRadius: 22,
             backgroundColor: 'rgba(6, 13, 26, 0.88)',
             border: '2px solid rgba(255, 255, 255, 0.18)',
@@ -316,44 +316,53 @@ const TelopOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
             fontFamily: FONT_FAMILY,
           }}
         >
-          {lines.map((line, idx) => {
-            const linePop =
-              idx === 0
-                ? 1
-                : spring({
-                    frame: Math.max(0, frame - line2Delay),
-                    fps,
-                    config: { damping: 16, stiffness: 180 },
-                  });
-            return (
-              <div
-                key={idx}
-                style={{
-                  fontSize: 42,
-                  lineHeight: 1.36,
-                  fontWeight: 900,
-                  color: '#ffffff',
-                  textShadow: '0 4px 14px rgba(0, 0, 0, 0.95)',
-                  opacity: idx === 0 ? 1 : interpolate(linePop, [0, 1], [0.22, 1]),
-                  transform:
-                    idx === 0
-                      ? 'none'
-                      : `translateY(${interpolate(linePop, [0, 1], [10, 0])}px)`,
-                }}
-              >
-                {highlight && line.includes(highlight)
-                  ? line.split(highlight).map((part, pIdx, arr) => (
-                      <React.Fragment key={pIdx}>
-                        {part}
-                        {pIdx < arr.length - 1 && (
-                          <span style={{ color: '#fbbf24' }}>{highlight}</span>
-                        )}
-                      </React.Fragment>
-                    ))
-                  : line}
-              </div>
-            );
-          })}
+          {(() => {
+            const visualLen = (s: string) =>
+              Array.from(s).reduce((acc, ch) => acc + (/[\x20-\x7e]/.test(ch) ? 0.6 : 1), 0);
+            const maxLen = Math.max(1, ...lines.map(visualLen));
+            const autoFontSize = Math.min(42, Math.max(28, Math.floor(815 / maxLen)));
+            const keepSingleLine = maxLen <= 27;
+            return lines.map((line, idx) => {
+              const linePop =
+                idx === 0
+                  ? 1
+                  : spring({
+                      frame: Math.max(0, frame - line2Delay),
+                      fps,
+                      config: { damping: 16, stiffness: 180 },
+                    });
+              return (
+                <div
+                  key={idx}
+                  style={{
+                    fontSize: autoFontSize,
+                    lineHeight: 1.38,
+                    fontWeight: 900,
+                    color: '#ffffff',
+                    whiteSpace: keepSingleLine ? 'nowrap' : 'normal',
+                    textWrap: 'balance',
+                    textShadow: '0 4px 14px rgba(0, 0, 0, 0.95)',
+                    opacity: idx === 0 ? 1 : interpolate(linePop, [0, 1], [0.22, 1]),
+                    transform:
+                      idx === 0
+                        ? 'none'
+                        : `translateY(${interpolate(linePop, [0, 1], [10, 0])}px)`,
+                  }}
+                >
+                  {highlight && line.includes(highlight)
+                    ? line.split(highlight).map((part, pIdx, arr) => (
+                        <React.Fragment key={pIdx}>
+                          {part}
+                          {pIdx < arr.length - 1 && (
+                            <span style={{ color: '#fbbf24' }}>{highlight}</span>
+                          )}
+                        </React.Fragment>
+                      ))
+                    : line}
+                </div>
+              );
+            });
+          })()}
         </div>
       </div>
     </>
