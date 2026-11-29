@@ -382,19 +382,26 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
   const evCompareScene = timeline.scenes.find((s) =>
     s.image.includes('ev_tire_wear_cutaway')
   );
+  const headlightFilmScene = timeline.scenes.find((s) =>
+    s.image.includes('headlight_snow_film_compare')
+  );
 
   const coverCompareImage =
-    evCompareScene?.image || wiperCompareScene?.image || compareScene?.image;
-  const coverLeftLabel = evCompareScene
-    ? 'ガソリン車'
-    : isWiperEpisode
-      ? 'ノーマル（凍結）'
-      : '新品（柔軟）';
-  const coverRightLabel = evCompareScene
-    ? 'EV（高荷重・高トルク）'
-    : isWiperEpisode
-      ? 'スノー（密閉）'
-      : '経年劣化（硬化）';
+    headlightFilmScene?.image || evCompareScene?.image || wiperCompareScene?.image || compareScene?.image;
+  const coverLeftLabel = headlightFilmScene
+    ? '対策なし（着雪）'
+    : evCompareScene
+      ? 'ガソリン車'
+      : isWiperEpisode
+        ? 'ノーマル（凍結）'
+        : '新品（柔軟）';
+  const coverRightLabel = headlightFilmScene
+    ? '防雪フィルム（視界クリア）'
+    : evCompareScene
+      ? 'EV（高荷重・高トルク）'
+      : isWiperEpisode
+        ? 'スノー（密閉）'
+        : '経年劣化（硬化）';
 
   const pickSceneSe = (scene: TimelineScene, idx: number): { file: string; vol: number } => {
     if (idx === 0) return { file: 'audio/se_impact.wav', vol: 0.30 };
