@@ -557,10 +557,21 @@ const MysteryThumbnailCover: React.FC<{ scene: TimelineScene; seriesHeader: stri
     extrapolateRight: 'clamp',
   });
 
+  const bgSrc = scene.image || 'images/mystery/bg_office.jpg';
+  const isCyanTheme = scene.id.startsWith('m05_') || bgSrc.includes('blackout');
+  const isEmeraldTheme = scene.id.startsWith('m06_') || bgSrc.includes('museum');
+  const line2Color = isCyanTheme ? '#38bdf8' : isEmeraldTheme ? '#4ade80' : '#facc15';
+  const eyebrowBg = isCyanTheme ? '#0284c7' : isEmeraldTheme ? '#059669' : '#dc2626';
+  const coverPose = isCyanTheme
+    ? 'images/mystery/cool_think.png'
+    : scene.pose?.startsWith('cool_')
+      ? 'images/mystery/cool_solved.png'
+      : 'images/mystery/detective_point.png';
+
   return (
     <AbsoluteFill
       style={{
-        backgroundColor: '#120a07',
+        backgroundColor: '#070b14',
         fontFamily: FONT_FAMILY,
         overflow: 'hidden',
         opacity: fadeOut,
@@ -568,26 +579,29 @@ const MysteryThumbnailCover: React.FC<{ scene: TimelineScene; seriesHeader: stri
       }}
     >
       <Img
-        src={staticFile('images/mystery/bg_office.jpg')}
+        src={staticFile(bgSrc)}
         style={{
           width: '100%',
           height: '100%',
           objectFit: 'cover',
           transform: `scale(${zoom})`,
-          filter: 'brightness(0.55) contrast(1.15)',
+          filter: 'brightness(0.68) contrast(1.18) saturate(1.15)',
         }}
       />
-      <SpeedLinesOverlay color="rgba(250, 204, 21, 0.25)" opacity={0.65} />
+      <SpeedLinesOverlay
+        color={isCyanTheme ? 'rgba(56, 189, 248, 0.25)' : isEmeraldTheme ? 'rgba(74, 222, 128, 0.22)' : 'rgba(250, 204, 21, 0.25)'}
+        opacity={0.55}
+      />
       <div
         style={{
           position: 'absolute',
           inset: 0,
           background:
-            'linear-gradient(180deg, rgba(12,7,5,0.85) 0%, rgba(12,7,5,0.2) 45%, rgba(12,7,5,0.88) 100%)',
+            'linear-gradient(180deg, rgba(6,10,20,0.84) 0%, rgba(6,10,20,0.16) 46%, rgba(6,10,20,0.88) 100%)',
         }}
       />
 
-      {/* 上部タイトルブロック（極太黒縁取り） */}
+      {/* 上部タイトルブロック（極太黒縁取り・各話別カラー） */}
       <div
         style={{
           position: 'absolute',
@@ -604,7 +618,7 @@ const MysteryThumbnailCover: React.FC<{ scene: TimelineScene; seriesHeader: stri
         <div
           style={{
             padding: '10px 38px',
-            backgroundColor: '#dc2626',
+            backgroundColor: eyebrowBg,
             border: '4px solid #fef08a',
             borderRadius: 16,
             color: '#ffffff',
@@ -620,7 +634,7 @@ const MysteryThumbnailCover: React.FC<{ scene: TimelineScene; seriesHeader: stri
 
         <div
           style={{
-            fontSize: 94,
+            fontSize: 92,
             lineHeight: 1.08,
             fontWeight: 900,
             color: '#ffffff',
@@ -635,13 +649,13 @@ const MysteryThumbnailCover: React.FC<{ scene: TimelineScene; seriesHeader: stri
 
         <div
           style={{
-            fontSize: 112,
+            fontSize: 108,
             lineHeight: 1.06,
             fontWeight: 900,
-            color: '#facc15',
+            color: line2Color,
             WebkitTextStroke: '18px #020617',
             paintOrder: 'stroke fill',
-            textShadow: '0 0 36px rgba(250, 204, 21, 0.9), 0 14px 32px rgba(0,0,0,0.98)',
+            textShadow: `0 0 36px ${line2Color}, 0 14px 32px rgba(0,0,0,0.98)`,
             marginBottom: 16,
           }}
         >
@@ -652,11 +666,12 @@ const MysteryThumbnailCover: React.FC<{ scene: TimelineScene; seriesHeader: stri
           style={{
             padding: '12px 36px',
             backgroundColor: 'rgba(15, 23, 42, 0.94)',
-            border: '4px solid #38bdf8',
+            border: `4px solid ${line2Color}`,
             borderRadius: 999,
             color: '#fde047',
-            fontSize: 44,
+            fontSize: 42,
             fontWeight: 900,
+            whiteSpace: 'nowrap',
             boxShadow: '0 12px 28px rgba(0,0,0,0.85)',
           }}
         >
@@ -664,13 +679,9 @@ const MysteryThumbnailCover: React.FC<{ scene: TimelineScene; seriesHeader: stri
         </div>
       </div>
 
-      {/* 下部中央：探偵キャラ＋（File.01のみ懐中時計） */}
+      {/* 下部中央：探偵キャラ */}
       <Img
-        src={staticFile(
-          scene.pose?.startsWith('cool_')
-            ? 'images/mystery/cool_solved.png'
-            : 'images/mystery/detective_point.png'
-        )}
+        src={staticFile(coverPose)}
         style={{
           position: 'absolute',
           bottom: scene.pose?.startsWith('cool_') ? 0 : 110,
@@ -695,7 +706,7 @@ const MysteryThumbnailCover: React.FC<{ scene: TimelineScene; seriesHeader: stri
             filter: 'drop-shadow(0 16px 32px rgba(250, 204, 21, 0.55))',
           }}
         />
-      ) : scene.image && !scene.image.includes('bg_office') ? (
+      ) : scene.image && !scene.image.includes('/bg_') ? (
         <div
           style={{
             position: 'absolute',
@@ -727,7 +738,7 @@ const ForensicClueBoard: React.FC<{ scene: TimelineScene; accent?: string }> = (
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const pop = spring({ frame, fps, config: { damping: 14, stiffness: 150 } });
-  const hasPhoto = Boolean(scene.image && !scene.image.includes('bg_office'));
+  const hasPhoto = Boolean(scene.image && !scene.image.includes('/bg_'));
   const points = scene.points || [];
 
   return (
@@ -946,15 +957,15 @@ export const MysteryChibiVideo: React.FC<Props> = ({ timeline }) => {
       {/* BGM */}
       <Audio src={staticFile('audio/bgm_documentary.wav')} volume={0.14} loop />
 
-      {/* 探偵事務所の背景 */}
+      {/* 各話専用の事件現場背景 */}
       <Img
-        src={staticFile('images/mystery/bg_office.jpg')}
+        src={staticFile(firstScene?.image || 'images/mystery/bg_office.jpg')}
         style={{
           width: '100%',
           height: '100%',
           objectFit: 'cover',
           transform: `scale(${bgZoom})`,
-          filter: 'brightness(0.72) contrast(1.06)',
+          filter: 'brightness(0.76) contrast(1.08)',
         }}
       />
       <div
