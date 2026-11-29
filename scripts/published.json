@@ -7,6 +7,7 @@
     "scripts/05_winter_battery_dead.json",
     "scripts/06_winter_engine_warmup.json",
     "scripts/06b_ev_tire_wear_fast.json",
-    "scripts/07_winter_washer_fluid.json"
+    "scripts/07_winter_washer_fluid.json",
+    "scripts/07b_carmate_headlight_snow_film.json"
   ]
 }
