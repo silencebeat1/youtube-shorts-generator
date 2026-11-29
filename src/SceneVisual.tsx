@@ -553,56 +553,68 @@ const ShortsTitleCard: React.FC<{ titleCard: TitleCardData }> = ({ titleCard }) 
       </div>
 
       {/* メインインパクトタイトルカード */}
-      <div
-        style={{
-          width: '100%',
-          padding: '38px 30px',
-          borderRadius: 32,
-          backgroundColor: 'rgba(6, 13, 26, 0.82)',
-          border: '3px solid rgba(56, 189, 248, 0.78)',
-          boxShadow: '0 24px 70px rgba(0, 0, 0, 0.72)',
-        }}
-      >
-        <div
-          style={{
-            fontSize: 74,
-            lineHeight: 1.18,
-            fontWeight: 900,
-            color: '#ffffff',
-            textShadow: '0 6px 20px rgba(0, 0, 0, 0.95)',
-            marginBottom: 14,
-          }}
-        >
-          {titleCard.line1}
-        </div>
-        <div
-          style={{
-            fontSize: 64,
-            lineHeight: 1.2,
-            fontWeight: 900,
-            color: '#e0f2fe',
-            textShadow: '0 5px 16px rgba(0, 0, 0, 0.95)',
-            marginBottom: 20,
-          }}
-        >
-          {titleCard.line2}
-        </div>
-        <div
-          style={{
-            display: 'inline-block',
-            padding: '12px 30px',
-            borderRadius: 18,
-            background: 'linear-gradient(90deg, #f59e0b, #fbbf24)',
-            color: '#0f172a',
-            fontSize: 66,
-            lineHeight: 1.15,
-            fontWeight: 900,
-            boxShadow: '0 10px 32px rgba(251, 191, 36, 0.45)',
-          }}
-        >
-          {titleCard.accent}
-        </div>
-      </div>
+      {(() => {
+        const vLen = (s: string) =>
+          Array.from(s).reduce((acc, ch) => acc + (/[\x20-\x7e]/.test(ch) ? 0.6 : 1), 0);
+        const f1 = Math.min(74, Math.max(42, Math.floor(810 / Math.max(1, vLen(titleCard.line1)))));
+        const f2 = Math.min(64, Math.max(38, Math.floor(810 / Math.max(1, vLen(titleCard.line2)))));
+        const fAccent = Math.min(62, Math.max(34, Math.floor(750 / Math.max(1, vLen(titleCard.accent)))));
+        return (
+          <div
+            style={{
+              width: '100%',
+              padding: '38px 26px',
+              borderRadius: 32,
+              backgroundColor: 'rgba(6, 13, 26, 0.82)',
+              border: '3px solid rgba(56, 189, 248, 0.78)',
+              boxShadow: '0 24px 70px rgba(0, 0, 0, 0.72)',
+            }}
+          >
+            <div
+              style={{
+                fontSize: f1,
+                lineHeight: 1.18,
+                fontWeight: 900,
+                color: '#ffffff',
+                whiteSpace: 'nowrap',
+                textShadow: '0 6px 20px rgba(0, 0, 0, 0.95)',
+                marginBottom: 14,
+              }}
+            >
+              {titleCard.line1}
+            </div>
+            <div
+              style={{
+                fontSize: f2,
+                lineHeight: 1.2,
+                fontWeight: 900,
+                color: '#e0f2fe',
+                whiteSpace: 'nowrap',
+                textShadow: '0 5px 16px rgba(0, 0, 0, 0.95)',
+                marginBottom: 20,
+              }}
+            >
+              {titleCard.line2}
+            </div>
+            <div
+              style={{
+                display: 'inline-block',
+                padding: '12px 28px',
+                borderRadius: 18,
+                background: 'linear-gradient(90deg, #f59e0b, #fbbf24)',
+                color: '#0f172a',
+                fontSize: fAccent,
+                lineHeight: 1.18,
+                fontWeight: 900,
+                whiteSpace: 'nowrap',
+                boxShadow: '0 10px 32px rgba(251, 191, 36, 0.45)',
+              }}
+            >
+              {titleCard.accent}
+            </div>
+          </div>
+        );
+      })()}
     </div>
   );
 };
@@ -648,7 +660,7 @@ const OutroCtaCard: React.FC = () => {
             letterSpacing: 1.5,
           }}
         >
-          ✔ 溝の深さ ＆ ゴムの硬さをチェック！
+          ✔ 今日のポイントを忘れずチェック！
         </div>
         <div
           style={{
