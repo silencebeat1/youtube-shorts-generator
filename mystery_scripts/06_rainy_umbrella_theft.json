@@ -4,7 +4,7 @@
     "template": "mystery_chibi",
     "series_header": "【1分ミステリー】",
     "episode_subtitle": "豪雨の美術館・雨宿りの男の嘘",
-    "title": "【1分ミステリー】土砂降りの夜の美術館盗難…「今入ったばかり」という男の嘘を見抜けるか？ #Shorts",
+    "title": "【一瞬で見抜けるか？】土砂降りの夜の美術館盗難…「今入ったばかり」という男の致命的な嘘 #Shorts",
     "description": "【1分ミステリー File.06：豪雨の美術館と濡れた傘】\n土砂降りの夜、美術館から名画が消えた。\nロビーで見つかった男は「今、外から雨宿りで入ったばかりだ」と主張したが、探偵は足元を一目見て嘘を見抜いた！\n一体どこに矛盾があったのか？\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n次回の事件（File.07）もお見逃しなく！チャンネル登録よろしくお願いします。\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #謎解き #ミステリー #クイズ #1分ミステリー探偵局 #Shorts",
     "tags": ["1分ミステリー", "推理", "謎解き", "ミステリー", "クイズ", "1分ミステリー探偵局", "Shorts"],
     "fps": 30,
@@ -15,22 +15,22 @@
     "speaker_id": 13,
     "speaker_name": "青山龍星",
     "style_name": "ノーマル",
-    "speedScale": 1.16,
+    "speedScale": 1.22,
     "pitchScale": 0.0,
-    "intonationScale": 1.08,
+    "intonationScale": 1.1,
     "prePhonemeLength": 0.05,
     "postPhonemeLength": 0.1,
-    "padding_sec": 0.2
+    "padding_sec": 0.16
   },
   "scenes": [
     {
       "id": "m06_hook",
       "badge": "File.06 豪雨の美術館事件",
-      "narration": "1分ミステリー、ファイル6。土砂降りの夜、閉館直後の美術館から名画が盗まれた。警備員がロビーで見つけた男はこう言った。「さっき外から雨宿りで入ったばかりです。ほら、傘立てに濡れた傘もありますよ」と。",
-      "telop": "土砂降りの夜、美術館から名画が消えた…\n「今外から入ったばかり」という男の嘘とは！？",
-      "highlight": "今外から入ったばかり",
+      "narration": "一瞬で見抜けるか？土砂降りの夜、美術館から名画が消えた。ロビーにいた男は「今、外から雨宿りで入ったばかりだ」と言い、濡れた傘を指差した。だがそれは真っ赤な嘘だった。",
+      "telop": "一瞬で見抜けるか？土砂降りの夜の美術館盗難…\n「今外から入ったばかり」という男の真っ赤な嘘とは！？",
+      "highlight": "一瞬で見抜けるか？",
       "visual_type": "hook_ice",
-      "image": "images/mystery/bg_office.jpg",
+      "image": "images/mystery/bg_rainy_museum.jpg",
       "pose": "cool_explain",
       "stage": "clue_board",
       "points": [
@@ -39,7 +39,7 @@
         "入口の傘立てにある濡れた傘を指差して主張"
       ],
       "title_card": {
-        "eyebrow": "🔍 1分ミステリー File.06",
+        "eyebrow": "🌧️ 一瞬で見抜けるか？ File.06",
         "line1": "豪雨の美術館盗難",
         "line2": "雨宿りの男の嘘",
         "accent": "5秒で矛盾を見抜けるか？"
@@ -48,11 +48,11 @@
     {
       "id": "m06_clue",
       "badge": "探偵が見た決定的な違和感",
-      "narration": "だが私は男の足元と大理石の床を一目見て、嘘だと確信した。傘立てには確かに濡れた傘がある。しかし、男の革靴の裏も、ズボンの裾も、歩いた跡の床も、ある異様な状態だったのだ。さあ、5秒で考えてみてくれ。",
+      "narration": "私は男の足元と大理石の床を一目見て嘘だと確信した。傘立てには確かに濡れた傘がある。しかし、男の革靴の裏もズボンの裾も、歩いた跡の床も、ある異様な状態だったのだ。さあ、5秒で考えてみてくれ。",
       "telop": "濡れた傘はあるのに、男の足元と床に決定的な違和感…\nあなたは気づいただろうか？",
       "highlight": "男の足元と床",
       "visual_type": "summer_cons_heat",
-      "image": "images/mystery/bg_office.jpg",
+      "image": "images/mystery/bg_rainy_museum.jpg",
       "pose": "cool_think",
       "stage": "clue_board",
       "points": [
@@ -69,7 +69,7 @@
       "telop": "なぜ男は濡れた傘を証拠に出したのに嘘がバレた？\n答えがわかったらコメント欄へ！",
       "highlight": "嘘がバレた？",
       "visual_type": "summer_cons_rain",
-      "image": "images/mystery/bg_office.jpg",
+      "image": "images/mystery/bg_rainy_museum.jpg",
       "pose": "cool_point",
       "stage": "countdown",
       "burst_text": "嘘を見抜け！",
@@ -78,11 +78,11 @@
     {
       "id": "m06_reveal",
       "badge": "真相解明",
-      "narration": "時間切れだ。答えは「靴も床も一切濡れていなかった」ことだ。豪雨の中を歩いてきたなら、傘を差していても靴底やズボンの裾は必ず濡れ、大理石の床に足跡が付く。男は閉館前から館内に潜み、他人の濡れた傘を自分のものだと偽ったのだ。",
+      "narration": "時間切れだ。答えは「靴も床も一切濡れていなかった」ことだ。豪雨の中を歩いてきたなら、傘を差していても靴底やズボンの裾は必ず濡れる。男は閉館前から館内に潜み、他人の濡れた傘を偽装したのだ。",
       "telop": "豪雨なのに「靴も床も完全に乾いていた」！\n閉館前から館内に潜み、他人の傘を偽装した犯人だ！",
       "highlight": "靴も床も完全に乾いていた",
       "visual_type": "summer_pros",
-      "image": "images/mystery/bg_office.jpg",
+      "image": "images/mystery/bg_rainy_museum.jpg",
       "pose": "cool_point",
       "stage": "reveal_board",
       "burst_text": "犯人判明！",
@@ -100,13 +100,13 @@
       "telop": "あなたは5秒以内に見抜けただろうか？\n次回 File.07 もお見逃しなく！チャンネル登録よろしく",
       "highlight": "チャンネル登録よろしく",
       "visual_type": "outro_cta",
-      "image": "images/mystery/bg_office.jpg",
+      "image": "images/mystery/bg_rainy_museum.jpg",
       "pose": "cool_solved",
       "stage": "solved",
       "burst_text": "事件解決！",
       "sub_text": "次回 File.07 もお見逃しなく！",
       "voice_override": {
-        "speedScale": 1.14,
+        "speedScale": 1.18,
         "pitchScale": -0.01,
         "intonationScale": 1.12
       }
