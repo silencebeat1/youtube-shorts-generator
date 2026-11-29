@@ -872,7 +872,7 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
         }}
       />
 
-      {/* 下部セーフゾーン・くっきりテロップ */}
+      {/* 下部セーフゾーン・くっきりテロップ（1文字折り返し防止の自動サイズ調整） */}
       <div
         style={{
           position: 'absolute',
@@ -882,37 +882,46 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
           backgroundColor: 'rgba(15, 23, 42, 0.92)',
           border: '4px solid #facc15',
           borderRadius: 22,
-          padding: '18px 24px',
+          padding: '18px 22px',
           boxShadow: '0 14px 36px rgba(0,0,0,0.85)',
           zIndex: 30,
         }}
       >
-        {lines.map((line, i) => {
-          const parts = hl && line.includes(hl) ? line.split(hl) : [line];
-          return (
-            <div
-              key={i}
-              style={{
-                fontSize: 38,
-                fontWeight: 900,
-                color: '#ffffff',
-                lineHeight: 1.38,
-                textAlign: 'center',
-                textShadow: '0 3px 8px rgba(0,0,0,0.95)',
-              }}
-            >
-              {parts.length === 1 ? (
-                line
-              ) : (
-                <>
-                  {parts[0]}
-                  <span style={{ color: '#fde047', fontSize: 42 }}>{hl}</span>
-                  {parts.slice(1).join(hl)}
-                </>
-              )}
-            </div>
-          );
-        })}
+        {(() => {
+          const vLen = (s: string) =>
+            Array.from(s).reduce((acc, ch) => acc + (/[\x20-\x7e]/.test(ch) ? 0.6 : 1), 0);
+          const maxLen = Math.max(1, ...lines.map(vLen));
+          const autoSize = Math.min(38, Math.max(26, Math.floor(830 / maxLen)));
+          const keepSingle = maxLen <= 28;
+          return lines.map((line, i) => {
+            const parts = hl && line.includes(hl) ? line.split(hl) : [line];
+            return (
+              <div
+                key={i}
+                style={{
+                  fontSize: autoSize,
+                  fontWeight: 900,
+                  color: '#ffffff',
+                  lineHeight: 1.38,
+                  textAlign: 'center',
+                  whiteSpace: keepSingle ? 'nowrap' : 'normal',
+                  textWrap: 'balance',
+                  textShadow: '0 3px 8px rgba(0,0,0,0.95)',
+                }}
+              >
+                {parts.length === 1 ? (
+                  line
+                ) : (
+                  <>
+                    {parts[0]}
+                    <span style={{ color: '#fde047', fontSize: autoSize + 3 }}>{hl}</span>
+                    {parts.slice(1).join(hl)}
+                  </>
+                )}
+              </div>
+            );
+          });
+        })()}
       </div>
     </AbsoluteFill>
   );
