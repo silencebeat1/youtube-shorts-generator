@@ -366,24 +366,24 @@ const TelopOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
       <div
         style={{
           position: 'absolute',
-          bottom: 530,
-          left: 48,
-          right: 148,
+          bottom: 525,
+          left: 36,
+          right: 136,
           display: 'flex',
           flexDirection: 'column',
           alignItems: 'center',
-          transform: `translateY(${interpolate(pop, [0, 1], [18, 0])}px)`,
+          transform: `scale(${interpolate(pop, [0, 1], [1.22, 1])})`,
           opacity: interpolate(pop, [0, 1], [0, 1]),
         }}
       >
         <div
           style={{
             width: '100%',
-            padding: '22px 24px',
+            padding: '22px 22px',
             borderRadius: 22,
-            backgroundColor: 'rgba(6, 13, 26, 0.88)',
-            border: '2px solid rgba(255, 255, 255, 0.18)',
-            boxShadow: '0 14px 40px rgba(0, 0, 0, 0.65)',
+            backgroundColor: 'rgba(6, 13, 26, 0.92)',
+            border: '3px solid rgba(251, 191, 36, 0.55)',
+            boxShadow: '0 14px 40px rgba(0, 0, 0, 0.78)',
             textAlign: 'center',
             fontFamily: FONT_FAMILY,
           }}
@@ -392,7 +392,7 @@ const TelopOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
             const visualLen = (s: string) =>
               Array.from(s).reduce((acc, ch) => acc + (/[\x20-\x7e]/.test(ch) ? 0.6 : 1), 0);
             const maxLen = Math.max(1, ...lines.map(visualLen));
-            const autoFontSize = Math.min(42, Math.max(28, Math.floor(815 / maxLen)));
+            const autoFontSize = Math.min(48, Math.max(32, Math.floor(855 / maxLen)));
             const keepSingleLine = maxLen <= 27;
             return lines.map((line, idx) => {
               const linePop =
@@ -401,24 +401,26 @@ const TelopOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
                   : spring({
                       frame: Math.max(0, frame - line2Delay),
                       fps,
-                      config: { damping: 16, stiffness: 180 },
+                      config: { damping: 10, stiffness: 260 },
                     });
               return (
                 <div
                   key={idx}
                   style={{
                     fontSize: autoFontSize,
-                    lineHeight: 1.38,
+                    lineHeight: 1.36,
                     fontWeight: 900,
                     color: '#ffffff',
                     whiteSpace: keepSingleLine ? 'nowrap' : 'normal',
                     textWrap: 'balance',
-                    textShadow: '0 4px 14px rgba(0, 0, 0, 0.95)',
-                    opacity: idx === 0 ? 1 : interpolate(linePop, [0, 1], [0.22, 1]),
+                    WebkitTextStroke: '3px #020617',
+                    paintOrder: 'stroke fill',
+                    textShadow: '0 4px 14px rgba(0, 0, 0, 0.98)',
+                    opacity: idx === 0 ? 1 : interpolate(linePop, [0, 1], [0.18, 1]),
                     transform:
                       idx === 0
                         ? 'none'
-                        : `translateY(${interpolate(linePop, [0, 1], [10, 0])}px)`,
+                        : `scale(${interpolate(linePop, [0, 1], [1.26, 1])})`,
                   }}
                 >
                   {highlight && line.includes(highlight)
@@ -426,7 +428,7 @@ const TelopOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
                         <React.Fragment key={pIdx}>
                           {part}
                           {pIdx < arr.length - 1 && (
-                            <span style={{ color: '#fbbf24' }}>{highlight}</span>
+                            <span style={{ color: '#fde047' }}>{highlight}</span>
                           )}
                         </React.Fragment>
                       ))
