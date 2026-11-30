@@ -9,6 +9,7 @@
     "scripts/06b_ev_tire_wear_fast.json",
     "scripts/07_winter_washer_fluid.json",
     "scripts/07b_carmate_headlight_snow_film.json",
-    "scripts/08_windshield_hot_water_ng.json"
+    "scripts/08_windshield_hot_water_ng.json",
+    "scripts/09_tire_air_pressure_winter.json"
   ]
 }
