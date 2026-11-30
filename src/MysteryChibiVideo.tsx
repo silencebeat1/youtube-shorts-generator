@@ -601,11 +601,11 @@ const MysteryThumbnailCover: React.FC<{ scene: TimelineScene; seriesHeader: stri
         }}
       />
 
-      {/* 上部タイトルブロック（極太黒縁取り・各話別カラー） */}
+      {/* 中央タイトルブロック（極太黒縁取り・各話別カラー） */}
       <div
         style={{
           position: 'absolute',
-          top: 150,
+          top: 460,
           left: 36,
           right: 36,
           display: 'flex',
@@ -613,6 +613,7 @@ const MysteryThumbnailCover: React.FC<{ scene: TimelineScene; seriesHeader: stri
           alignItems: 'center',
           textAlign: 'center',
           transform: 'rotate(-3.5deg)',
+          zIndex: 20,
         }}
       >
         <div
