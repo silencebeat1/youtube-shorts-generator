@@ -745,20 +745,20 @@ const ForensicClueBoard: React.FC<{ scene: TimelineScene; accent?: string }> = (
     <div
       style={{
         position: 'absolute',
-        left: 32,
-        top: 390,
-        width: 575,
+        left: 36,
+        right: 36,
+        top: 295,
         backgroundColor: 'rgba(15, 23, 42, 0.94)',
         border: `5px solid ${accent}`,
-        borderRadius: 24,
-        padding: '18px 20px 22px',
-        boxShadow: '0 22px 50px rgba(0,0,0,0.82)',
+        borderRadius: 26,
+        padding: '22px 26px 26px',
+        boxShadow: '0 22px 50px rgba(0,0,0,0.85)',
         transform: `scale(${pop})`,
         fontFamily: FONT_FAMILY,
         display: 'flex',
         flexDirection: 'column',
-        gap: 14,
-        zIndex: 12,
+        gap: 16,
+        zIndex: 18,
       }}
     >
       <div
@@ -767,9 +767,9 @@ const ForensicClueBoard: React.FC<{ scene: TimelineScene; accent?: string }> = (
           backgroundColor: accent === '#ef4444' ? '#dc2626' : '#0f172a',
           color: accent === '#ef4444' ? '#ffffff' : accent,
           border: `3px solid ${accent}`,
-          borderRadius: 12,
-          padding: '6px 18px',
-          fontSize: 26,
+          borderRadius: 14,
+          padding: '8px 22px',
+          fontSize: 34,
           fontWeight: 900,
           letterSpacing: 1,
         }}
@@ -781,8 +781,8 @@ const ForensicClueBoard: React.FC<{ scene: TimelineScene; accent?: string }> = (
         <div
           style={{
             width: '100%',
-            height: 290,
-            borderRadius: 16,
+            height: 310,
+            borderRadius: 18,
             overflow: 'hidden',
             border: '3px solid rgba(255,255,255,0.22)',
           }}
@@ -795,19 +795,20 @@ const ForensicClueBoard: React.FC<{ scene: TimelineScene; accent?: string }> = (
       )}
 
       {points.length > 0 && (
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
           {points.map((pt, idx) => (
             <div
               key={idx}
               style={{
-                backgroundColor: 'rgba(255, 255, 255, 0.08)',
-                borderLeft: `6px solid ${accent}`,
-                borderRadius: 10,
-                padding: '10px 14px',
-                fontSize: 26,
-                fontWeight: 800,
+                backgroundColor: 'rgba(255, 255, 255, 0.10)',
+                borderLeft: `8px solid ${accent}`,
+                borderRadius: 12,
+                padding: '13px 18px',
+                fontSize: 36,
+                fontWeight: 900,
                 color: '#f8fafc',
-                lineHeight: 1.38,
+                lineHeight: 1.36,
+                textWrap: 'balance',
               }}
             >
               {pt}
