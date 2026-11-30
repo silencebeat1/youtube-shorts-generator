@@ -56,7 +56,7 @@ const ThumbnailCover: React.FC<{
         opacity: fadeOut,
       }}
     >
-      {/* 背景実写写真（コントラスト強め・ダークシネマ加工） */}
+      {/* 背景実写写真（明るめ・鮮やかで文字が立体的に浮き出るバランス） */}
       <Img
         src={staticFile(scene.image)}
         style={{
@@ -64,104 +64,176 @@ const ThumbnailCover: React.FC<{
           height: '100%',
           objectFit: 'cover',
           transform: `scale(${zoom})`,
-          filter: 'brightness(0.38) contrast(1.25) saturate(1.2)',
+          filter: 'brightness(0.62) contrast(1.18) saturate(1.18)',
         }}
       />
 
-      {/* ネオンアクセントの放射状グラデーション＋濃いビネット */}
+      {/* 軽めのシネマビネット（写真を活かしつつ文字を目立たせる） */}
       <div
         style={{
           position: 'absolute',
           inset: 0,
           background:
-            'radial-gradient(circle at 20% 25%, rgba(236,72,153,0.28) 0%, transparent 48%), radial-gradient(circle at 82% 68%, rgba(163,230,53,0.22) 0%, transparent 52%), linear-gradient(180deg, rgba(4,7,15,0.86) 0%, rgba(4,7,15,0.35) 38%, rgba(4,7,15,0.58) 70%, rgba(4,7,15,0.96) 100%)',
+            'linear-gradient(180deg, rgba(4,7,15,0.62) 0%, rgba(4,7,15,0.16) 42%, rgba(4,7,15,0.45) 72%, rgba(4,7,15,0.92) 100%)',
         }}
       />
 
-      {/* 斜めダイナミック・ネオンポップ タイポグラフィブロック */}
-      <div
-        style={{
-          position: 'absolute',
-          top: 155,
-          left: 36,
-          right: 36,
-          display: 'flex',
-          flexDirection: 'column',
-          alignItems: 'center',
-          textAlign: 'center',
-          transform: 'rotate(-4.5deg) skewX(-5deg)',
-        }}
-      >
-        {/* 上部・斜め黒帯＋ネオンライム枠リボン */}
-        <div
-          style={{
-            padding: '12px 44px',
-            backgroundColor: 'rgba(5, 8, 18, 0.94)',
-            border: '4px solid #a3e635',
-            boxShadow: '0 0 28px rgba(163, 230, 53, 0.65), 0 10px 26px rgba(0,0,0,0.9)',
-            color: '#ffffff',
-            fontSize: 44,
-            fontWeight: 900,
-            letterSpacing: 3,
-            marginBottom: 18,
-          }}
-        >
-          {titleCard.eyebrow}
-        </div>
+      {/* テレビ番組・リール風 三重フチ飛び出しタイトルブロック */}
+      {(() => {
+        const vLen = (s: string) =>
+          Array.from(s).reduce((acc, ch) => acc + (/[\x20-\x7e]/.test(ch) ? 0.62 : 1), 0);
+        const f1 = Math.min(116, Math.max(66, Math.floor(880 / Math.max(1, vLen(titleCard.line1)))));
+        const f2 = Math.min(122, Math.max(68, Math.floor(890 / Math.max(1, vLen(titleCard.line2)))));
+        const f3 = Math.min(76, Math.max(46, Math.floor(840 / Math.max(1, vLen(titleCard.accent)))));
 
-        {/* 1行目：ネオンピンク発光＋極太ブラックアウトライン */}
-        <div
-          style={{
-            fontSize: 98,
-            lineHeight: 1.08,
+        const StickerLine: React.FC<{
+          text: string;
+          fontSize: number;
+          fillStyle: React.CSSProperties;
+          outerColor?: string;
+        }> = ({ text, fontSize, fillStyle, outerColor = '#ec4899' }) => {
+          const sPink = Math.round(fontSize * 0.34);
+          const sWhite = Math.round(fontSize * 0.22);
+          const sBlack = Math.round(fontSize * 0.11);
+          const baseLayer: React.CSSProperties = {
+            fontSize,
+            lineHeight: 1.06,
             fontWeight: 900,
-            color: '#ff3b7f',
-            WebkitTextStroke: '14px #020617',
-            paintOrder: 'stroke fill',
-            textShadow:
-              '0 0 6px #020617, 4px 4px 0 #020617, -3px -3px 0 #020617, 0 0 28px rgba(255, 59, 127, 0.95), 0 12px 28px rgba(0, 0, 0, 0.98)',
-            marginBottom: 8,
-          }}
-        >
-          {titleCard.line1}
-        </div>
+            whiteSpace: 'nowrap',
+            letterSpacing: -1,
+            fontFamily: FONT_FAMILY,
+          };
+          return (
+            <div style={{ position: 'relative', display: 'inline-block' }}>
+              {/* 層1：最外周ピンク発光ステッカー縁 */}
+              <div
+                style={{
+                  ...baseLayer,
+                  color: outerColor,
+                  WebkitTextStroke: `${sPink}px ${outerColor}`,
+                  paintOrder: 'stroke fill',
+                  filter: `drop-shadow(0 12px 24px rgba(0,0,0,0.88)) drop-shadow(0 0 18px ${outerColor})`,
+                }}
+              >
+                {text}
+              </div>
+              {/* 層2：くっきり白ステッカー縁 */}
+              <div
+                style={{
+                  ...baseLayer,
+                  position: 'absolute',
+                  inset: 0,
+                  color: '#ffffff',
+                  WebkitTextStroke: `${sWhite}px #ffffff`,
+                  paintOrder: 'stroke fill',
+                }}
+              >
+                {text}
+              </div>
+              {/* 層3：極太ジェットブラック縁 */}
+              <div
+                style={{
+                  ...baseLayer,
+                  position: 'absolute',
+                  inset: 0,
+                  color: '#090d16',
+                  WebkitTextStroke: `${sBlack}px #090d16`,
+                  paintOrder: 'stroke fill',
+                }}
+              >
+                {text}
+              </div>
+              {/* 層4：前面カラー／グラデーション文字本体 */}
+              <div
+                style={{
+                  ...baseLayer,
+                  position: 'absolute',
+                  inset: 0,
+                  ...fillStyle,
+                }}
+              >
+                {text}
+              </div>
+            </div>
+          );
+        };
 
-        {/* 2行目：超特大エレクトリックライム＋極太ブラックアウトライン */}
-        <div
-          style={{
-            fontSize: 118,
-            lineHeight: 1.05,
-            fontWeight: 900,
-            color: '#d9f99d',
-            WebkitTextStroke: '18px #020617',
-            paintOrder: 'stroke fill',
-            textShadow:
-              '0 0 8px #020617, 5px 5px 0 #020617, -3px -3px 0 #020617, 0 0 36px rgba(163, 230, 53, 0.95), 0 14px 32px rgba(0, 0, 0, 0.98)',
-            marginBottom: 18,
-          }}
-        >
-          {titleCard.line2}
-        </div>
+        return (
+          <div
+            style={{
+              position: 'absolute',
+              top: 195,
+              left: 24,
+              right: 24,
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              textAlign: 'center',
+              transform: 'rotate(-5.5deg) skewX(-7deg)',
+            }}
+          >
+            {/* 背面の黄色スピード筆スラッシュ（SVG） */}
+            <svg
+              width="1020"
+              height="430"
+              viewBox="0 0 1020 430"
+              style={{
+                position: 'absolute',
+                top: -22,
+                left: 6,
+                pointerEvents: 'none',
+                overflow: 'visible',
+              }}
+            >
+              <polygon points="35,95 985,35 955,118 15,155" fill="#facc15" opacity="0.92" />
+              <polygon points="10,215 1005,150 980,248 25,295" fill="#ec4899" opacity="0.78" />
+              <polygon points="75,325 945,270 915,345 55,382" fill="#fde047" opacity="0.92" />
+              {/* 左上の飛び出し漫画アクセント3本 */}
+              <polygon points="10,50 72,72 56,92" fill="#ffffff" stroke="#ec4899" strokeWidth="7" />
+              <polygon points="35,12 88,52 68,66" fill="#ffffff" stroke="#ec4899" strokeWidth="7" />
+              <polygon points="-8,96 58,100 50,122" fill="#ffffff" stroke="#ec4899" strokeWidth="7" />
+              {/* 右下の飛び出し漫画アクセント3本 */}
+              <polygon points="995,285 935,272 945,250" fill="#ffffff" stroke="#ec4899" strokeWidth="7" />
+              <polygon points="985,335 928,302 942,284" fill="#ffffff" stroke="#ec4899" strokeWidth="7" />
+              <polygon points="948,370 912,322 932,310" fill="#fde047" stroke="#ec4899" strokeWidth="7" />
+            </svg>
 
-        {/* 下部・斜め黒帯ハイライトバー */}
-        <div
-          style={{
-            padding: '14px 42px',
-            backgroundColor: 'rgba(5, 8, 18, 0.96)',
-            borderTop: '4px solid #22d3ee',
-            borderBottom: '4px solid #f43f5e',
-            boxShadow: '0 14px 36px rgba(0,0,0,0.92)',
-            color: '#facc15',
-            WebkitTextStroke: '6px #020617',
-            paintOrder: 'stroke fill',
-            fontSize: 54,
-            fontWeight: 900,
-            letterSpacing: 2,
-          }}
-        >
-          {titleCard.accent}
-        </div>
-      </div>
+            {/* 1段目：ビビッドイエロー */}
+            <div style={{ marginBottom: 4 }}>
+              <StickerLine
+                text={titleCard.line1}
+                fontSize={f1}
+                fillStyle={{ color: '#fde047' }}
+                outerColor="#ec4899"
+              />
+            </div>
+
+            {/* 2段目：イエロー→オレンジ→ホットピンクの縦グラデーション */}
+            <div style={{ marginBottom: 10 }}>
+              <StickerLine
+                text={titleCard.line2}
+                fontSize={f2}
+                fillStyle={{
+                  background: 'linear-gradient(180deg, #fef08a 0%, #fb923c 48%, #f43f5e 100%)',
+                  WebkitBackgroundClip: 'text',
+                  WebkitTextFillColor: 'transparent',
+                }}
+                outerColor="#ec4899"
+              />
+            </div>
+
+            {/* 3段目：くっきりホワイト */}
+            <div>
+              <StickerLine
+                text={titleCard.accent}
+                fontSize={f3}
+                fillStyle={{ color: '#ffffff' }}
+                outerColor="#ec4899"
+              />
+            </div>
+          </div>
+        );
+      })()}
 
       {/* 下部：3D断面インセット＋Meritorわんちゃんキャラ */}
       <div
