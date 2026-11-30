@@ -19,7 +19,7 @@ interface Props {
 const FONT_FAMILY =
   '"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif';
 
-const COVER_FRAMES = 45; // 冒頭 1.5秒
+const COVER_FRAMES = 75; // 冒頭 2.5秒（タイトルをしっかり読み切れる長さ）
 
 const POSE_MAP: Record<string, string> = {
   explain: 'images/mystery/detective_explain.png',
