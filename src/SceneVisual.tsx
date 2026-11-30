@@ -413,20 +413,21 @@ const PointsCard: React.FC<{ points: string[]; isPros: boolean }> = ({
     <div
       style={{
         position: 'absolute',
-        top: 875,
-        left: 60,
-        right: 148,
+        top: 835,
+        left: 40,
+        right: 120,
         display: 'flex',
         flexDirection: 'column',
-        gap: 12,
+        gap: 14,
       }}
     >
       {points.map((pt, i) => {
         const pop = spring({
           frame: frame - i * 8,
           fps,
-          config: { damping: 16, stiffness: 140 },
+          config: { damping: 11, stiffness: 260 },
         });
+        const slamScale = interpolate(pop, [0, 1], [1.22, 1]);
         return (
           <div
             key={i}
@@ -434,18 +435,29 @@ const PointsCard: React.FC<{ points: string[]; isPros: boolean }> = ({
               display: 'flex',
               alignItems: 'center',
               gap: 16,
-              padding: '16px 24px',
+              padding: '16px 22px',
               borderRadius: 18,
-              backgroundColor: 'rgba(15, 23, 42, 0.9)',
-              borderLeft: `8px solid ${accent}`,
+              backgroundColor: 'rgba(10, 18, 36, 0.93)',
+              border: `2px solid ${accent}`,
+              borderLeft: `10px solid ${accent}`,
+              boxShadow: '0 12px 28px rgba(0, 0, 0, 0.72)',
               opacity: interpolate(pop, [0, 1], [0, 1]),
-              transform: `translateY(${interpolate(pop, [0, 1], [24, 0])}px)`,
+              transform: `scale(${slamScale})`,
             }}
           >
-            <span style={{ color: accent, fontSize: 32, fontWeight: 900 }}>
+            <span style={{ color: accent, fontSize: 38, fontWeight: 900, flexShrink: 0 }}>
               {icon}
             </span>
-            <span style={{ color: '#f8fafc', fontSize: 28, fontWeight: 700 }}>
+            <span
+              style={{
+                color: '#ffffff',
+                fontSize: 35,
+                lineHeight: 1.32,
+                fontWeight: 900,
+                textWrap: 'balance',
+                textShadow: '0 3px 10px rgba(0,0,0,0.9)',
+              }}
+            >
               {pt}
             </span>
           </div>
