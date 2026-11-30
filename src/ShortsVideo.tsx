@@ -162,7 +162,7 @@ const ThumbnailCover: React.FC<{
           <div
             style={{
               position: 'absolute',
-              top: 195,
+              top: compareImage ? 440 : 640,
               left: 24,
               right: 24,
               display: 'flex',
@@ -170,6 +170,7 @@ const ThumbnailCover: React.FC<{
               alignItems: 'center',
               textAlign: 'center',
               transform: 'rotate(-5.5deg) skewX(-7deg)',
+              zIndex: 20,
             }}
           >
             {/* 背面の黄色スピード筆スラッシュ（SVG） */}
