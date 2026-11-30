@@ -21,7 +21,7 @@ interface Props {
 const FONT_FAMILY =
   '"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif';
 
-const COVER_FRAMES = 45; // 冒頭 1.5秒（サムネ視認性・自動選出＆離脱防止の黄金バランス）
+const COVER_FRAMES = 75; // 冒頭 2.5秒（3行タイトルをしっかり読み切れる長さ＆サムネ自動選出も有利）
 
 const ThumbnailCover: React.FC<{
   scene: TimelineScene;
