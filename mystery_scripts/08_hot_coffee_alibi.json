@@ -1,0 +1,115 @@
+{
+  "video_meta": {
+    "id": "mystery_file08_hot_coffee_alibi",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "真夜中のカフェ・湯気の立つ嘘",
+    "title": "【9割が見落とす】深夜カフェのアリバイ…探偵がコーヒーカップを一目見て嘘を見抜いた理由とは？ #Shorts",
+    "description": "【1分ミステリー File.08：真夜中のカフェと熱いコーヒー】\n深夜11時に店の裏口で起きた強盗事件。\n容疑者は「30分前からずっとカウンター席でコーヒーを飲んでいた」と主張したが、探偵はカップを見て1秒で嘘を見抜いた！\n一体なぜバレたのか？\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n次回の事件（File.09）もお見逃しなく！チャンネル登録よろしくお願いします。\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #謎解き #ミステリー #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": ["1分ミステリー", "推理", "謎解き", "ミステリー", "クイズ", "1分ミステリー探偵局", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m08_hook",
+      "badge": "File.08 真夜中のカフェ事件",
+      "narration": "9割が見落とす！深夜11時、喫茶店の裏口で強盗事件が起きた。店内にいた男は「30分前からずっと席にいた」と主張したが、私はコーヒーカップを一目見て嘘を見抜いた。",
+      "telop": "9割が見落とす！深夜11時のカフェ裏口事件…\n探偵がコーヒーカップを見て1秒で見抜いた嘘とは！？",
+      "highlight": "9割が見落とす！",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_night_cafe.jpg",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "深夜11時ちょうどに店の裏口で強盗事件が発生",
+        "容疑者は「10時半から一度も席を立っていない」と証言",
+        "目の前には最初に頼んだホットコーヒーが置かれていた"
+      ],
+      "title_card": {
+        "eyebrow": "☕ 9割が見落とす！ File.08",
+        "line1": "深夜カフェのアリバイ",
+        "line2": "コーヒーに潜む嘘",
+        "accent": "5秒で矛盾を見抜けるか？"
+      }
+    },
+    {
+      "id": "m08_clue",
+      "badge": "カウンターの違和感",
+      "narration": "男は「10時半にホットコーヒーを1杯だけ頼んで、おかわりもせず30分間ずっと本を読んでいました」と言った。だがカウンターの上のカップを見ると、白い湯気がもくもくと立ち上っていたのだ。さあ、5秒で考えてみてくれ。",
+      "telop": "「10時半に1杯だけ頼んで30分間ずっとここにいた」\nだがカップからは白い湯気がもくもく立ち上っていた…",
+      "highlight": "白い湯気がもくもく",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_night_cafe.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 注文したのは30分前（10時半）の1杯だけ",
+        "② おかわりも温め直しもしていないと証言",
+        "③ ところが目の前のカップは湯気が立つほど熱々だった"
+      ]
+    },
+    {
+      "id": "m08_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "コーヒーカップに隠された決定的な矛盾とは？\nわかったらコメント欄へ書いてくれ！",
+      "highlight": "決定的な矛盾",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_night_cafe.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "嘘を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m08_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。30分も前に淹れたホットコーヒーから、まだ熱々の湯気が立ち上るわけがない。つまり男は11時に裏口で犯行を終えた直後、アリバイ作りのために急いで店へ戻り、新しいコーヒーを頼んだのだ。",
+      "telop": "30分前に頼んだコーヒーから熱い湯気は立たない！\n犯行直後に店へ戻って注文した偽装アリバイだったのだ！",
+      "highlight": "熱い湯気は立たない",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_night_cafe.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人判明！",
+      "sub_text": "30分経てば湯気は消える！",
+      "points": [
+        "陶器のカップのコーヒーは30分置けば冷めて湯気は消える",
+        "熱々の湯気＝たった今淹れたばかりという動かぬ証拠",
+        "犯行直後に裏口から戻り、席に座っていたフリをした！"
+      ]
+    },
+    {
+      "id": "m08_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5秒以内に見抜けただろうか。次回の事件ファイル9もお見逃しなく。チャンネル登録で待っていてくれ。",
+      "telop": "あなたは5秒以内に見抜けただろうか？\n次回 File.09 もお見逃しなく！チャンネル登録よろしく",
+      "highlight": "チャンネル登録よろしく",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_night_cafe.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回 File.09 もお見逃しなく！",
+      "voice_override": {
+        "speedScale": 1.18,
+        "pitchScale": -0.01,
+        "intonationScale": 1.12
+      }
+    }
+  ]
+}
