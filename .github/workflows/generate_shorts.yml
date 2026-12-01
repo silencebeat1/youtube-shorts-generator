@@ -1,12 +1,10 @@
 name: Generate YouTube Shorts (VOICEVOX + Remotion)
 
 on:
-  # 毎日2回自動実行（1日2本・月60本でも完全無料枠内！）
-  # - 昼枠：日本時間 11:45 起動（UTC 02:45）→ 約7分で 11:55〜12:00（お昼休みピーク）にアップ
-  # - 夜枠：日本時間 19:45 起動（UTC 10:45）→ 約7分で 19:55〜20:00（夜のゴールデンタイム）にアップ
-  schedule:
-    - cron: "45 2 * * *"
-    - cron: "45 10 * * *"
+  # 定時実行は Google Apps Script (GAS) の正確タイマー（11:45 / 19:45 JST）へ移行済み
+  # schedule:
+  #   - cron: "45 2 * * *"
+  #   - cron: "45 10 * * *"
 
   workflow_dispatch:
     inputs:
