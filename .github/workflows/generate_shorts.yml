@@ -221,6 +221,6 @@ jobs:
           git add scripts/published.json
           if ! git diff --cached --quiet; then
             git commit -m "Mark ${SCRIPT_FILE} as published"
-            git pull --rebase origin main
+            git pull --rebase --autostash origin main
             git push
           fi
