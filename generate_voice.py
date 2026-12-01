@@ -121,6 +121,10 @@ def generate_voice(script_path: str, voicevox_url: str, speaker_override: int | 
 
     meta = data.get("video_meta", {})
     fps = int(meta.get("fps", 30))
+    template = meta.get("template", "default")
+    default_cover_sec = 5.0 if template == "mystery_chibi" else 0.0
+    cover_sec = float(meta.get("cover_sec", default_cover_sec))
+    cover_frames = max(0, round(cover_sec * fps))
     config = data["voicevox_config"]
     speaker_id = speaker_override if speaker_override is not None else int(config["speaker_id"])
     padding_sec = float(config.get("padding_sec", 0.25))
@@ -129,9 +133,11 @@ def generate_voice(script_path: str, voicevox_url: str, speaker_override: int | 
         f"モード: {'MOCK(仮音声)' if mock else 'VOICEVOX'} | "
         f"話者ID: {speaker_id} ({config.get('speaker_name', '不明')})"
     )
+    if cover_frames > 0:
+        print(f"独立タイトル画面: {cover_sec:.2f}秒 ({cover_frames}f)")
 
     scenes_out = []
-    current_frame = 0
+    current_frame = cover_frames
 
     for scene in data["scenes"]:
         scene_id = scene["id"]
@@ -196,9 +202,11 @@ def generate_voice(script_path: str, voicevox_url: str, speaker_override: int | 
         "meta": {
             "id": meta.get("id", "shorts_video"),
             "title": meta.get("title", ""),
-            "template": meta.get("template", "default"),
+            "template": template,
             "series_header": meta.get("series_header", ""),
             "episode_subtitle": meta.get("episode_subtitle", ""),
+            "cover_sec": cover_sec,
+            "cover_frames": cover_frames,
             "fps": fps,
             "width": int(meta.get("width", 1080)),
             "height": int(meta.get("height", 1920)),

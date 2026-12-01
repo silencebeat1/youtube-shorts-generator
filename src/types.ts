@@ -51,6 +51,8 @@ export interface TimelineMeta {
   template?: string;
   series_header?: string;
   episode_subtitle?: string;
+  cover_sec?: number;
+  cover_frames?: number;
   fps: number;
   width: number;
   height: number;

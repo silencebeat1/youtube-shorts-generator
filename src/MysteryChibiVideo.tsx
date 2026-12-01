@@ -19,7 +19,7 @@ interface Props {
 const FONT_FAMILY =
   '"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif';
 
-const COVER_FRAMES = 75; // 冒頭 2.5秒（タイトルをしっかり読み切れる長さ）
+const COVER_FRAMES = 150; // 冒頭 5.0秒（独立タイトル画面のデフォルト）
 
 const POSE_MAP: Record<string, string> = {
   explain: 'images/mystery/detective_explain.png',
@@ -391,11 +391,12 @@ const WatchClueCard: React.FC = () => {
   );
 };
 
-const CountdownTimerBadge: React.FC<{ durationFrames: number }> = () => {
+const CountdownTimerBadge: React.FC<{ durationFrames: number }> = ({ durationFrames }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const totalSec = Math.max(1, Math.round(durationFrames / fps));
   const elapsedSec = Math.floor(frame / fps);
-  const remain = Math.max(0, 5 - elapsedSec);
+  const remain = Math.max(0, totalSec - elapsedSec);
   const subFrame = frame % fps;
   const tickBounce = subFrame < 6 ? 1 + (6 - subFrame) * 0.025 : 1;
 
@@ -418,7 +419,7 @@ const CountdownTimerBadge: React.FC<{ durationFrames: number }> = () => {
         letterSpacing: 3,
       }}
     >
-      00:0{remain}
+      00:{String(remain).padStart(2, '0')}
     </div>
   );
 };
@@ -540,19 +541,21 @@ const CulpritRevealStage: React.FC = () => {
   );
 };
 
-const MysteryThumbnailCover: React.FC<{ scene: TimelineScene; seriesHeader: string }> = ({
-  scene,
-  seriesHeader,
-}) => {
+const MysteryThumbnailCover: React.FC<{
+  scene: TimelineScene;
+  seriesHeader: string;
+  coverFrames: number;
+}> = ({ scene, seriesHeader, coverFrames }) => {
   const frame = useCurrentFrame();
   const titleCard = scene.title_card;
   if (!titleCard) return null;
 
-  const zoom = interpolate(frame, [0, COVER_FRAMES], [1, 1.04], {
+  const safeCover = Math.max(10, coverFrames);
+  const zoom = interpolate(frame, [0, safeCover], [1, 1.05], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
   });
-  const fadeOut = interpolate(frame, [COVER_FRAMES - 6, COVER_FRAMES], [1, 0], {
+  const fadeOut = interpolate(frame, [safeCover - 8, safeCover], [1, 0], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
   });
@@ -943,7 +946,8 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
 export const MysteryChibiVideo: React.FC<Props> = ({ timeline }) => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
-  const isCoverActive = frame < COVER_FRAMES;
+  const coverFrames = timeline.meta.cover_frames ?? COVER_FRAMES;
+  const isCoverActive = coverFrames > 0 && frame < coverFrames;
   const firstScene = timeline.scenes[0];
 
   const bgZoom = interpolate(frame, [0, Math.max(1, durationInFrames)], [1, 1.07], {
@@ -958,6 +962,13 @@ export const MysteryChibiVideo: React.FC<Props> = ({ timeline }) => {
     <AbsoluteFill style={{ backgroundColor: '#120a07', fontFamily: FONT_FAMILY, overflow: 'hidden' }}>
       {/* BGM */}
       <Audio src={staticFile('audio/bgm_documentary.wav')} volume={0.14} loop />
+
+      {/* 独立タイトル画面の冒頭インパクトSE（BGM＋SEのみ） */}
+      {coverFrames > 0 && (
+        <Sequence from={0} durationInFrames={coverFrames}>
+          <Audio src={staticFile('audio/se_impact.wav')} volume={0.38} />
+        </Sequence>
+      )}
 
       {/* 各話専用の事件現場背景 */}
       <Img
@@ -1021,12 +1032,19 @@ export const MysteryChibiVideo: React.FC<Props> = ({ timeline }) => {
 
       {/* 各シーン */}
       {timeline.scenes.map((scene, idx) => {
+        const tickSec = Math.round(scene.duration_sec);
+        const tickSe =
+          tickSec >= 8
+            ? 'audio/se_tick_8s.wav'
+            : tickSec === 7
+              ? 'audio/se_tick_7s.wav'
+              : 'audio/se_tick_5s.wav';
         const seFile =
           scene.stage === 'reveal' || scene.stage === 'reveal_board' || scene.stage === 'solved'
             ? 'audio/se_chime.wav'
             : scene.stage === 'countdown'
-              ? 'audio/se_tick_5s.wav'
-              : idx === 0
+              ? tickSe
+              : idx === 0 && coverFrames === 0
                 ? 'audio/se_impact.wav'
                 : 'audio/se_whoosh.wav';
         const seVol = scene.stage === 'countdown' ? 0.62 : 0.32;
@@ -1043,9 +1061,13 @@ export const MysteryChibiVideo: React.FC<Props> = ({ timeline }) => {
         );
       })}
 
-      {/* 冒頭 1.5秒のサムネイルカバー */}
+      {/* 冒頭 5.0秒の独立タイトル画面 */}
       {isCoverActive && firstScene && (
-        <MysteryThumbnailCover scene={firstScene} seriesHeader={seriesHeader} />
+        <MysteryThumbnailCover
+          scene={firstScene}
+          seriesHeader={seriesHeader}
+          coverFrames={coverFrames}
+        />
       )}
 
       {/* クレジット表記 */}
