@@ -1,12 +1,10 @@
 name: Generate 1-Minute Mystery Shorts (VOICEVOX + Remotion)
 
 on:
-  # 毎日2回自動実行（1分ミステリー探偵局・Meritorと時間を30分ずらして衝突回避！）
-  # - 昼枠：日本時間 12:15 起動（UTC 03:15）→ 約7分で 12:22 頃にアップ
-  # - 夜枠：日本時間 20:15 起動（UTC 11:15）→ 約7分で 20:22 頃にアップ
-  schedule:
-    - cron: "15 3 * * *"
-    - cron: "15 11 * * *"
+  # 定時実行は Google Apps Script (GAS) の正確タイマー（12:15 / 20:15 JST）へ移行済み
+  # schedule:
+  #   - cron: "15 3 * * *"
+  #   - cron: "15 11 * * *"
 
   workflow_dispatch:
     inputs:
