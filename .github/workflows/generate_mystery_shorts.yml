@@ -180,5 +180,6 @@ jobs:
           git add mystery_scripts/published.json
           if ! git diff --cached --quiet; then
             git commit -m "Mark mystery ${SCRIPT_FILE} as published"
+            git pull --rebase origin main
             git push
           fi
