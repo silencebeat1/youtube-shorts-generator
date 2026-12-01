@@ -963,10 +963,15 @@ export const MysteryChibiVideo: React.FC<Props> = ({ timeline }) => {
       {/* BGM */}
       <Audio src={staticFile('audio/bgm_documentary.wav')} volume={0.14} loop />
 
-      {/* 独立タイトル画面の冒頭インパクトSE（BGM＋SEのみ） */}
+      {/* 独立タイトル画面の冒頭インパクトSE＋タイトル一言ナレーション */}
       {coverFrames > 0 && (
         <Sequence from={0} durationInFrames={coverFrames}>
-          <Audio src={staticFile('audio/se_impact.wav')} volume={0.38} />
+          <Audio src={staticFile('audio/se_impact.wav')} volume={0.5} />
+        </Sequence>
+      )}
+      {coverFrames > 0 && timeline.meta.cover_audio_file && (
+        <Sequence from={10} durationInFrames={Math.max(1, coverFrames - 10)}>
+          <Audio src={staticFile(timeline.meta.cover_audio_file)} volume={1.0} />
         </Sequence>
       )}
 
