@@ -2,7 +2,7 @@
   "video_meta": {
     "id": "tire_rotation_lifespan",
     "title": "タイヤの寿命がグンと伸びる！「ローテーション」の目安と正しいやり方【図解】 #Shorts",
-    "description": "「前輪だけツルツルで、後輪はまだ溝たっぷり…」——そんな偏摩耗を防いでタイヤ代を節約できるのが「タイヤローテーション」です。\nベストな実施タイミングと駆動方式ごとの入れ替え方を1分で解説します。\n\n※回転方向指定タイヤや前後異サイズ車両はローテーション方法が異なります。整備工場やタイヤ専門店へご相談ください。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#タイヤローテーション #タイヤ寿命 #節約 #車メンテナンス #カーライフ #Shorts",
+    "description": "「前輪だけツルツルで、後輪はまだ溝たっぷり…」——そんな偏摩耗を防いでタイヤ代を節約できるのが「タイヤローテーション」です。\n摩耗スピードの差とベストな実施タイミングを比較グラフ付きで1分解説します。\n\n※回転方向指定タイヤや前後異サイズ車両はローテーション方法が異なります。整備工場やタイヤ専門店へご相談ください。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#タイヤローテーション #タイヤ寿命 #節約 #車メンテナンス #カーライフ #Shorts",
     "tags": [
       "タイヤローテーション",
       "タイヤ寿命",
@@ -34,7 +34,7 @@
       "telop": "タイヤの寿命がグンと伸びる！\n「ローテーション」の目安と正しい方法",
       "highlight": "寿命がグンと伸びる",
       "visual_type": "hook_ice",
-      "image": "images/photo_tire_tread_closeup.jpg",
+      "image": "images/photo_tire_rotation_shop_jp.jpg",
       "title_card": {
         "eyebrow": "💰 タイヤ代を節約！",
         "line1": "タイヤ寿命を伸ばす",
@@ -44,17 +44,22 @@
     },
     {
       "id": "tr02_why",
-      "badge": "なぜ前後で減り方が違う？",
-      "narration": "一般的なFF車では、前輪がエンジンを支え、駆動もハンドルも担うため、後輪の約2倍から3倍のスピードですり減ります。",
-      "telop": "FF車は前輪が後輪の約2〜3倍すり減る！\n放置すると前輪だけ早く寿命を迎えて損",
+      "badge": "寿命と摩耗スピード比較グラフ",
+      "narration": "一般的なFF車では、前輪がエンジンを支えて駆動もハンドルも担うため、後輪の約2倍から3倍早く減ります。ローテーションするだけで寿命が大きく伸びるんです。",
+      "telop": "FF車は前輪が後輪の約2〜3倍すり減る！\nローテーションの有無でタイヤ寿命に大きな差",
       "highlight": "約2〜3倍",
       "visual_type": "summer_cons_rain",
-      "image": "images/photo_tire_tread_closeup.jpg",
-      "points": [
-        "FF車は前輪に負荷が集中して偏摩耗しやすい",
-        "FR車や4WDでも前後左右で減り方に差が出る",
-        "4本均等に減らせば交換サイクルを大きく延ばせる"
-      ]
+      "image": "images/photo_tire_rotation_shop_jp.jpg",
+      "chart": {
+        "title": "ローテーション有無の寿命比較",
+        "subtitle": "FF車での摩耗ペースと交換目安の違い",
+        "bars": [
+          { "label": "前輪の摩耗スピード", "value": 92, "max": 100, "display": "後輪の2〜3倍！", "color": "#ef4444" },
+          { "label": "後輪の摩耗スピード", "value": 35, "max": 100, "display": "ゆっくり減る", "color": "#38bdf8" },
+          { "label": "ローテーションあり寿命", "value": 90, "max": 100, "display": "約4〜5年", "color": "#34d399" },
+          { "label": "ローテーションなし寿命", "value": 52, "max": 100, "display": "約2〜3年", "color": "#f59e0b" }
+        ]
+      }
     },
     {
       "id": "tr03_when",
@@ -63,7 +68,7 @@
       "telop": "目安は「5,000kmごと」または「履き替え時」\n夏冬の交換ついでに前後入れ替えが一番ラク！",
       "highlight": "5,000kmごと",
       "visual_type": "summer_pros",
-      "image": "images/photo_summer_highway.jpg",
+      "image": "images/photo_tire_tread_closeup.jpg",
       "points": [
         "目安：5,000kmごと（または年1〜2回の履き替え時）",
         "タイヤに装着位置のシールやチョークで印をつけておく",
@@ -77,7 +82,7 @@
       "telop": "定期的なローテーションでタイヤを長持ち！\nお得にカーライフを楽しんでいきましょう！",
       "highlight": "楽しんでいきましょう！",
       "visual_type": "outro_cta",
-      "image": "images/photo_summer_highway.jpg",
+      "image": "images/photo_tire_rotation_shop_jp.jpg",
       "voice_override": {
         "speedScale": 1.24,
         "pitchScale": 0.03,
