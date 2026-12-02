@@ -1,0 +1,93 @@
+{
+  "video_meta": {
+    "id": "studless_vs_allseason_comparison",
+    "title": "買う前に知っておきたい！「スタッドレス」と「オールシーズンタイヤ」の決定的な違いと比較【図解】 #Shorts",
+    "description": "「冬タイヤを買いたいけど、履き替え不要のオールシーズンタイヤとどっちがいいの？」\n週末にお店へ行く前に必ず押さえておきたい、スタッドレスとオールシーズンの性能差（凍結路面・雪道・夏性能・コスパ）を比較グラフで1分解説します！\n\n※路面状況やタイヤ銘柄によって性能は異なります。チェーン規制区間ではどちらのタイヤもタイヤチェーンの装着が必要です。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#スタッドレスタイヤ #オールシーズンタイヤ #タイヤ選び #冬タイヤ #車メンテナンス #カーライフ #Shorts",
+    "tags": [
+      "スタッドレスタイヤ",
+      "オールシーズンタイヤ",
+      "タイヤ選び",
+      "冬タイヤ",
+      "タイヤ比較",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "sa01_hook",
+      "badge": "買う前に必見！徹底比較",
+      "narration": "冬タイヤ選びで迷う「スタッドレス」と「オールシーズンタイヤ」。実は得意な路面がまったく違うんです。買う前に知っておきたい決定的な違いを1分で比較します。",
+      "telop": "「スタッドレス」vs「オールシーズン」\n買う前に知っておきたい決定的な違いを比較！",
+      "highlight": "決定的な違い",
+      "visual_type": "hook_ice",
+      "image": "images/photo_studless_vs_allseason_jp.jpg",
+      "title_card": {
+        "eyebrow": "❄ 買う前に必見！徹底比較",
+        "line1": "スタッドレス vs",
+        "line2": "オールシーズン",
+        "accent": "あなたに合うのはどっち？"
+      }
+    },
+    {
+      "id": "sa02_chart",
+      "badge": "性能＆コスパ比較グラフ",
+      "narration": "最大の違いは『凍結路面』。氷の上でしっかり止まれるのはスタッドレスだけ。一方オールシーズンは圧雪や急な雪に対応しつつ、夏の快適さと履き替え不要のコスパが圧倒的です。",
+      "telop": "最大の違いは「凍結路面（氷の上）」！\n氷に強いスタッドレス vs 履き替え不要のオールシーズン",
+      "highlight": "最大の違いは「凍結路面」",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_studless_vs_allseason_jp.jpg",
+      "chart": {
+        "title": "スタッドレス vs オールシーズン比較",
+        "subtitle": "得意な路面と維持費の違いが一目でわかる！",
+        "bars": [
+          { "label": "❄️ 凍結路面（スタッドレス）", "value": 95, "max": 100, "display": "◎ 氷に強い！", "color": "#22d3ee" },
+          { "label": "❄️ 凍結路面（オールシーズン）", "value": 40, "max": 100, "display": "△ 氷上は苦手", "color": "#ef4444" },
+          { "label": "🌨 圧雪・急な雪（オールシーズン）", "value": 78, "max": 100, "display": "○ 都市部の雪OK", "color": "#38bdf8" },
+          { "label": "💰 維持コスパ（オールシーズン）", "value": 92, "max": 100, "display": "◎ 交換・保管0円", "color": "#34d399" }
+        ]
+      }
+    },
+    {
+      "id": "sa03_guide",
+      "badge": "後悔しない選び方の目安",
+      "narration": "雪国やスキー場、朝晩に路面が凍る地域なら迷わずスタッドレス。年に1〜2回の雪で履き替えや保管場所をなくしたい都市部の方には、スノーフレークマーク付きオールシーズンが最適です。",
+      "telop": "凍結・雪国・スキー場 → スタッドレス一択！\n都市部で年1〜2回の雪・保管なし → オールシーズン",
+      "highlight": "スノーフレークマーク",
+      "visual_type": "summer_pros",
+      "image": "images/photo_studless_vs_allseason_jp.jpg",
+      "points": [
+        "スタッドレス向き：雪国・スキー場・朝晩の路面凍結が多い地域",
+        "オールシーズン向き：都市部で年1〜2回の雪・交換と保管を省きたい",
+        "購入時は「スノーフレークマーク（冬タイヤ規制OK）」を確認！"
+      ]
+    },
+    {
+      "id": "sa04_outro",
+      "badge": "まとめ・走る環境に合わせて選ぼう",
+      "narration": "自分が走る地域の路面に合わせて選べば失敗しません！タイヤ選びの参考にしてみてください。高評価とチャンネル登録もよろしくお願いします！",
+      "telop": "走る地域の路面に合わせて選べば失敗なし！\n納得のタイヤ選びで安全な冬ドライブを！",
+      "highlight": "納得のタイヤ選び",
+      "visual_type": "outro_cta",
+      "image": "images/photo_studless_vs_allseason_jp.jpg",
+      "voice_override": {
+        "speedScale": 1.24,
+        "pitchScale": 0.03,
+        "intonationScale": 1.28
+      }
+    }
+  ]
+}
