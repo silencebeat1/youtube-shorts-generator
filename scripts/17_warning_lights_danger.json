@@ -1,0 +1,92 @@
+{
+  "video_meta": {
+    "id": "dashboard_warning_lights_danger",
+    "title": "ついたら即停車！？車の「警告灯」色別・絶対に無視してはいけない危険度【図解】 #Shorts",
+    "description": "運転中にメーターパネルに突然光る「警告灯」。\n実は信号と同じように「赤・黄・緑」の色で緊急度が決まっています！\n放置するとエンジン焼き付きやブレーキ故障につながる危険な赤ランプを、色別緊急度グラフで1分解説します。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#警告灯 #メーター #車のトラブル #安全運転 #車豆知識 #カーライフ #Shorts",
+    "tags": [
+      "警告灯",
+      "メーター",
+      "車のトラブル",
+      "安全運転",
+      "車豆知識",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "wl01_hook",
+      "badge": "知らなきゃ危険なサイン",
+      "narration": "運転中にメーターの警告灯が突然点灯したらどうしますか？実は『色』を見るだけで、今すぐ止まるべきか一瞬で判断できるんです。",
+      "telop": "ついたら即停車！？車の「警告灯」\n色を見るだけで緊急度が一瞬でわかる！",
+      "highlight": "色を見るだけで",
+      "visual_type": "hook_ice",
+      "image": "images/photo_dashboard_warning_lights_jp.jpg",
+      "title_card": {
+        "eyebrow": "🚨 知らなきゃ修理費数十万！？",
+        "line1": "ついたら即停車！",
+        "line2": "車の「警告灯」",
+        "accent": "色別の緊急度ルール"
+      }
+    },
+    {
+      "id": "wl02_chart",
+      "badge": "色別・緊急度比較グラフ",
+      "narration": "警告灯は国際規格で信号と同じ色分け。赤は重大な故障で即停車、黄色は早めの点検、緑や青は機能作動中のお知らせです。",
+      "telop": "警告灯は信号と同じ！\n「赤＝即停車」「黄＝早め点検」「緑・青＝作動中」",
+      "highlight": "赤＝即停車",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_dashboard_warning_lights_jp.jpg",
+      "chart": {
+        "title": "警告灯の色別・緊急度レベル",
+        "subtitle": "信号機と同じルールで判断しよう！",
+        "bars": [
+          { "label": "🔴 赤色ランプ（油圧・水温・ブレーキ）", "value": 100, "max": 100, "display": "即・安全停車！", "color": "#ef4444" },
+          { "label": "🟡 黄色ランプ（エンジン・ABS等）", "value": 65, "max": 100, "display": "早めに点検へ", "color": "#f59e0b" },
+          { "label": "🟢 緑・青ランプ（ライト・低温等）", "value": 25, "max": 100, "display": "機能作動中", "color": "#22c55e" }
+        ]
+      }
+    },
+    {
+      "id": "wl03_red",
+      "badge": "特に危険な赤色ランプ3選",
+      "narration": "特に魔法のランプ型の『油圧警告灯』、温度計の『水温警告灯』、そして『ブレーキ警告灯』が赤く光ったら、無理に走るとエンジン焼き付きや事故の原因になります。",
+      "telop": "油圧・水温・ブレーキの赤点灯は絶対に走らない！\n安全な場所へ停車してロードサービスへ連絡",
+      "highlight": "絶対に走らない！",
+      "visual_type": "summer_cons_rain",
+      "image": "images/photo_dashboard_warning_lights_jp.jpg",
+      "points": [
+        "油圧（魔法のランプ型）：走行継続でエンジン焼き付き！",
+        "水温（温度計の赤点灯）：オーバーヒート発生のサイン",
+        "ブレーキ（サイド解除後も点灯）：制動系異常・即停車！"
+      ]
+    },
+    {
+      "id": "wl04_outro",
+      "badge": "まとめ・色ルールを覚えよう",
+      "narration": "「赤は即停車、黄は早め点検」このルールを覚えておけば、いざという時も落ち着いて愛車を守れます！高評価とチャンネル登録もよろしくお願いします！",
+      "telop": "「赤は即停車・黄は早め点検」を覚えて\nいざという時も落ち着いて愛車を守ろう！",
+      "highlight": "赤は即停車",
+      "visual_type": "outro_cta",
+      "image": "images/photo_dashboard_warning_lights_jp.jpg",
+      "voice_override": {
+        "speedScale": 1.24,
+        "pitchScale": 0.03,
+        "intonationScale": 1.28
+      }
+    }
+  ]
+}
