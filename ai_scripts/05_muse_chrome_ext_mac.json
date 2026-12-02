@@ -1,0 +1,86 @@
+{
+  "video_meta": {
+    "id": "ai05_muse_chrome_ext_mac",
+    "series_header": "1分AI速報ラボ",
+    "title": "【裏ワザ】パスワードを渡さずにWeb作業を自動化！Muse「Chrome拡張」と「Macアプリ」の使い分け #Shorts",
+    "description": "「AIにログインIDやパスワードを教えるのはちょっと怖い…」\nそんな悩みを解決するのが、Meta公式の「Muse Chrome拡張機能」です！\n自分のログイン済みブラウザをそのままサイドパネルから操作してもらえる仕組みと、Macアプリとの使い分けを1分で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:剣崎雌雄\n\n#Muse #Chrome拡張 #AI自動化 #業務効率化 #最新AI #1分AI速報ラボ #Shorts",
+    "tags": ["Muse", "Chrome拡張", "AI自動化", "業務効率化", "最新AI", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 21,
+    "speaker_name": "剣崎雌雄",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "ai05_hook",
+      "badge": "PC作業を爆速化する裏ワザ",
+      "narration": "1分AI速報ラボ！AIにパスワードを預けるのが不安な方へ。自分のブラウザのままWeb作業を任せられる、ミューズ公式Chrome拡張の裏ワザを1分で解説します。",
+      "telop": "パスワードを渡さずWeb作業を自動化！？\nMuse公式「Chrome拡張」＆「Macアプリ」活用術",
+      "highlight": "パスワードを渡さず",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_chrome_ext.jpg",
+      "title_card": {
+        "eyebrow": "💻 PC作業が激変！",
+        "line1": "パスワード不要で",
+        "line2": "Web作業を自動化",
+        "accent": "Chrome拡張×Mac使い分け"
+      }
+    },
+    {
+      "id": "ai05_chart",
+      "badge": "入口別・できること比較",
+      "narration": "MuseはスマホだけでなくPCでも大活躍。Chrome拡張は普段ログイン済みのサイト操作に最適、MacアプリはPC内のファイル整理やメモ操作までこなしてくれます。",
+      "telop": "Web作業は「Chrome拡張」、PC内ファイルは「Macアプリ」\nスマホで頼んだ続きをPCで確認できるのも強力！",
+      "highlight": "スマホとPCが完全連動",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_chrome_ext.jpg",
+      "chart": {
+        "title": "Muse 入口別・得意分野比較",
+        "subtitle": "全部同じ1つのMuseにつながって続きから使える！",
+        "bars": [
+          { "label": "Chrome拡張（ログイン済みWeb操作）", "value": 95, "max": 100, "display": "パスワード不要！", "color": "#3b82f6" },
+          { "label": "Macアプリ（PCファイル・メモ整理）", "value": 90, "max": 100, "display": "ローカル作業◎", "color": "#a855f7" },
+          { "label": "スマホアプリ（音声・移動中の指示）", "value": 88, "max": 100, "display": "外出先で最強", "color": "#22d3ee" }
+        ]
+      }
+    },
+    {
+      "id": "ai05_howto",
+      "badge": "Chrome拡張の導入3ステップ",
+      "narration": "入れ方は超簡単。Museのチャットで「Chrome拡張をダウンロードして」と打つと公式リンクを案内してくれます。ログインすればサイドパネルからすぐWeb作業を任せられます。",
+      "telop": "チャットで「Chrome拡張をダウンロードして」と送るだけ！\nサイドパネルから見ている画面をそのまま自動化",
+      "highlight": "サイドパネルから自動化",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_chrome_ext.jpg",
+      "points": [
+        "Museチャットで「Chrome拡張をダウンロードして」と依頼",
+        "拡張機能を追加してMuseアカウントでログインするだけ",
+        "パスワードを教えずにログイン済み画面の調べ物・入力を代行！"
+      ]
+    },
+    {
+      "id": "ai05_outro",
+      "badge": "最新AI速報を毎日お届け",
+      "narration": "スマホとPCを連携させると便利さが何倍にも跳ね上がります！ぜひ試してみてください。高評価とチャンネル登録もよろしくお願いします！",
+      "telop": "スマホ×PC連携でAIの便利さが何倍にもUP！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_chrome_ext.jpg",
+      "voice_override": {
+        "speedScale": 1.22,
+        "pitchScale": 0.01,
+        "intonationScale": 1.18
+      }
+    }
+  ]
+}
