@@ -1,0 +1,115 @@
+{
+  "video_meta": {
+    "id": "mystery_file14_parking_warm_hood_lie",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "地下駐車場の車・6時間前の嘘",
+    "title": "【車好きなら即わかる】「6時間ずっと車を動かしていない」容疑者の嘘を1秒で見破った方法とは？ #Shorts",
+    "description": "【1分ミステリー File.14：地下駐車場の車と6時間前の嘘】\n深夜の当て逃げ事件。警察が駆けつけた時、容疑者は「夕方から6時間ずっとマンションの地下駐車場に停めっぱなしだ！」と主張した。\nだが車体にそっと手を近づけた探偵は、1秒で嘘を見抜いた！\nあなたは5秒以内に気づけるか？\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n次回の事件もお見逃しなく！チャンネル登録よろしくお願いします。\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #謎解き #ミステリー #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": ["1分ミステリー", "推理", "謎解き", "ミステリー", "クイズ", "1分ミステリー探偵局", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m14_hook",
+      "badge": "File.14 深夜の当て逃げ事件",
+      "narration": "車好きなら即わかる！深夜0時に起きた当て逃げ事件。容疑者は「夕方6時から6時間ずっと地下駐車場に停めっぱなしだ」と主張したが、私は車に近づいた瞬間、嘘だと見抜いた。",
+      "telop": "「6時間ずっと車を動かしていない」と主張する容疑者…\n探偵が車体に近づいて1秒で嘘を見破った理由とは！？",
+      "highlight": "6時間ずっと動かしていない",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_underground_parking.jpg",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "深夜0時、近所で当て逃げ事件が発生し容疑者の車に疑いが",
+        "男は「夕方6時から6時間ずっと一歩も外に出ていない」と証言",
+        "車体には傷も隠されていたが、探偵は別の箇所で嘘を確信！"
+      ],
+      "title_card": {
+        "eyebrow": "🚗 車好きなら即わかる！ File.14",
+        "line1": "「6時間停めっぱなし」",
+        "line2": "容疑者の真っ赤な嘘",
+        "accent": "車体が語った真実とは？"
+      }
+    },
+    {
+      "id": "m14_clue",
+      "badge": "冷え切った地下駐車場",
+      "narration": "地下駐車場は冬の深夜でヒンヤリ冷え切っていた。ところが私が男の車のボンネットにそっと手をかざすと、そこから『ほのかな温もり』が伝わってきたのだ。さあ、5秒で考えてみてくれ。",
+      "telop": "冬の冷え切った地下駐車場なのに、男の車のボンネットから\nほのかな温もりと小さな金属の収縮音がしていた！",
+      "highlight": "ボンネットからほのかな温もり",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_underground_parking.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 冬の深夜、地下駐車場の他の車はすべて冷たく冷え切っている",
+        "② 男は「夕方6時から6時間ずっとエンジンをかけていない」と証言",
+        "③ ところが男の車のボンネットだけがまだ温かく、カチカチ音がした"
+      ]
+    },
+    {
+      "id": "m14_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "男の証言の決定的な矛盾に気づいたか？\nわかったらコメント欄へ書いてくれ！",
+      "highlight": "決定的な矛盾",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_underground_parking.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "嘘を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m14_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。冬の寒い地下駐車場に6時間も停めておけば、エンジンもボンネットも完全に冷え切る。まだ温かい上にマフラーが冷えるカチカチ音がしていたのは、ついさっきまで走っていた動かぬ証拠なのだ！",
+      "telop": "冬に6時間も停めていればエンジンは完全に冷え切る！\nボンネットの温もりは「ついさっき帰ってきた」動かぬ証拠だ！",
+      "highlight": "ついさっき帰ってきた証拠",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_underground_parking.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人判明！",
+      "sub_text": "エンジンの余熱は隠せない！",
+      "points": [
+        "冬の駐車場に6時間放置した車のボンネットは完全に冷たい",
+        "温かさと金属の冷却音は、直前まで運転していた決定的な証拠",
+        "「ずっと家にいた」というアリバイは完全に崩壊した！"
+      ]
+    },
+    {
+      "id": "m14_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5秒以内に見抜けただろうか。次回の事件もお見逃しなく。高評価とチャンネル登録で待っていてくれ。",
+      "telop": "あなたは5秒以内に見抜けただろうか？\n次回もお見逃しなく！チャンネル登録よろしく",
+      "highlight": "チャンネル登録よろしく",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_underground_parking.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回 File.15 もお見逃しなく！",
+      "voice_override": {
+        "speedScale": 1.18,
+        "pitchScale": -0.01,
+        "intonationScale": 1.12
+      }
+    }
+  ]
+}
