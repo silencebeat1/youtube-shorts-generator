@@ -1,0 +1,180 @@
+name: Generate 1-Minute AI Lab Shorts (VOICEVOX + Remotion)
+
+on:
+  # 定時実行は Google Apps Script (GAS) の正確タイマー（12:45 / 20:45 JST）で駆動
+  workflow_dispatch:
+    inputs:
+      script_file:
+        description: "台本JSONパス（空欄なら ai_scripts/ から未公開の次の台本を自動選択）"
+        required: false
+        default: ""
+      speaker_id:
+        description: "VOICEVOX 話者ID（デフォルト 21: 剣崎雌雄・ノーマル）"
+        required: false
+        default: "21"
+
+permissions:
+  contents: write
+
+jobs:
+  build-ai-lab-shorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Select AI Lab script file
+        id: pick
+        run: |
+          if [ -n "${{ github.event.inputs.script_file }}" ]; then
+            SCRIPT="${{ github.event.inputs.script_file }}"
+          else
+            SCRIPT=$(python3 select_next_script.py --dir ai_scripts)
+          fi
+          if [ -z "$SCRIPT" ]; then
+            echo "未公開のAI速報台本がありません。終了します。"
+            echo "script_file=" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "Selected AI Lab script: $SCRIPT"
+          echo "script_file=$SCRIPT" >> "$GITHUB_OUTPUT"
+
+      - name: Install Japanese fonts (Noto Sans CJK)
+        if: steps.pick.outputs.script_file != ''
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk
+          fc-cache -fv
+
+      - name: Start VOICEVOX Engine (CPU Docker)
+        if: steps.pick.outputs.script_file != ''
+        run: |
+          docker run -d --name voicevox -p 50021:50021 voicevox/voicevox_engine:cpu-latest
+          for i in $(seq 1 90); do
+            if curl -s http://127.0.0.1:50021/speakers | grep -q "styles"; then
+              echo "VOICEVOX Engine is ready!"
+              break
+            fi
+            sleep 2
+          done
+
+      - name: Setup Node.js
+        if: steps.pick.outputs.script_file != ''
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Cache node_modules
+        if: steps.pick.outputs.script_file != ''
+        id: cache-npm
+        uses: actions/cache@v4
+        with:
+          path: node_modules
+          key: ${{ runner.os }}-node-${{ hashFiles('package.json') }}
+
+      - name: Install Remotion dependencies
+        if: steps.pick.outputs.script_file != '' && steps.cache-npm.outputs.cache-hit != 'true'
+        run: npm install
+
+      - name: Generate VOICEVOX narration, BGM/SE & timeline
+        if: steps.pick.outputs.script_file != ''
+        run: |
+          python3 generate_sfx_bgm.py
+          python3 generate_voice.py \
+            --script "${{ steps.pick.outputs.script_file }}" \
+            --speaker "${{ github.event.inputs.speaker_id || '21' }}"
+
+      - name: Render AI Lab Shorts MP4 & Thumbnail with Remotion
+        if: steps.pick.outputs.script_file != ''
+        run: |
+          mkdir -p out
+          npx remotion render src/index.ts StudlessTireShorts out/ai_lab_shorts.mp4 \
+            --codec=h264 --crf=23 --pixel-format=yuv420p
+          npx remotion still src/index.ts StudlessTireShorts out/thumbnail.png --frame=0
+
+      - name: Upload to Google Drive via GAS Web App
+        if: steps.pick.outputs.script_file != ''
+        id: gas_upload
+        env:
+          GAS_UPLOAD_URL: ${{ secrets.GAS_UPLOAD_URL }}
+          GAS_UPLOAD_TOKEN: ${{ secrets.GAS_UPLOAD_TOKEN }}
+        run: |
+          if [ -z "$GAS_UPLOAD_URL" ]; then
+            echo "GAS_UPLOAD_URL secret is not set"
+            exit 0
+          fi
+          TOKEN="${GAS_UPLOAD_TOKEN:-shorts-upload-secret-2026}"
+          VIDEO_ID=$(python3 -c 'import json; d=json.load(open("public/timeline.json")); print(d.get("meta",{}).get("id","ai_lab"))')
+          STAMP=$(TZ=Asia/Tokyo date +%Y%m%d_%H%M)
+          SUBFOLDER="${STAMP}_${VIDEO_ID}"
+
+          upload_file() {
+            local filepath="$1"
+            local outname="$2"
+            local mime="$3"
+            [ ! -f "$filepath" ] && return 0
+            base64 -w0 "${filepath}" > /tmp/upload_payload.b64
+            RESP=$(curl -sS -L --data-binary @/tmp/upload_payload.b64 \
+              -H "Content-Type: text/plain" \
+              "${GAS_UPLOAD_URL}?filename=${outname}&subfolder=${SUBFOLDER}&mime=${mime}&encoding=base64&token=${TOKEN}")
+            rm -f /tmp/upload_payload.b64
+            echo "Response: ${RESP}" >&2
+            echo "$RESP" | grep -q '"ok":true'
+            echo "$RESP"
+          }
+
+          MP4_RESP=$(upload_file "out/ai_lab_shorts.mp4" "${VIDEO_ID}.mp4" "video/mp4")
+          MP4_FILE_ID=$(printf '%s' "$MP4_RESP" | python3 -c 'import sys,json; print(json.load(sys.stdin).get("fileId",""))')
+          echo "mp4_file_id=${MP4_FILE_ID}" >> "$GITHUB_OUTPUT"
+
+          upload_file "out/thumbnail.png" "${VIDEO_ID}_thumbnail.png" "image/png" > /dev/null
+          upload_file "out/youtube_metadata.txt" "youtube_metadata.txt" "text/plain" > /dev/null
+
+      - name: Trigger Make.com Router Webhook for 1分AI速報ラボ YouTube Upload
+        if: steps.pick.outputs.script_file != ''
+        env:
+          MAKE_WEBHOOK_URL_MYSTERY: ${{ secrets.MAKE_WEBHOOK_URL_MYSTERY }}
+          SCRIPT_FILE: ${{ steps.pick.outputs.script_file }}
+          MP4_FILE_ID: ${{ steps.gas_upload.outputs.mp4_file_id }}
+        run: |
+          if [ -z "$MAKE_WEBHOOK_URL_MYSTERY" ] || [ -z "$MP4_FILE_ID" ]; then
+            echo "Missing webhook URL or MP4_FILE_ID; skipping."
+            exit 0
+          fi
+          python3 - <<'PY' > /tmp/make_payload.json
+          import json, os
+          with open(os.environ["SCRIPT_FILE"], "r", encoding="utf-8") as f:
+              meta = json.load(f).get("video_meta", {})
+          payload = {
+              "channel": "ai_muse",
+              "fileId": os.environ["MP4_FILE_ID"],
+              "videoId": meta.get("id", "ai_lab"),
+              "title": meta.get("title", ""),
+              "description": meta.get("description", ""),
+              "tags": meta.get("tags", []),
+              "privacyStatus": "unlisted"
+          }
+          print(json.dumps(payload, ensure_ascii=False))
+          PY
+          curl -sS -X POST -H "Content-Type: application/json" \
+            --data-binary @/tmp/make_payload.json \
+            "$MAKE_WEBHOOK_URL_MYSTERY"
+          echo ""
+          echo "1分AI速報ラボ へ YouTube 自動アップロード指示を送信しました！"
+
+      - name: Mark AI Lab script as published
+        if: steps.pick.outputs.script_file != ''
+        env:
+          SCRIPT_FILE: ${{ steps.pick.outputs.script_file }}
+        run: |
+          python3 select_next_script.py --dir ai_scripts --mark "$SCRIPT_FILE"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ai_scripts/published.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Mark AI Lab ${SCRIPT_FILE} as published"
+            git pull --rebase --autostash origin main
+            git push
+          fi
