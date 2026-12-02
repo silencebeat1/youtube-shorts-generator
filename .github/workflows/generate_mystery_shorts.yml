@@ -152,6 +152,7 @@ jobs:
           with open(os.environ["SCRIPT_FILE"], "r", encoding="utf-8") as f:
               meta = json.load(f).get("video_meta", {})
           payload = {
+              "channel": "mystery",
               "fileId": os.environ["MP4_FILE_ID"],
               "videoId": meta.get("id", "mystery"),
               "title": meta.get("title", ""),
