@@ -1,0 +1,86 @@
+{
+  "video_meta": {
+    "id": "ai04_muse_safety_settings",
+    "series_header": "1分AI速報ラボ",
+    "title": "【必須】Meta「Muse」を入れたら最初に確認すべき安全・プライバシー設定3選！ #Shorts",
+    "description": "メールやカレンダー、Webブラウザまで操作できる超便利なAIエージェント「Muse（ミューズ）」。\nだからこそ、使い始める初日に確認しておきたい「3つの安全・プライバシー設定」を1分でまとめました！保存して設定チェックにお使いください。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:剣崎雌雄\n\n#Muse #セキュリティ #プライバシー #AI設定 #最新AI #1分AI速報ラボ #Shorts",
+    "tags": ["Muse", "セキュリティ", "プライバシー", "AI設定", "最新AI", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 21,
+    "speaker_name": "剣崎雌雄",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "ai04_hook",
+      "badge": "使い始め初日に必須！",
+      "narration": "1分AI速報ラボ！便利なAIエージェント「ミューズ」を使い始める前に、これだけは確認しておきたい安全・プライバシー設定3選を1分で解説します。",
+      "telop": "Museを入れたら初日にチェック必須！\n安全に使うためのプライバシー設定3選",
+      "highlight": "プライバシー設定3選",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "title_card": {
+        "eyebrow": "🛡 初日に必ず確認！",
+        "line1": "Museを安全に使う",
+        "line2": "必須設定3選",
+        "accent": "放置するとちょっと危険？"
+      }
+    },
+    {
+      "id": "ai04_chart",
+      "badge": "安全対策の重要度ランキング",
+      "narration": "Museは専用仮想マシンでデータを隔離する安全設計ですが、使う側の設定も大切。特に「モデル学習への協力オフ」「連携権限の最小化」「重要操作の承認オン」の3つが重要です。",
+      "telop": "①AIモデル改善への協力オフ ②連携権限は最小限\n③送信・決済前の「承認確認」を必ずキープ！",
+      "highlight": "連携権限は最小限",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "chart": {
+        "title": "Muse安全設定・重要度チェック",
+        "subtitle": "使い始めの3分で安心度がグッと上がる！",
+        "bars": [
+          { "label": "① 送信・決済前の「承認確認」ON", "value": 100, "max": 100, "display": "最重要！", "color": "#ef4444" },
+          { "label": "② 外部アプリ連携は読み取り中心に", "value": 90, "max": 100, "display": "権限を絞る", "color": "#f59e0b" },
+          { "label": "③ AIモデル学習への協力設定を確認", "value": 84, "max": 100, "display": "仕事利用はOFF", "color": "#22d3ee" }
+        ]
+      }
+    },
+    {
+      "id": "ai04_steps",
+      "badge": "安全な連携の進め方",
+      "narration": "いきなり全アプリを繋ぐのではなく、最初は「読み取り専用」やサブアカウントから試すのが鉄則。慣れてきたらカレンダーや予約サイトなど必要なものだけ追加しましょう。",
+      "telop": "最初は「読み取り中心」で小さく始めるのが鉄則！\n慣れてから必要なサービスだけ少しずつ追加しよう",
+      "highlight": "小さく始めるのが鉄則",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "points": [
+        "設定から「AIモデル改善への協力」を確認し、仕事利用ならOFFに",
+        "外部コネクターは必要なアプリだけ選び、権限画面を必ず確認",
+        "メール送信や購入など重要な操作の承認ステップは絶対に外さない"
+      ]
+    },
+    {
+      "id": "ai04_outro",
+      "badge": "最新AI速報を毎日お届け",
+      "narration": "正しい設定さえ押さえれば、Museは最強の相棒になります！保存して設定を見直してみてください。高評価とチャンネル登録もよろしくお願いします！",
+      "telop": "正しい設定でMuseを最強の相棒にしよう！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "最強の相棒",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "voice_override": {
+        "speedScale": 1.22,
+        "pitchScale": 0.01,
+        "intonationScale": 1.18
+      }
+    }
+  ]
+}
