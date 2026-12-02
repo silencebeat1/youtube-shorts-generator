@@ -121,10 +121,6 @@ def generate_voice(script_path: str, voicevox_url: str, speaker_override: int | 
 
     meta = data.get("video_meta", {})
     fps = int(meta.get("fps", 30))
-    template = meta.get("template", "default")
-    default_cover_sec = 5.0 if template == "mystery_chibi" else 0.0
-    cover_sec = float(meta.get("cover_sec", default_cover_sec))
-    cover_frames = max(0, round(cover_sec * fps))
     config = data["voicevox_config"]
     speaker_id = speaker_override if speaker_override is not None else int(config["speaker_id"])
     padding_sec = float(config.get("padding_sec", 0.25))
@@ -134,56 +130,8 @@ def generate_voice(script_path: str, voicevox_url: str, speaker_override: int | 
         f"話者ID: {speaker_id} ({config.get('speaker_name', '不明')})"
     )
 
-    cover_audio_file = ""
-    if cover_frames > 0:
-        cover_narration = meta.get("cover_narration")
-        if cover_narration is None and template == "mystery_chibi":
-            first_tc = (data.get("scenes") or [{}])[0].get("title_card") or {}
-            line1 = first_tc.get("line1", "").strip()
-            line2 = first_tc.get("line2", "").strip()
-            ep_sub = meta.get("episode_subtitle", "").strip()
-            if line1 or line2:
-                joined = "、".join(part for part in (line1, line2) if part)
-                cover_narration = f"1分ミステリー。{joined}。"
-            elif ep_sub:
-                cover_narration = f"1分ミステリー。{ep_sub}。"
-        if cover_narration:
-            cover_wav_path = os.path.join(OUTPUT_AUDIO_DIR, "cover_title.wav")
-            cover_voice_cfg = {
-                **config,
-                "speedScale": min(float(config.get("speedScale", 1.19)), 1.12),
-                "intonationScale": max(float(config.get("intonationScale", 1.1)), 1.12),
-            }
-            try:
-                if mock:
-                    cover_audio_sec = synthesize_mock_wav(
-                        cover_narration, cover_voice_cfg["speedScale"], cover_wav_path
-                    )
-                else:
-                    cover_audio_sec = synthesize_voicevox(
-                        voicevox_url, cover_narration, speaker_id, cover_voice_cfg, cover_wav_path
-                    )
-            except urllib.error.URLError as e:
-                print(
-                    f"\n[エラー] VOICEVOX Engine ({voicevox_url}) に接続できませんでした: {e}",
-                    file=sys.stderr,
-                )
-                sys.exit(1)
-            cover_audio_file = "audio/cover_title.wav"
-            # 冒頭0.33秒のインパクトSE余韻後に読み上げるため、音声が途切れない最低尺を確保
-            min_cover_sec = round(cover_audio_sec + 0.55, 2)
-            if min_cover_sec > cover_sec:
-                cover_sec = min_cover_sec
-                cover_frames = max(0, round(cover_sec * fps))
-            print(
-                f"独立タイトル画面: {cover_sec:.2f}秒 ({cover_frames}f) | "
-                f"タイトル音声: {cover_audio_sec:.2f}秒「{cover_narration}」"
-            )
-        else:
-            print(f"独立タイトル画面: {cover_sec:.2f}秒 ({cover_frames}f)")
-
     scenes_out = []
-    current_frame = cover_frames
+    current_frame = 0
 
     for scene in data["scenes"]:
         scene_id = scene["id"]
@@ -239,6 +187,7 @@ def generate_voice(script_path: str, voicevox_url: str, speaker_override: int | 
             "stage": scene.get("stage", ""),
             "burst_text": scene.get("burst_text", ""),
             "sub_text": scene.get("sub_text", ""),
+            "chart": scene.get("chart"),
         })
         current_frame += duration_frames
         print(f"生成完了: {scene_id} (音声 {audio_sec:.2f}秒 / シーン {total_scene_sec:.2f}秒 / {duration_frames}f)")
@@ -248,12 +197,9 @@ def generate_voice(script_path: str, voicevox_url: str, speaker_override: int | 
         "meta": {
             "id": meta.get("id", "shorts_video"),
             "title": meta.get("title", ""),
-            "template": template,
+            "template": meta.get("template", "default"),
             "series_header": meta.get("series_header", ""),
             "episode_subtitle": meta.get("episode_subtitle", ""),
-            "cover_sec": cover_sec,
-            "cover_frames": cover_frames,
-            "cover_audio_file": cover_audio_file,
             "fps": fps,
             "width": int(meta.get("width", 1080)),
             "height": int(meta.get("height", 1920)),
