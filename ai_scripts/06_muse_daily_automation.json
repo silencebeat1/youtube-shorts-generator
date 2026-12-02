@@ -1,0 +1,86 @@
+{
+  "video_meta": {
+    "id": "ai06_muse_daily_automation",
+    "series_header": "1分AI速報ラボ",
+    "title": "【1日1時間浮く】朝のメール・調べ物・予約を全自動化！Muse神プロンプト＆活用術3選 #Shorts",
+    "description": "「Museを入れたけど、最初に何を頼めばいいかわからない…」\nそんな方のために、今日からコピペ感覚で使える“毎日1時間浮く”Museの神活用3選を1分で紹介します！\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:剣崎雌雄\n\n#Muse #AI時短術 #プロンプト #業務効率化 #最新AI #1分AI速報ラボ #Shorts",
+    "tags": ["Muse", "AI時短術", "プロンプト", "業務効率化", "最新AI", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 21,
+    "speaker_name": "剣崎雌雄",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "ai06_hook",
+      "badge": "今日から使える神活用",
+      "narration": "1分AI速報ラボ！ミューズを入れたけど何を頼めばいいかわからない方へ。毎日1時間浮く、おすすめの神活用3選を1分で紹介します。",
+      "telop": "Museを入れたらまずこれを頼め！\n毎日1時間浮く「神活用＆指示ワザ」3選",
+      "highlight": "毎日1時間浮く",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_daily_flow.jpg",
+      "title_card": {
+        "eyebrow": "⏰ 毎日1時間浮く！",
+        "line1": "Museを入れたら",
+        "line2": "まず頼むべき3選",
+        "accent": "コピペ感覚でOK！"
+      }
+    },
+    {
+      "id": "ai06_chart",
+      "badge": "1週間の時短インパクト比較",
+      "narration": "特に効果が高いのが「朝の重要メール要約＋返信下書き」「旅行やお店の条件比較」「毎週の定期レポート自動化」の3つ。合計すると週に5時間以上の時短になります。",
+      "telop": "①朝のメール要約＋下書き ②お店・旅行の比較\n③定期レポート自動化で、週5時間以上の時短に！",
+      "highlight": "週5時間以上の時短",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_daily_flow.jpg",
+      "chart": {
+        "title": "Muse活用・週あたり時短効果（目安）",
+        "subtitle": "毎日の小さな手間を丸投げするだけで大違い！",
+        "bars": [
+          { "label": "① 朝の未読メール要約＋返信下書き", "value": 95, "max": 100, "display": "週 約2.5時間", "color": "#fb923c" },
+          { "label": "② ホテル・お店比較＆候補リスト化", "value": 82, "max": 100, "display": "週 約1.5時間", "color": "#38bdf8" },
+          { "label": "③ 定期タスクで最新ニュース収集", "value": 74, "max": 100, "display": "週 約1.2時間", "color": "#34d399" }
+        ]
+      }
+    },
+    {
+      "id": "ai06_prompts",
+      "badge": "そのまま使える頼み方テンプレ",
+      "narration": "頼み方のコツは「条件とゴールを具体的に伝える」こと。たとえば「毎朝7時に返信が必要なメールだけ3件まとめて下書きを作って」と送れば、翌朝から自動で準備してくれます。",
+      "telop": "コツは「時間・条件・出力形式」を具体的に伝えること！\n一度頼めば定期タスクで毎朝自動で準備完了",
+      "highlight": "定期タスクで毎朝自動",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_daily_flow.jpg",
+      "points": [
+        "「毎朝7時に返信必須メールだけ要約＋下書きを作って」",
+        "「来週金曜、渋谷周辺で予算5,000円の個室イタリアンを3軒比較して」",
+        "「毎週日曜に最新AIニュースを5つ3行まとめで通知して」"
+      ]
+    },
+    {
+      "id": "ai06_outro",
+      "badge": "最新AI速報を毎日お届け",
+      "narration": "まずは1つだけでも定期タスクに登録して、AIに仕事を任せる快感を体験してみてください！最新AIの速報と使い方は、チャンネル登録で毎日チェックしてくださいね！",
+      "telop": "まずは1つ定期タスクに登録して時短を体験！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_daily_flow.jpg",
+      "voice_override": {
+        "speedScale": 1.22,
+        "pitchScale": 0.01,
+        "intonationScale": 1.18
+      }
+    }
+  ]
+}
