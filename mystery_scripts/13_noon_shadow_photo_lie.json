@@ -1,0 +1,115 @@
+{
+  "video_meta": {
+    "id": "mystery_file13_noon_shadow_photo_lie",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "アリバイ写真に写った長い影",
+    "title": "【あなたは気づける？】「昼12時に公園で撮った」完璧なアリバイ写真…1秒で嘘を見抜いた理由とは？ #Shorts",
+    "description": "【1分ミステリー File.13：アリバイ写真に写った影の嘘】\n正午12時に起きた強盗事件。容疑者は「その時間は遠くの公園にいた！」と自撮り写真を見せた。\n日付も時計も正午を指していたのに、写真を見た探偵は即座に嘘を見抜いた！\nあなたは5秒以内に気づけるか？\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n次回の事件もお見逃しなく！チャンネル登録よろしくお願いします。\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #謎解き #ミステリー #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": ["1分ミステリー", "推理", "謎解き", "ミステリー", "クイズ", "1分ミステリー探偵局", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m13_hook",
+      "badge": "File.13 正午のアリバイ写真",
+      "narration": "あなたは気づけるか？正午12時に起きた強盗事件。容疑者は「昼の12時に遠くの公園にいた」とスマホの写真を見せたが、私は写真の『ある部分』を見て1秒で嘘を見抜いた。",
+      "telop": "正午12時に起きた強盗事件！\n「昼12時の公園写真」の嘘を1秒で見抜いた理由とは！？",
+      "highlight": "昼12時の公園写真",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_sunny_park_bench.jpg",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "晴れた日の正午12時、都内の宝石店で強盗事件が発生",
+        "容疑者は「昼12時に別の公園で撮った」と写真を提出",
+        "スマホの撮影時刻も確かに12:00になっていたが…"
+      ],
+      "title_card": {
+        "eyebrow": "☀️ あなたは気づける？ File.13",
+        "line1": "昼12時の完璧な",
+        "line2": "アリバイ写真の嘘",
+        "accent": "写真に写った矛盾とは？"
+      }
+    },
+    {
+      "id": "m13_clue",
+      "badge": "写真に写り込んだ風景",
+      "narration": "写真の隅をよく見てくれ。快晴の公園のベンチの横に、男自身の影と木々の影が、地面の端まで『何メートルも細長く伸びて』写っていたのだ。さあ、5秒で考えてみてくれ。",
+      "telop": "快晴の公園で「昼12時に撮った」はずの写真に、\n木々と男の影が何メートルも細長く伸びて写っていた！",
+      "highlight": "影が何メートルも細長く",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_sunny_park_bench.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 男は「正午12時に撮った写真だ」と主張",
+        "② 写真にはベンチや木々の影が地面に長く伸びて写っている",
+        "③ 撮影時刻のデータはスマホ設定でいくらでも変えられる"
+      ]
+    },
+    {
+      "id": "m13_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "写真に隠された決定的な矛盾に気づいたか？\nわかったらコメント欄へ書いてくれ！",
+      "highlight": "決定的な矛盾",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_sunny_park_bench.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "嘘を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m13_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。正午12時は太陽がほぼ真上にあるため、影は一日で最も短くなる。影が何メートルも長く伸びるのは早朝か夕方だけだ。男はスマホの時刻設定を変えて、朝か夕方に撮った写真でアリバイを偽装したのだ！",
+      "telop": "正午12時は太陽が真上で影が一番短い時間！\n長い影は朝か夕方に撮って時刻を偽装した決定的な証拠だ！",
+      "highlight": "正午は影が一番短い",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_sunny_park_bench.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人判明！",
+      "sub_text": "太陽と影は絶対に嘘をつかない！",
+      "points": [
+        "正午12時は太陽が高く、影は足元に小さく短く落ちる",
+        "長い影が伸びているのは太陽が低い「朝」か「夕方」の証拠",
+        "スマホの日時設定を変えてアリバイ写真を捏造していた！"
+      ]
+    },
+    {
+      "id": "m13_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5秒以内に見抜けただろうか。次回の事件もお見逃しなく。高評価とチャンネル登録で待っていてくれ。",
+      "telop": "あなたは5秒以内に見抜けただろうか？\n次回もお見逃しなく！チャンネル登録よろしく",
+      "highlight": "チャンネル登録よろしく",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_sunny_park_bench.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回 File.14 もお見逃しなく！",
+      "voice_override": {
+        "speedScale": 1.18,
+        "pitchScale": -0.01,
+        "intonationScale": 1.12
+      }
+    }
+  ]
+}
