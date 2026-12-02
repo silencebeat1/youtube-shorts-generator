@@ -449,8 +449,6 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
   if (timeline.meta.template === 'mystery_chibi') {
     return <MysteryChibiVideo timeline={timeline} />;
   }
-  const totalFrames = Math.max(1, timeline.meta.total_frames);
-  const progressPct = Math.min(100, (frame / totalFrames) * 100);
   const firstScene = timeline.scenes[0];
   const hasCover = Boolean(firstScene?.title_card);
   const isCoverActive = hasCover && frame < COVER_FRAMES;
@@ -586,30 +584,6 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
           >
             Meritor
           </span>
-        </div>
-      )}
-
-      {/* 最上部の全体進捗バー（サムネカバー中は非表示） */}
-      {!isCoverActive && (
-        <div
-          style={{
-            position: 'absolute',
-            top: 96,
-            left: 52,
-            right: 52,
-            height: 8,
-            borderRadius: 4,
-            backgroundColor: 'rgba(255, 255, 255, 0.18)',
-            overflow: 'hidden',
-          }}
-        >
-          <div
-            style={{
-              width: `${progressPct}%`,
-              height: '100%',
-              background: 'linear-gradient(90deg, #22d3ee, #38bdf8, #fbbf24)',
-            }}
-          />
         </div>
       )}
 
