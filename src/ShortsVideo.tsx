@@ -559,13 +559,19 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
             gap: 10,
             padding: '8px 18px 8px 10px',
             borderRadius: 999,
-            backgroundColor: 'rgba(15, 23, 42, 0.86)',
-            border: '2px solid rgba(251, 191, 36, 0.65)',
+            backgroundColor: 'rgba(15, 23, 42, 0.88)',
+            border: timeline.meta.series_header
+              ? '2px solid rgba(34, 211, 238, 0.78)'
+              : '2px solid rgba(251, 191, 36, 0.65)',
             boxShadow: '0 8px 20px rgba(0, 0, 0, 0.45)',
           }}
         >
           <Img
-            src={staticFile('images/meritor_dog_icon.jpg')}
+            src={staticFile(
+              timeline.meta.series_header
+                ? 'images/ai_lab_icon.jpg'
+                : 'images/meritor_dog_icon.jpg'
+            )}
             style={{
               width: 44,
               height: 44,
@@ -582,7 +588,7 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
               fontFamily: FONT_FAMILY,
             }}
           >
-            Meritor
+            {timeline.meta.series_header || 'Meritor'}
           </span>
         </div>
       )}
@@ -600,7 +606,9 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
             fontFamily: FONT_FAMILY,
           }}
         >
-          ※一般的な構造解説です｜VOICEVOX:{timeline.meta.speaker_name}
+          {timeline.meta.series_header
+            ? `※最新AI情報の要点解説です｜VOICEVOX:${timeline.meta.speaker_name}`
+            : `※一般的な構造解説です｜VOICEVOX:${timeline.meta.speaker_name}`}
         </div>
       )}
     </AbsoluteFill>
