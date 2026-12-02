@@ -1,0 +1,115 @@
+{
+  "video_meta": {
+    "id": "mystery_file15_april_31_receipt_lie",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "偽造レシートのありえない日付",
+    "title": "【9割が見落とす】「コンビニで買った領収書がある！」容疑者が差し出した紙の致命的なミスとは？ #Shorts",
+    "description": "【1分ミステリー File.15：偽造領収書のありえない日付】\nある夜の事件で、容疑者の男は「遠くの店で買い物をしていた証拠だ！」と手書きの領収書を自信満々に差し出した。\nだが日付欄をチラッと見た探偵は、1秒で偽造だと見抜いた！\nあなたは5秒以内に気づけるか？\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n次回の事件もお見逃しなく！チャンネル登録よろしくお願いします。\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #謎解き #ミステリー #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": ["1分ミステリー", "推理", "謎解き", "ミステリー", "クイズ", "1分ミステリー探偵局", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m15_hook",
+      "badge": "File.15 夜の領収書アリバイ",
+      "narration": "9割が見落とす！雨の夜に起きた盗難事件。容疑者の男は「その夜は遠くの店で買い物をしていた」と手書きの領収書を差し出したが、私は1秒で真っ赤な偽造だと見抜いた。",
+      "telop": "「遠くの店で買い物していた」と差し出された領収書…\n探偵が1秒で真っ赤な偽造だと見抜いた致命的ミスとは！？",
+      "highlight": "1秒で偽造と見抜いた",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_convenience_store_night.jpg",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "月末の雨の夜、オフィスで機密データの盗難事件が発生",
+        "容疑者は「遠くの店で買い物をしていた」と手書き領収書を提出",
+        "金額も店名も不自然さはなかったが、探偵は1秒で偽造を断言！"
+      ],
+      "title_card": {
+        "eyebrow": "🧾 9割が見落とす！ File.15",
+        "line1": "完璧に見えた領収書の",
+        "line2": "ありえないミス",
+        "accent": "5秒で気づけるか？"
+      }
+    },
+    {
+      "id": "m15_clue",
+      "badge": "領収書に書かれた文字",
+      "narration": "領収書の一番上をよく見てくれ。そこには丁寧にこう書かれていた。『日付：4月31日・午後10時30分・金額3,200円』。さあ、5秒で違和感に気づけるか？考えてみてくれ。",
+      "telop": "領収書には丁寧にこう書かれていた…\n『日付：4月31日 22:30 ／ 金額：3,200円』",
+      "highlight": "日付：4月31日",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_convenience_store_night.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 事件が起きたのは4月の最終日の夜だった",
+        "② 男が差し出した手書き領収書の日付は「4月31日」",
+        "③ 慌てて自分で書いた偽造領収書に致命的なミスが！"
+      ]
+    },
+    {
+      "id": "m15_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "領収書のありえないミスに気づいたか？\nわかったらコメント欄へ書いてくれ！",
+      "highlight": "ありえないミス",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_convenience_store_night.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "ミスを見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m15_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。カレンダーを思い出してくれ。『にしむくさむらい』——4月は30日までしかない！『4月31日』なんて日付は存在しないのだ。慌てて手書きで領収書を偽造したからこそ犯した致命的なミスだ！",
+      "telop": "4月は30日までしかない！「4月31日」は存在しない！\n焦って手書きで偽造したからこそ犯した致命的なミスだ！",
+      "highlight": "4月は30日までしかない",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_convenience_store_night.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人判明！",
+      "sub_text": "「4月31日」は存在しない日付！",
+      "points": [
+        "「にしむくさむらい（2・4・6・9・11月）」は小の月",
+        "4月は30日までしかなく「4月31日」は絶対に存在しない",
+        "お店のレジ印字なら絶対に出ない、手書き偽造の決定的証拠！"
+      ]
+    },
+    {
+      "id": "m15_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5秒以内に見抜けただろうか。次回の事件もお見逃しなく。高評価とチャンネル登録で待っていてくれ。",
+      "telop": "あなたは5秒以内に見抜けただろうか？\n次回もお見逃しなく！チャンネル登録よろしく",
+      "highlight": "チャンネル登録よろしく",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_convenience_store_night.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回 File.16 もお見逃しなく！",
+      "voice_override": {
+        "speedScale": 1.18,
+        "pitchScale": -0.01,
+        "intonationScale": 1.12
+      }
+    }
+  ]
+}
