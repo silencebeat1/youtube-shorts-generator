@@ -11,6 +11,20 @@ export interface TitleCardData {
   accent: string;
 }
 
+export interface ChartBarItem {
+  label: string;
+  value: number;
+  max?: number;
+  display: string;
+  color?: string;
+}
+
+export interface ChartData {
+  title: string;
+  subtitle?: string;
+  bars: ChartBarItem[];
+}
+
 export interface TimelineScene {
   id: string;
   badge: string;
@@ -43,6 +57,7 @@ export interface TimelineScene {
   stage?: string;
   burst_text?: string;
   sub_text?: string;
+  chart?: ChartData | null;
 }
 
 export interface TimelineMeta {
@@ -51,9 +66,6 @@ export interface TimelineMeta {
   template?: string;
   series_header?: string;
   episode_subtitle?: string;
-  cover_sec?: number;
-  cover_frames?: number;
-  cover_audio_file?: string;
   fps: number;
   width: number;
   height: number;
