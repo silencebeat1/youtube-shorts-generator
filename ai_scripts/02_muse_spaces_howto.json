@@ -1,0 +1,87 @@
+{
+  "video_meta": {
+    "id": "ai02_muse_spaces_howto",
+    "series_header": "1分AI速報ラボ",
+    "title": "【神アプデ】文章だけで自分専用アプリが作れる！Muse新機能「Spaces（スペース）」活用術 #Shorts",
+    "description": "MetaのAIエージェント「Muse」に追加された大注目の新機能「Spaces（スペース）」。\nプログラミング知識ゼロでも、日本語でお願いするだけで「自分専用のミニアプリ」や自動情報収集ボードが一瞬で作れます！おすすめの活用例を1分で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:剣崎雌雄\n\n#Muse #Spaces #ノーコード #AI活用 #最新AI #1分AI速報ラボ #Shorts",
+    "tags": ["Muse", "Spaces", "ノーコード", "AI活用", "最新AI", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 21,
+    "speaker_name": "剣崎雌雄",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "ai02_hook",
+      "badge": "Muse神アップデート速報",
+      "narration": "1分AI速報ラボ！メタのAIミューズに追加された新機能「スペース」が凄すぎます。日本語で頼むだけで自分専用アプリが作れる使い方を1分で解説します。",
+      "telop": "文章だけで自分専用ミニアプリが作れる！？\nMuse神アプデ「Spaces」の活用術を1分解説",
+      "highlight": "自分専用ミニアプリ",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_spaces_app.jpg",
+      "title_card": {
+        "eyebrow": "🚀 Muse神アプデ解説",
+        "line1": "文章だけでアプリ完成！",
+        "line2": "新機能「Spaces」",
+        "accent": "おすすめ活用法3選"
+      }
+    },
+    {
+      "id": "ai02_chart",
+      "badge": "Spacesで時短できる作業ランキング",
+      "narration": "スペースは、よく使う画面や自動化ツールを自分専用ミニアプリとして保存できる機能。ニュース自動収集や買い物比較、注文管理までプログラミング不要で一瞬で作れます。",
+      "telop": "プログラミング不要で自分専用ツールを量産！\n特に時短効果が大きいおすすめ活用例はこちら",
+      "highlight": "プログラミング不要",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_spaces_app.jpg",
+      "chart": {
+        "title": "Spacesおすすめ活用・時短効果",
+        "subtitle": "日本語の指示だけで自動生成できるミニアプリ",
+        "bars": [
+          { "label": "① 毎朝の最新ニュース自動収集ボード", "value": 96, "max": 100, "display": "時短度MAX", "color": "#a855f7" },
+          { "label": "② 欲しい商品の価格・在庫トラッカー", "value": 88, "max": 100, "display": "買い逃し防止", "color": "#22d3ee" },
+          { "label": "③ 毎月の固定費・注文履歴まとめ", "value": 82, "max": 100, "display": "家計管理が楽", "color": "#34d399" },
+          { "label": "④ 旅行プラン＆持ち物チェック表", "value": 76, "max": 100, "display": "そのまま共有OK", "color": "#fbbf24" }
+        ]
+      }
+    },
+    {
+      "id": "ai02_steps",
+      "badge": "失敗しない作り方のコツ",
+      "narration": "作り方は簡単。チャットで「毎朝8時にAIニュースを3行でまとめるスペースを作って」と具体的に頼むだけ。さらに作った後も「ボタンを追加して」と会話でどんどん改良できます。",
+      "telop": "「誰が・いつ・何を見たいか」を伝えて頼むだけ！\n完成後も会話だけでボタン追加やデザイン改良OK",
+      "highlight": "会話だけで改良OK",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_spaces_app.jpg",
+      "points": [
+        "「毎朝8時に〇〇をまとめるスペースを作って」と目的を伝える",
+        "表示したい項目（タイトル・要点3行・URL等）を最初に指定",
+        "作った後も「グラフを追加して」とチャットで何度でも改良可能"
+      ]
+    },
+    {
+      "id": "ai02_outro",
+      "badge": "最新AI速報を毎日お届け",
+      "narration": "まずは「自分専用の朝の情報収集スペース」から作ってみるのがおすすめです！これからも最新AIの使い方を1分でわかりやすくお届けしますので、チャンネル登録よろしくお願いします！",
+      "telop": "まずは「朝の情報収集スペース」から試そう！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_spaces_app.jpg",
+      "voice_override": {
+        "speedScale": 1.22,
+        "pitchScale": 0.01,
+        "intonationScale": 1.18
+      }
+    }
+  ]
+}
