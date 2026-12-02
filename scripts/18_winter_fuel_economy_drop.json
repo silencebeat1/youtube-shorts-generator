@@ -1,0 +1,93 @@
+{
+  "video_meta": {
+    "id": "winter_fuel_economy_drop",
+    "title": "冬になるとガソリンの減りが異常に早い！？燃費が2〜3割落ちる3つの原因と対策【図解】 #Shorts",
+    "description": "「最近なんだかガソリン代が高い…故障かな？」——実は冬はどんな車でも燃費が2〜3割ほど落ちやすくなります！\n冬に燃費が悪化する3大原因のインパクトをグラフで解説し、今日からできる節約ワザも紹介します。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#燃費 #冬ドライブ #ガソリン代節約 #車豆知識 #エコドライブ #カーライフ #Shorts",
+    "tags": [
+      "燃費",
+      "冬ドライブ",
+      "ガソリン代節約",
+      "車豆知識",
+      "エコドライブ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "wf01_hook",
+      "badge": "冬のガソリン代ショック",
+      "narration": "冬になると急にガソリンの減りが早くなったと感じませんか？実は車の故障ではなく、冬ならではの3つの原因で燃費が2割から3割も落ちるんです。",
+      "telop": "冬は燃費が2〜3割も悪化する！？\nガソリンの減りが早くなる3つの原因とは",
+      "highlight": "2〜3割も悪化",
+      "visual_type": "hook_ice",
+      "image": "images/photo_winter_fuel_gauge_jp.jpg",
+      "title_card": {
+        "eyebrow": "⛽ 故障じゃない！？",
+        "line1": "冬に燃費がガクッと",
+        "line2": "落ちる3つの原因",
+        "accent": "今日からできる節約術"
+      }
+    },
+    {
+      "id": "wf02_chart",
+      "badge": "冬の燃費悪化・原因別インパクト",
+      "narration": "一番大きいのが冷えたエンジンを温める燃料増量と暖房のためのエンジン稼働。さらに長時間の暖機アイドリングや、冬タイヤの転がり抵抗も重なります。",
+      "telop": "①エンジン温まり遅れ＋暖房 ②暖機アイドリング\n③スタッドレスの抵抗が重なり燃費ダウン！",
+      "highlight": "3大原因が重なる",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_winter_fuel_gauge_jp.jpg",
+      "chart": {
+        "title": "冬の燃費悪化・影響度グラフ",
+        "subtitle": "複数の要因が重なると約20〜30%ダウン",
+        "bars": [
+          { "label": "① エンジン暖機＋暖房稼働", "value": 92, "max": 100, "display": "影響・大", "color": "#ef4444" },
+          { "label": "② 朝の長いアイドリング", "value": 72, "max": 100, "display": "10分で約130cc消費", "color": "#f59e0b" },
+          { "label": "③ 冬タイヤの転がり抵抗", "value": 55, "max": 100, "display": "夏より約5〜10%増", "color": "#38bdf8" },
+          { "label": "④ 空気圧の自然低下", "value": 42, "max": 100, "display": "寒さで低下しやすい", "color": "#a78bfa" }
+        ]
+      }
+    },
+    {
+      "id": "wf03_tips",
+      "badge": "今日からできる冬の節約ワザ",
+      "narration": "対策は3つ。停車暖機は1〜2分で切り上げてゆっくり走り出す、シートヒーターを活用して暖房温度を控えめにする、そして月に一度の空気圧チェックです。",
+      "telop": "①暖機は1〜2分でゆっくり発進 ②シートヒーター活用\n③月1の空気圧チェックで冬の燃費を改善！",
+      "highlight": "シートヒーター活用",
+      "visual_type": "summer_pros",
+      "image": "images/photo_tire_pressure_gauge_jp.jpg",
+      "points": [
+        "長い停車アイドリングをやめ、1〜2分でゆっくり発進",
+        "シートヒーターを活用し、エアコン暖房の設定を控えめに",
+        "寒さで下がりやすいタイヤ空気圧を月1回チェック！"
+      ]
+    },
+    {
+      "id": "wf04_outro",
+      "badge": "まとめ・賢く冬ドライブ",
+      "narration": "ちょっとした習慣で冬のガソリン代はしっかり節約できます！ぜひ今日から試してみてください。高評価とチャンネル登録もよろしくお願いします！",
+      "telop": "ちょっとした習慣で冬のガソリン代を節約！\nぜひ今日から試してみてください！",
+      "highlight": "冬のガソリン代を節約",
+      "visual_type": "outro_cta",
+      "image": "images/photo_winter_fuel_gauge_jp.jpg",
+      "voice_override": {
+        "speedScale": 1.24,
+        "pitchScale": 0.03,
+        "intonationScale": 1.28
+      }
+    }
+  ]
+}
