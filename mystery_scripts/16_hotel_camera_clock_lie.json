@@ -1,0 +1,115 @@
+{
+  "video_meta": {
+    "id": "mystery_file16_hotel_camera_clock_lie",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "ホテル防犯カメラの時刻トリック",
+    "title": "【あなたは見抜ける？】完璧な防犯カメラ映像に潜む1時間のズレ…ホテル事件のトリックとは？ #Shorts",
+    "description": "【1分ミステリー File.16：ホテル防犯カメラの時刻トリック】\n高級ホテルの7階で起きた盗難事件。容疑者のホテルマンは「22時は廊下を歩いていた！」と防犯カメラの映像を見せた。\n映像の画面には確かに『22:00』と表示されていたが、背景を見た探偵は即座にトリックを見抜いた！\nあなたは5秒以内に気づけるか？\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n次回の事件もお見逃しなく！チャンネル登録よろしくお願いします。\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #謎解き #ミステリー #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": ["1分ミステリー", "推理", "謎解き", "ミステリー", "クイズ", "1分ミステリー探偵局", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m16_hook",
+      "badge": "File.16 ホテル廊下の盗難事件",
+      "narration": "あなたは見抜けるか？ホテルの7階で22時に起きた盗難事件。容疑者のスタッフは「22時は別の階にいた」と防犯カメラ映像を見せたが、私は画面の隅を見てトリックを見抜いた。",
+      "telop": "ホテルで22時に起きた盗難事件！\n防犯カメラ映像の「決定的なトリック」に気づけるか！？",
+      "highlight": "決定的なトリック",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_hotel_corridor.jpg",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "夜22時ちょうど、ホテル7階の客室で盗難事件が発生",
+        "容疑者のスタッフは「22時は1階ロビーにいた」と主張",
+        "防犯カメラの画面にも『22:00』と表示されていたが…"
+      ],
+      "title_card": {
+        "eyebrow": "🎥 あなたは見抜ける？ File.16",
+        "line1": "完璧な防犯カメラに",
+        "line2": "隠された時刻トリック",
+        "accent": "画面の隅の違和感とは？"
+      }
+    },
+    {
+      "id": "m16_clue",
+      "badge": "映像に映り込んだもの",
+      "narration": "映像をよく見てくれ。画面左上のカメラのデジタル時刻は『22:00』だが、映像の奥に小さく映り込んだフロントの電波時計は『21:00』を指していたのだ。さあ、5秒で考えてみてくれ。",
+      "telop": "カメラの時刻表示は『22:00』なのに、\n奥に映り込んだフロントの電波時計は『21:00』を指していた！",
+      "highlight": "フロントの電波時計は21:00",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_hotel_corridor.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① カメラ画面の時刻表示は『22:00』になっている",
+        "② しかし奥に映る正確な電波時計の針は『21:00』",
+        "③ スタッフは防犯カメラの管理室に入れる立場だった"
+      ]
+    },
+    {
+      "id": "m16_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "防犯カメラに隠されたトリックに気づいたか？\nわかったらコメント欄へ書いてくれ！",
+      "highlight": "隠されたトリック",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_hotel_corridor.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "トリックを見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m16_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。犯人は管理室で防犯カメラの時計設定だけを1時間進めておいたのだ！21時にカメラの前を歩けば、22時のアリバイ映像が作れる。だが自動で時刻を合わせる電波時計の存在を忘れていたのが運の尽きだ！",
+      "telop": "カメラの設定時刻だけを1時間進めてアリバイを捏造！\nだが正確な「電波時計」が映り込み、トリックが崩壊した！",
+      "highlight": "カメラの時刻を1時間進めた",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_hotel_corridor.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人判明！",
+      "sub_text": "電波時計が1時間の細工を暴いた！",
+      "points": [
+        "管理室でカメラの時刻設定を1時間だけ進めておいた",
+        "21時に歩いて22時のアリバイ映像を偽装する大胆なトリック",
+        "奥に映った電波時計との1時間のズレが決定的な証拠になった！"
+      ]
+    },
+    {
+      "id": "m16_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5秒以内に見抜けただろうか。次回の事件もお見逃しなく。高評価とチャンネル登録で待っていてくれ。",
+      "telop": "あなたは5秒以内に見抜けただろうか？\n次回もお見逃しなく！チャンネル登録よろしく",
+      "highlight": "チャンネル登録よろしく",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_hotel_corridor.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回 File.17 もお見逃しなく！",
+      "voice_override": {
+        "speedScale": 1.18,
+        "pitchScale": -0.01,
+        "intonationScale": 1.12
+      }
+    }
+  ]
+}
