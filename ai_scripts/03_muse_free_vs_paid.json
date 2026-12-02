@@ -1,0 +1,86 @@
+{
+  "video_meta": {
+    "id": "ai03_muse_free_vs_paid",
+    "series_header": "1分AI速報ラボ",
+    "title": "【課金すべき？】Meta「Muse」無料プランでどこまで使える？Power・Maximumとの違いを比較！ #Shorts",
+    "description": "話題のAIエージェント「Muse（ミューズ）」は無料でも使えるって本当？\n無料プラン・Power（月20ドル）・Maximum（月100ドル）の週あたりトークン量と使い勝手の違いを、比較グラフで1分解説します！\n\n※料金やトークン上限は今後のアップデートで変更される場合があります。公式画面で最新情報をご確認ください。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:剣崎雌雄\n\n#Muse #MetaMuse #無料AI #AI比較 #AIニュース #1分AI速報ラボ #Shorts",
+    "tags": ["Muse", "MetaMuse", "無料AI", "AI比較", "AIニュース", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 21,
+    "speaker_name": "剣崎雌雄",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "ai03_hook",
+      "badge": "料金プラン徹底比較",
+      "narration": "1分AI速報ラボ！メタのAIミューズは無料でどこまで使えるのか？有料プランに課金すべきかどうか、3つのプランの違いを1分で比較します。",
+      "telop": "Meta「Muse」は無料枠でどこまで使える？\n有料プランとの決定的な違いを1分で比較！",
+      "highlight": "無料枠でどこまで",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_pricing_plans.jpg",
+      "title_card": {
+        "eyebrow": "💰 課金前に必見！",
+        "line1": "Meta「Muse」",
+        "line2": "無料 vs 有料プラン",
+        "accent": "どこまで無料で使える？"
+      }
+    },
+    {
+      "id": "ai03_chart",
+      "badge": "3プラン使用量・コスパ比較",
+      "narration": "Museは週ごとの使用量上限がある仕組み。無料枠でも基本機能は一通り試せます。本格的に仕事へ使うなら月20ドルのPower、ヘビーに常時稼働させるなら月100ドルのMaximumです。",
+      "telop": "週ごとのトークン上限でプランが分かれる仕組み！\n無料でも主要機能はすべて試せるのが嬉しいポイント",
+      "highlight": "週ごとのトークン上限",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_pricing_plans.jpg",
+      "chart": {
+        "title": "Meta Muse 3プラン比較（目安）",
+        "subtitle": "週ごとの使用量リセット＋追加購入にも対応",
+        "bars": [
+          { "label": "無料プラン（0円）", "value": 25, "max": 100, "display": "お試し・日常に◎", "color": "#34d399" },
+          { "label": "Power（月20ドル目安）", "value": 65, "max": 100, "display": "週5億トークン", "color": "#22d3ee" },
+          { "label": "Maximum（月100ドル目安）", "value": 100, "max": 100, "display": "週30億トークン", "color": "#fbbf24" }
+        ]
+      }
+    },
+    {
+      "id": "ai03_tips",
+      "badge": "損しない賢い選び方",
+      "narration": "まずは間違いなく無料プランからスタートでOK。設定画面の使用量メーターを見ながら使い、毎週上限に当たって物足りなくなったタイミングでPowerを検討するのが一番賢い選び方です。",
+      "telop": "まずは無料枠でOK！設定画面のメーターを見ながら\n毎週上限に当たる人だけPower移行がベスト",
+      "highlight": "設定画面のメーター",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_pricing_plans.jpg",
+      "points": [
+        "無料プランでもメール要約・予約検索・Spacesは一通り体験可能",
+        "設定画面の「使用量メーター」で週あたりの残量をこまめに確認",
+        "仕事で毎日自動化を回す人だけPower（月20ドル）を検討しよう"
+      ]
+    },
+    {
+      "id": "ai03_outro",
+      "badge": "最新AI速報を毎日お届け",
+      "narration": "次回はMuseを始めたら真っ先にやっておくべき「安全・プライバシー設定3選」を解説します！見逃さないよう、チャンネル登録よろしくお願いします！",
+      "telop": "次回は「最初にやるべき安全設定3選」を解説！\n最新AI速報はチャンネル登録でチェック！",
+      "highlight": "安全設定3選",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_pricing_plans.jpg",
+      "voice_override": {
+        "speedScale": 1.22,
+        "pitchScale": 0.01,
+        "intonationScale": 1.18
+      }
+    }
+  ]
+}
