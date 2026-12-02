@@ -1,0 +1,87 @@
+{
+  "video_meta": {
+    "id": "ai01_meta_muse_what_is",
+    "series_header": "1分AI速報ラボ",
+    "title": "【超話題】Metaの新AI「Muse（ミューズ）」とは？ChatGPTとの決定的な違いを1分解説！ #Shorts",
+    "description": "いま日本で爆発的に話題になっているMetaのパーソナルAIエージェント「Muse（ミューズ）」。\nこれまでのChatGPTやGeminiと一体何が違うのか？アプリを閉じても“勝手に動いて仕事を終わらせる”仕組みを1分でわかりやすく解説します！\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:剣崎雌雄\n\n#Muse #MetaMuse #AIエージェント #最新AI #AIニュース #1分AI速報ラボ #Shorts",
+    "tags": ["Muse", "MetaMuse", "AIエージェント", "最新AI", "AIニュース", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 21,
+    "speaker_name": "剣崎雌雄",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "ai01_hook",
+      "badge": "いま最も話題のAI速報",
+      "narration": "1分AI速報ラボ！いま話題沸騰中のメタの新AI「ミューズ」。これまでのチャットAIと何が決定的に違うのか、1分で解説します。",
+      "telop": "話題沸騰！Metaの新AI「Muse」とは？\nChatGPTとの決定的な違いを1分で解説！",
+      "highlight": "決定的な違い",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "title_card": {
+        "eyebrow": "⚡ 1分AI速報ラボ",
+        "line1": "Metaの新AI「Muse」",
+        "line2": "何がそんなに凄い？",
+        "accent": "ChatGPTとの決定的な違い"
+      }
+    },
+    {
+      "id": "ai01_chart",
+      "badge": "従来AI vs Muse 能力比較",
+      "narration": "最大の違いは「答えるだけ」ではなく「勝手に動いて作業を終わらせる」こと。あなた専用のクラウド仮想環境で動き、アプリを閉じても予約やメール処理を裏で進めてくれます。",
+      "telop": "最大の違いは「答えるAI」から「勝手に動くAI」へ！\nアプリを閉じても専用クラウド上で作業を継続",
+      "highlight": "勝手に動くAI",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "chart": {
+        "title": "従来チャットAI vs Meta Muse",
+        "subtitle": "パーソナルAIエージェントの圧倒的な違い",
+        "bars": [
+          { "label": "裏での継続作業（Muse）", "value": 95, "max": 100, "display": "◎ アプリ閉じてOK", "color": "#22d3ee" },
+          { "label": "予約・メール実行力（Muse）", "value": 92, "max": 100, "display": "◎ 自律実行", "color": "#a855f7" },
+          { "label": "定期タスク自動化（Muse）", "value": 90, "max": 100, "display": "◎ 毎日お任せ", "color": "#34d399" },
+          { "label": "従来型チャットAIの自律実行", "value": 38, "max": 100, "display": "△ 毎回指示が必要", "color": "#94a3b8" }
+        ]
+      }
+    },
+    {
+      "id": "ai01_points",
+      "badge": "今日から無料で試せる3大特徴",
+      "narration": "日本でも無料プランから利用可能。GmailやGoogleカレンダー連携、旅行やレストランの検索・予約代行、さらに重要操作の前には必ず承認を求めてくれる安心設計です。",
+      "telop": "日本でも無料プランから利用可能！\nGmail連携・予約代行・承認フロー付きで安心",
+      "highlight": "無料プランから利用可能",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "points": [
+        "iOS・Android・Web（muse.ai）すべて無料枠から開始OK",
+        "Gmail・Googleカレンダー・旅行サイト等と連携して作業代行",
+        "送信や決済など重要な操作の前は必ず「承認確認」が入る安心設計"
+      ]
+    },
+    {
+      "id": "ai01_outro",
+      "badge": "最新AI速報を毎日お届け",
+      "narration": "次回は文章だけで自分専用アプリが作れるMuseの新機能「スペース」を解説します！最新AI速報を見逃さないよう、チャンネル登録よろしくお願いします！",
+      "telop": "次回は神機能「Spaces」の使い方を解説！\n最新AI速報はチャンネル登録でチェック！",
+      "highlight": "チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "voice_override": {
+        "speedScale": 1.22,
+        "pitchScale": 0.01,
+        "intonationScale": 1.18
+      }
+    }
+  ]
+}
