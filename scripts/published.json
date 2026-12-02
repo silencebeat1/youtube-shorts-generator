@@ -13,6 +13,7 @@
     "scripts/09_tire_air_pressure_winter.json",
     "scripts/10_snow_road_brake_distance.json",
     "scripts/11_winter_ac_defogger.json",
-    "scripts/12_studless_storage_mistakes.json"
+    "scripts/12_studless_storage_mistakes.json",
+    "scripts/13_snow_salt_underbody_rust.json"
   ]
 }
