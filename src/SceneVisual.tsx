@@ -7,7 +7,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from 'remotion';
-import type { TimelineScene, TitleCardData } from './types';
+import type { ChartData, TimelineScene, TitleCardData } from './types';
 
 interface Props {
   scene: TimelineScene;
@@ -28,11 +28,12 @@ export const SceneVisual: React.FC<Props> = ({ scene }) => {
   });
 
   const isSquareDiagram =
-    scene.visual_type === 'cross_section_new' ||
-    scene.visual_type === 'cross_section_old' ||
-    scene.visual_type === 'summer_pros' ||
-    scene.visual_type === 'summer_cons_rain' ||
-    scene.visual_type === 'summer_cons_heat';
+    !scene.chart &&
+    (scene.visual_type === 'cross_section_new' ||
+      scene.visual_type === 'cross_section_old' ||
+      scene.visual_type === 'summer_pros' ||
+      scene.visual_type === 'summer_cons_rain' ||
+      scene.visual_type === 'summer_cons_heat');
 
   return (
     <div
@@ -53,12 +54,13 @@ export const SceneVisual: React.FC<Props> = ({ scene }) => {
             objectFit: 'cover',
             transform: `scale(${zoom})`,
             filter:
+              scene.chart ||
               scene.visual_type === 'groove_gauge' ||
               scene.visual_type === 'downsize_diagram' ||
               scene.visual_type === 'cost_comparison' ||
               scene.visual_type === 'wiper_comparison' ||
               scene.visual_type === 'law_fines_table'
-                ? 'brightness(0.32) blur(4px)'
+                ? 'brightness(0.34) blur(4px)'
                 : scene.visual_type === 'hook_ice'
                   ? 'brightness(0.62)'
                   : 'brightness(0.75)',
@@ -179,8 +181,11 @@ export const SceneVisual: React.FC<Props> = ({ scene }) => {
       {/* 雪道の違反・反則金一覧表 */}
       {scene.visual_type === 'law_fines_table' && <LawFinesTable />}
 
+      {/* 汎用アニメーション比較グラフカード */}
+      {scene.chart && <ComparisonChartCard chart={scene.chart} />}
+
       {/* メリット・デメリットのチェックリストカード */}
-      {scene.points && scene.points.length > 0 && (
+      {!scene.chart && scene.points && scene.points.length > 0 && (
         <PointsCard
           points={scene.points}
           isPros={scene.visual_type === 'summer_pros'}
@@ -1055,6 +1060,152 @@ const LawFinesTable: React.FC = () => {
               </div>
               <div style={{ color: '#cbd5e1', fontSize: 22, fontWeight: 600 }}>
                 {row.sub}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
+
+const ComparisonChartCard: React.FC<{ chart: ChartData }> = ({ chart }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+
+  const cardPop = spring({
+    frame,
+    fps,
+    config: { damping: 14, stiffness: 150 },
+  });
+  const cardScale = interpolate(cardPop, [0, 1], [1.14, 1.0]);
+  const cardOpacity = interpolate(cardPop, [0, 0.4, 1], [0, 1, 1]);
+
+  const maxVal = Math.max(
+    1,
+    ...chart.bars.map((b) => b.max ?? b.value),
+  );
+
+  const defaultPalette = ['#ef4444', '#f59e0b', '#22d3ee', '#34d399'];
+
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        top: 265,
+        left: 44,
+        right: 124,
+        padding: '32px 28px',
+        borderRadius: 28,
+        backgroundColor: 'rgba(10, 18, 34, 0.92)',
+        border: '3px solid rgba(56, 189, 248, 0.78)',
+        boxShadow: '0 24px 64px rgba(0, 0, 0, 0.72)',
+        opacity: cardOpacity,
+        transform: `scale(${cardScale})`,
+      }}
+    >
+      {/* タイトル */}
+      <div
+        style={{
+          color: '#fbbf24',
+          fontSize: 36,
+          fontWeight: 900,
+          textAlign: 'center',
+          lineHeight: 1.25,
+          marginBottom: chart.subtitle ? 8 : 24,
+          textShadow: '0 3px 10px rgba(0,0,0,0.65)',
+        }}
+      >
+        📊 {chart.title}
+      </div>
+
+      {chart.subtitle && (
+        <div
+          style={{
+            color: '#94a3b8',
+            fontSize: 23,
+            fontWeight: 700,
+            textAlign: 'center',
+            marginBottom: 24,
+          }}
+        >
+          {chart.subtitle}
+        </div>
+      )}
+
+      {/* 横棒グラフ一覧 */}
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 22 }}>
+        {chart.bars.map((bar, idx) => {
+          const barSpring = spring({
+            frame: frame - 6 - idx * 7,
+            fps,
+            config: { damping: 16, stiffness: 120 },
+          });
+          const ratio = Math.min(1, Math.max(0.06, bar.value / (bar.max ?? maxVal)));
+          const widthPct = interpolate(barSpring, [0, 1], [0, ratio * 100], {
+            extrapolateLeft: 'clamp',
+            extrapolateRight: 'clamp',
+          });
+          const rowOpacity = interpolate(barSpring, [0, 0.35, 1], [0, 1, 1], {
+            extrapolateLeft: 'clamp',
+            extrapolateRight: 'clamp',
+          });
+          const barColor = bar.color ?? defaultPalette[idx % defaultPalette.length];
+
+          return (
+            <div key={idx} style={{ opacity: rowOpacity }}>
+              <div
+                style={{
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  alignItems: 'baseline',
+                  marginBottom: 10,
+                  gap: 12,
+                }}
+              >
+                <span
+                  style={{
+                    color: '#f8fafc',
+                    fontSize: 29,
+                    fontWeight: 800,
+                    lineHeight: 1.2,
+                  }}
+                >
+                  {bar.label}
+                </span>
+                <span
+                  style={{
+                    color: barColor,
+                    fontSize: 32,
+                    fontWeight: 900,
+                    whiteSpace: 'nowrap',
+                    textShadow: '0 2px 8px rgba(0,0,0,0.65)',
+                  }}
+                >
+                  {bar.display}
+                </span>
+              </div>
+
+              {/* グラフバー */}
+              <div
+                style={{
+                  width: '100%',
+                  height: 28,
+                  borderRadius: 999,
+                  backgroundColor: 'rgba(30, 41, 59, 0.92)',
+                  overflow: 'hidden',
+                  border: '1px solid rgba(148, 163, 184, 0.25)',
+                }}
+              >
+                <div
+                  style={{
+                    width: `${widthPct}%`,
+                    height: '100%',
+                    borderRadius: 999,
+                    background: `linear-gradient(90deg, ${barColor}cc 0%, ${barColor} 100%)`,
+                    boxShadow: `0 0 18px ${barColor}88`,
+                  }}
+                />
               </div>
             </div>
           );
