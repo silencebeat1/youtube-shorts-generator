@@ -547,7 +547,85 @@ const LongSceneStage: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
               </div>
             )}
 
-            {scene.points && scene.points.length > 0 && (
+            {scene.chart && (
+              <div
+                style={{
+                  padding: '28px 30px',
+                  borderRadius: 26,
+                  backgroundColor: 'rgba(10,18,34,0.93)',
+                  border: '3px solid rgba(56,189,248,0.78)',
+                  boxShadow: '0 18px 48px rgba(0,0,0,0.55)',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: 18,
+                }}
+              >
+                <div style={{ color: '#fbbf24', fontSize: 32, fontWeight: 900, textAlign: 'center' }}>
+                  📊 {scene.chart.title}
+                </div>
+                {scene.chart.subtitle && (
+                  <div style={{ color: '#94a3b8', fontSize: 22, fontWeight: 700, textAlign: 'center', marginTop: -8 }}>
+                    {scene.chart.subtitle}
+                  </div>
+                )}
+                {scene.chart.bars.map((bar, idx) => {
+                  const maxVal = Math.max(1, ...scene.chart!.bars.map((b) => b.max ?? b.value));
+                  const barSpring = spring({
+                    frame: frame - 6 - idx * 7,
+                    fps,
+                    config: { damping: 16, stiffness: 120 },
+                  });
+                  const ratio = Math.min(1, Math.max(0.06, bar.value / (bar.max ?? maxVal)));
+                  const widthPct = interpolate(barSpring, [0, 1], [0, ratio * 100], {
+                    extrapolateLeft: 'clamp',
+                    extrapolateRight: 'clamp',
+                  });
+                  const palette = ['#ef4444', '#f59e0b', '#22d3ee', '#34d399'];
+                  const barColor = bar.color ?? palette[idx % palette.length];
+                  return (
+                    <div key={idx}>
+                      <div
+                        style={{
+                          display: 'flex',
+                          justifyContent: 'space-between',
+                          alignItems: 'baseline',
+                          marginBottom: 8,
+                          gap: 12,
+                        }}
+                      >
+                        <span style={{ color: '#f8fafc', fontSize: 25, fontWeight: 800 }}>
+                          {bar.label}
+                        </span>
+                        <span style={{ color: barColor, fontSize: 28, fontWeight: 900, whiteSpace: 'nowrap' }}>
+                          {bar.display}
+                        </span>
+                      </div>
+                      <div
+                        style={{
+                          width: '100%',
+                          height: 24,
+                          borderRadius: 999,
+                          backgroundColor: 'rgba(30,41,59,0.92)',
+                          overflow: 'hidden',
+                        }}
+                      >
+                        <div
+                          style={{
+                            width: `${widthPct}%`,
+                            height: '100%',
+                            borderRadius: 999,
+                            background: `linear-gradient(90deg, ${barColor}cc 0%, ${barColor} 100%)`,
+                            boxShadow: `0 0 14px ${barColor}88`,
+                          }}
+                        />
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            )}
+
+            {!scene.chart && scene.points && scene.points.length > 0 && (
               <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
                 {scene.points.map((pt, i) => {
                   const pop = spring({
@@ -732,7 +810,6 @@ const LongSceneStage: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
 export const LongVideo: React.FC<Props> = ({ timeline }) => {
   const frame = useCurrentFrame();
   const totalFrames = Math.max(1, timeline.meta.total_frames);
-  const progressPct = Math.min(100, (frame / totalFrames) * 100);
   const isThumbFrame = frame < THUMB_FRAME_COUNT;
 
   const currentScene =
@@ -796,25 +873,6 @@ export const LongVideo: React.FC<Props> = ({ timeline }) => {
       {/* 上部チャプターヘッダー＆Meritorブランドバッジ */}
       {!isThumbFrame && (
         <>
-          <div
-            style={{
-              position: 'absolute',
-              top: 0,
-              left: 0,
-              right: 0,
-              height: 8,
-              backgroundColor: 'rgba(255,255,255,0.16)',
-            }}
-          >
-            <div
-              style={{
-                width: `${progressPct}%`,
-                height: '100%',
-                background: 'linear-gradient(90deg, #22d3ee, #38bdf8, #fbbf24)',
-              }}
-            />
-          </div>
-
           <div
             style={{
               position: 'absolute',
