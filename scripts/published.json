@@ -14,6 +14,7 @@
     "scripts/10_snow_road_brake_distance.json",
     "scripts/11_winter_ac_defogger.json",
     "scripts/12_studless_storage_mistakes.json",
-    "scripts/13_snow_salt_underbody_rust.json"
+    "scripts/13_snow_salt_underbody_rust.json",
+    "scripts/14_black_ice_spots.json"
   ]
 }
