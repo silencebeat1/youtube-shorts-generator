@@ -449,6 +449,7 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
   if (timeline.meta.template === 'mystery_chibi') {
     return <MysteryChibiVideo timeline={timeline} />;
   }
+  const totalFrames = Math.max(1, timeline.meta.total_frames);
   const firstScene = timeline.scenes[0];
   const hasCover = Boolean(firstScene?.title_card);
   const isCoverActive = hasCover && frame < COVER_FRAMES;
