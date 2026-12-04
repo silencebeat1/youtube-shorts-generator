@@ -1,5 +1,6 @@
 {
   "published": [
-    "ai_scripts/01_meta_muse_what_is.json"
+    "ai_scripts/01_meta_muse_what_is.json",
+    "ai_scripts/02_muse_spaces_howto.json"
   ]
 }
