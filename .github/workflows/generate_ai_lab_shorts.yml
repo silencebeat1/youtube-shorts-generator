@@ -132,8 +132,28 @@ jobs:
           upload_file "out/thumbnail.png" "${VIDEO_ID}_thumbnail.png" "image/png" > /dev/null
           upload_file "out/youtube_metadata.txt" "youtube_metadata.txt" "text/plain" > /dev/null
 
-      - name: Trigger Make.com Router Webhook for 1分AI速報ラボ YouTube Upload
+      - name: Direct Upload to YouTube (1分AI速報ラボ - zero Make.com transfer!)
+        id: yt_upload
         if: steps.pick.outputs.script_file != ''
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN_AI_LAB }}
+          SCRIPT_FILE: ${{ steps.pick.outputs.script_file }}
+        run: |
+          if [ -z "$YOUTUBE_CLIENT_ID" ] || [ -z "$YOUTUBE_CLIENT_SECRET" ] || [ -z "$YOUTUBE_REFRESH_TOKEN" ]; then
+            echo "uploaded=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          python3 upload_to_youtube.py \
+            --video out/ai_lab_shorts.mp4 \
+            --script "$SCRIPT_FILE" \
+            --category 28 \
+            --privacy unlisted
+          echo "uploaded=true" >> "$GITHUB_OUTPUT"
+
+      - name: Trigger Make.com Router Webhook for 1分AI速報ラボ YouTube Upload (fallback)
+        if: steps.pick.outputs.script_file != '' && steps.yt_upload.outputs.uploaded != 'true'
         env:
           MAKE_WEBHOOK_URL_MYSTERY: ${{ secrets.MAKE_WEBHOOK_URL_MYSTERY }}
           SCRIPT_FILE: ${{ steps.pick.outputs.script_file }}
