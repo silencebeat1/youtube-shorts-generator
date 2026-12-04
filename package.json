@@ -7,7 +7,7 @@
     "voice": "python3 generate_voice.py",
     "voice:mock": "python3 generate_voice.py --mock",
     "studio": "remotion studio src/index.ts",
-    "render": "remotion render src/index.ts StudlessTireShorts out/studless_tire_shorts.mp4 --codec=h264 --pixel-format=yuv420p --crf=23",
+    "render": "remotion render src/index.ts StudlessTireShorts out/studless_tire_shorts.mp4 --codec=h264 --pixel-format=yuv420p --crf=28",
     "thumb": "remotion still src/index.ts StudlessTireShorts out/thumbnail.png --frame=0",
     "render:long": "remotion render src/index.ts LongExplainerVideo out/long_video.mp4 --codec=h264 --pixel-format=yuv420p --crf=25",
     "thumb:long": "remotion still src/index.ts LongExplainerVideo out/thumbnail_16x9.png --frame=0",
