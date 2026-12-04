@@ -95,7 +95,7 @@ jobs:
         run: |
           mkdir -p out
           npx remotion render src/index.ts StudlessTireShorts out/mystery_shorts.mp4 \
-            --codec=h264 --crf=23 --pixel-format=yuv420p
+            --codec=h264 --crf=28 --pixel-format=yuv420p
           npx remotion still src/index.ts StudlessTireShorts out/thumbnail.png --frame=0
 
       - name: Upload to Google Drive via GAS Web App
