@@ -10,6 +10,7 @@ import argparse
 import json
 import math
 import os
+import re
 import sys
 import urllib.error
 import urllib.parse
@@ -20,6 +21,61 @@ DEFAULT_VOICEVOX_URL = os.environ.get("VOICEVOX_URL", "http://localhost:50021")
 OUTPUT_AUDIO_DIR = "public/audio"
 TIMELINE_PATH = "public/timeline.json"
 METADATA_TXT_PATH = "out/youtube_metadata.txt"
+
+
+# VOICEVOX 読み間違い防止辞書（テロップの漢字は変えず、読み上げ用テキストだけ補正）
+VOICEVOX_EXACT_REPLACEMENTS = [
+    # 道・車関連の誤読対策
+    ("峠道", "とうげみち"),
+    ("雪道", "ゆきみち"),
+    ("夜道", "よみち"),
+    ("坂道", "さかみち"),
+    ("山道", "やまみち"),
+    ("冬道", "ふゆみち"),
+    ("履き潰し", "はきつぶし"),
+    ("履き替え", "はきかえ"),
+    ("滑り止め", "すべりどめ"),
+    ("暖機運転", "だんきうんてん"),
+    ("融雪剤", "ゆうせつざい"),
+    ("偏摩耗", "へんまもう"),
+    ("4WD", "よんダブリューディー"),
+    ("2WD", "にダブリューディー"),
+    ("FF車", "エフエフしゃ"),
+    ("FR車", "エフアールしゃ"),
+    ("SUV", "エスユーブイ"),
+    ("Meritor", "メリトール"),
+    ("Muse", "ミューズ"),
+    ("Spaces", "スペース"),
+    ("Chrome", "クローム"),
+    ("ChatGPT", "チャットジーピーティー"),
+    ("Gemini", "ジェミニ"),
+    # 記号・間の取り方（中黒・スラッシュを自然な読点へ）
+    ("・", "、"),
+    ("／", "、"),
+    ("——", "、"),
+    ("…", "、"),
+]
+
+# 人を指す「方」を確実に「かた」と読ませるパターン（「安い方」「良い方」等は対象外）
+PERSON_KATA_PATTERN = re.compile(
+    r"(お住まい|お持ち|購入する|購入される|買われる|買う|検討中|迷っている|走る|行く|使う|頼む|乗る|運転する|"
+    r"気になる|初めて|多い|少ない|不安な|知らない|困っている|探している|視聴者|皆さん|そんな|という|ある|いる|ない|"
+    r"した|された|されている|予定がある|予定の|予定がある)の?方(?=[^向法面式])"
+)
+
+
+def normalize_for_voicevox(text: str) -> str:
+    s = text
+    # 人を指す「方」を「かた」に変換
+    s = PERSON_KATA_PATTERN.sub(lambda m: m.group(0)[:-1] + "かた", s)
+    # 単独の「方へ」「方が」「方は」「方も」「方の」「方を」「方に」で直前が動詞連体形/「の」の場合
+    s = re.sub(r"(の方)([はがをにものへ、。])", r"のかた\2", s)
+    for src, dst in VOICEVOX_EXACT_REPLACEMENTS:
+        s = s.replace(src, dst)
+    # 連続読点やカギカッコ周りの不自然な間を整理
+    s = re.sub(r"、{2,}", "、", s)
+    s = s.replace("、」", "」").replace("「、", "「")
+    return s
 
 
 def http_post(url: str, params: dict | None = None, json_body: dict | None = None, timeout: int = 30) -> bytes:
@@ -45,6 +101,7 @@ def synthesize_voicevox(
     config: dict,
     wav_path: str,
 ) -> float:
+    text = normalize_for_voicevox(text)
     # 1. 音声合成用のクエリ作成
     query_bytes = http_post(
         f"{voicevox_url}/audio_query",
