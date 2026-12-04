@@ -171,8 +171,28 @@ jobs:
           upload_file "out/media_credits.txt" "media_credits.txt" "text/plain" > /dev/null
           echo "Google Drive への自動保存が完了しました！フォルダ: YouTube_Shorts_Output/${SUBFOLDER} (MP4 ID: ${MP4_FILE_ID})"
 
-      - name: Trigger Make.com Webhook for YouTube Auto-Upload (if configured)
+      - name: Direct Upload to YouTube (Meritor - zero Make.com transfer!)
+        id: yt_upload
         if: steps.pick.outputs.script_file != '' && !inputs.skip_youtube_upload && !startsWith(steps.pick.outputs.script_file, 'samples/')
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN_MERITOR }}
+          SCRIPT_FILE: ${{ steps.pick.outputs.script_file }}
+        run: |
+          if [ -z "$YOUTUBE_CLIENT_ID" ] || [ -z "$YOUTUBE_CLIENT_SECRET" ] || [ -z "$YOUTUBE_REFRESH_TOKEN" ]; then
+            echo "uploaded=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          python3 upload_to_youtube.py \
+            --video out/studless_tire_shorts.mp4 \
+            --script "$SCRIPT_FILE" \
+            --category 2 \
+            --privacy unlisted
+          echo "uploaded=true" >> "$GITHUB_OUTPUT"
+
+      - name: Trigger Make.com Webhook for YouTube Auto-Upload (fallback)
+        if: steps.pick.outputs.script_file != '' && !inputs.skip_youtube_upload && !startsWith(steps.pick.outputs.script_file, 'samples/') && steps.yt_upload.outputs.uploaded != 'true'
         env:
           MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
           SCRIPT_FILE: ${{ steps.pick.outputs.script_file }}
