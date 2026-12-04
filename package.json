@@ -9,7 +9,7 @@
     "studio": "remotion studio src/index.ts",
     "render": "remotion render src/index.ts StudlessTireShorts out/studless_tire_shorts.mp4 --codec=h264 --pixel-format=yuv420p --crf=28",
     "thumb": "remotion still src/index.ts StudlessTireShorts out/thumbnail.png --frame=0",
-    "render:long": "remotion render src/index.ts LongExplainerVideo out/long_video.mp4 --codec=h264 --pixel-format=yuv420p --crf=25",
+    "render:long": "remotion render src/index.ts LongExplainerVideo out/long_video.mp4 --codec=h264 --pixel-format=yuv420p --crf=26 --scale=0.6667 --image-format=jpeg --jpeg-quality=85 --concurrency=100%",
     "thumb:long": "remotion still src/index.ts LongExplainerVideo out/thumbnail_16x9.png --frame=0",
     "upload": "python3 upload_to_drive.py",
     "build:all": "npm run voice && npm run render && npm run upload"
