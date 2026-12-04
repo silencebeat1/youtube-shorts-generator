@@ -852,8 +852,8 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
           }}
         >
           {timeline.meta.series_header
-            ? `※最新AI情報の要点解説です｜VOICEVOX:${timeline.meta.speaker_name}`
-            : `※一般的な構造解説です｜VOICEVOX:${timeline.meta.speaker_name}`}
+            ? '※最新AI情報の要点解説です'
+            : '※一般的な構造解説です'}
         </div>
       )}
     </AbsoluteFill>
