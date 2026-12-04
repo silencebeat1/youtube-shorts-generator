@@ -116,7 +116,7 @@ jobs:
             local mime="$3"
             [ ! -f "$filepath" ] && return 0
             base64 -w0 "${filepath}" > /tmp/upload_payload.b64
-            RESP=$(curl -sS -L --data-binary @/tmp/upload_payload.b64 \
+            RESP=$(curl -sS -L --max-time 120 --retry 2 --data-binary @/tmp/upload_payload.b64 \
               -H "Content-Type: text/plain" \
               "${GAS_UPLOAD_URL}?filename=${outname}&subfolder=${SUBFOLDER}&mime=${mime}&encoding=base64&token=${TOKEN}")
             rm -f /tmp/upload_payload.b64
