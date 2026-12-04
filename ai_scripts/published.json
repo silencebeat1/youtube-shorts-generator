@@ -1,6 +1,7 @@
 {
   "published": [
     "ai_scripts/01_meta_muse_what_is.json",
-    "ai_scripts/02_muse_spaces_howto.json"
+    "ai_scripts/02_muse_spaces_howto.json",
+    "ai_scripts/03_muse_free_vs_paid.json"
   ]
 }
