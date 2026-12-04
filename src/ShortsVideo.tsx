@@ -530,7 +530,7 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
             from={scene.start_frame}
             durationInFrames={scene.duration_frames}
           >
-            <SceneVisual scene={scene} />
+            <SceneVisual scene={scene} seriesHeader={timeline.meta.series_header} />
             <TelopOverlay scene={scene} />
             <Audio src={staticFile(scene.audio_file)} volume={1.0} />
             <Audio src={staticFile(se.file)} volume={se.vol} />
