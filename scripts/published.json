@@ -17,6 +17,7 @@
     "scripts/13_snow_salt_underbody_rust.json",
     "scripts/14_black_ice_spots.json",
     "scripts/15_4wd_snow_myth.json",
-    "scripts/15b_studless_vs_allseason.json"
+    "scripts/15b_studless_vs_allseason.json",
+    "scripts/16_tire_rotation_lifespan.json"
   ]
 }
