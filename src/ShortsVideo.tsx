@@ -324,6 +324,246 @@ const ThumbnailCover: React.FC<{
   );
 };
 
+const AiLabThumbnailCover: React.FC<{
+  scene: TimelineScene;
+  videoTitle: string;
+}> = ({ scene, videoTitle }) => {
+  const frame = useCurrentFrame();
+  const titleCard = scene.title_card;
+  if (!titleCard) return null;
+
+  const zoom = interpolate(frame, [0, COVER_FRAMES], [1, 1.045], {
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+  });
+  const fadeOut = interpolate(frame, [COVER_FRAMES - 6, COVER_FRAMES], [1, 0], {
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+  });
+
+  // 動画テーマに応じて大きなAIキーワードバッジを自動判定（Museなら大きく「MUSE」表示！）
+  const combined = `${videoTitle} ${titleCard.line1} ${titleCard.line2} ${titleCard.eyebrow}`.toLowerCase();
+  const heroKeyword = combined.includes('muse')
+    ? 'MUSE'
+    : combined.includes('chatgpt') || combined.includes('openai')
+      ? 'ChatGPT'
+      : combined.includes('gemini')
+        ? 'Gemini'
+        : combined.includes('claude')
+          ? 'Claude'
+          : 'AI NEWS';
+
+  const vLen = (s: string) =>
+    Array.from(s).reduce((acc, ch) => acc + (/[\x20-\x7e]/.test(ch) ? 0.62 : 1), 0);
+  const f1 = Math.min(96, Math.max(58, Math.floor(860 / Math.max(1, vLen(titleCard.line1)))));
+  const f2 = Math.min(108, Math.max(62, Math.floor(880 / Math.max(1, vLen(titleCard.line2)))));
+  const f3 = Math.min(54, Math.max(36, Math.floor(820 / Math.max(1, vLen(titleCard.accent)))));
+
+  return (
+    <AbsoluteFill
+      style={{
+        backgroundColor: '#030712',
+        fontFamily: FONT_FAMILY,
+        overflow: 'hidden',
+        opacity: fadeOut,
+      }}
+    >
+      {/* 近未来サイバー背景 */}
+      <Img
+        src={staticFile(scene.image)}
+        style={{
+          width: '100%',
+          height: '100%',
+          objectFit: 'cover',
+          transform: `scale(${zoom})`,
+          filter: 'brightness(0.75) contrast(1.22) saturate(1.28)',
+        }}
+      />
+
+      {/* サイバーネオン・グラデーションオーバーレイ */}
+      <div
+        style={{
+          position: 'absolute',
+          inset: 0,
+          background:
+            'radial-gradient(circle at 50% 34%, rgba(34,211,238,0.22) 0%, rgba(168,85,247,0.16) 40%, rgba(3,7,18,0.92) 86%)',
+        }}
+      />
+
+      {/* サイバーHUD四隅フレーム装飾 */}
+      <svg
+        width="1080"
+        height="1920"
+        viewBox="0 0 1080 1920"
+        style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}
+      >
+        <path d="M 70 290 L 70 220 L 140 220" fill="none" stroke="#22d3ee" strokeWidth="6" opacity="0.85" />
+        <path d="M 1010 290 L 1010 220 L 940 220" fill="none" stroke="#a855f7" strokeWidth="6" opacity="0.85" />
+        <path d="M 70 1560 L 70 1630 L 140 1630" fill="none" stroke="#a855f7" strokeWidth="6" opacity="0.85" />
+        <path d="M 1010 1560 L 1010 1630 L 940 1630" fill="none" stroke="#22d3ee" strokeWidth="6" opacity="0.85" />
+      </svg>
+
+      {/* メイン中央ブロック（AIニュース・テック系デザイン） */}
+      <div
+        style={{
+          position: 'absolute',
+          top: 300,
+          left: 48,
+          right: 48,
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+          textAlign: 'center',
+          gap: 24,
+        }}
+      >
+        {/* 上部：速報ピル */}
+        <div
+          style={{
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: 12,
+            padding: '12px 34px',
+            borderRadius: 999,
+            backgroundColor: 'rgba(15, 23, 42, 0.92)',
+            border: '3px solid #22d3ee',
+            boxShadow: '0 0 28px rgba(34, 211, 238, 0.55)',
+            color: '#67e8f9',
+            fontSize: 38,
+            fontWeight: 900,
+            letterSpacing: 2,
+          }}
+        >
+          {titleCard.eyebrow || '⚡ 最新AI速報'}
+        </div>
+
+        {/* 特大ネオンロゴバッジ（例：MUSE） */}
+        <div
+          style={{
+            position: 'relative',
+            padding: '18px 64px',
+            borderRadius: 30,
+            background: 'linear-gradient(135deg, rgba(15,23,42,0.95) 0%, rgba(30,27,75,0.95) 100%)',
+            border: '4px solid #38bdf8',
+            boxShadow:
+              '0 0 46px rgba(34, 211, 238, 0.65), inset 0 0 28px rgba(168, 85, 247, 0.35)',
+          }}
+        >
+          <div
+            style={{
+              fontSize: 132,
+              lineHeight: 1.0,
+              fontWeight: 900,
+              letterSpacing: 10,
+              background: 'linear-gradient(90deg, #ffffff 0%, #38bdf8 48%, #c084fc 100%)',
+              WebkitBackgroundClip: 'text',
+              WebkitTextFillColor: 'transparent',
+              filter: 'drop-shadow(0 0 26px rgba(56, 189, 248, 0.85))',
+            }}
+          >
+            {heroKeyword}
+          </div>
+          {heroKeyword === 'MUSE' && (
+            <div
+              style={{
+                marginTop: 6,
+                color: '#cbd5e1',
+                fontSize: 28,
+                fontWeight: 800,
+                letterSpacing: 4,
+              }}
+            >
+              META PERSONAL AI AGENT
+            </div>
+          )}
+        </div>
+
+        {/* 1段目：くっきりホワイト */}
+        <div
+          style={{
+            fontSize: f1,
+            lineHeight: 1.12,
+            fontWeight: 900,
+            color: '#ffffff',
+            WebkitTextStroke: '10px #020617',
+            paintOrder: 'stroke fill',
+            textShadow: '0 10px 26px rgba(0,0,0,0.95)',
+            marginTop: 8,
+          }}
+        >
+          {titleCard.line1}
+        </div>
+
+        {/* 2段目：エレクトリックシアン発光 */}
+        <div
+          style={{
+            fontSize: f2,
+            lineHeight: 1.1,
+            fontWeight: 900,
+            color: '#22d3ee',
+            WebkitTextStroke: '12px #020617',
+            paintOrder: 'stroke fill',
+            textShadow: '0 0 34px rgba(34, 211, 238, 0.9), 0 12px 30px rgba(0,0,0,0.98)',
+          }}
+        >
+          {titleCard.line2}
+        </div>
+
+        {/* 3段目：ネオングラデーション・アクセントピル */}
+        <div
+          style={{
+            marginTop: 10,
+            padding: '18px 46px',
+            borderRadius: 999,
+            background: 'linear-gradient(90deg, #06b6d4 0%, #6366f1 52%, #a855f7 100%)',
+            border: '3px solid rgba(255,255,255,0.65)',
+            boxShadow: '0 0 36px rgba(99, 102, 241, 0.7), 0 14px 32px rgba(0,0,0,0.85)',
+            color: '#ffffff',
+            fontSize: f3,
+            fontWeight: 900,
+            letterSpacing: 1.5,
+          }}
+        >
+          {titleCard.accent}
+        </div>
+      </div>
+
+      {/* 下部：1分AI速報ラボ 専用アイコン＆バッジ */}
+      <div
+        style={{
+          position: 'absolute',
+          bottom: 240,
+          left: 44,
+          right: 44,
+          display: 'flex',
+          justifyContent: 'center',
+        }}
+      >
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: 16,
+            padding: '12px 32px 12px 16px',
+            borderRadius: 999,
+            backgroundColor: 'rgba(10, 15, 32, 0.94)',
+            border: '3px solid #22d3ee',
+            boxShadow: '0 0 28px rgba(34, 211, 238, 0.5)',
+          }}
+        >
+          <Img
+            src={staticFile('images/ai_lab_icon.jpg')}
+            style={{ width: 68, height: 68, borderRadius: '50%', objectFit: 'cover' }}
+          />
+          <span style={{ color: '#ffffff', fontSize: 34, fontWeight: 900, letterSpacing: 1.5 }}>
+            1分AI速報ラボ｜最新AIニュース
+          </span>
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 const TelopOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -538,14 +778,18 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
         );
       })}
 
-      {/* 冒頭 0.33秒のサムネイル専用インパクトカバー */}
+      {/* 冒頭 2.5秒のサムネイル専用カバー（AI速報ラボはサイバーAI専用、Meritorはバラエティ風） */}
       {isCoverActive && firstScene && (
-        <ThumbnailCover
-          scene={firstScene}
-          compareImage={coverCompareImage}
-          leftLabel={coverLeftLabel}
-          rightLabel={coverRightLabel}
-        />
+        (timeline.meta.series_header?.includes('AI') || timeline.meta.id.startsWith('ai')) ? (
+          <AiLabThumbnailCover scene={firstScene} videoTitle={timeline.meta.title} />
+        ) : (
+          <ThumbnailCover
+            scene={firstScene}
+            compareImage={coverCompareImage}
+            leftLabel={coverLeftLabel}
+            rightLabel={coverRightLabel}
+          />
+        )
       )}
 
       {/* 右上の Meritor ブランドバッジ（チャンネル認知・YPP独自性アピール） */}
