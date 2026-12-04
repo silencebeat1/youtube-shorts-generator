@@ -909,7 +909,7 @@ export const LongVideo: React.FC<Props> = ({ timeline }) => {
               style={{ width: 44, height: 44, borderRadius: '50%', objectFit: 'cover' }}
             />
             <span style={{ color: '#f8fafc', fontSize: 24, fontWeight: 900 }}>
-              Meritor｜VOICEVOX:{timeline.meta.speaker_name}
+              Meritor
             </span>
           </div>
         </>
