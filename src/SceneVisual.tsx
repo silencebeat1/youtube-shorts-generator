@@ -11,9 +11,10 @@ import type { ChartData, TimelineScene, TitleCardData } from './types';
 
 interface Props {
   scene: TimelineScene;
+  seriesHeader?: string;
 }
 
-export const SceneVisual: React.FC<Props> = ({ scene }) => {
+export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
@@ -196,7 +197,15 @@ export const SceneVisual: React.FC<Props> = ({ scene }) => {
       {scene.visual_type === 'conclusion' && <ConclusionCard />}
 
       {/* 元気なエンディングCTAカード */}
-      {scene.visual_type === 'outro_cta' && <OutroCtaCard />}
+      {scene.visual_type === 'outro_cta' && (
+        <OutroCtaCard
+          isAiLab={Boolean(
+            seriesHeader?.includes('AI') ||
+              scene.id.startsWith('ai') ||
+              scene.image.includes('ai_lab')
+          )}
+        />
+      )}
     </div>
   );
 };
@@ -636,7 +645,7 @@ const ShortsTitleCard: React.FC<{ titleCard: TitleCardData }> = ({ titleCard }) 
   );
 };
 
-const OutroCtaCard: React.FC = () => {
+const OutroCtaCard: React.FC<{ isAiLab?: boolean }> = ({ isAiLab = false }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const pop = spring({ frame, fps, config: { damping: 14, stiffness: 140 } });
@@ -677,7 +686,7 @@ const OutroCtaCard: React.FC = () => {
             letterSpacing: 1.5,
           }}
         >
-          ✔ 今日のポイントを忘れずチェック！
+          {isAiLab ? '⚡ 最新AIトレンドを1分でキャッチ！' : '✔ 今日のポイントを忘れずチェック！'}
         </div>
         <div
           style={{
@@ -688,9 +697,11 @@ const OutroCtaCard: React.FC = () => {
             textShadow: '0 4px 16px rgba(0,0,0,0.85)',
           }}
         >
-          安全で快適なカーライフを
+          {isAiLab ? '最新AIを使いこなして' : '安全で快適なカーライフを'}
           <br />
-          <span style={{ color: '#fbbf24' }}>楽しんでいきましょう！</span>
+          <span style={{ color: '#fbbf24' }}>
+            {isAiLab ? '毎日をアップデートしよう！' : '楽しんでいきましょう！'}
+          </span>
         </div>
       </div>
 
@@ -723,7 +734,9 @@ const OutroCtaCard: React.FC = () => {
           fontWeight: 800,
         }}
       >
-        💬 あなたの体験や疑問もコメントで教えてね！
+        {isAiLab
+          ? '💬 気になるAIや質問もコメントで教えてね！'
+          : '💬 あなたの体験や疑問もコメントで教えてね！'}
       </div>
     </div>
   );
