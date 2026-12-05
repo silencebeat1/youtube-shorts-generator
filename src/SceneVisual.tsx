@@ -8,6 +8,12 @@ import {
   useVideoConfig,
 } from 'remotion';
 import type { ChartData, TimelineScene, TitleCardData } from './types';
+import {
+  AiNetworkDiagram,
+  AmbientMotionOverlay,
+  CarMotionDiagram,
+  VoiceWaveBar,
+} from './MotionGraphics';
 
 interface Props {
   scene: TimelineScene;
@@ -17,6 +23,11 @@ interface Props {
 export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const isAiLab = Boolean(
+    seriesHeader?.includes('AI') ||
+      scene.id.startsWith('ai') ||
+      scene.image.includes('ai_lab')
+  );
 
   const zoom = interpolate(frame, [0, scene.duration_frames], [1.0, 1.07], {
     extrapolateRight: 'clamp',
@@ -154,8 +165,17 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader }) => {
         }}
       />
 
-      {/* YouTubeショート用インパクトタイトル画面（オープニング） */}
-      {scene.title_card && <ShortsTitleCard titleCard={scene.title_card} />}
+      {/* 常時動くアンビエント・モーショングラフィックス（雪・スピードライン / サイバー光パルス） */}
+      <AmbientMotionOverlay theme={isAiLab ? 'ai' : 'car'} />
+
+      {/* 冒頭フックシーン：2.5秒カバー後は動くSVG図解アニメーションを表示！ */}
+      {scene.title_card && (
+        frame >= 75 ? (
+          isAiLab ? <AiNetworkDiagram /> : <CarMotionDiagram />
+        ) : (
+          <ShortsTitleCard titleCard={scene.title_card} />
+        )
+      )}
 
       {/* ゴム硬度メーターHUD（新品 vs 経年劣化） */}
       {scene.hud && (
@@ -197,14 +217,11 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader }) => {
       {scene.visual_type === 'conclusion' && <ConclusionCard />}
 
       {/* 元気なエンディングCTAカード */}
-      {scene.visual_type === 'outro_cta' && (
-        <OutroCtaCard
-          isAiLab={Boolean(
-            seriesHeader?.includes('AI') ||
-              scene.id.startsWith('ai') ||
-              scene.image.includes('ai_lab')
-          )}
-        />
+      {scene.visual_type === 'outro_cta' && <OutroCtaCard isAiLab={isAiLab} />}
+
+      {/* 音声に合わせて動く洗練された波形ビジュアライザー */}
+      {scene.visual_type !== 'outro_cta' && (
+        <VoiceWaveBar accent={isAiLab ? '#22d3ee' : '#38bdf8'} bottom={516} />
       )}
     </div>
   );
