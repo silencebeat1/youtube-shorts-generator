@@ -1,0 +1,84 @@
+{
+  "video_meta": {
+    "id": "tire_puncture_repair_kit_trap",
+    "title": "パンク修理キットをそのまま使うと後悔する！？ロードサービスとの決定的な違い【図解】 #Shorts",
+    "description": "最近の車にはスペアタイヤの代わりに「パンク修理キット」が積まれています。\nしかし、修理剤を入れてしまうと後でタイヤが修理できず「新品交換」になるケースが多いのをご存じですか？いざという時の正しい判断基準を1分で解説します。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#パンク修理キット #タイヤパンク #ロードサービス #車豆知識 #安全運転 #Shorts",
+    "tags": ["パンク修理キット", "タイヤパンク", "ロードサービス", "車豆知識", "安全運転", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "pk01_hook",
+      "badge": "いざという時の落とし穴",
+      "narration": "タイヤがパンクしたとき、車に積んであるパンク修理キットをすぐ使っていませんか？実はそれ、あとで数まんえんの出費につながる落とし穴があるんです。正しい対処法を、1ぷんで解説します。",
+      "telop": "パンク修理キットを使うとタイヤが買い替えに！？\nいざという時の正しい判断基準を1分で解説",
+      "highlight": "買い替えに！？",
+      "visual_type": "hook_ice",
+      "image": "images/photo_flat_tire_roadside_jp.jpg",
+      "title_card": {
+        "eyebrow": "⚠ 使う前に知っておいて！",
+        "line1": "パンク修理キットの",
+        "line2": "意外な落とし穴",
+        "accent": "ロードサービスと比較"
+      }
+    },
+    {
+      "id": "pk02_chart",
+      "badge": "修理キット vs ロードサービス比較",
+      "narration": "修理キットの液体をタイヤの中に入れると、内側にベタベタと固着し、お店でパンク修理ができず、タイヤ新品交換になることが多いんです。一方、任意保険のロードサービスなら無料で運べて、2,000円ほどの修理で済むことも多いです。",
+      "telop": "修理剤を入れると後で修理不可→タイヤ新品交換になりがち！\nまず「任意保険のロードサービス」を呼ぶ方が圧倒的にお得",
+      "highlight": "ロードサービスがお得",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_flat_tire_roadside_jp.jpg",
+      "chart": {
+        "title": "パンク時の最終コスト目安比較",
+        "subtitle": "修理剤を使う前にまず保険のロードサービス確認！",
+        "bars": [
+          { "label": "修理キット使用（新品交換＋洗浄）", "value": 92, "max": 100, "display": "約2〜5万円", "color": "#ef4444" },
+          { "label": "ロードサービス搬送→お店で修理", "value": 24, "max": 100, "display": "約2,000〜4,000円", "color": "#34d399" }
+        ]
+      }
+    },
+    {
+      "id": "pk03_tips",
+      "badge": "パンクした時の正解3ステップ",
+      "narration": "パンクに気づいたら、まず安全な場所へ停車してハザードと三角表示板を設置。次に、任意保険やJAFのロードサービスへ連絡しましょう。修理キットは、電波の届かない山奥など、緊急時の最終手段として使うのが正解です。",
+      "telop": "①安全な場所へ停車 ②まず任意保険のロードサービスへ連絡\n③修理キットは電波のない場所などの「最終手段」に！",
+      "highlight": "最終手段",
+      "visual_type": "summer_pros",
+      "image": "images/photo_flat_tire_roadside_jp.jpg",
+      "points": [
+        "パンクしたまま走るとホイールまで傷むため即・安全停車！",
+        "自動車保険付帯のロードサービスは等級ダウンなしで無料搬送OK",
+        "※側面の裂けやバーストは修理キット自体が使えないので注意"
+      ]
+    },
+    {
+      "id": "pk04_outro",
+      "badge": "まとめ・連絡先をスマホ登録",
+      "narration": "今のうちに、ご自身の任意保険のロードサービス番号をスマホに登録しておくと安心です！高評価とチャンネル登録も、よろしくお願いします！",
+      "telop": "任意保険のロードサービス番号をスマホに登録しよう！\n高評価とチャンネル登録もよろしくお願いします！",
+      "highlight": "スマホに登録しよう",
+      "visual_type": "outro_cta",
+      "image": "images/photo_flat_tire_roadside_jp.jpg",
+      "voice_override": {
+        "speedScale": 1.24,
+        "pitchScale": 0.03,
+        "intonationScale": 1.28
+      }
+    }
+  ]
+}
