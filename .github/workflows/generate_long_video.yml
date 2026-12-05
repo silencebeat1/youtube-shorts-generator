@@ -207,7 +207,8 @@ jobs:
             --timeline public/timeline.json \
             --thumbnail out/thumbnail_16x9.png \
             --category 2 \
-            --privacy public
+            --privacy public \
+            --save-latest-json long_scripts/latest_video.json
           echo "uploaded=true" >> "$GITHUB_OUTPUT"
 
       - name: Trigger Make.com Webhook for Meritor Long Video Auto-Upload (fallback)
@@ -261,6 +262,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add long_scripts/published.json
+          if [ -f long_scripts/latest_video.json ]; then
+            git add long_scripts/latest_video.json
+          fi
           if ! git diff --cached --quiet; then
             git commit -m "Mark long ${SCRIPT_FILE} as published"
             git pull --rebase --autostash origin main
