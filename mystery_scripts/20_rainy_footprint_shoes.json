@@ -1,0 +1,115 @@
+{
+  "video_meta": {
+    "id": "mystery_file20_rainy_footprint_shoes",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "土砂降りの玄関・乾いた靴の謎",
+    "title": "【9割が見落とす】土砂降りの夜「今歩いて帰ってきた」男の嘘を玄関で1秒で見破った理由とは？ #Shorts",
+    "description": "【1分ミステリー File.20：土砂降りの玄関と乾いた靴】\n土砂降りの大雨の夜、屋敷の2階で宝石が盗まれた。\n容疑者の男は「ずっと外にいて、たった今駅から歩いて帰ってきたばかりだ！」と主張したが、玄関を見た探偵は1秒で嘘を見抜いた！\nあなたは5秒以内に気づけるか？\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n次回の事件もお見逃しなく！チャンネル登録よろしくお願いします。\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #謎解き #ミステリー #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": ["1分ミステリー", "推理", "謎解き", "ミステリー", "クイズ", "1分ミステリー探偵局", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m20_hook",
+      "badge": "File.20 土砂降りの屋敷事件",
+      "narration": "9わりが見落とす！土砂降りのよる、屋敷の2かいで宝石が盗まれた。男は「駅から歩いて、たった今帰ってきた」と主張したが、私は玄関の床を見た瞬間、真っ赤な嘘だと見抜いた。",
+      "telop": "土砂降りの夜「たった今歩いて帰ってきた」男…\n玄関を見た探偵が1秒で嘘を見抜いた決定的な証拠とは！？",
+      "highlight": "玄関を見た探偵",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_mansion_entrance.jpg",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "激しい土砂降りの夜、屋敷の2階で高価な宝石が盗まれた",
+        "男は「駅から15分歩いて、たった今玄関から帰った」と主張",
+        "だが玄関の足元を見た探偵は、1秒で男を犯人と断定した！"
+      ],
+      "title_card": {
+        "eyebrow": "🌧 9割が見落とす！ File.20",
+        "line1": "土砂降りの玄関に",
+        "line2": "隠された真っ赤な嘘",
+        "accent": "5秒で矛盾を見抜けるか？"
+      }
+    },
+    {
+      "id": "m20_clue",
+      "badge": "玄関の床と傘立ての様子",
+      "narration": "玄関をよく見てくれ。外は傘を差してもびしょ濡れになるほどの激しい大雨だ。なのに、玄関の石の床には水滴ひとつ落ちておらず、男が脱いだ革靴の底も、傘立ての傘も、すべてカラカラに乾いていたのだ。さあ、5びょうで考えてみてくれ。",
+      "telop": "外は激しい土砂降りなのに、玄関の床に水滴はゼロ！\n男が脱いだ靴の底も、傘立てもカラカラに乾いていた！",
+      "highlight": "靴の底もカラカラ",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_mansion_entrance.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 外は1時間前から激しい土砂降りの大雨が降り続いている",
+        "② 男は「駅から15分歩いて今帰ってきた」と主張している",
+        "③ なのに玄関の床も、脱いだ靴の底も、傘も一切濡れていない"
+      ]
+    },
+    {
+      "id": "m20_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "男の証言の決定的な矛盾に気づいたか？\nわかったらコメント欄へ書いてくれ！",
+      "highlight": "決定的な矛盾",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_mansion_entrance.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "嘘を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m20_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。土砂降りの中を15ふんも歩いて帰れば、靴底も傘も玄関の床も必ずびしょ濡れになる！すべてカラカラに乾いていたのは、男が一歩も外に出ておらず、最初から屋敷の中に隠れて宝石を盗んだ動かぬ証拠なのだ！",
+      "telop": "土砂降りの中を歩いて靴底も床も乾いているはずがない！\n一歩も外に出ていない＝最初から屋敷内にいた真犯人だ！",
+      "highlight": "一歩も外に出ていない",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_mansion_entrance.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人判明！",
+      "sub_text": "乾いた靴底が嘘を完全に暴いた！",
+      "points": [
+        "大雨の中を歩いて帰れば靴底・ズボンの裾・傘は必ず濡れる",
+        "玄関の床に水滴すらないのは、一度も外に出ていない証拠",
+        "「今帰ってきた」ふりをしてアリバイを作ろうとした犯行だった！"
+      ]
+    },
+    {
+      "id": "m20_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5びょう以内に見抜けただろうか。次回の事件もお見逃しなく。高評価とチャンネル登録で待っていてくれ。",
+      "telop": "あなたは5秒以内に見抜けただろうか？\n次回もお見逃しなく！チャンネル登録よろしく",
+      "highlight": "チャンネル登録よろしく",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_mansion_entrance.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回 File.21 もお見逃しなく！",
+      "voice_override": {
+        "speedScale": 1.18,
+        "pitchScale": -0.01,
+        "intonationScale": 1.12
+      }
+    }
+  ]
+}
