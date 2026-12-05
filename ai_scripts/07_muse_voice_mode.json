@@ -1,0 +1,86 @@
+{
+  "video_meta": {
+    "id": "ai07_muse_voice_mode",
+    "series_header": "1分AI速報ラボ",
+    "title": "【手放せない】話しかけるだけで仕事が進む！Muse新機能「音声会話（Muse Voice）」神活用3選 #Shorts",
+    "description": "MetaのパーソナルAIエージェント「Muse」に導入された音声会話機能「Muse Voice」。\n料理中や散歩中、移動中にスマホ画面を見ずに話しかけるだけで、メール整理や予定登録、調べ物まで裏で進めてくれる神活用3選を1分で解説します！\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:剣崎雌雄\n\n#Muse #MuseVoice #音声AI #AI活用 #最新AI #1分AI速報ラボ #Shorts",
+    "tags": ["Muse", "MuseVoice", "音声AI", "AI活用", "最新AI", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 21,
+    "speaker_name": "剣崎雌雄",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "ai07_hook",
+      "badge": "音声AIの神アップデート",
+      "narration": "1ぷんAI速報ラボ！ミューズに導入された音声会話機能、ミューズボイスが便利すぎます。スマホを打たずに話しかけるだけで仕事が終わる神活用3せんを、1ぷんで解説します。",
+      "telop": "話しかけるだけで仕事が進む！？\nMuse「音声会話（Muse Voice）」神活用3選",
+      "highlight": "音声会話",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_voice_mode.jpg",
+      "title_card": {
+        "eyebrow": "🎙 ハンズフリー革命！",
+        "line1": "話しかけるだけでOK！",
+        "line2": "Muse音声モード",
+        "accent": "おすすめの神活用3選"
+      }
+    },
+    {
+      "id": "ai07_chart",
+      "badge": "入力スピード＆手軽さ比較",
+      "narration": "文字打ちよりも音声入力はおよそ3ばい速く、しかもミューズは会話が終わったあとも、裏の専用クラウドで調べ物や予定登録を最後まで進めてくれるのが最大の強みです。",
+      "telop": "音声入力は文字打ちの約3倍速い！\nしかも話した内容をそのまま裏で自律実行してくれる",
+      "highlight": "文字打ちの約3倍速い",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_voice_mode.jpg",
+      "chart": {
+        "title": "Muse Voice 活用シーン別・快適度",
+        "subtitle": "手が離せないスキマ時間がそのまま仕事時間に！",
+        "bars": [
+          { "label": "① 散歩・通勤中のアイデア整理＆メモ化", "value": 96, "max": 100, "display": "快適度MAX！", "color": "#38bdf8" },
+          { "label": "② 料理・家事中の買い物リスト＆予定登録", "value": 90, "max": 100, "display": "両手フリー◎", "color": "#f472b6" },
+          { "label": "③ 朝の身支度中にニュース＆メール読み上げ", "value": 86, "max": 100, "display": "耳だけで完結", "color": "#34d399" }
+        ]
+      }
+    },
+    {
+      "id": "ai07_tips",
+      "badge": "そのまま試せる話しかけ例",
+      "narration": "使いかたは超シンプル。たとえば「来週の会議の予定をカレンダーに入れて、関係者に確認メールの下書きを作って」と普通に話しかけるだけ。あとは確認ボタンを押すだけで完了します。",
+      "telop": "普通に人へ頼むように話しかけるだけでOK！\n予定登録もメール下書きも、確認ボタン1つで完了",
+      "highlight": "確認ボタン1つで完了",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_voice_mode.jpg",
+      "points": [
+        "「来週火曜14時に会議を登録して、案内メールの下書きを作って」",
+        "「今日の未読メールで大事な3件だけ声で要約して教えて」",
+        "「今思いついた企画を箇条書きでライブラリに保存しておいて」"
+      ]
+    },
+    {
+      "id": "ai07_outro",
+      "badge": "最新AI速報を毎日お届け",
+      "narration": "まずは朝の身支度や散歩中に、1かい話しかけてみてください！最新AIの速報と使いかたは、チャンネル登録で毎日チェックしてくださいね！",
+      "telop": "まずはスキマ時間に1回話しかけてみよう！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_voice_mode.jpg",
+      "voice_override": {
+        "speedScale": 1.22,
+        "pitchScale": 0.01,
+        "intonationScale": 1.18
+      }
+    }
+  ]
+}
