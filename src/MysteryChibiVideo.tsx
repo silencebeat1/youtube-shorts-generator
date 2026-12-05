@@ -424,11 +424,12 @@ const CountdownTimerBadge: React.FC<{ durationFrames: number }> = () => {
   );
 };
 
-const ComicBurstBanner: React.FC<{ text: string; sub?: string; color?: string }> = ({
-  text,
-  sub,
-  color = '#facc15',
-}) => {
+const ComicBurstBanner: React.FC<{
+  text: string;
+  sub?: string;
+  color?: string;
+  besideDetective?: boolean;
+}> = ({ text, sub, color = '#facc15', besideDetective = false }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const pop = spring({ frame, fps, config: { damping: 10, stiffness: 180 } });
@@ -438,8 +439,8 @@ const ComicBurstBanner: React.FC<{ text: string; sub?: string; color?: string }>
       style={{
         position: 'absolute',
         left: 36,
-        right: 36,
-        top: 295,
+        right: besideDetective ? 450 : 36,
+        top: besideDetective ? 900 : 295,
         display: 'flex',
         flexDirection: 'column',
         alignItems: 'center',
@@ -450,10 +451,10 @@ const ComicBurstBanner: React.FC<{ text: string; sub?: string; color?: string }>
     >
       <div
         style={{
-          fontSize: 90,
+          fontSize: besideDetective ? 70 : 90,
           fontWeight: 900,
           color,
-          WebkitTextStroke: '16px #020617',
+          WebkitTextStroke: besideDetective ? '13px #020617' : '16px #020617',
           paintOrder: 'stroke fill',
           textShadow: '0 10px 26px rgba(0,0,0,0.95), 0 0 32px rgba(250, 204, 21, 0.85)',
           textAlign: 'center',
@@ -468,12 +469,13 @@ const ComicBurstBanner: React.FC<{ text: string; sub?: string; color?: string }>
             marginTop: 10,
             backgroundColor: '#dc2626',
             color: '#ffffff',
-            fontSize: 34,
+            fontSize: besideDetective ? 26 : 34,
             fontWeight: 900,
-            padding: '8px 30px',
+            padding: besideDetective ? '8px 20px' : '8px 30px',
             borderRadius: 999,
             border: '4px solid #fef08a',
             boxShadow: '0 10px 24px rgba(0,0,0,0.8)',
+            textAlign: 'center',
           }}
         >
           {sub}
@@ -881,7 +883,10 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
         <ComicBurstBanner
           text={scene.burst_text}
           sub={scene.sub_text}
-          color={stage === 'reveal' ? '#fde047' : '#facc15'}
+          color={stage === 'reveal' || stage === 'reveal_board' ? '#fde047' : '#facc15'}
+          besideDetective={
+            stage === 'reveal_board' || stage === 'clue_board' || stage === 'evidence_photo'
+          }
         />
       )}
 
