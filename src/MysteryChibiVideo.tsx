@@ -11,6 +11,7 @@ import {
   useVideoConfig,
 } from 'remotion';
 import type { TimelineData, TimelineScene } from './types';
+import { AmbientMotionOverlay, VoiceWaveBar } from './MotionGraphics';
 
 interface Props {
   timeline: TimelineData;
@@ -797,24 +798,39 @@ const ForensicClueBoard: React.FC<{ scene: TimelineScene; accent?: string }> = (
 
       {points.length > 0 && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-          {points.map((pt, idx) => (
-            <div
-              key={idx}
-              style={{
-                backgroundColor: 'rgba(255, 255, 255, 0.10)',
-                borderLeft: `8px solid ${accent}`,
-                borderRadius: 12,
-                padding: '13px 18px',
-                fontSize: 36,
-                fontWeight: 900,
-                color: '#f8fafc',
-                lineHeight: 1.36,
-                textWrap: 'balance',
-              }}
-            >
-              {pt}
-            </div>
-          ))}
+          {points.map((pt, idx) => {
+            const ptPop = spring({
+              frame: frame - 5 - idx * 8,
+              fps,
+              config: { damping: 14, stiffness: 150 },
+            });
+            return (
+              <div
+                key={idx}
+                style={{
+                  backgroundColor: 'rgba(255, 255, 255, 0.10)',
+                  borderLeft: `8px solid ${accent}`,
+                  borderRadius: 12,
+                  padding: '13px 18px',
+                  fontSize: 36,
+                  fontWeight: 900,
+                  color: '#f8fafc',
+                  lineHeight: 1.36,
+                  textWrap: 'balance',
+                  opacity: interpolate(ptPop, [0, 0.4, 1], [0, 1, 1], {
+                    extrapolateLeft: 'clamp',
+                    extrapolateRight: 'clamp',
+                  }),
+                  transform: `translateX(${interpolate(ptPop, [0, 1], [-28, 0], {
+                    extrapolateLeft: 'clamp',
+                    extrapolateRight: 'clamp',
+                  })}px)`,
+                }}
+              >
+                {pt}
+              </div>
+            );
+          })}
         </div>
       )}
     </div>
@@ -884,6 +900,9 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
           zIndex: 15,
         }}
       />
+
+      {/* 音声リズム波形バー（シンキングタイム以外の会話中に表示） */}
+      {stage !== 'countdown' && <VoiceWaveBar accent="#facc15" bottom={474} />}
 
       {/* 下部セーフゾーン・くっきりテロップ（1文字折り返し防止の自動サイズ調整） */}
       <div
@@ -978,6 +997,9 @@ export const MysteryChibiVideo: React.FC<Props> = ({ timeline }) => {
             'linear-gradient(180deg, rgba(15,10,8,0.72) 0%, rgba(15,10,8,0.12) 26%, rgba(15,10,8,0.22) 72%, rgba(15,10,8,0.88) 100%)',
         }}
       />
+
+      {/* 動くサーチライト＆浮遊するミステリー粒子 */}
+      {!isCoverActive && <AmbientMotionOverlay theme="mystery" />}
 
       {/* 左上の常設シリーズヘッダー */}
       {!isCoverActive && (
