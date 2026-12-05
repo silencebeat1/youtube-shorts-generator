@@ -1,0 +1,85 @@
+{
+  "video_meta": {
+    "id": "winter_car_wash_salt_rust",
+    "title": "冬の洗車をサボると車の下がサビだらけ！？融雪剤（塩カル）の正しい落とし方【図解】 #Shorts",
+    "description": "「冬は寒いし、すぐ汚れるから春まで洗車しなくていいや…」——実はそれ、車の下回りが一気にサビて車検代が高くなる原因になります！\n融雪剤（塩化カルシウム）の恐ろしさと、愛車を守る正しい洗い方を1分で解説します。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#洗車 #融雪剤 #塩カル #サビ対策 #車メンテナンス #Shorts",
+    "tags": ["洗車", "融雪剤", "塩カル", "サビ対策", "車メンテナンス", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "cw01_hook",
+      "badge": "冬の愛車劣化トラップ",
+      "narration": "冬は寒いから、春まで洗車しなくていいや、と思っていませんか？実は雪道にまかれる融雪剤が、車の下回りを猛スピードでサビさせるんです。正しい落とし方を、1ぷんで解説します。",
+      "telop": "冬の洗車をサボると車の下がサビだらけ！？\n融雪剤（塩カル）の正しい落とし方を1分解説",
+      "highlight": "車の下がサビだらけ",
+      "visual_type": "hook_ice",
+      "image": "images/photo_winter_car_wash_clean_jp.jpg",
+      "title_card": {
+        "eyebrow": "🚨 車検代が跳ね上がる！？",
+        "line1": "冬の洗車をサボると",
+        "line2": "下回りがサビだらけ",
+        "accent": "塩カルの正しい落とし方"
+      }
+    },
+    {
+      "id": "cw02_chart",
+      "badge": "放置期間とサビ進行リスク",
+      "narration": "融雪剤の正体は、塩化カルシウムという強い塩分。これがマフラーやブレーキ、足回りに付いたまま放置すると、金属がどんどん腐食し、数ねんで高額な修理が必要になるケースもあるんです。",
+      "telop": "融雪剤＝強い塩分！放置するほど足回り＆マフラーが腐食\n雪道を走ったあとは「1〜2週間以内」に下回りを洗い流そう",
+      "highlight": "1〜2週間以内",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_winter_car_wash_clean_jp.jpg",
+      "chart": {
+        "title": "融雪剤の放置によるサビ進行リスク",
+        "subtitle": "こまめな下回り洗浄で愛車の寿命が大きく変わる！",
+        "bars": [
+          { "label": "✕ 春まで3ヶ月以上放置", "value": 96, "max": 100, "display": "サビ進行MAX！", "color": "#ef4444" },
+          { "label": "△ 1ヶ月ほど放置", "value": 64, "max": 100, "display": "足回り腐食開始", "color": "#f59e0b" },
+          { "label": "◎ 雪道走行後1〜2週間以内に洗浄", "value": 18, "max": 100, "display": "しっかり予防！", "color": "#34d399" }
+        ]
+      }
+    },
+    {
+      "id": "cw03_howto",
+      "badge": "プロ推奨の冬の洗い方3コツ",
+      "narration": "コツは3つ。まず、ガソリンスタンドの洗車機で「下部洗浄オプション」をつけること。次に、高圧洗浄機でタイヤハウスの中までしっかり流すこと。そして、気温が氷点下にならない日中に行うことです。",
+      "telop": "①洗車機の「下部洗浄」を活用 ②タイヤハウス内を念入りに\n③ドア凍結を防ぐため、暖かい日中に水気を拭き上げる！",
+      "highlight": "下部洗浄",
+      "visual_type": "summer_pros",
+      "image": "images/photo_winter_car_wash_clean_jp.jpg",
+      "points": [
+        "洗車機なら数百円の「下部洗浄（下回り洗浄）」を必ず追加！",
+        "コイン洗車場の高圧洗浄で、タイヤハウス奥の泥と塩を流す",
+        "ドアゴムの凍結防止のため、晴れた暖かい日中に拭き上げよう"
+      ]
+    },
+    {
+      "id": "cw04_outro",
+      "badge": "まとめ・愛車を長持ちさせよう",
+      "narration": "雪道や高速道路を走ったあとのひと手間で、愛車の寿命が大きく伸びます！ぜひ今週末チェックしてみてください。高評価とチャンネル登録も、よろしくお願いします！",
+      "telop": "雪道走行後の「下回り洗浄」で愛車を長持ち！\n高評価とチャンネル登録もよろしくお願いします！",
+      "highlight": "下回り洗浄",
+      "visual_type": "outro_cta",
+      "image": "images/photo_winter_car_wash_clean_jp.jpg",
+      "voice_override": {
+        "speedScale": 1.24,
+        "pitchScale": 0.03,
+        "intonationScale": 1.28
+      }
+    }
+  ]
+}
