@@ -29,6 +29,7 @@
       "highlight": "音声会話",
       "visual_type": "hook_ice",
       "image": "images/ai_lab/bg_ai_voice_mode.jpg",
+      "video": "videos/flow_ai07_voice_intro.mp4",
       "title_card": {
         "eyebrow": "🎙 ハンズフリー革命！",
         "line1": "話しかけるだけでOK！",
