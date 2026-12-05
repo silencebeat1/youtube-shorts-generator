@@ -1,0 +1,115 @@
+{
+  "video_meta": {
+    "id": "mystery_file18_mirror_photo_selfie",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "鏡越し自撮り写真・時計の矛盾",
+    "title": "【9割が騙される】「鏡越しに自撮りした」アリバイ写真…探偵が1秒で加工を見抜いた理由とは？ #Shorts",
+    "description": "【1分ミステリー File.18：鏡越し自撮り写真の矛盾】\nある夜の事件で、容疑者は「ずっと自分の部屋にいた！」と鏡越しに撮った自撮り写真を見せた。\n文字盤がハッキリ映った腕時計を着けていたが、写真を見た探偵は1秒で「誰かに撮らせた偽装写真だ」と見抜いた！\nあなたは5秒以内に気づけるか？\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n次回の事件もお見逃しなく！チャンネル登録よろしくお願いします。\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #謎解き #ミステリー #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": ["1分ミステリー", "推理", "謎解き", "ミステリー", "クイズ", "1分ミステリー探偵局", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m18_hook",
+      "badge": "File.18 鏡越しアリバイ写真の謎",
+      "narration": "9わりが騙される！事件のよる、容疑者は「一人で部屋にいた証拠だ」と鏡越しに撮った自撮り写真を見せた。だが私は写真に映った「ある文字」を見た瞬間、偽装工作だと見抜いた。",
+      "telop": "「鏡越しに自撮りした」完璧なアリバイ写真…\n写真に映った「ある文字」で1秒で見抜いた嘘とは！？",
+      "highlight": "ある文字",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_dressing_room.jpg",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "事件当夜、容疑者は「一人で部屋にいた」と鏡越しの写真を提出",
+        "写真には、日付入りカレンダーとロゴ入りの服がハッキリ写っている",
+        "だが探偵は写真を見た1秒後に「鏡越しではない」と見抜いた！"
+      ],
+      "title_card": {
+        "eyebrow": "🪞 9割が騙される！ File.18",
+        "line1": "鏡越しに撮ったはずの",
+        "line2": "アリバイ写真の嘘",
+        "accent": "写真の中の違和感とは？"
+      }
+    },
+    {
+      "id": "m18_clue",
+      "badge": "写真に写った文字と数字",
+      "narration": "写真を拡大してみよう。容疑者は「加工なしの生データで、鏡に映った自分を撮った」と主張している。なのに、服の胸のロゴも、背後の壁掛けカレンダーの数字も、すべて「普通の向きでそのまま読める状態」で写っていたのだ。さあ、5びょうで考えてみてくれ。",
+      "telop": "「無加工で鏡越しに撮った」はずの写真なのに、\n服のロゴも壁のカレンダーの文字も普通に読める向きだった！",
+      "highlight": "普通に読める向き",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_dressing_room.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 容疑者は「加工一切なしで鏡に映る自分を撮った」と断言",
+        "② なのに服のロゴ文字もカレンダーの数字も正しい向きで読める",
+        "③ 本当に鏡越しに撮った写真なら、文字はどう映るはずだ？"
+      ]
+    },
+    {
+      "id": "m18_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "写真の決定的な違和感に気づいたか？\nわかったらコメント欄へ書いてくれ！",
+      "highlight": "決定的な違和感",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_dressing_room.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "違和感を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m18_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。鏡に映ったものを無加工で撮影すれば、服のロゴもカレンダーの数字もすべて「左右反転」して映るはずだ！文字が普通に読めるのは、鏡越しではなく、共犯者が目の前から撮影したか、あとから反転加工した決定的な証拠なのだ！",
+      "telop": "鏡越しなら文字も数字も「左右反転」して映るはず！\n普通に読める＝鏡越しではない、共犯者か加工の動かぬ証拠だ！",
+      "highlight": "左右反転して映るはず",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_dressing_room.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人判明！",
+      "sub_text": "鏡の文字は必ず左右反転する！",
+      "points": [
+        "鏡に映ったロゴやカレンダーをそのまま撮れば必ず左右反転する",
+        "普通に読める向きだったのは、鏡越しに撮っていない証拠",
+        "「無加工の鏡越し自撮り」というアリバイ証言は完全に崩壊した！"
+      ]
+    },
+    {
+      "id": "m18_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5びょう以内に見抜けただろうか。次回の事件もお見逃しなく。高評価とチャンネル登録で待っていてくれ。",
+      "telop": "あなたは5秒以内に見抜けただろうか？\n次回もお見逃しなく！チャンネル登録よろしく",
+      "highlight": "チャンネル登録よろしく",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_dressing_room.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回 File.19 もお見逃しなく！",
+      "voice_override": {
+        "speedScale": 1.18,
+        "pitchScale": -0.01,
+        "intonationScale": 1.12
+      }
+    }
+  ]
+}
