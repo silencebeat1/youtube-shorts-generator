@@ -1,0 +1,85 @@
+{
+  "video_meta": {
+    "id": "ai09_muse_travel_booking",
+    "series_header": "1分AI速報ラボ",
+    "title": "【旅行準備が1分で終わる】ホテル比較から日程表まで丸投げ！Muse旅行代行テクニック #Shorts",
+    "description": "旅行の計画で一番大変な「ホテル比較」「観光ルート組み」「レストラン探し」。\n実はMetaのAIエージェント「Muse」を使えば、旅行サイトと連携して条件に合う宿のリストアップから予約手続きまでまるっと代行してもらえます！失敗しない頼み方を1分で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:剣崎雌雄\n\n#Muse #旅行計画 #AI活用 #時短術 #最新AI #1分AI速報ラボ #Shorts",
+    "tags": ["Muse", "旅行計画", "AI活用", "時短術", "最新AI", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 21,
+    "speaker_name": "剣崎雌雄",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "ai09_hook",
+      "badge": "旅行準備を全自動化！",
+      "narration": "1ぷんAI速報ラボ！旅行のホテル探しやスケジュール組みに、何じかんもかけていませんか？ミューズにまるっと任せて、1ぷんで旅行準備を終わらせるワザを解説します。",
+      "telop": "ホテル比較から日程表までAIに丸投げ！？\nMuseで旅行準備を1分で終わらせる神テクニック",
+      "highlight": "旅行準備を1分で",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_travel_plan.jpg",
+      "title_card": {
+        "eyebrow": "✈️ 旅行好き必見！",
+        "line1": "ホテル探しも日程表も",
+        "line2": "Museに丸投げ！",
+        "accent": "失敗しない頼み方のコツ"
+      }
+    },
+    {
+      "id": "ai09_chart",
+      "badge": "手動 vs Muse 旅行準備時間比較",
+      "narration": "Museはトリップドットコムやアゴダなどの旅行サービスと連携でき、複数サイトの価格や口コミを一気に比較。しかも予約確定の前には必ず承認画面が出るので、勝手に決済される心配もありません。",
+      "telop": "複数サイトの価格・口コミ比較をMuseが一瞬で代行！\n決済前には必ず「承認確認」が入るので安心",
+      "highlight": "必ず承認確認が入る",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_travel_plan.jpg",
+      "chart": {
+        "title": "2泊3日の旅行準備にかかる時間比較",
+        "subtitle": "面倒なサイト往復をゼロにして選ぶだけに！",
+        "bars": [
+          { "label": "自分で検索・比較・日程表作成", "value": 96, "max": 100, "display": "約3〜4時間", "color": "#ef4444" },
+          { "label": "Museに候補出し＋表作成を代行", "value": 16, "max": 100, "display": "約10分で完了！", "color": "#34d399" }
+        ]
+      }
+    },
+    {
+      "id": "ai09_tips",
+      "badge": "完璧な候補を出させる3条件",
+      "narration": "失敗しないコツは、日程・予算上限・こだわり条件の3つをセットで伝えること。たとえば「来月の京都、2はく3か、1ぱく2まんえん以内で駅ちか、大浴場付きの宿を3けん比較表にして」と頼めば一発です。",
+      "telop": "「日程・予算上限・絶対条件」の3つを伝えるだけ！\n比較表にさせると家族や友達との相談も超スムーズ",
+      "highlight": "3つを伝えるだけ",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_travel_plan.jpg",
+      "points": [
+        "① 日程と人数（例：来月の土日・大人2名）を明記する",
+        "② 1泊あたりの予算上限と「駅徒歩5分以内」等の絶対条件を指定",
+        "③ 「3軒を比較表にまとめて」と頼めば、そのまま家族へ共有OK！"
+      ]
+    },
+    {
+      "id": "ai09_outro",
+      "badge": "最新AI速報を毎日お届け",
+      "narration": "年末年始や週末の旅行計画で、ぜひ試してみてください！最新AIの便利な使いかたは、チャンネル登録で毎日チェックしてくださいね！",
+      "telop": "年末年始や週末の旅行計画でぜひ試そう！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_travel_plan.jpg",
+      "voice_override": {
+        "speedScale": 1.22,
+        "pitchScale": 0.01,
+        "intonationScale": 1.18
+      }
+    }
+  ]
+}
