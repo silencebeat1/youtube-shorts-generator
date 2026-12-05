@@ -19,6 +19,7 @@
     "scripts/15_4wd_snow_myth.json",
     "scripts/15b_studless_vs_allseason.json",
     "scripts/16_tire_rotation_lifespan.json",
-    "scripts/17_warning_lights_danger.json"
+    "scripts/17_warning_lights_danger.json",
+    "scripts/18_winter_fuel_economy_drop.json"
   ]
 }
