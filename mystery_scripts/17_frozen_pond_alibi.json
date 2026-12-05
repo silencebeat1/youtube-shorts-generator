@@ -1,0 +1,115 @@
+{
+  "video_meta": {
+    "id": "mystery_file17_frozen_pond_alibi",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "真冬の湖畔・ボート逃亡の嘘",
+    "title": "【気づいたらIQ130】真冬の湖畔で起きた事件…「ボートを漕いで逃げた」目撃証言の致命的な嘘とは？ #Shorts",
+    "description": "【1分ミステリー File.17：真冬の湖畔とボート逃亡の嘘】\n氷点下10度の真冬の夜、湖畔の別荘で盗難事件が起きた。\n管理人は「犯人は桟橋からボートを漕いで対岸へ逃げた！」と証言したが、湖を見た探偵は1秒で嘘を見抜いた！\nあなたは5秒以内に気づけるか？\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n次回の事件もお見逃しなく！チャンネル登録よろしくお願いします。\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #謎解き #ミステリー #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": ["1分ミステリー", "推理", "謎解き", "ミステリー", "クイズ", "1分ミステリー探偵局", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m17_hook",
+      "badge": "File.17 真冬の湖畔の盗難事件",
+      "narration": "気づいたらIQ130！氷点下10どの真冬のよる、湖畔の別荘で盗難事件が起きた。管理人は「犯人はボートを漕いで対岸へ逃げた」と証言したが、私は湖を見た瞬間、真っ赤な嘘だと見抜いた。",
+      "telop": "氷点下10℃の真冬の湖畔で起きた盗難事件…\n「ボートで対岸へ逃げた」証言を1秒で論破した理由とは！？",
+      "highlight": "ボートで対岸へ逃げた",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_winter_lake.jpg",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "氷点下10℃が1週間続いた真冬の夜、湖畔の別荘で盗難事件が発生",
+        "管理人は「黒い服の男がボートを漕いで湖を渡った」と証言",
+        "だが桟橋に立った探偵は、1秒で管理人の嘘を見抜いた！"
+      ],
+      "title_card": {
+        "eyebrow": "❄️ 気づいたらIQ130！ File.17",
+        "line1": "真冬の湖畔で起きた",
+        "line2": "ボート逃亡の嘘",
+        "accent": "5秒で矛盾を見抜けるか？"
+      }
+    },
+    {
+      "id": "m17_clue",
+      "badge": "現場の気象と湖面の状態",
+      "narration": "よく見てくれ。ここ1しゅうかん、この地域は昼間でもずっと氷点下10ど以下の極寒だった。そして湖の表面は、岸から対岸まで一面が分厚い氷でびっしり覆われていたのだ。さあ、5びょうで考えてみてくれ。",
+      "telop": "1週間ずっと氷点下10℃以下で、湖は一面が分厚い氷！\n管理人の「ボートを漕いで逃げた」証言の矛盾とは？",
+      "highlight": "一面が分厚い氷",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_winter_lake.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 氷点下10℃以下が続き、湖は完全に全面結氷している",
+        "② 氷を割った跡も、水面が出ている場所もどこにもない",
+        "③ なのに管理人は「ボートを漕いで逃げた」と証言した"
+      ]
+    },
+    {
+      "id": "m17_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "管理人の証言の決定的な矛盾に気づいたか？\nわかったらコメント欄へ書いてくれ！",
+      "highlight": "決定的な矛盾",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_winter_lake.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "嘘を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m17_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。完全に凍りついた湖の上で、ボートを漕げるはずがない！氷の割れた跡すらないのに「ボートを漕いで逃げた」と語った管理人は、外部犯に見せかけるためにとっさに嘘をついた真犯人なのだ！",
+      "telop": "全面結氷した湖でボートを漕げるはずがない！\n外部犯に見せかけるため嘘をついた管理人が真犯人だ！",
+      "highlight": "凍った湖でボートは漕げない",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_winter_lake.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人判明！",
+      "sub_text": "凍った湖でボートは漕げない！",
+      "points": [
+        "氷点下10℃で全面結氷した湖ではボートを漕ぐことは不可能",
+        "湖面の氷には割れた跡もオールを差した跡も一切なかった",
+        "とっさに作り話をした管理人こそが宝石を隠した犯人だった！"
+      ]
+    },
+    {
+      "id": "m17_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5びょう以内に見抜けただろうか。次回の事件もお見逃しなく。高評価とチャンネル登録で待っていてくれ。",
+      "telop": "あなたは5秒以内に見抜けただろうか？\n次回もお見逃しなく！チャンネル登録よろしく",
+      "highlight": "チャンネル登録よろしく",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_winter_lake.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回 File.18 もお見逃しなく！",
+      "voice_override": {
+        "speedScale": 1.18,
+        "pitchScale": -0.01,
+        "intonationScale": 1.12
+      }
+    }
+  ]
+}
