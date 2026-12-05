@@ -1,0 +1,85 @@
+{
+  "video_meta": {
+    "id": "engine_brake_downhill_snow",
+    "title": "雪の下り坂でフットブレーキ連打は危険！？「エンジンブレーキ」の正しい使い方【図解】 #Shorts",
+    "description": "雪や凍結した下り坂で、ついフットブレーキばかり踏んでいませんか？\n実はタイヤがロックしてスリップする大きな原因になります！安全に減速できる「エンジンブレーキ」の正しい使い方を、比較グラフで1分解説します。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#エンジンブレーキ #雪道運転 #下り坂 #安全運転 #車豆知識 #Shorts",
+    "tags": ["エンジンブレーキ", "雪道運転", "下り坂", "安全運転", "車豆知識", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "eb01_hook",
+      "badge": "雪の下り坂の鉄則",
+      "narration": "ゆきのくだりざかで、フットブレーキばかり踏んでいませんか？実はそれ、タイヤがすべって止まれなくなる危険な運転なんです。安全なエンジンブレーキの使いかたを、1ぷんで解説します。",
+      "telop": "雪の下り坂でフットブレーキ連打は危険！？\n「エンジンブレーキ」の正しい使い方を1分解説",
+      "highlight": "エンジンブレーキ",
+      "visual_type": "hook_ice",
+      "image": "images/photo_snow_downhill_shift_jp.jpg",
+      "title_card": {
+        "eyebrow": "⚠ 雪の下り坂で必須！",
+        "line1": "フットブレーキ連打は",
+        "line2": "超キケン！？",
+        "accent": "エンブレの正しい使い方"
+      }
+    },
+    {
+      "id": "eb02_chart",
+      "badge": "減速方法の安全性比較",
+      "narration": "下り坂でフットブレーキを強く踏むと、タイヤがロックしてハンドルが効かなくなります。一方、シフトを下げてエンジンブレーキを使えば、タイヤが回りながらじんわり減速できるので、横すべりを防げるんです。",
+      "telop": "フットブレーキ連打はロック＆フェード現象の危険！\nエンブレ併用ならタイヤを転がしながら安全に減速",
+      "highlight": "横すべりを防げる",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_snow_downhill_shift_jp.jpg",
+      "chart": {
+        "title": "雪の下り坂・減速方法の安全性",
+        "subtitle": "エンブレ併用でスリップ危険度が激減！",
+        "bars": [
+          { "label": "◎ エンブレ＋軽いフットブレーキ", "value": 95, "max": 100, "display": "最も安全！", "color": "#34d399" },
+          { "label": "△ フットブレーキのみ（Dレンジ）", "value": 45, "max": 100, "display": "スリップ危険", "color": "#f59e0b" },
+          { "label": "✕ 急ブレーキ連打（ロック発生）", "value": 18, "max": 100, "display": "制御不能リスク", "color": "#ef4444" }
+        ]
+      }
+    },
+    {
+      "id": "eb03_howto",
+      "badge": "AT車の正しい操作手順",
+      "narration": "やりかたは簡単です。下り坂に入る手前で、シフトをビーやエス、あるいはパドルシフトのマイナスで一段下げるだけ。急激に二段下げると逆にすべるので、一段ずつ丁寧に落とすのがコツです。",
+      "telop": "下り坂の手前で「B / S / Mモード」へ1段ダウン！\n※急な2段ダウンは逆に滑るので1段ずつ丁寧に",
+      "highlight": "1段ずつ丁寧に",
+      "visual_type": "summer_pros",
+      "image": "images/photo_snow_downhill_shift_jp.jpg",
+      "points": [
+        "下り坂に入る手前で「B / S / L / パドル－」へ1段シフトダウン",
+        "急な2段ダウンは駆動輪がロックしやすいのでNG！",
+        "後続車に減速を知らせるため、軽くブレーキランプも点灯させよう"
+      ]
+    },
+    {
+      "id": "eb04_outro",
+      "badge": "まとめ・ゆとりある冬運転",
+      "narration": "下り坂はエンブレを味方につけて、落ち着いて安全な冬ドライブを楽しんでいきましょう！高評価とチャンネル登録も、よろしくお願いします！",
+      "telop": "下り坂はエンジンブレーキを味方につけて\n安全な冬ドライブを楽しんでいきましょう！",
+      "highlight": "エンジンブレーキ",
+      "visual_type": "outro_cta",
+      "image": "images/photo_snow_downhill_shift_jp.jpg",
+      "voice_override": {
+        "speedScale": 1.24,
+        "pitchScale": 0.03,
+        "intonationScale": 1.28
+      }
+    }
+  ]
+}
