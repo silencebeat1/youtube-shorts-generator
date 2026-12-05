@@ -3,6 +3,7 @@ import {
   AbsoluteFill,
   Audio,
   Img,
+  OffthreadVideo,
   Sequence,
   interpolate,
   spring,
@@ -242,21 +243,42 @@ const LongSceneStage: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
 
   const accent = isWarning ? '#f59e0b' : '#22d3ee';
 
+  const commonMediaTransform =
+    scene.visual_type === 'cross_section_new'
+      ? `scale(${zoom * 1.12}) translateX(10%)`
+      : scene.visual_type === 'cross_section_old'
+        ? `scale(${zoom * 1.12}) translateX(-10%)`
+        : `scale(${zoom})`;
+
   return (
     <AbsoluteFill style={{ backgroundColor: '#060d1a', fontFamily: FONT_FAMILY }}>
-      {/* 背景のぼかし環境レイヤー */}
-      <Img
-        src={staticFile(scene.image)}
-        style={{
-          width: '100%',
-          height: '100%',
-          objectFit: 'cover',
-          filter: hasRightPanel
-            ? 'brightness(0.22) blur(22px)'
-            : 'brightness(0.62)',
-          transform: `scale(${hasRightPanel ? 1.12 : zoom})`,
-        }}
-      />
+      {/* 背景のぼかし環境レイヤー（video があれば Google Flow 等の MP4 を再生） */}
+      {scene.video && !hasRightPanel ? (
+        <OffthreadVideo
+          src={staticFile(scene.video)}
+          muted
+          style={{
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
+            filter: 'brightness(0.62)',
+            transform: `scale(${zoom})`,
+          }}
+        />
+      ) : (
+        <Img
+          src={staticFile(scene.image)}
+          style={{
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
+            filter: hasRightPanel
+              ? 'brightness(0.22) blur(22px)'
+              : 'brightness(0.62)',
+            transform: `scale(${hasRightPanel ? 1.12 : zoom})`,
+          }}
+        />
+      )}
 
       <div
         style={{
@@ -267,7 +289,7 @@ const LongSceneStage: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
         }}
       />
 
-      {/* 2カラム・ドキュメンタリーステージ（左：写真/3D断面、右：解説パネル） */}
+      {/* 2カラム・ドキュメンタリーステージ（左：写真/動画/3D断面、右：解説パネル） */}
       {hasRightPanel ? (
         <div
           style={{
@@ -294,20 +316,28 @@ const LongSceneStage: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
               transform: `scale(${interpolate(enter, [0, 1], [0.96, 1])})`,
             }}
           >
-            <Img
-              src={staticFile(scene.image)}
-              style={{
-                width: '100%',
-                height: '100%',
-                objectFit: 'cover',
-                transform:
-                  scene.visual_type === 'cross_section_new'
-                    ? `scale(${zoom * 1.12}) translateX(10%)`
-                    : scene.visual_type === 'cross_section_old'
-                      ? `scale(${zoom * 1.12}) translateX(-10%)`
-                      : `scale(${zoom})`,
-              }}
-            />
+            {scene.video ? (
+              <OffthreadVideo
+                src={staticFile(scene.video)}
+                muted
+                style={{
+                  width: '100%',
+                  height: '100%',
+                  objectFit: 'cover',
+                  transform: commonMediaTransform,
+                }}
+              />
+            ) : (
+              <Img
+                src={staticFile(scene.image)}
+                style={{
+                  width: '100%',
+                  height: '100%',
+                  objectFit: 'cover',
+                  transform: commonMediaTransform,
+                }}
+              />
+            )}
             {(scene.visual_type === 'cross_section_new' ||
               scene.visual_type === 'cross_section_old') && (
               <div
