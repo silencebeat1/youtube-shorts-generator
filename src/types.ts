@@ -48,6 +48,7 @@ export interface TimelineScene {
     | 'conclusion'
     | 'outro_cta';
   image: string;
+  video?: string;
   telop: string;
   highlight?: string;
   title_card?: TitleCardData | null;
