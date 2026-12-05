@@ -207,7 +207,7 @@ jobs:
             --timeline public/timeline.json \
             --thumbnail out/thumbnail_16x9.png \
             --category 2 \
-            --privacy unlisted
+            --privacy public
           echo "uploaded=true" >> "$GITHUB_OUTPUT"
 
       - name: Trigger Make.com Webhook for Meritor Long Video Auto-Upload (fallback)
@@ -242,7 +242,7 @@ jobs:
               "title": meta.get("title", ""),
               "description": meta.get("description", "") + "\n".join(chapters),
               "tags": meta.get("tags", []),
-              "privacyStatus": "unlisted"
+              "privacyStatus": "public"
           }
           print(json.dumps(payload, ensure_ascii=False))
           PY
