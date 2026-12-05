@@ -149,7 +149,7 @@ jobs:
             --video out/ai_lab_shorts.mp4 \
             --script "$SCRIPT_FILE" \
             --category 28 \
-            --privacy unlisted
+            --privacy public
           echo "uploaded=true" >> "$GITHUB_OUTPUT"
 
       - name: Trigger Make.com Router Webhook for 1分AI速報ラボ YouTube Upload (fallback)
@@ -174,7 +174,7 @@ jobs:
               "title": meta.get("title", ""),
               "description": meta.get("description", ""),
               "tags": meta.get("tags", []),
-              "privacyStatus": "unlisted"
+              "privacyStatus": "public"
           }
           print(json.dumps(payload, ensure_ascii=False))
           PY
