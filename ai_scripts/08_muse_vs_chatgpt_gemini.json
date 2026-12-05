@@ -1,0 +1,86 @@
+{
+  "video_meta": {
+    "id": "ai08_muse_vs_chatgpt_gemini",
+    "series_header": "1分AI速報ラボ",
+    "title": "【2026年末最新】Muse・ChatGPT・Gemini結局どれを使うべき？用途別おすすめ比較！ #Shorts",
+    "description": "「Muse、ChatGPT、Gemini…AIが増えすぎて、結局どれを使えばいいの？」\n2026年12月現在の最新アップデートを踏まえ、3大AIそれぞれの最強の得意分野を比較グラフで1分解説します！保存して使い分けの参考にしてください。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:剣崎雌雄\n\n#Muse #ChatGPT #Gemini #AI比較 #最新AI #1分AI速報ラボ #Shorts",
+    "tags": ["Muse", "ChatGPT", "Gemini", "AI比較", "最新AI", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 21,
+    "speaker_name": "剣崎雌雄",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "ai08_hook",
+      "badge": "3大AI・完全使い分け",
+      "narration": "1ぷんAI速報ラボ！ミューズ、チャットジーピーティー、ジェミニ、結局どれを使えばいいの？と迷っているかたへ。3大AIの最強の使い分けを、1ぷんで比較します。",
+      "telop": "Muse・ChatGPT・Gemini 結局どれを使うべき？\n3大AIの最強の使い分けを1分で徹底比較！",
+      "highlight": "最強の使い分け",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_3way_compare.jpg",
+      "title_card": {
+        "eyebrow": "⚖ 2026年末・決定版",
+        "line1": "Muse・ChatGPT",
+        "line2": "Gemini 3大比較",
+        "accent": "結局どれを使うべき？"
+      }
+    },
+    {
+      "id": "ai08_chart",
+      "badge": "3大AI・得意分野スコア比較",
+      "narration": "実は3つは役割がぜんぜん違います。予約やメール処理など「実作業の代行」はミューズ、深い文章作成やアイデア出しはチャットジーピーティー、Google連携や大量資料の読み込みはジェミニが最強です。",
+      "telop": "実作業の代行＝Muse ／ 思考＆文章＝ChatGPT\nGoogle連携＆大量資料の要約＝Geminiが最強！",
+      "highlight": "役割がぜんぜん違う",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_3way_compare.jpg",
+      "chart": {
+        "title": "3大AI 得意分野別・最強マップ",
+        "subtitle": "1つに絞らず「用途で使い分け」がプロの正解！",
+        "bars": [
+          { "label": "🤖 自律作業・予約代行（Muse）", "value": 96, "max": 100, "display": "◎ 圧倒的1位", "color": "#22d3ee" },
+          { "label": "✍️ 文章・企画・相談（ChatGPT）", "value": 94, "max": 100, "display": "◎ 万能の王道", "color": "#34d399" },
+          { "label": "📊 Google連携・長文解析（Gemini）", "value": 94, "max": 100, "display": "◎ 資料処理最強", "color": "#fbbf24" }
+        ]
+      }
+    },
+    {
+      "id": "ai08_guide",
+      "badge": "おすすめの無料組み合わせ術",
+      "narration": "すべて無料プランがあるので、まずは1つに絞らず、日々のルーティン作業はミューズ、企画書や相談はチャットジーピーティー、長いPDFやYouTubeの要約はジェミニ、と使い分けるのが一番コスパ最強です。",
+      "telop": "全部無料枠あり！3つを用途別に使い分ければ\n月額0円のまま仕事効率が何倍にも跳ね上がる！",
+      "highlight": "月額0円のまま",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_3way_compare.jpg",
+      "points": [
+        "Muse：予約・メール整理・Spacesでの自動情報収集（秘書役）",
+        "ChatGPT：文章作成・アイデア出し・悩み相談（参謀役）",
+        "Gemini：Googleドキュメント・スプレッドシート・長文解析（調査役）"
+      ]
+    },
+    {
+      "id": "ai08_outro",
+      "badge": "最新AI速報を毎日お届け",
+      "narration": "あなたはどのAIを一番使っていますか？ぜひコメント欄で教えてください！最新AIの速報は、チャンネル登録で毎日チェックしてくださいね！",
+      "telop": "あなたが一番使っているAIをコメントで教えてね！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "コメントで教えてね",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_3way_compare.jpg",
+      "voice_override": {
+        "speedScale": 1.22,
+        "pitchScale": 0.01,
+        "intonationScale": 1.18
+      }
+    }
+  ]
+}
