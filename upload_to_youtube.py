@@ -153,6 +153,16 @@ def main():
     parser.add_argument("--thumbnail", default="", help="Optional 16:9 thumbnail PNG/JPG")
     parser.add_argument("--category", default="22", help="YouTube categoryId (2=Autos, 24=Ent, 28=SciTech)")
     parser.add_argument("--privacy", default="unlisted", help="unlisted | private | public")
+    parser.add_argument(
+        "--save-latest-json",
+        default="",
+        help="Optional path to save uploaded video ID/URL/title for cross-linking",
+    )
+    parser.add_argument(
+        "--related-long-json",
+        default="",
+        help="Optional path to latest long video JSON to link inside description",
+    )
     args = parser.parse_args()
 
     client_id = os.environ.get("YOUTUBE_CLIENT_ID", "").strip()
@@ -169,6 +179,22 @@ def main():
     title = meta.get("title", "Untitled Video")
     description = meta.get("description", "")
     tags = meta.get("tags", [])
+
+    if args.related_long_json and os.path.exists(args.related_long_json):
+        try:
+            with open(args.related_long_json, "r", encoding="utf-8") as rf:
+                rel = json.load(rf)
+            rel_url = rel.get("url", "").strip()
+            rel_title = rel.get("title", "").strip()
+            if rel_url:
+                banner = (
+                    f"\n\n📺 【15分完全版・まとめ特集はこちら】\n"
+                    f"{rel_title}\n"
+                    f"▶ {rel_url}"
+                )
+                description = description.rstrip() + banner
+        except Exception as e:
+            print(f"Warning: could not read related_long_json: {e}", file=sys.stderr)
 
     if args.timeline and os.path.exists(args.timeline):
         with open(args.timeline, "r", encoding="utf-8") as tf:
@@ -197,6 +223,21 @@ def main():
     )
     if args.thumbnail:
         set_thumbnail(token, video_id, args.thumbnail)
+
+    if args.save_latest_json:
+        os.makedirs(os.path.dirname(args.save_latest_json) or ".", exist_ok=True)
+        with open(args.save_latest_json, "w", encoding="utf-8") as sf:
+            json.dump(
+                {
+                    "video_id": video_id,
+                    "url": f"https://youtu.be/{video_id}",
+                    "title": title,
+                },
+                sf,
+                ensure_ascii=False,
+                indent=2,
+            )
+        print(f"Saved latest long video info to {args.save_latest_json}")
 
 
 if __name__ == "__main__":
