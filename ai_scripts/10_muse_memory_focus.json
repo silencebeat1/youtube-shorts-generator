@@ -1,0 +1,86 @@
+{
+  "video_meta": {
+    "id": "ai10_muse_memory_focus",
+    "series_header": "1分AI速報ラボ",
+    "title": "【使えば使うほど賢くなる】Muse新モデル「記憶・集中機能」が凄すぎる理由を1分解説！ #Shorts",
+    "description": "Metaがアップデートで強化した「Muse」の記憶（Active Memory）と集中機能。\n毎回同じ前提を説明しなくても、あなたの好みや仕事のルールを覚えて先回りしてくれる仕組みと、上手に育てるコツを1分で解説します！\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:剣崎雌雄\n\n#Muse #AIメモリ #AIエージェント #最新AI #1分AI速報ラボ #Shorts",
+    "tags": ["Muse", "AIメモリ", "AIエージェント", "最新AI", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 21,
+    "speaker_name": "剣崎雌雄",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "ai10_hook",
+      "badge": "AIが自分の相棒に育つ！",
+      "narration": "1ぷんAI速報ラボ！AIに毎回おなじ前提を説明するのが面倒、と感じたことはありませんか？ミューズの最新アップデートで強化された、記憶と集中機能の凄さを1ぷんで解説します。",
+      "telop": "毎回同じ説明をしなくていい！？\nMuse強化機能「記憶＆集中モード」の凄さを1分解説",
+      "highlight": "記憶＆集中モード",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_memory_focus.jpg",
+      "title_card": {
+        "eyebrow": "🧠 育てるパーソナルAI",
+        "line1": "使えば使うほど賢い！",
+        "line2": "Muse記憶＆集中機能",
+        "accent": "最強の相棒に育てるコツ"
+      }
+    },
+    {
+      "id": "ai10_chart",
+      "badge": "使い込むほど上がる精度イメージ",
+      "narration": "新しい記憶機能は、あなたの好みの文体やよく使うツール、苦手な食べ物まで自然に学習。さらに集中機能により、長い複数ステップの作業でも途中で脱線せず、ゴールまでやり切る力が大幅にアップしました。",
+      "telop": "好みやルールを自動学習＋長時間の複数タスクも脱線しない！\n1週間使い込むだけで「一言で伝わる相棒」へ進化",
+      "highlight": "一言で伝わる相棒",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_memory_focus.jpg",
+      "chart": {
+        "title": "Museを使い込んだ時の業務フィット度",
+        "subtitle": "記憶機能で毎回の細かい指示がどんどん不要に！",
+        "bars": [
+          { "label": "初日（基本指示でスタート）", "value": 48, "max": 100, "display": "まずまず便利", "color": "#94a3b8" },
+          { "label": "1週間後（好み・ルールを学習）", "value": 78, "max": 100, "display": "修正が激減！", "color": "#22d3ee" },
+          { "label": "1ヶ月後（自分専用の秘書状態）", "value": 96, "max": 100, "display": "一言で完結◎", "color": "#c084fc" }
+        ]
+      }
+    },
+    {
+      "id": "ai10_tips",
+      "badge": "賢く育てる3つのコツ",
+      "narration": "育てかたのコツは3つ。最初に自分の職業や好みの出力形式を「これ覚えておいて」と伝えること。修正したときに理由を一言添えること。そして不要な記憶は設定画面からいつでも消せるので、定期的に整理することです。",
+      "telop": "①「これ覚えておいて」と最初に伝える ②修正理由を一言添える\n③不要な記憶は設定からいつでも削除＆整理OK！",
+      "highlight": "これ覚えておいて",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_memory_focus.jpg",
+      "points": [
+        "「箇条書き3行＋結論先出しが好き。覚えておいて」と最初に伝える",
+        "出力を直すとき「もう少し丁寧な敬語で」と好みをフィードバック",
+        "覚えてほしくない情報は設定画面からワンタップで削除可能！"
+      ]
+    },
+    {
+      "id": "ai10_outro",
+      "badge": "最新AI速報を毎日お届け",
+      "narration": "自分好みに育てたAIは、本当に手放せない相棒になります！これからも最新AIの進化を1ぷんでわかりやすくお届けしますので、チャンネル登録よろしくお願いします！",
+      "telop": "自分好みに育てて最強のAI相棒を作ろう！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_memory_focus.jpg",
+      "voice_override": {
+        "speedScale": 1.22,
+        "pitchScale": 0.01,
+        "intonationScale": 1.18
+      }
+    }
+  ]
+}
