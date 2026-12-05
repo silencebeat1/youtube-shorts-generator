@@ -1,0 +1,85 @@
+{
+  "video_meta": {
+    "id": "wiper_lift_winter_truth",
+    "title": "大雪の夜「ワイパーを立てる」のは正解？実はNGな危険ケース3選【図解】 #Shorts",
+    "description": "雪の予報が出ると「ワイパーを立てておこう！」と思う方は多いですよね。\n実はこれ、状況によってはワイパー破損やフロントガラス割れにつながる危険なケースもあります！立てるべき場面とNGな場面を比較グラフで1分解説します。\n\n▼ 音声クレジット\nVOICEVOX:雀松朱司\n\n#ワイパー #大雪対策 #雪国 #車豆知識 #安全運転 #Shorts",
+    "tags": ["ワイパー", "大雪対策", "雪国", "車豆知識", "安全運転", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "wlf01_hook",
+      "badge": "冬の駐車場の定番ギモン",
+      "narration": "ゆきのよるに、ワイパーを立てて駐車するのは正解でしょうか？実は、状況によってはガラスが割れる危険なケースもあるんです。正しい判断基準を、1ぷんで解説します。",
+      "telop": "雪の夜「ワイパーを立てる」のは正解？間違い？\n実は破損リスクが高いNGケース3選！",
+      "highlight": "NGケース3選",
+      "visual_type": "hook_ice",
+      "image": "images/photo_wiper_lifted_snow_jp.jpg",
+      "title_card": {
+        "eyebrow": "❄ 知らなきゃ破損！？",
+        "line1": "雪の日にワイパーを",
+        "line2": "立てるのは正解？",
+        "accent": "実はNGな危険ケース"
+      }
+    },
+    {
+      "id": "wlf02_chart",
+      "badge": "状況別・ワイパーを立てるべき度",
+      "narration": "軽い凍結や小雪なら、ゴムの張り付き防止に有効です。しかし、強風や吹雪のよる、さらに湿った重たいドカ雪が積もる場合は、アームが折れたり、倒れた衝撃でフロントガラスが割れる危険が高いんです。",
+      "telop": "小雪・霜の張り付き防止には◎！\nでも「強風・吹雪・重い大雪」の日は立てない方が安全",
+      "highlight": "強風・吹雪・重い大雪",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_wiper_lifted_snow_jp.jpg",
+      "chart": {
+        "title": "天候別・ワイパーを立てるおすすめ度",
+        "subtitle": "強風や重い雪の日は破損リスクが急上昇！",
+        "bars": [
+          { "label": "◎ 霜・軽い凍結・小雪の夜", "value": 92, "max": 100, "display": "立ててOK！", "color": "#34d399" },
+          { "label": "△ 湿った重たい大雪の予報", "value": 30, "max": 100, "display": "重みで破損注意", "color": "#f59e0b" },
+          { "label": "✕ 強風・暴風雪・屋根雪の落下", "value": 12, "max": 100, "display": "ガラス割れ危険！", "color": "#ef4444" }
+        ]
+      }
+    },
+    {
+      "id": "wlf03_tips",
+      "badge": "ガラスを守る安全な対策",
+      "narration": "強風や大雪のひは、ワイパーを寝かせたまま、フロントガラス用の凍結防止カバーをかけるのが一番安全です。もし張り付いてしまったら、無理に動かさず、デフロスターの温風でゆっくり溶かしましょう。",
+      "telop": "大雪・強風の日は「寝かせたままカバー」が一番安全！\n張り付いたら無理に動かさず、デフロスターで溶かす",
+      "highlight": "デフロスターで溶かす",
+      "visual_type": "summer_pros",
+      "image": "images/photo_wiper_lifted_snow_jp.jpg",
+      "points": [
+        "強風・大雪予報の日は立てずに「凍結防止シート」を活用",
+        "張り付いた状態でワイパースイッチを入れるとモーター故障の原因",
+        "急ぐ朝は市販の解氷スプレーか、デフロスター温風でゆっくり解凍"
+      ]
+    },
+    {
+      "id": "wlf04_outro",
+      "badge": "まとめ・天気予報で使い分け",
+      "narration": "天気予報を見て、立てるひ、寝かせるひを使い分けて愛車を守っていきましょう！高評価とチャンネル登録も、よろしくお願いします！",
+      "telop": "天気予報に合わせて上手に使い分けて\n冬の愛車をしっかり守っていきましょう！",
+      "highlight": "上手に使い分けて",
+      "visual_type": "outro_cta",
+      "image": "images/photo_wiper_lifted_snow_jp.jpg",
+      "voice_override": {
+        "speedScale": 1.24,
+        "pitchScale": 0.03,
+        "intonationScale": 1.28
+      }
+    }
+  ]
+}
