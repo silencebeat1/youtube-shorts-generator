@@ -1,6 +1,7 @@
 import React from 'react';
 import {
   Img,
+  OffthreadVideo,
   interpolate,
   spring,
   staticFile,
@@ -47,6 +48,18 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader }) => {
       scene.visual_type === 'summer_cons_rain' ||
       scene.visual_type === 'summer_cons_heat');
 
+  const bgFilter =
+    scene.chart ||
+    scene.visual_type === 'groove_gauge' ||
+    scene.visual_type === 'downsize_diagram' ||
+    scene.visual_type === 'cost_comparison' ||
+    scene.visual_type === 'wiper_comparison' ||
+    scene.visual_type === 'law_fines_table'
+      ? 'brightness(0.34) blur(4px)'
+      : scene.visual_type === 'hook_ice'
+        ? 'brightness(0.62)'
+        : 'brightness(0.75)';
+
   return (
     <div
       style={{
@@ -56,28 +69,32 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader }) => {
         overflow: 'hidden',
       }}
     >
-      {/* 背景ビジュアル */}
+      {/* 背景ビジュアル（video が指定されていれば Google Flow 等の MP4 を再生） */}
       {!isSquareDiagram ? (
-        <Img
-          src={staticFile(scene.image)}
-          style={{
-            width: '100%',
-            height: '100%',
-            objectFit: 'cover',
-            transform: `scale(${zoom})`,
-            filter:
-              scene.chart ||
-              scene.visual_type === 'groove_gauge' ||
-              scene.visual_type === 'downsize_diagram' ||
-              scene.visual_type === 'cost_comparison' ||
-              scene.visual_type === 'wiper_comparison' ||
-              scene.visual_type === 'law_fines_table'
-                ? 'brightness(0.34) blur(4px)'
-                : scene.visual_type === 'hook_ice'
-                  ? 'brightness(0.62)'
-                  : 'brightness(0.75)',
-          }}
-        />
+        scene.video ? (
+          <OffthreadVideo
+            src={staticFile(scene.video)}
+            muted
+            style={{
+              width: '100%',
+              height: '100%',
+              objectFit: 'cover',
+              transform: `scale(${zoom})`,
+              filter: bgFilter,
+            }}
+          />
+        ) : (
+          <Img
+            src={staticFile(scene.image)}
+            style={{
+              width: '100%',
+              height: '100%',
+              objectFit: 'cover',
+              transform: `scale(${zoom})`,
+              filter: bgFilter,
+            }}
+          />
+        )
       ) : (
         <>
           {/* ぼかし背景 */}
