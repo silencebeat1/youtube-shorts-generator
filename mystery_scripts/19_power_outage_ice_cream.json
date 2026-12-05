@@ -1,0 +1,115 @@
+{
+  "video_meta": {
+    "id": "mystery_file19_power_outage_ice_cream",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "真夏の停電・冷凍庫の嘘",
+    "title": "【あなたは気づける？】「昨夜から12時間ずっと停電していた」男の嘘を冷凍庫の中身で1秒で見抜いた理由とは？ #Shorts",
+    "description": "【1分ミステリー File.19：真夏の停電と冷凍庫のアイス】\n真夏の昼間、防犯カメラが止まっていたマンションで盗難事件が発生。\n管理人の男は「昨夜から12時間ずっとブレーカーが落ちて停電していたんだ！」と主張したが、キッチンを見た探偵は1秒で嘘を見抜いた！\nあなたは5秒以内に気づけるか？\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n次回の事件もお見逃しなく！チャンネル登録よろしくお願いします。\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #謎解き #ミステリー #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": ["1分ミステリー", "推理", "謎解き", "ミステリー", "クイズ", "1分ミステリー探偵局", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m19_hook",
+      "badge": "File.19 真夏の停電トリック",
+      "narration": "あなたは気づけるか？真夏のひるま、防犯カメラが止まった部屋で盗難事件が起きた。男は「昨夜から12じかんずっと停電していた」と主張したが、私は冷凍庫を開けて1びょうで嘘を見抜いた。",
+      "telop": "「昨夜から12時間ずっと停電していた」と主張する男…\n冷凍庫を開けた探偵が1秒で嘘を見抜いた証拠とは！？",
+      "highlight": "12時間ずっと停電",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_dark_kitchen.jpg",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "真夏の昼間、防犯カメラが止まっていた部屋で盗難事件が発生",
+        "男は「昨夜から12時間ずっと停電でカメラも止まった」と証言",
+        "だがキッチンの冷凍庫を開けた探偵は、1秒で嘘を断言した！"
+      ],
+      "title_card": {
+        "eyebrow": "⚡ あなたは気づける？ File.19",
+        "line1": "「12時間ずっと停電」",
+        "line2": "冷凍庫が暴いた嘘",
+        "accent": "中にあった決定的な証拠は？"
+      }
+    },
+    {
+      "id": "m19_clue",
+      "badge": "冷凍庫の中の状態",
+      "narration": "冷凍庫の中をよく見てくれ。そこには昨日買ったばかりのカップアイスと氷がびっしり入っていた。しかも、どれも一切溶けた跡がなく、カチカチに凍りついたままだったのだ。さあ、5びょうで考えてみてくれ。",
+      "telop": "真夏に12時間も停電していたはずなのに、\n冷凍庫のアイスも氷も一切溶けず、カチカチに凍っていた！",
+      "highlight": "一切溶けずカチカチ",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_dark_kitchen.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 男は「昨夜から12時間ずっと電気が止まっていた」と主張",
+        "② 気温30℃超えの真夏なのに、冷凍庫の中はキンキンに冷たい",
+        "③ カップアイスも製氷皿の氷も、溶けて再凍結した跡すらない"
+      ]
+    },
+    {
+      "id": "m19_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "冷凍庫が暴いた決定的な矛盾に気づいたか？\nわかったらコメント欄へ書いてくれ！",
+      "highlight": "決定的な矛盾",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_dark_kitchen.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "嘘を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m19_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。真夏に12じかんも停電していれば、冷凍庫のアイスは完全にドロドロに溶けているはずだ！カチカチのままだったのは、直前まで普通に電気が通っていた証拠。男が犯行の瞬間だけ自分でブレーカーを落として防犯カメラを止めたのだ！",
+      "telop": "真夏に12時間停電ならアイスはドロドロに溶けているはず！\n犯行の瞬間だけ自分でブレーカーを落とした決定的な証拠だ！",
+      "highlight": "自分でブレーカーを落とした",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_dark_kitchen.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人判明！",
+      "sub_text": "12時間停電でアイスは残らない！",
+      "points": [
+        "真夏に12時間も電源が切れていればアイスは完全に溶ける",
+        "カチカチだったのは、ついさっきまで通電していた動かぬ証拠",
+        "防犯カメラを止めるため、犯行直前に自分でブレーカーを落とした！"
+      ]
+    },
+    {
+      "id": "m19_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5びょう以内に見抜けただろうか。次回の事件もお見逃しなく。高評価とチャンネル登録で待っていてくれ。",
+      "telop": "あなたは5秒以内に見抜けただろうか？\n次回もお見逃しなく！チャンネル登録よろしく",
+      "highlight": "チャンネル登録よろしく",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_dark_kitchen.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回 File.20 もお見逃しなく！",
+      "voice_override": {
+        "speedScale": 1.18,
+        "pitchScale": -0.01,
+        "intonationScale": 1.12
+      }
+    }
+  ]
+}
