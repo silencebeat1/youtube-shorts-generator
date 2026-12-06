@@ -21,6 +21,7 @@
     "scripts/16_tire_rotation_lifespan.json",
     "scripts/17_warning_lights_danger.json",
     "scripts/18_winter_fuel_economy_drop.json",
-    "scripts/19_engine_brake_downhill.json"
+    "scripts/19_engine_brake_downhill.json",
+    "scripts/20_wiper_blade_lift_winter.json"
   ]
 }
