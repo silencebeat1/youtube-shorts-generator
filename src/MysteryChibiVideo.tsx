@@ -432,33 +432,41 @@ const ComicBurstBanner: React.FC<{
 }> = ({ text, sub, color = '#facc15', besideDetective = false }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const pop = spring({ frame, fps, config: { damping: 10, stiffness: 180 } });
+  const pop = spring({ frame, fps, config: { damping: 8, stiffness: 220, mass: 0.7 } });
+  const impactShakeX = frame < 14 ? Math.sin(frame * 2.2) * (14 - frame) * 1.3 : 0;
+  const pulse = 1 + Math.sin(frame * 0.24) * 0.08;
+  const tilt = -2.5 + Math.sin(frame * 0.18) * 3.8;
+  const floatY = Math.sin(frame * 0.2) * 14;
+  const subFloatY = Math.cos(frame * 0.24) * 5;
+  const subPulse = 1 + Math.sin(frame * 0.28) * 0.045;
+  const glowAlpha = 0.65 + (Math.sin(frame * 0.26) + 1) * 0.175;
 
   return (
     <div
       style={{
         position: 'absolute',
-        left: 36,
-        right: besideDetective ? 450 : 36,
-        top: besideDetective ? 900 : 295,
+        left: 24,
+        right: besideDetective ? 410 : 24,
+        top: besideDetective ? 855 : 275,
         display: 'flex',
         flexDirection: 'column',
         alignItems: 'center',
-        transform: `scale(${pop}) rotate(-2.5deg)`,
+        transform: `translate(${impactShakeX}px, ${floatY}px) scale(${pop * pulse}) rotate(${tilt}deg)`,
         fontFamily: FONT_FAMILY,
         zIndex: 25,
       }}
     >
       <div
         style={{
-          fontSize: besideDetective ? 70 : 90,
+          fontSize: besideDetective ? 104 : 124,
           fontWeight: 900,
           color,
-          WebkitTextStroke: besideDetective ? '13px #020617' : '16px #020617',
+          WebkitTextStroke: besideDetective ? '18px #020617' : '22px #020617',
           paintOrder: 'stroke fill',
-          textShadow: '0 10px 26px rgba(0,0,0,0.95), 0 0 32px rgba(250, 204, 21, 0.85)',
+          textShadow: `0 12px 30px rgba(0,0,0,0.95), 0 0 42px rgba(250, 204, 21, ${glowAlpha})`,
           textAlign: 'center',
           lineHeight: 1.05,
+          letterSpacing: '0.02em',
         }}
       >
         {text}
@@ -466,16 +474,17 @@ const ComicBurstBanner: React.FC<{
       {sub && (
         <div
           style={{
-            marginTop: 10,
+            marginTop: 12,
             backgroundColor: '#dc2626',
             color: '#ffffff',
-            fontSize: besideDetective ? 26 : 34,
+            fontSize: besideDetective ? 30 : 38,
             fontWeight: 900,
-            padding: besideDetective ? '8px 20px' : '8px 30px',
+            padding: besideDetective ? '10px 24px' : '10px 34px',
             borderRadius: 999,
             border: '4px solid #fef08a',
-            boxShadow: '0 10px 24px rgba(0,0,0,0.8)',
+            boxShadow: '0 10px 26px rgba(0,0,0,0.85), 0 0 20px rgba(220,38,38,0.65)',
             textAlign: 'center',
+            transform: `translateY(${subFloatY}px) scale(${subPulse})`,
           }}
         >
           {sub}
