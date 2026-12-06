@@ -4,6 +4,7 @@
     "ai_scripts/02_muse_spaces_howto.json",
     "ai_scripts/03_muse_free_vs_paid.json",
     "ai_scripts/04_muse_safety_settings.json",
-    "ai_scripts/05_muse_chrome_ext_mac.json"
+    "ai_scripts/05_muse_chrome_ext_mac.json",
+    "ai_scripts/06_muse_daily_automation.json"
   ]
 }
