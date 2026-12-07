@@ -778,9 +778,13 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
         );
       })}
 
-      {/* 冒頭 2.5秒のサムネイル専用カバー（AI速報ラボはサイバーAI専用、Meritorはバラエティ風） */}
+      {/* 冒頭 2.5秒のサムネイル専用カバー（AI速報ラボ・宇宙科学はサイバー/宇宙専用、Meritorはバラエティ風） */}
       {isCoverActive && firstScene && (
-        (timeline.meta.series_header?.includes('AI') || timeline.meta.id.startsWith('ai')) ? (
+        (timeline.meta.series_header?.includes('AI') ||
+          timeline.meta.series_header?.includes('宇宙') ||
+          timeline.meta.series_header?.includes('科学') ||
+          timeline.meta.id.startsWith('ai') ||
+          timeline.meta.id.startsWith('sp')) ? (
           <AiLabThumbnailCover scene={firstScene} videoTitle={timeline.meta.title} />
         ) : (
           <ThumbnailCover
@@ -792,7 +796,7 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
         )
       )}
 
-      {/* 右上の Meritor ブランドバッジ（チャンネル認知・YPP独自性アピール） */}
+      {/* 右上のチャンネルブランドバッジ */}
       {!isCoverActive && (
         <div
           style={{
@@ -813,9 +817,13 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
         >
           <Img
             src={staticFile(
-              timeline.meta.series_header
-                ? 'images/ai_lab_icon.jpg'
-                : 'images/meritor_dog_icon.jpg'
+              timeline.meta.series_header?.includes('宇宙') ||
+                timeline.meta.series_header?.includes('科学') ||
+                timeline.meta.id.startsWith('sp')
+                ? 'images/space/space_lab_icon.jpg'
+                : timeline.meta.series_header
+                  ? 'images/ai_lab_icon.jpg'
+                  : 'images/meritor_dog_icon.jpg'
             )}
             style={{
               width: 44,
