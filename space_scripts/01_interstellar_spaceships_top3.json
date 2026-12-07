@@ -1,0 +1,105 @@
+{
+  "video_meta": {
+    "id": "sp01_interstellar_spaceships_top3",
+    "series_header": "1分宇宙・科学ラボ",
+    "title": "物理学者が本気で計算した「ヤバい宇宙船」TOP3！光速の壁を超える方法とは？ #宇宙 #科学 #雑学 #Shorts",
+    "description": "太陽系から一番近い恒星プロキシマ・ケンタウリまでは約4.2光年。最速クラスの探査機ボイジャー1号の速さでも約7万5千年かかります。\nでは人類はどうやって別の星へ行くつもりなのか？物理学者が本気で設計・計算した「ヤバい宇宙船」TOP3を60秒で解説します！\n\n【出典・参考文献】\n・Freeman J. Dyson (1968) \"Interstellar Transport\", Physics Today / Project Orion\n・Antimatter Rocket 製造コスト推定 (NASA / 2003年推定)\n・L. Crane & S. Westmoreland (2009) \"Are Black Hole Starships Possible?\" arXiv:0908.1803\n\n※第1位は理論上の提案であり、技術的課題や反論も議論されています。\n▼ 音声クレジット：VOICEVOX:玄野武宏\n\n#宇宙 #科学 #雑学 #ブラックホール #宇宙船 #1分宇宙科学ラボ #Shorts",
+    "tags": ["宇宙", "科学", "雑学", "ブラックホール", "宇宙船", "オリオン計画", "反物質", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 11,
+    "speaker_name": "玄野武宏",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.10,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.10,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "sp01_hook",
+      "badge": "7万5千年の壁を超えろ",
+      "narration": "いちばん近い隣の星まで、ボイジャー1ごうでも7万5千年。では物理学者が本気で計算した、ヤバい宇宙船トップ3を60秒で解説します。",
+      "telop": "隣の星まで7万5,000年の壁！\n物理学者が本気で計算した「ヤバい宇宙船」TOP3",
+      "highlight": "「ヤバい宇宙船」TOP3",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_spaceship.jpg",
+      "title_card": {
+        "eyebrow": "🚀 1分宇宙・科学ラボ",
+        "line1": "物理学者が計算した",
+        "line2": "ヤバい宇宙船 TOP3",
+        "accent": "光速の壁を超える方法"
+      }
+    },
+    {
+      "id": "sp01_rank3",
+      "badge": "第3位：核爆弾で飛ぶ「オリオン計画」",
+      "narration": "第3位、オリオン計画。船の後ろで何千発もの核爆弾を順番に爆発させ、その衝撃波を巨大な鉄板で受け止めて加速します。理論上は光速の10パーセントまで到達可能とされました。",
+      "telop": "第3位：核爆弾で飛ぶ「オリオン計画」\n後ろで核爆発を連続発生させ、衝撃波で加速する衝撃の設計",
+      "highlight": "核爆弾で飛ぶ「オリオン計画」",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_spaceship.jpg",
+      "rank_tabs": {
+        "items": ["第3位 オリオン計画", "第2位 反物質", "第1位 ？？？"],
+        "active_index": 0
+      },
+      "stat_badge": {
+        "label": "理論上の到達速度（オリオン計画）",
+        "value": "光速の 約8〜10%（時速約1億km）"
+      }
+    },
+    {
+      "id": "sp01_rank2",
+      "badge": "第2位：反物質ロケット",
+      "narration": "第2位、反物質ロケット。物質と反物質がぶつかると、質量が100パーセント、純粋なエネルギーに変わります。ただし、反物質1グラムの製造コストは、およそ62兆5千億ドルと試算されています。",
+      "telop": "第2位：質量を100%エネルギーに変える「反物質ロケット」\nただし製造コストが天文学的すぎる…",
+      "highlight": "「反物質ロケット」",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_spaceship.jpg",
+      "rank_tabs": {
+        "items": ["第3位 オリオン計画", "第2位 反物質", "第1位 ？？？"],
+        "active_index": 1
+      },
+      "stat_badge": {
+        "label": "反物質 1g の製造コスト（2003年推定）",
+        "value": "62.5兆ドル（約9,300兆円）"
+      }
+    },
+    {
+      "id": "sp01_rank1",
+      "badge": "第1位：人工ブラックホール宇宙船",
+      "narration": "そして第1位、人工ブラックホール宇宙船。高出力レーザーを1点に集めて、陽子の1000分の1サイズの小さなブラックホールを作り、そこから出るホーキング放射で飛ぶという究極の理論です。",
+      "telop": "第1位：人工ブラックホール宇宙船！\n極小ブラックホールの「ホーキング放射」をエンジンにする究極理論",
+      "highlight": "人工ブラックホール宇宙船",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_blackhole.jpg",
+      "rank_tabs": {
+        "items": ["第3位 オリオン", "第2位 反物質", "第1位 人工BH"],
+        "active_index": 2
+      },
+      "stat_badge": {
+        "label": "人工ブラックホールの想定質量",
+        "value": "約60万トン（サイズは陽子の1/1000）"
+      }
+    },
+    {
+      "id": "sp01_outro",
+      "badge": "まとめ・人類は星に届くのか",
+      "narration": "どれもSFのようですが、論文として真面目に計算されたアイデアばかり。あなたが乗ってみたい宇宙船はどれですか。高評価とチャンネル登録で、次の宇宙の疑問もお届けします。",
+      "telop": "SFに見えるがすべて物理学者が真面目に計算した理論！\n高評価＆チャンネル登録で、次の宇宙の謎も1分で解説！",
+      "highlight": "次の宇宙の謎も1分で解説",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "points": [
+        "第3位：核パルス推進「オリオン計画」（光速の約10%）",
+        "第2位：質量を完全エネルギー化する「反物質ロケット」",
+        "第1位：ホーキング放射で進む「人工ブラックホール宇宙船」"
+      ]
+    }
+  ]
+}
