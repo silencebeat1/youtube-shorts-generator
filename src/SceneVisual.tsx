@@ -237,8 +237,11 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader }) => {
       {/* 汎用アニメーション比較グラフカード */}
       {scene.chart && <ComparisonChartCard chart={scene.chart} />}
 
-      {/* メリット・デメリットのチェックリストカード */}
-      {!scene.chart && scene.points && scene.points.length > 0 && (
+      {/* メリット・デメリットのチェックリストカード（outro_cta 時は OutroCtaCard と重ならないよう非表示） */}
+      {!scene.chart &&
+        scene.visual_type !== 'outro_cta' &&
+        scene.points &&
+        scene.points.length > 0 && (
         <PointsCard
           points={scene.points}
           isPros={scene.visual_type === 'summer_pros'}
@@ -1363,16 +1366,16 @@ const StatBadgeCard: React.FC<{ label: string; value: string }> = ({ label, valu
     <div
       style={{
         position: 'absolute',
-        bottom: 575,
-        left: 56,
-        right: 120,
+        top: 305,
+        left: 44,
+        right: 44,
         padding: '18px 24px',
         borderRadius: 20,
         backgroundColor: 'rgba(15, 23, 42, 0.88)',
         border: '2px solid rgba(168, 85, 247, 0.78)',
         boxShadow: '0 14px 36px rgba(0,0,0,0.65), 0 0 24px rgba(168,85,247,0.28)',
         opacity: interpolate(enter, [0, 1], [0, 1]),
-        transform: `translateY(${interpolate(enter, [0, 1], [18, 0])}px)`,
+        transform: `translateY(${interpolate(enter, [0, 1], [-14, 0])}px)`,
         zIndex: 18,
       }}
     >
