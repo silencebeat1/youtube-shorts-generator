@@ -3,6 +3,8 @@ import {
   AbsoluteFill,
   Audio,
   Img,
+  Loop,
+  OffthreadVideo,
   Sequence,
   interpolate,
   spring,
@@ -992,17 +994,33 @@ export const MysteryChibiVideo: React.FC<Props> = ({ timeline }) => {
       {/* BGM */}
       <Audio src={staticFile('audio/bgm_documentary.wav')} volume={0.14} loop />
 
-      {/* 各話専用の事件現場背景 */}
-      <Img
-        src={staticFile(firstScene?.image || 'images/mystery/bg_office.jpg')}
-        style={{
-          width: '100%',
-          height: '100%',
-          objectFit: 'cover',
-          transform: `scale(${bgZoom})`,
-          filter: 'brightness(0.76) contrast(1.08)',
-        }}
-      />
+      {/* 各話専用の事件現場背景（video 指定時は 8秒ループ再生） */}
+      {firstScene?.video ? (
+        <Loop durationInFrames={Math.max(1, Math.round(fps * 8))}>
+          <OffthreadVideo
+            src={staticFile(firstScene.video)}
+            muted
+            style={{
+              width: '100%',
+              height: '100%',
+              objectFit: 'cover',
+              transform: `scale(${bgZoom})`,
+              filter: 'brightness(0.76) contrast(1.08)',
+            }}
+          />
+        </Loop>
+      ) : (
+        <Img
+          src={staticFile(firstScene?.image || 'images/mystery/bg_office.jpg')}
+          style={{
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
+            transform: `scale(${bgZoom})`,
+            filter: 'brightness(0.76) contrast(1.08)',
+          }}
+        />
+      )}
       <div
         style={{
           position: 'absolute',
