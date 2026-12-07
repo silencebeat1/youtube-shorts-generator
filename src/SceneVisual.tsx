@@ -1,6 +1,7 @@
 import React from 'react';
 import {
   Img,
+  Loop,
   OffthreadVideo,
   interpolate,
   spring,
@@ -76,20 +77,22 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader }) => {
         overflow: 'hidden',
       }}
     >
-      {/* 背景ビジュアル（video が指定されていれば Google Flow 等の MP4 を再生） */}
+      {/* 背景ビジュアル（video が指定されていれば Google Flow 等の MP4 を8秒ループ再生） */}
       {!isSquareDiagram ? (
         scene.video ? (
-          <OffthreadVideo
-            src={staticFile(scene.video)}
-            muted
-            style={{
-              width: '100%',
-              height: '100%',
-              objectFit: 'cover',
-              transform: `scale(${zoom})`,
-              filter: bgFilter,
-            }}
-          />
+          <Loop durationInFrames={Math.max(1, Math.round(fps * 8))}>
+            <OffthreadVideo
+              src={staticFile(scene.video)}
+              muted
+              style={{
+                width: '100%',
+                height: '100%',
+                objectFit: 'cover',
+                transform: `scale(${zoom})`,
+                filter: bgFilter,
+              }}
+            />
+          </Loop>
         ) : (
           <Img
             src={staticFile(scene.image)}
