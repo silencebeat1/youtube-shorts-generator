@@ -817,13 +817,13 @@ const TelopOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
         </div>
       )}
 
-      {/* 下部テロップ（YouTube Shorts 下部UI・チャンネル名・AIラベルを完全に避けるセーフゾーン bottom: 530） */}
+      {/* 下部テロップ（YouTube Shorts 下部UI・右側ボタンを完全に避けるセーフゾーン） */}
       <div
         style={{
           position: 'absolute',
           bottom: 525,
           left: 36,
-          right: 136,
+          right: 165,
           display: 'flex',
           flexDirection: 'column',
           alignItems: 'center',
@@ -841,14 +841,15 @@ const TelopOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
             boxShadow: '0 14px 40px rgba(0, 0, 0, 0.78)',
             textAlign: 'center',
             fontFamily: FONT_FAMILY,
+            boxSizing: 'border-box',
           }}
         >
           {(() => {
             const visualLen = (s: string) =>
               Array.from(s).reduce((acc, ch) => acc + (/[\x20-\x7e]/.test(ch) ? 0.6 : 1), 0);
             const maxLen = Math.max(1, ...lines.map(visualLen));
-            const autoFontSize = Math.min(48, Math.max(32, Math.floor(855 / maxLen)));
-            const keepSingleLine = maxLen <= 27;
+            const autoFontSize = Math.min(46, Math.max(26, Math.floor(780 / maxLen)));
+            const keepSingleLine = maxLen <= 25;
             return lines.map((line, idx) => {
               const linePop =
                 idx === 0
@@ -1073,9 +1074,13 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
             fontFamily: FONT_FAMILY,
           }}
         >
-          {timeline.meta.series_header
-            ? '※最新AI情報の要点解説です'
-            : '※一般的な構造解説です'}
+          {timeline.meta.series_header?.includes('宇宙') ||
+          timeline.meta.series_header?.includes('科学') ||
+          timeline.meta.id.startsWith('sp')
+            ? '※NASA・論文等の出典をもとに解説しています'
+            : timeline.meta.series_header
+              ? '※最新AI情報の要点解説です'
+              : '※一般的な構造解説です'}
         </div>
       )}
     </AbsoluteFill>
