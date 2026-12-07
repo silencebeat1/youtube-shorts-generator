@@ -22,6 +22,7 @@
     "scripts/17_warning_lights_danger.json",
     "scripts/18_winter_fuel_economy_drop.json",
     "scripts/19_engine_brake_downhill.json",
-    "scripts/20_wiper_blade_lift_winter.json"
+    "scripts/20_wiper_blade_lift_winter.json",
+    "scripts/21_car_wash_winter_salt.json"
   ]
 }
