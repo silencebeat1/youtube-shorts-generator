@@ -1,0 +1,94 @@
+{
+  "video_meta": {
+    "id": "sp02_why_water_does_not_burn",
+    "series_header": "1分宇宙・科学ラボ",
+    "title": "水素と酸素でできているのに、なぜ水は燃えない？実は「燃えたあとの姿」だった本当の理由 #科学 #雑学 #Shorts",
+    "description": "「水素」はよく燃える気体、「酸素」はものが燃えるのを助ける気体。なのに、その2つからできた「水（H2O）」は燃えるどころか火を消します。\n実は水は、水素がすでに酸素と結びつききった「燃えたあとの姿」だったのです！60秒でスッキリ解説します。\n\n【出典・参考文献】\n・東京消防庁「第2章 火災を防ぐ」・総務省消防庁「防災・危機管理eカレッジ」\n・水の蒸発潜熱：約2,257 kJ/kg（比熱4.184 kJ/(kg・K)×100Kの約5.4倍）\n・Wikipedia「Combustion」「Properties of water」「Hydrogen」\n\n▼ 音声クレジット：VOICEVOX:玄野武宏\n\n#科学 #雑学 #水 #化学 #1分宇宙科学ラボ #Shorts",
+    "tags": ["科学", "雑学", "水", "化学", "燃焼", "宇宙", "1分宇宙科学ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 11,
+    "speaker_name": "玄野武宏",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.10,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.10,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "sp02_hook",
+      "badge": "直感に反する化学の謎",
+      "narration": "よく燃える水素と、燃えるのを助ける酸素。なのに、その2つでできた水は、なぜ燃えないのでしょうか。実は水は、もうすでに燃えたあとの姿だからです。",
+      "telop": "水素と酸素でできているのに、なぜ水は燃えない？\n実は水は「燃えたあとの姿」だった！",
+      "highlight": "「燃えたあとの姿」",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_water_planet.jpg",
+      "title_card": {
+        "eyebrow": "💧 1分宇宙・科学ラボ",
+        "line1": "水素＋酸素なのに",
+        "line2": "なぜ水は燃えない？",
+        "accent": "実は「燃えたあとの灰」と同じ"
+      }
+    },
+    {
+      "id": "sp02_reason",
+      "badge": "「燃える」の正体とは？",
+      "narration": "「燃える」とは、物質が酸素と激しく結びつくこと。つまり、水素が燃えて酸素と完全に結びついた結果が「水」なのです。燃え尽きた灰がもう燃えないのと同じように、水はすでにエネルギーを出し切った状態なのです。",
+      "telop": "「燃える」＝酸素と結びつくこと！\n水素が燃え尽きて酸素と結びついた結果が「水（H2O）」",
+      "highlight": "燃え尽きた結果が「水」",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_water_planet.jpg",
+      "stat_badge": {
+        "label": "水 1kg を蒸発させるときに奪う熱",
+        "value": "0℃→100℃に温める熱の 5倍以上"
+      }
+    },
+    {
+      "id": "sp02_extinguish",
+      "badge": "水が火を消す本当の仕組み",
+      "narration": "さらに水が火を消せるのは、蒸発するときに周りの熱を一気に奪い、さらに水蒸気が燃えているものを覆って酸素を遮断するから。ただし、燃えている天ぷら油に水をかけると油が飛び散って危険なので絶対NGです。",
+      "telop": "水が火を消す理由：①大量の気化熱を奪う ②酸素を遮断！\n※ただし天ぷら油火災への水かけは爆発的に飛び散り厳禁",
+      "highlight": "気化熱を奪い酸素を遮断",
+      "visual_type": "summer_cons_heat",
+      "image": "images/space/bg_space_water_planet.jpg",
+      "chart": {
+        "title": "水が持つ「消火パワー」の内訳",
+        "subtitle": "なぜ水は火を消せるのか？",
+        "bars": [
+          {
+            "label": "🔥 蒸発時に奪う熱（冷却作用）",
+            "value": 95,
+            "color": "#38bdf8",
+            "display": "2,257 kJ/kg（超強力）"
+          },
+          {
+            "label": "💨 水蒸気による酸素の遮断（窒息作用）",
+            "value": 85,
+            "color": "#a855f7",
+            "display": "体積が約1,700倍に膨張"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sp02_outro",
+      "badge": "まとめ・身近な科学の不思議",
+      "narration": "実は、最強クラスのフッ素ガスを吹きつけると水でさえ燃え出すこともあります。燃えるかどうかは相手次第。面白かった方は高評価とチャンネル登録をお願いします。",
+      "telop": "水は水素が「燃え尽きたあとの姿」だから燃えない！\n高評価＆チャンネル登録で、身近な科学の謎を毎日1分解説！",
+      "highlight": "高評価＆チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "points": [
+        "① 水（H2O）は水素が酸素と結びつききった「燃えカス」",
+        "② 大量の気化熱と酸素遮断で、逆に火を消す力を持つ",
+        "③ ただし油火災（300℃超）への水かけは超危険なので厳禁"
+      ]
+    }
+  ]
+}
