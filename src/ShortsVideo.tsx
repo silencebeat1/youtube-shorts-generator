@@ -3,6 +3,7 @@ import {
   AbsoluteFill,
   Audio,
   Img,
+  OffthreadVideo,
   Sequence,
   interpolate,
   spring,
@@ -564,6 +565,219 @@ const AiLabThumbnailCover: React.FC<{
   );
 };
 
+const SpaceThumbnailCover: React.FC<{
+  scene: TimelineScene;
+}> = ({ scene }) => {
+  const frame = useCurrentFrame();
+  const titleCard = scene.title_card;
+  if (!titleCard) return null;
+
+  const zoom = interpolate(frame, [0, COVER_FRAMES], [1, 1.05], {
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+  });
+  const fadeOut = interpolate(frame, [COVER_FRAMES - 6, COVER_FRAMES], [1, 0], {
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+  });
+  const orbitDeg = frame * 1.4;
+
+  const vLen = (s: string) =>
+    Array.from(s).reduce((acc, ch) => acc + (/[\x20-\x7e]/.test(ch) ? 0.62 : 1), 0);
+  const f1 = Math.min(92, Math.max(56, Math.floor(860 / Math.max(1, vLen(titleCard.line1)))));
+  const f2 = Math.min(104, Math.max(60, Math.floor(880 / Math.max(1, vLen(titleCard.line2)))));
+  const f3 = Math.min(50, Math.max(34, Math.floor(820 / Math.max(1, vLen(titleCard.accent)))));
+
+  return (
+    <AbsoluteFill
+      style={{
+        backgroundColor: '#02040f',
+        fontFamily: FONT_FAMILY,
+        overflow: 'hidden',
+        opacity: fadeOut,
+      }}
+    >
+      {scene.video ? (
+        <OffthreadVideo
+          src={staticFile(scene.video)}
+          muted
+          style={{
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
+            transform: `scale(${zoom})`,
+            filter: 'brightness(0.82) contrast(1.18) saturate(1.22)',
+          }}
+        />
+      ) : (
+        <Img
+          src={staticFile(scene.image)}
+          style={{
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
+            transform: `scale(${zoom})`,
+            filter: 'brightness(0.82) contrast(1.18) saturate(1.22)',
+          }}
+        />
+      )}
+
+      <div
+        style={{
+          position: 'absolute',
+          inset: 0,
+          background:
+            'radial-gradient(circle at 50% 42%, rgba(139,92,246,0.22) 0%, rgba(14,165,233,0.14) 38%, rgba(2,4,15,0.88) 88%)',
+        }}
+      />
+
+      {/* 回転する天体軌道リング装飾 */}
+      <svg
+        width="1080"
+        height="1920"
+        viewBox="0 0 1080 1920"
+        style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}
+      >
+        <g transform={`rotate(${orbitDeg} 540 840)`}>
+          <ellipse
+            cx="540"
+            cy="840"
+            rx="460"
+            ry="190"
+            fill="none"
+            stroke="#67e8f9"
+            strokeWidth="2.5"
+            strokeDasharray="16 14"
+            opacity="0.45"
+          />
+          <circle cx="1000" cy="840" r="9" fill="#67e8f9" opacity="0.9" />
+        </g>
+        <g transform={`rotate(${-orbitDeg * 0.7 - 28} 540 840)`}>
+          <ellipse
+            cx="540"
+            cy="840"
+            rx="420"
+            ry="160"
+            fill="none"
+            stroke="#c084fc"
+            strokeWidth="2"
+            opacity="0.38"
+          />
+          <circle cx="120" cy="840" r="8" fill="#c084fc" opacity="0.9" />
+        </g>
+      </svg>
+
+      {/* 中央宇宙タイトルブロック */}
+      <div
+        style={{
+          position: 'absolute',
+          top: 340,
+          left: 48,
+          right: 48,
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+          textAlign: 'center',
+          gap: 24,
+        }}
+      >
+        <div
+          style={{
+            padding: '10px 30px',
+            borderRadius: 999,
+            backgroundColor: 'rgba(139, 92, 246, 0.25)',
+            border: '2px solid #c084fc',
+            color: '#e9d5ff',
+            fontSize: 32,
+            fontWeight: 900,
+            letterSpacing: 3,
+          }}
+        >
+          {titleCard.eyebrow}
+        </div>
+
+        <div
+          style={{
+            fontSize: f1,
+            lineHeight: 1.15,
+            fontWeight: 900,
+            color: '#ffffff',
+            WebkitTextStroke: '11px #020617',
+            paintOrder: 'stroke fill',
+            textShadow: '0 8px 28px rgba(0,0,0,0.95)',
+          }}
+        >
+          {titleCard.line1}
+        </div>
+
+        <div
+          style={{
+            fontSize: f2,
+            lineHeight: 1.1,
+            fontWeight: 900,
+            color: '#67e8f9',
+            WebkitTextStroke: '13px #020617',
+            paintOrder: 'stroke fill',
+            textShadow: '0 0 36px rgba(103, 232, 249, 0.85), 0 12px 30px rgba(0,0,0,0.98)',
+          }}
+        >
+          {titleCard.line2}
+        </div>
+
+        <div
+          style={{
+            marginTop: 10,
+            padding: '16px 42px',
+            borderRadius: 18,
+            background: 'linear-gradient(90deg, #4f46e5 0%, #9333ea 55%, #06b6d4 100%)',
+            border: '2.5px solid rgba(255,255,255,0.65)',
+            boxShadow: '0 0 34px rgba(147, 51, 234, 0.65), 0 14px 32px rgba(0,0,0,0.85)',
+            color: '#ffffff',
+            fontSize: f3,
+            fontWeight: 900,
+            letterSpacing: 1.5,
+          }}
+        >
+          {titleCard.accent}
+        </div>
+      </div>
+
+      {/* 下部：宇宙・科学ラボ 専用アイコンバッジ */}
+      <div
+        style={{
+          position: 'absolute',
+          bottom: 240,
+          left: 44,
+          right: 44,
+          display: 'flex',
+          justifyContent: 'center',
+        }}
+      >
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: 16,
+            padding: '12px 32px 12px 16px',
+            borderRadius: 999,
+            backgroundColor: 'rgba(10, 15, 32, 0.92)',
+            border: '3px solid #a855f7',
+            boxShadow: '0 0 28px rgba(168, 85, 247, 0.5)',
+          }}
+        >
+          <Img
+            src={staticFile('images/space/space_lab_icon.jpg')}
+            style={{ width: 68, height: 68, borderRadius: '50%', objectFit: 'cover' }}
+          />
+          <span style={{ color: '#ffffff', fontSize: 32, fontWeight: 900, letterSpacing: 1.5 }}>
+            1分宇宙・科学ラボ｜宇宙の謎を60秒で
+          </span>
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 const TelopOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -778,13 +992,13 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
         );
       })}
 
-      {/* 冒頭 2.5秒のサムネイル専用カバー（AI速報ラボ・宇宙科学はサイバー/宇宙専用、Meritorはバラエティ風） */}
+      {/* 冒頭 2.5秒のサムネイル専用カバー（宇宙科学・AI速報ラボ・Meritorで完全差別化） */}
       {isCoverActive && firstScene && (
-        (timeline.meta.series_header?.includes('AI') ||
-          timeline.meta.series_header?.includes('宇宙') ||
+        (timeline.meta.series_header?.includes('宇宙') ||
           timeline.meta.series_header?.includes('科学') ||
-          timeline.meta.id.startsWith('ai') ||
           timeline.meta.id.startsWith('sp')) ? (
+          <SpaceThumbnailCover scene={firstScene} />
+        ) : (timeline.meta.series_header?.includes('AI') || timeline.meta.id.startsWith('ai')) ? (
           <AiLabThumbnailCover scene={firstScene} videoTitle={timeline.meta.title} />
         ) : (
           <ThumbnailCover
