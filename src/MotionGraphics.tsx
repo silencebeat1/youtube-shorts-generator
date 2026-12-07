@@ -7,7 +7,7 @@ import {
   useVideoConfig,
 } from 'remotion';
 
-export type MotionTheme = 'car' | 'ai' | 'mystery';
+export type MotionTheme = 'car' | 'ai' | 'mystery' | 'space';
 
 /**
  * 背景に常時動きを与えるアンビエント・モーショングラフィックス
@@ -77,6 +77,44 @@ export const AmbientMotionOverlay: React.FC<{ theme: MotionTheme }> = ({ theme }
             const op = 0.25 + 0.35 * Math.abs(Math.sin(frame * 0.06 + i));
             return (
               <circle key={i} cx={driftX} cy={y} r={r} fill="#fde047" opacity={op} />
+            );
+          })}
+        </svg>
+      </AbsoluteFill>
+    );
+  }
+
+  if (theme === 'space') {
+    const stars = Array.from({ length: 26 }, (_, i) => i);
+    const meteors = [0, 1];
+    return (
+      <AbsoluteFill style={{ pointerEvents: 'none', overflow: 'hidden' }}>
+        <svg width="1080" height="1920" viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0 }}>
+          {stars.map((i) => {
+            const x = ((i * 197 + 60) % 1020) + 30;
+            const y = ((i * 263 + frame * (0.4 + (i % 3) * 0.25)) % 1860) + 30;
+            const twinkle = 0.25 + 0.65 * Math.abs(Math.sin(frame * 0.08 + i * 1.1));
+            const r = 1.8 + (i % 4) * 1.1;
+            const col = i % 3 === 0 ? '#67e8f9' : i % 3 === 1 ? '#e0e7ff' : '#c084fc';
+            return <circle key={i} cx={x} cy={y} r={r} fill={col} opacity={twinkle} />;
+          })}
+          {meteors.map((m) => {
+            const cycle = (frame + m * 65) % 130;
+            const x1 = 1120 - cycle * 14;
+            const y1 = 180 + m * 380 + cycle * 6.5;
+            const op = cycle < 45 ? Math.sin((cycle / 45) * Math.PI) * 0.85 : 0;
+            return (
+              <line
+                key={m}
+                x1={x1}
+                y1={y1}
+                x2={x1 + 110}
+                y2={y1 - 52}
+                stroke="#67e8f9"
+                strokeWidth="3"
+                strokeLinecap="round"
+                opacity={op}
+              />
             );
           })}
         </svg>
