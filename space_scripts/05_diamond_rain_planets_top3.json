@@ -29,6 +29,7 @@
       "highlight": "「宇宙の異常気象」TOP3",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_diamond_rain.jpg",
+      "video": "videos/flow_sp05_diamond_rain.mp4",
       "title_card": {
         "eyebrow": "💎 1分宇宙・科学ラボ",
         "line1": "宇宙のヤバすぎる",
@@ -78,6 +79,7 @@
       "highlight": "「ダイヤモンドの雨」",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_diamond_rain.jpg",
+      "video": "videos/flow_sp05_diamond_rain.mp4",
       "rank_tabs": {
         "items": ["第3位 鉄の雨", "第2位 ガラス", "第1位 ダイヤの雨"],
         "active_index": 2
