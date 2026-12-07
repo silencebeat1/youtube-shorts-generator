@@ -29,6 +29,7 @@
       "highlight": "「燃えたあとの姿」",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_water_planet.jpg",
+      "video": "videos/flow_sp02_water_fire.mp4",
       "title_card": {
         "eyebrow": "💧 1分宇宙・科学ラボ",
         "line1": "水素＋酸素なのに",
@@ -44,6 +45,7 @@
       "highlight": "燃え尽きた結果が「水」",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_water_planet.jpg",
+      "video": "videos/flow_sp02_water_fire.mp4",
       "stat_badge": {
         "label": "水 1kg を蒸発させるときに奪う熱",
         "value": "0℃→100℃に温める熱の 5倍以上"
@@ -57,6 +59,7 @@
       "highlight": "気化熱を奪い酸素を遮断",
       "visual_type": "summer_cons_heat",
       "image": "images/space/bg_space_water_planet.jpg",
+      "video": "videos/flow_sp02_water_fire.mp4",
       "chart": {
         "title": "水が持つ「消火パワー」の内訳",
         "subtitle": "なぜ水は火を消せるのか？",
