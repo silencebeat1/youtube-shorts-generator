@@ -38,6 +38,7 @@
       "highlight": "なぜ「4WD」ほど危ない？",
       "visual_type": "hook_ice",
       "image": "images/long/long_highway_snow_drive_16x9.jpg",
+      "video": "videos/flow_long03_blackice_intro.mp4",
       "title_card": {
         "eyebrow": "❄ 冬の最大の誤解を暴く",
         "line1": "なぜ「4WD」ほど",
@@ -106,6 +107,7 @@
       "highlight": "「濡れた道路」に見える透明な氷",
       "visual_type": "hook_ice",
       "image": "images/photo_black_ice_bridge_jp.jpg",
+      "video": "videos/flow_long03_blackice_bridge.mp4",
       "points": [
         "① 橋の上・高架・陸橋（地熱がなく周囲より気温が低い）",
         "② トンネルの出入り口・日陰のカーブ（吹き込みと急激な冷え）",
