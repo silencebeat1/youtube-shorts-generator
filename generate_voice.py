@@ -246,6 +246,8 @@ def generate_voice(script_path: str, voicevox_url: str, speaker_override: int | 
             "burst_text": scene.get("burst_text", ""),
             "sub_text": scene.get("sub_text", ""),
             "chart": scene.get("chart"),
+            "rank_tabs": scene.get("rank_tabs"),
+            "stat_badge": scene.get("stat_badge"),
         })
         current_frame += duration_frames
         print(f"生成完了: {scene_id} (音声 {audio_sec:.2f}秒 / シーン {total_scene_sec:.2f}秒 / {duration_frames}f)")
