@@ -3,6 +3,7 @@ import {
   AbsoluteFill,
   Audio,
   Img,
+  Loop,
   OffthreadVideo,
   Sequence,
   interpolate,
@@ -252,19 +253,21 @@ const LongSceneStage: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#060d1a', fontFamily: FONT_FAMILY }}>
-      {/* 背景のぼかし環境レイヤー（video があれば Google Flow 等の MP4 を再生） */}
+      {/* 背景のぼかし環境レイヤー（video があれば Google Flow 等の MP4 を8秒ループ再生） */}
       {scene.video && !hasRightPanel ? (
-        <OffthreadVideo
-          src={staticFile(scene.video)}
-          muted
-          style={{
-            width: '100%',
-            height: '100%',
-            objectFit: 'cover',
-            filter: 'brightness(0.62)',
-            transform: `scale(${zoom})`,
-          }}
-        />
+        <Loop durationInFrames={Math.max(1, Math.round(fps * 8))}>
+          <OffthreadVideo
+            src={staticFile(scene.video)}
+            muted
+            style={{
+              width: '100%',
+              height: '100%',
+              objectFit: 'cover',
+              filter: 'brightness(0.62)',
+              transform: `scale(${zoom})`,
+            }}
+          />
+        </Loop>
       ) : (
         <Img
           src={staticFile(scene.image)}
@@ -317,16 +320,18 @@ const LongSceneStage: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
             }}
           >
             {scene.video ? (
-              <OffthreadVideo
-                src={staticFile(scene.video)}
-                muted
-                style={{
-                  width: '100%',
-                  height: '100%',
-                  objectFit: 'cover',
-                  transform: commonMediaTransform,
-                }}
-              />
+              <Loop durationInFrames={Math.max(1, Math.round(fps * 8))}>
+                <OffthreadVideo
+                  src={staticFile(scene.video)}
+                  muted
+                  style={{
+                    width: '100%',
+                    height: '100%',
+                    objectFit: 'cover',
+                    transform: commonMediaTransform,
+                  }}
+                />
+              </Loop>
             ) : (
               <Img
                 src={staticFile(scene.image)}
