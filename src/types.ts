@@ -59,6 +59,14 @@ export interface TimelineScene {
   burst_text?: string;
   sub_text?: string;
   chart?: ChartData | null;
+  rank_tabs?: {
+    items: string[];
+    active_index: number;
+  } | null;
+  stat_badge?: {
+    label: string;
+    value: string;
+  } | null;
 }
 
 export interface TimelineMeta {
