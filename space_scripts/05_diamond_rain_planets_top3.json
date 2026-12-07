@@ -1,0 +1,105 @@
+{
+  "video_meta": {
+    "id": "sp05_diamond_rain_planets_top3",
+    "series_header": "1分宇宙・科学ラボ",
+    "title": "宇宙のヤバすぎる「異常気象」TOP3！ダイヤモンドの雨・ガラスの嵐が降る星とは？ #宇宙 #科学 #Shorts",
+    "description": "地球の雨は「水」ですが、広い宇宙には想像を絶するものが空から降ってくる惑星が実在します！\nNASAなどの観測や実験から考えられている宇宙のヤバすぎる異常気象TOP3を60秒で解説します。\n\n【出典・参考文献】\n・NASA Exoplanet Exploration \"HD 189733b\" / \"WASP-76b\"\n・SLAC National Accelerator Laboratory (Nature Astronomy, 2017): 海王星・天王星内部でのダイヤモンド生成実験\n\n▼ 音声クレジット：VOICEVOX:玄野武宏\n\n#宇宙 #惑星 #雑学 #科学 #ダイヤモンドの雨 #1分宇宙科学ラボ #Shorts",
+    "tags": ["宇宙", "惑星", "雑学", "科学", "ダイヤモンドの雨", "系外惑星", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 11,
+    "speaker_name": "玄野武宏",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.10,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.10,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "sp05_hook",
+      "badge": "宇宙のヤバい天気予報",
+      "narration": "地球に降るのは水の雨。しかし広い宇宙には、ダイヤモンドやガラス、さらには鉄の雨が降るヤバい惑星が存在します。トップ3で紹介します。",
+      "telop": "地球は水の雨…では宇宙には何が降る！？\nヤバすぎる「宇宙の異常気象」TOP3",
+      "highlight": "「宇宙の異常気象」TOP3",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_diamond_rain.jpg",
+      "title_card": {
+        "eyebrow": "💎 1分宇宙・科学ラボ",
+        "line1": "宇宙のヤバすぎる",
+        "line2": "異常気象 TOP3",
+        "accent": "空からダイヤや鉄が降る星"
+      }
+    },
+    {
+      "id": "sp05_rank3",
+      "badge": "第3位：溶けた鉄の雨が降る星",
+      "narration": "第3位、ワスプ76b。昼側の気温は2400度を超え、鉄さえも蒸発して雲になります。その鉄の雲が夜側に流れて冷やされると、真っ赤に溶けた鉄の雨になって降り注ぎます。",
+      "telop": "第3位：系外惑星 WASP-76b「溶けた鉄の雨」\n昼は2,400℃で鉄が蒸発し、夜側で液体鉄の雨が降る！",
+      "highlight": "「溶けた鉄の雨」",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_blackhole.jpg",
+      "rank_tabs": {
+        "items": ["第3位 鉄の雨", "第2位 ガラスの嵐", "第1位 ？？？"],
+        "active_index": 0
+      },
+      "stat_badge": {
+        "label": "WASP-76b の昼側表面温度",
+        "value": "約 2,400℃（鉄が気体になる熱さ）"
+      }
+    },
+    {
+      "id": "sp05_rank2",
+      "badge": "第2位：時速8,700kmのガラスの嵐",
+      "narration": "第2位、HD189733b。地球のように綺麗な青い惑星ですが、大気にはケイ酸塩が多く含まれており、時速8,700キロという音速の7倍の暴風に乗って、鋭いガラスの粒が横殴りに吹き荒れています。",
+      "telop": "第2位：HD 189733b「音速7倍のガラスの嵐」\n美しい青い見た目に反し、時速8,700kmのガラス片が横殴り！",
+      "highlight": "「音速7倍のガラスの嵐」",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_water_planet.jpg",
+      "rank_tabs": {
+        "items": ["第3位 鉄の雨", "第2位 ガラスの嵐", "第1位 ？？？"],
+        "active_index": 1
+      },
+      "stat_badge": {
+        "label": "吹き荒れる暴風のスピード",
+        "value": "時速 約8,700km（音速の約7倍）"
+      }
+    },
+    {
+      "id": "sp05_rank1",
+      "badge": "第1位：海王星・天王星のダイヤモンドの雨",
+      "narration": "そして第1位、なんと太陽系の海王星と天王星。メタンを含む大気が内部の超高圧と高温で圧縮されると、炭素が結晶化して本物のダイヤモンドの雨が内部に降り注いでいると考えられています。",
+      "telop": "第1位：海王星・天王星「ダイヤモンドの雨」\n超高圧・高温でメタンの炭素が結晶化し、ダイヤが降り注ぐ！",
+      "highlight": "「ダイヤモンドの雨」",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_diamond_rain.jpg",
+      "rank_tabs": {
+        "items": ["第3位 鉄の雨", "第2位 ガラス", "第1位 ダイヤの雨"],
+        "active_index": 2
+      },
+      "stat_badge": {
+        "label": "実は太陽系内！ダイヤモンド生成条件",
+        "value": "数千℃ × 数百万気圧（実験で再現確認）"
+      }
+    },
+    {
+      "id": "sp05_outro",
+      "badge": "まとめ・地球の雨は奇跡",
+      "narration": "私たちが普段見る水の雨がいかに穏やかで奇跡的か、よく分かりますよね。宇宙の雑学が面白かった方は、ぜひ高評価とチャンネル登録をお願いします。",
+      "telop": "水の雨が降る地球は、宇宙では超レアな奇跡の星！\n高評価＆チャンネル登録で、宇宙の雑学を毎日1分でお届け！",
+      "highlight": "地球は超レアな奇跡の星",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "points": [
+        "第3位：鉄が蒸発して降る惑星 WASP-76b",
+        "第2位：音速7倍のガラスの暴風が吹く HD 189733b",
+        "第1位：太陽系の海王星・天王星に降るダイヤモンドの雨"
+      ]
+    }
+  ]
+}
