@@ -434,14 +434,8 @@ const ComicBurstBanner: React.FC<{
 }> = ({ text, sub, color = '#facc15', besideDetective = false }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const pop = spring({ frame, fps, config: { damping: 8, stiffness: 220, mass: 0.7 } });
-  const impactShakeX = frame < 14 ? Math.sin(frame * 2.2) * (14 - frame) * 1.3 : 0;
-  const pulse = 1 + Math.sin(frame * 0.24) * 0.08;
-  const tilt = -2.5 + Math.sin(frame * 0.18) * 3.8;
-  const floatY = Math.sin(frame * 0.2) * 14;
-  const subFloatY = Math.cos(frame * 0.24) * 5;
-  const subPulse = 1 + Math.sin(frame * 0.28) * 0.045;
-  const glowAlpha = 0.65 + (Math.sin(frame * 0.26) + 1) * 0.175;
+  const pop = spring({ frame, fps, config: { damping: 12, stiffness: 180 } });
+  const glowAlpha = 0.65 + (Math.sin(frame * 0.22) + 1) * 0.175;
 
   return (
     <div
@@ -453,7 +447,7 @@ const ComicBurstBanner: React.FC<{
         display: 'flex',
         flexDirection: 'column',
         alignItems: 'center',
-        transform: `translate(${impactShakeX}px, ${floatY}px) scale(${pop * pulse}) rotate(${tilt}deg)`,
+        transform: `scale(${pop}) rotate(-2.5deg)`,
         fontFamily: FONT_FAMILY,
         zIndex: 25,
       }}
@@ -486,7 +480,6 @@ const ComicBurstBanner: React.FC<{
             border: '4px solid #fef08a',
             boxShadow: '0 10px 26px rgba(0,0,0,0.85), 0 0 20px rgba(220,38,38,0.65)',
             textAlign: 'center',
-            transform: `translateY(${subFloatY}px) scale(${subPulse})`,
           }}
         >
           {sub}
