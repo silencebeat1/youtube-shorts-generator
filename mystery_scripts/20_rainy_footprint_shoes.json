@@ -31,6 +31,7 @@
       "highlight": "玄関を見た探偵",
       "visual_type": "hook_ice",
       "image": "images/mystery/bg_mansion_entrance.jpg",
+      "video": "videos/flow_my20_rainy_entry.mp4",
       "pose": "cool_explain",
       "stage": "clue_board",
       "points": [
