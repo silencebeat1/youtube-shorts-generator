@@ -24,10 +24,17 @@ interface Props {
 export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const isSpace = Boolean(
+    seriesHeader?.includes('宇宙') ||
+      seriesHeader?.includes('科学') ||
+      scene.id.startsWith('sp') ||
+      scene.image.includes('/space/')
+  );
   const isAiLab = Boolean(
-    seriesHeader?.includes('AI') ||
-      scene.id.startsWith('ai') ||
-      scene.image.includes('ai_lab')
+    !isSpace &&
+      (seriesHeader?.includes('AI') ||
+        scene.id.startsWith('ai') ||
+        scene.image.includes('ai_lab'))
   );
 
   const zoom = interpolate(frame, [0, scene.duration_frames], [1.0, 1.07], {
@@ -182,13 +189,18 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader }) => {
         }}
       />
 
-      {/* 常時動くアンビエント・モーショングラフィックス（雪・スピードライン / サイバー光パルス） */}
-      <AmbientMotionOverlay theme={isAiLab ? 'ai' : 'car'} />
+      {/* 常時動くアンビエント・モーショングラフィックス（雪・スピードライン / サイバー光パルス / 宇宙星空） */}
+      <AmbientMotionOverlay theme={isSpace ? 'space' : isAiLab ? 'ai' : 'car'} />
+
+      {/* ランキング進行タブ（科学ブレイク風 第3位・第2位・第1位） */}
+      {scene.rank_tabs && (
+        <RankTabsBar items={scene.rank_tabs.items} activeIndex={scene.rank_tabs.active_index} />
+      )}
 
       {/* 冒頭フックシーン：2.5秒カバー後は動くSVG図解アニメーションを表示！ */}
       {scene.title_card && (
         frame >= 75 ? (
-          isAiLab ? <AiNetworkDiagram /> : <CarMotionDiagram />
+          isSpace || isAiLab ? <AiNetworkDiagram /> : <CarMotionDiagram />
         ) : (
           <ShortsTitleCard titleCard={scene.title_card} />
         )
@@ -230,15 +242,20 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader }) => {
         />
       )}
 
+      {/* 衝撃数値・データカード（科学ブレイク風） */}
+      {scene.stat_badge && (
+        <StatBadgeCard label={scene.stat_badge.label} value={scene.stat_badge.value} />
+      )}
+
       {/* 結論の比較サマリーカード */}
       {scene.visual_type === 'conclusion' && <ConclusionCard />}
 
       {/* 元気なエンディングCTAカード */}
-      {scene.visual_type === 'outro_cta' && <OutroCtaCard isAiLab={isAiLab} />}
+      {scene.visual_type === 'outro_cta' && <OutroCtaCard isAiLab={isAiLab} isSpace={isSpace} />}
 
       {/* 音声に合わせて動く洗練された波形ビジュアライザー */}
       {scene.visual_type !== 'outro_cta' && (
-        <VoiceWaveBar accent={isAiLab ? '#22d3ee' : '#38bdf8'} bottom={516} />
+        <VoiceWaveBar accent={isSpace ? '#a855f7' : isAiLab ? '#22d3ee' : '#38bdf8'} bottom={516} />
       )}
     </div>
   );
@@ -679,7 +696,10 @@ const ShortsTitleCard: React.FC<{ titleCard: TitleCardData }> = ({ titleCard }) 
   );
 };
 
-const OutroCtaCard: React.FC<{ isAiLab?: boolean }> = ({ isAiLab = false }) => {
+const OutroCtaCard: React.FC<{ isAiLab?: boolean; isSpace?: boolean }> = ({
+  isAiLab = false,
+  isSpace = false,
+}) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const pop = spring({ frame, fps, config: { damping: 14, stiffness: 140 } });
@@ -720,7 +740,11 @@ const OutroCtaCard: React.FC<{ isAiLab?: boolean }> = ({ isAiLab = false }) => {
             letterSpacing: 1.5,
           }}
         >
-          {isAiLab ? '⚡ 最新AIトレンドを1分でキャッチ！' : '✔ 今日のポイントを忘れずチェック！'}
+          {isSpace
+            ? '🌌 宇宙と科学の「なぜ？」を毎日1分解説！'
+            : isAiLab
+              ? '⚡ 最新AIトレンドを1分でキャッチ！'
+              : '✔ 今日のポイントを忘れずチェック！'}
         </div>
         <div
           style={{
@@ -1257,6 +1281,121 @@ const ComparisonChartCard: React.FC<{ chart: ChartData }> = ({ chart }) => {
             </div>
           );
         })}
+      </div>
+    </div>
+  );
+};
+
+const RankTabsBar: React.FC<{ items: string[]; activeIndex: number }> = ({
+  items,
+  activeIndex,
+}) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const enter = spring({ frame, fps, config: { damping: 14, stiffness: 160 } });
+
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        top: 215,
+        left: 36,
+        right: 36,
+        display: 'flex',
+        justifyContent: 'center',
+        gap: 10,
+        zIndex: 22,
+        opacity: interpolate(enter, [0, 1], [0, 1]),
+        transform: `translateY(${interpolate(enter, [0, 1], [-12, 0])}px)`,
+      }}
+    >
+      {items.map((label, idx) => {
+        const isActive = idx === activeIndex;
+        return (
+          <div
+            key={idx}
+            style={{
+              flex: 1,
+              padding: '10px 12px',
+              borderRadius: 14,
+              backgroundColor: isActive
+                ? 'rgba(139, 92, 246, 0.92)'
+                : 'rgba(15, 23, 42, 0.82)',
+              border: isActive
+                ? '2px solid #67e8f9'
+                : '1.5px solid rgba(148, 163, 184, 0.35)',
+              boxShadow: isActive ? '0 0 22px rgba(103, 232, 249, 0.45)' : 'none',
+              textAlign: 'center',
+              color: isActive ? '#ffffff' : '#94a3b8',
+              fontSize: 23,
+              fontWeight: 900,
+              whiteSpace: 'nowrap',
+              overflow: 'hidden',
+              textOverflow: 'ellipsis',
+            }}
+          >
+            {label}
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+
+const StatBadgeCard: React.FC<{ label: string; value: string }> = ({ label, value }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const enter = spring({ frame: frame - 4, fps, config: { damping: 14, stiffness: 150 } });
+  const barPct = interpolate(enter, [0, 1], [12, 92]);
+
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        bottom: 575,
+        left: 56,
+        right: 120,
+        padding: '18px 24px',
+        borderRadius: 20,
+        backgroundColor: 'rgba(15, 23, 42, 0.88)',
+        border: '2px solid rgba(168, 85, 247, 0.78)',
+        boxShadow: '0 14px 36px rgba(0,0,0,0.65), 0 0 24px rgba(168,85,247,0.28)',
+        opacity: interpolate(enter, [0, 1], [0, 1]),
+        transform: `translateY(${interpolate(enter, [0, 1], [18, 0])}px)`,
+        zIndex: 18,
+      }}
+    >
+      <div style={{ color: '#67e8f9', fontSize: 24, fontWeight: 800, marginBottom: 6 }}>
+        {label}
+      </div>
+      <div
+        style={{
+          color: '#ffffff',
+          fontSize: 40,
+          fontWeight: 900,
+          marginBottom: 12,
+          textShadow: '0 2px 10px rgba(0,0,0,0.8)',
+        }}
+      >
+        {value}
+      </div>
+      <div
+        style={{
+          width: '100%',
+          height: 10,
+          borderRadius: 999,
+          backgroundColor: 'rgba(30, 41, 59, 0.9)',
+          overflow: 'hidden',
+        }}
+      >
+        <div
+          style={{
+            width: `${barPct}%`,
+            height: '100%',
+            borderRadius: 999,
+            background: 'linear-gradient(90deg, #22d3ee 0%, #a855f7 100%)',
+          }}
+        />
       </div>
     </div>
   );
