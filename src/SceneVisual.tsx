@@ -197,10 +197,10 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader }) => {
         <RankTabsBar items={scene.rank_tabs.items} activeIndex={scene.rank_tabs.active_index} />
       )}
 
-      {/* 冒頭フックシーン：2.5秒カバー後は動くSVG図解アニメーションを表示！ */}
+      {/* 冒頭フックシーン：2.5秒カバー後は動くSVG図解アニメーションを表示（宇宙・科学は映像主役） */}
       {scene.title_card && (
         frame >= 75 ? (
-          isSpace || isAiLab ? <AiNetworkDiagram /> : <CarMotionDiagram />
+          isSpace ? null : isAiLab ? <AiNetworkDiagram /> : <CarMotionDiagram />
         ) : (
           <ShortsTitleCard titleCard={scene.title_card} />
         )
@@ -755,10 +755,18 @@ const OutroCtaCard: React.FC<{ isAiLab?: boolean; isSpace?: boolean }> = ({
             textShadow: '0 4px 16px rgba(0,0,0,0.85)',
           }}
         >
-          {isAiLab ? '最新AIを使いこなして' : '安全で快適なカーライフを'}
+          {isSpace
+            ? '次の宇宙と科学の謎も'
+            : isAiLab
+              ? '最新AIを使いこなして'
+              : '安全で快適なカーライフを'}
           <br />
-          <span style={{ color: '#fbbf24' }}>
-            {isAiLab ? '毎日をアップデートしよう！' : '楽しんでいきましょう！'}
+          <span style={{ color: isSpace ? '#67e8f9' : '#fbbf24' }}>
+            {isSpace
+              ? '1分でスッキリ解き明かそう！'
+              : isAiLab
+                ? '毎日をアップデートしよう！'
+                : '楽しんでいきましょう！'}
           </span>
         </div>
       </div>
