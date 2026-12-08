@@ -99,13 +99,13 @@ const LongThumbnail16x9: React.FC<{ timeline: TimelineData }> = ({ timeline }) =
         <div
           style={{
             fontSize: 124,
-            lineHeight: 1.06,
+            lineHeight: 1.08,
             fontWeight: 900,
-            color: '#d9f99d',
-            WebkitTextStroke: '18px #020617',
+            color: '#facc15',
+            WebkitTextStroke: '20px #020617',
             paintOrder: 'stroke fill',
             textShadow:
-              '0 0 8px #020617, 6px 6px 0 #020617, -3px -3px 0 #020617, 0 0 36px rgba(163,230,53,0.95), 0 14px 32px rgba(0,0,0,0.98)',
+              '0 0 8px #020617, 6px 6px 0 #020617, -3px -3px 0 #020617, 0 0 36px rgba(250,204,21,0.85), 0 14px 32px rgba(0,0,0,0.98)',
           }}
         >
           {titleCard?.line2 || '寿命・履き潰し・法律'}
@@ -114,14 +114,15 @@ const LongThumbnail16x9: React.FC<{ timeline: TimelineData }> = ({ timeline }) =
         <div
           style={{
             alignSelf: 'flex-start',
-            padding: '14px 44px',
-            backgroundColor: 'rgba(5,8,18,0.96)',
-            borderTop: '4px solid #22d3ee',
-            borderBottom: '4px solid #f43f5e',
-            color: '#facc15',
-            WebkitTextStroke: '6px #020617',
+            padding: '16px 46px',
+            borderRadius: 16,
+            background: 'linear-gradient(90deg, #dc2626 0%, #ea580c 100%)',
+            border: '4px solid #fef08a',
+            boxShadow: '0 12px 32px rgba(0,0,0,0.85)',
+            color: '#ffffff',
+            WebkitTextStroke: '5px #020617',
             paintOrder: 'stroke fill',
-            fontSize: 56,
+            fontSize: 54,
             fontWeight: 900,
             letterSpacing: 2,
           }}
@@ -130,7 +131,7 @@ const LongThumbnail16x9: React.FC<{ timeline: TimelineData }> = ({ timeline }) =
         </div>
       </div>
 
-      {/* 右側：Meritor わんちゃんマスコット＋3D断面比較 */}
+      {/* 右側：ビジュアルカード＋チャンネルバッジ */}
       <div
         style={{
           position: 'absolute',
@@ -145,86 +146,96 @@ const LongThumbnail16x9: React.FC<{ timeline: TimelineData }> = ({ timeline }) =
           gap: 26,
         }}
       >
-        <div
-          style={{
-            width: 680,
-            height: 540,
-            borderRadius: 32,
-            overflow: 'hidden',
-            border: '6px solid #a3e635',
-            boxShadow: '0 0 36px rgba(163,230,53,0.4), 0 24px 70px rgba(0,0,0,0.9)',
-            position: 'relative',
-          }}
-        >
-          <Img
-            src={staticFile(
-              compareScene?.image || 'images/tire_cross_section_compare.jpg'
-            )}
-            style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-          />
-          <div
-            style={{
-              position: 'absolute',
-              bottom: 18,
-              left: 18,
-              padding: '10px 24px',
-              borderRadius: 14,
-              backgroundColor: 'rgba(8,145,178,0.95)',
-              color: '#ffffff',
-              fontSize: 32,
-              fontWeight: 900,
-            }}
-          >
-            新品（柔軟）
-          </div>
-          <div
-            style={{
-              position: 'absolute',
-              bottom: 18,
-              right: 18,
-              padding: '10px 24px',
-              borderRadius: 14,
-              backgroundColor: 'rgba(225,29,72,0.95)',
-              color: '#ffffff',
-              fontSize: 32,
-              fontWeight: 900,
-            }}
-          >
-            経年劣化（硬化）
-          </div>
-        </div>
-
         {(() => {
           const isSpace = Boolean(
             timeline.meta.series_header?.includes('宇宙') ||
               timeline.meta.series_header?.includes('科学') ||
               timeline.meta.id.startsWith('sp')
           );
+          const isTireCompare =
+            !isSpace && compareScene?.visual_type === 'cross_section_new' && compareScene?.image?.includes('tire');
           return (
-            <div
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                gap: 18,
-                padding: '12px 32px 12px 16px',
-                borderRadius: 999,
-                backgroundColor: 'rgba(5,8,18,0.94)',
-                border: isSpace ? '4px solid #a855f7' : '4px solid #a3e635',
-                boxShadow: isSpace
-                  ? '0 0 24px rgba(168,85,247,0.55)'
-                  : '0 0 24px rgba(163,230,53,0.5)',
-              }}
-            >
-              <Img
-                src={staticFile(
-                  isSpace ? 'images/space/space_lab_icon.jpg' : 'images/meritor_dog_icon.jpg'
+            <>
+              <div
+                style={{
+                  width: 680,
+                  height: 540,
+                  borderRadius: 32,
+                  overflow: 'hidden',
+                  border: isSpace ? '6px solid #a855f7' : '6px solid #facc15',
+                  boxShadow: isSpace
+                    ? '0 0 40px rgba(168,85,247,0.5), 0 24px 70px rgba(0,0,0,0.9)'
+                    : '0 0 36px rgba(250,204,21,0.45), 0 24px 70px rgba(0,0,0,0.9)',
+                  position: 'relative',
+                }}
+              >
+                <Img
+                  src={staticFile(
+                    compareScene?.image || firstScene?.image || 'images/tire_cross_section_compare.jpg'
+                  )}
+                  style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+                />
+                {isTireCompare && (
+                  <>
+                    <div
+                      style={{
+                        position: 'absolute',
+                        bottom: 18,
+                        left: 18,
+                        padding: '10px 24px',
+                        borderRadius: 14,
+                        backgroundColor: 'rgba(8,145,178,0.95)',
+                        color: '#ffffff',
+                        fontSize: 32,
+                        fontWeight: 900,
+                      }}
+                    >
+                      新品（柔軟）
+                    </div>
+                    <div
+                      style={{
+                        position: 'absolute',
+                        bottom: 18,
+                        right: 18,
+                        padding: '10px 24px',
+                        borderRadius: 14,
+                        backgroundColor: 'rgba(225,29,72,0.95)',
+                        color: '#ffffff',
+                        fontSize: 32,
+                        fontWeight: 900,
+                      }}
+                    >
+                      経年劣化（硬化）
+                    </div>
+                  </>
                 )}
-                style={{ width: 84, height: 84, borderRadius: '50%', objectFit: 'cover' }}
-              />
-              <span style={{ color: '#ffffff', fontSize: 42, fontWeight: 900 }}>
-                {isSpace ? '1分宇宙・科学ラボ 特集' : 'Meritor 構造解説'}
-              </span>
-            </div>
+              </div>
+
+              <div
+                style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: 18,
+                  padding: '12px 32px 12px 16px',
+                  borderRadius: 999,
+                  backgroundColor: 'rgba(5,8,18,0.94)',
+                  border: isSpace ? '4px solid #a855f7' : '4px solid #facc15',
+                  boxShadow: isSpace
+                    ? '0 0 24px rgba(168,85,247,0.55)'
+                    : '0 0 24px rgba(250,204,21,0.45)',
+                }}
+              >
+                <Img
+                  src={staticFile(
+                    isSpace ? 'images/space/space_lab_icon.jpg' : 'images/meritor_dog_icon.jpg'
+                  )}
+                  style={{ width: 84, height: 84, borderRadius: '50%', objectFit: 'cover' }}
+                />
+                <span style={{ color: '#ffffff', fontSize: 42, fontWeight: 900 }}>
+                  {isSpace ? '宇宙・科学ラボ' : 'Meritor 解説'}
+                </span>
+              </div>
+            </>
           );
         })()}
       </div>
@@ -937,7 +948,7 @@ export const LongVideo: React.FC<Props> = ({ timeline }) => {
           >
             {currentScene?.badge ||
               (timeline.meta.series_header?.includes('宇宙') || timeline.meta.id.startsWith('sp')
-                ? '1分宇宙・科学ラボ'
+                ? '宇宙・科学ラボ'
                 : 'Meritor 完全解説')}
           </div>
 
