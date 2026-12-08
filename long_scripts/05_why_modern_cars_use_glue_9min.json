@@ -22,12 +22,12 @@
     "speaker_id": 52,
     "speaker_name": "雀松朱司",
     "style_name": "ノーマル",
-    "speedScale": 1.15,
+    "speedScale": 1.02,
     "pitchScale": 0.0,
     "intonationScale": 1.08,
     "prePhonemeLength": 0.06,
     "postPhonemeLength": 0.12,
-    "padding_sec": 0.30
+    "padding_sec": 0.48
   },
   "scenes": [
     {
