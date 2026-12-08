@@ -83,6 +83,7 @@
       "highlight": "1g 約9,300兆円の壁",
       "visual_type": "cross_section_new",
       "image": "images/space/long_space_spaceship_16x9.jpg",
+      "video": "videos/flow_spl01_starship.mp4",
       "hud": {
         "label": "反物質エネルギー効率",
         "hardness": 100,
@@ -111,6 +112,7 @@
       "highlight": "光速の20%＝約20年で到着",
       "visual_type": "summer_cons_heat",
       "image": "images/space/long_space_spaceship_16x9.jpg",
+      "video": "videos/flow_spl01_starship.mp4",
       "chart": {
         "title": "恒星間宇宙船・理論到達速度（光速比）",
         "subtitle": "プロキシマ・ケンタウリ（4.2光年）までの目安",
