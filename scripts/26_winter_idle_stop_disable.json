@@ -1,0 +1,80 @@
+{
+  "video_meta": {
+    "id": "sc26_winter_idle_stop_disable",
+    "title": "真冬の渋滞で「アイドリングストップ」は切るべき？バッテリー寿命が激変する理由を1分解説 #Shorts",
+    "description": "冬の寒い日に信号待ちでエンジンが止まると、暖房がぬるくなったりバッテリーが弱ったりした経験はありませんか？\n実は真冬の短距離走行や大渋滞では、アイドリングストップをオフにした方が車にもバッテリーにも優しいケースがあります。その理由を1分で解説します。\n\n※走行環境や車両の仕様により異なります。\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#車メンテナンス #冬ドライブ #アイドリングストップ #バッテリー #車雑学 #Meritor #Shorts",
+    "tags": ["車メンテナンス", "冬ドライブ", "アイドリングストップ", "バッテリー", "車雑学", "Meritor", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.10,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "is01_hook",
+      "badge": "冬のアイドリングストップ問題",
+      "narration": "真冬の渋滞で信号待ちのたびにエンジンが止まると、暖房が冷えてバッテリーが弱りやすくなります。実は冬こそ、オフにすべき場面があるんです。",
+      "telop": "真冬の渋滞で「アイドリングストップ」は切るべき？\nバッテリー寿命が大きく変わる本当の理由！",
+      "highlight": "バッテリー寿命が大きく変わる",
+      "visual_type": "hook_ice",
+      "image": "images/photo_car_battery_jp.jpg",
+      "video": "videos/flow_short_engine_bay.mp4",
+      "title_card": {
+        "eyebrow": "🔋 真冬のバッテリー防衛術！",
+        "line1": "アイドリングストップ",
+        "line2": "冬はオフにすべき？",
+        "accent": "寿命を縮めるNG条件とは"
+      }
+    },
+    {
+      "id": "is02_reason",
+      "badge": "冬はバッテリーが最も弱る季節",
+      "narration": "寒さでバッテリーの性能が落ちているうえに、ライト・暖房・ワイパーで消費電力は最大級。その状態でエンジンの停止と再始動を繰り返すと、充電が追いつかず寿命を一気に縮めてしまいます。",
+      "telop": "冬は寒さでバッテリー出力が低下＋電装品の使用が最大！\n停止＆再始動を繰り返すと充電不足になりやすい",
+      "highlight": "停止＆再始動で充電不足",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_car_battery_jp.jpg",
+      "chart": {
+        "title": "冬のバッテリー負荷イメージ",
+        "subtitle": "短距離・渋滞×低温時は充電より消費が上回りやすい",
+        "bars": [
+          { "label": "✅ 渋滞・短距離でオフにする", "value": 85, "color": "#22c55e", "display": "充電回復＆暖房維持" },
+          { "label": "⚠️ 1〜2分の信号待ちを連続再始動", "value": 30, "color": "#ef4444", "display": "電力消費が大きく負荷増" }
+        ]
+      }
+    },
+    {
+      "id": "is03_points",
+      "badge": "オフを検討したい3つの場面",
+      "narration": "具体的には、片道15ふん以内のちょい乗り、ノロノロの大渋滞、そして雪道での発進待ち。この3つではオフにするだけで、冬のバッテリー上がりと出先での立ち往生を防ぎやすくなります。",
+      "telop": "冬にアイドリングストップOFFを検討したい3つの場面\nちょい乗り・大渋滞・雪道の発進待ちは要注意！",
+      "highlight": "ちょい乗り・大渋滞・雪道",
+      "visual_type": "summer_pros",
+      "image": "images/photo_dashboard_warmup_jp.jpg",
+      "points": [
+        "① 片道10〜15分程度の短距離移動（充電が追いつかない）",
+        "② 暖房・ライト・デフォッガーをフル稼働させる夜間の大渋滞",
+        "③ 雪道・凍結路の交差点（再始動のワンテンポ遅れを防ぐ）"
+      ]
+    },
+    {
+      "id": "is04_outro",
+      "badge": "まとめ・状況に合わせて使い分け",
+      "narration": "専用バッテリーは交換費用も高めなので、冬の厳しい条件では上手にオフを活用しましょう。安全で快適なカーライフを！高評価とチャンネル登録もお願いします。",
+      "telop": "状況に合わせてOFFボタンを賢く使おう！\n高評価＆チャンネル登録よろしくお願いします！",
+      "highlight": "高評価＆チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/tire_safe_drive.jpg"
+    }
+  ]
+}
