@@ -113,7 +113,8 @@ jobs:
             --video out/studless_tire_shorts.mp4 \
             --script "$SCRIPT_FILE" \
             --category 28 \
-            --privacy public
+            --privacy public \
+            --related-long-json space_long_scripts/latest_video.json
           echo "uploaded=true" >> "$GITHUB_OUTPUT"
 
       - name: Mark Space script as published
