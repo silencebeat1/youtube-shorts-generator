@@ -725,7 +725,9 @@ const LongSceneStage: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
                   padding: '36px 34px',
                   borderRadius: 28,
                   backgroundColor: 'rgba(15,23,42,0.92)',
-                  border: '3px solid #22d3ee',
+                  border: scene.id.startsWith('sp') || scene.image?.includes('/space/')
+                    ? '3px solid #a855f7'
+                    : '3px solid #22d3ee',
                   textAlign: 'center',
                   display: 'flex',
                   flexDirection: 'column',
@@ -737,9 +739,15 @@ const LongSceneStage: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
                   ご視聴ありがとうございました！
                 </div>
                 <div style={{ color: '#ffffff', fontSize: 44, fontWeight: 900, lineHeight: 1.3 }}>
-                  安全で快適な冬ドライブを
+                  {scene.id.startsWith('sp') || scene.image?.includes('/space/')
+                    ? '宇宙と科学の「なぜ？」を'
+                    : '安全で快適なカーライフを'}
                   <br />
-                  <span style={{ color: '#fbbf24' }}>楽しんでいきましょう！</span>
+                  <span style={{ color: '#fbbf24' }}>
+                    {scene.id.startsWith('sp') || scene.image?.includes('/space/')
+                      ? 'これからもお届けします！'
+                      : '楽しんでいきましょう！'}
+                  </span>
                 </div>
                 <div
                   style={{
@@ -754,7 +762,9 @@ const LongSceneStage: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
                   👍 高評価・チャンネル登録もよろしく！
                 </div>
                 <div style={{ color: '#fde68a', fontSize: 26, fontWeight: 800 }}>
-                  💬 体験談や疑問はコメント欄で教えてください！
+                  {scene.id.startsWith('sp') || scene.image?.includes('/space/')
+                    ? '💬 取り上げてほしい宇宙の謎もコメントで教えてね！'
+                    : '💬 体験談や疑問はコメント欄で教えてください！'}
                 </div>
               </div>
             )}
