@@ -1,0 +1,81 @@
+{
+  "video_meta": {
+    "id": "sp06_sun_disappears_what_happens",
+    "series_header": "宇宙・科学ラボ",
+    "title": "もし太陽が「突然」消えたら地球はどうなる？8分20秒後から始まる衝撃のタイムライン #宇宙 #科学 #Shorts",
+    "description": "もし今この瞬間、太陽が宇宙から突然消えてしまったら、地球には何が起きるのでしょうか？\n光や重力が届くまでの「8分20秒」のタイムラグから、1週間後・1年後・そして深海の驚くべき運命まで、物理学の視点で1分で解説します。\n\n【出典・参考文献】\n・NASA Solar System Exploration \"The Sun\"\n・Caltech / 一般相対性理論における重力波・光の伝播速度（光速 c）\n\n▼ 音声クレジット：VOICEVOX:玄野武宏\n\n#宇宙 #太陽 #科学 #雑学 #地球 #宇宙科学ラボ #Shorts",
+    "tags": ["宇宙", "太陽", "科学", "雑学", "地球", "宇宙科学ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 11,
+    "speaker_name": "玄野武宏",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.10,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.10,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "sp06_hook",
+      "badge": "もし太陽が突然消えたら？",
+      "narration": "もし今この瞬間、太陽が突然消えたら、地球はどうなるでしょうか。実は地球の人々は、消えたことにはっぷんにじゅうびょう間、まったく気づきません。",
+      "telop": "もし太陽が今この瞬間に消えたら！？\n実は「8分20秒間」人類は異変にまったく気づけない",
+      "highlight": "8分20秒間",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp_solar_flare.mp4",
+      "title_card": {
+        "eyebrow": "☀️ 宇宙・科学ラボ",
+        "line1": "もし太陽が突然消えたら",
+        "line2": "地球に何が起きる？",
+        "accent": "8分20秒後の衝撃タイムライン"
+      }
+    },
+    {
+      "id": "sp06_8min",
+      "badge": "8分20秒後：光と重力が同時に消滅",
+      "narration": "光だけでなく重力も光の速さで伝わるため、はっぷんにじゅうびょう後に空が真っ暗になると同時に、地球は公転軌道を外れて宇宙空間へ真っ直ぐ飛び出します。",
+      "telop": "8分20秒後：光も重力も光速で伝わるため同時に消失！\n空が真っ暗になり、地球は宇宙へ真っ直ぐ飛び出す",
+      "highlight": "光も重力も同時に消失",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_blackhole.jpg",
+      "stat_badge": {
+        "label": "太陽から地球まで光と重力が届く時間",
+        "value": "約 8分20秒（秒速 約30万km）"
+      }
+    },
+    {
+      "id": "sp06_week_year",
+      "badge": "1週間後〜1年後：地球は氷の惑星へ",
+      "narration": "いっしゅうかん後には地球の平均気温が0度を下回り、いちねん後にはマイナス70度以下に。海面は分厚い氷に覆われますが、海底火山の熱水がある深海だけは凍りません。",
+      "telop": "1週間で平均0℃以下、1年で−70℃以下に凍結！\nただし熱水がある深海は「数十億年」も凍らず残る可能性",
+      "highlight": "1年で−70℃以下に凍結",
+      "visual_type": "summer_cons_heat",
+      "image": "images/space/bg_space_water_planet.jpg",
+      "chart": {
+        "title": "太陽消失後の地球・平均気温の変化（目安）",
+        "subtitle": "大気と海が持つ熱がゆっくり失われていく",
+        "bars": [
+          { "label": "現在の地球平均気温", "value": 90, "color": "#22c55e", "display": "約 +15℃" },
+          { "label": "1週間後の平均気温", "value": 55, "color": "#38bdf8", "display": "約 0℃以下" },
+          { "label": "1年後の平均気温", "value": 20, "color": "#6366f1", "display": "約 −70℃以下" }
+        ]
+      }
+    },
+    {
+      "id": "sp06_outro",
+      "badge": "まとめ・太陽のありがたみ",
+      "narration": "私たちが暖かい光の中で暮らせるのは、太陽が毎日エネルギーを届けてくれているおかげです。面白かったかたは、ぜひ高評価とチャンネル登録をお願いします。",
+      "telop": "氷の下の深海だけは生き残る可能性！\n高評価＆チャンネル登録で、宇宙の雑学をお届け！",
+      "highlight": "高評価＆チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg"
+    }
+  ]
+}
