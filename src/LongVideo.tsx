@@ -243,7 +243,10 @@ const LongThumbnail16x9: React.FC<{ timeline: TimelineData }> = ({ timeline }) =
   );
 };
 
-const LongSceneStage: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
+const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
+  scene,
+  isSpace = false,
+}) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
@@ -367,8 +370,9 @@ const LongSceneStage: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
                 }}
               />
             )}
-            {(scene.visual_type === 'cross_section_new' ||
-              scene.visual_type === 'cross_section_old') && (
+            {!isSpace &&
+              (scene.visual_type === 'cross_section_new' ||
+                scene.visual_type === 'cross_section_old') && (
               <div
                 style={{
                   position: 'absolute',
@@ -421,10 +425,12 @@ const LongSceneStage: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
                   }}
                 >
                   <span style={{ color: '#e2e8f0', fontSize: 32, fontWeight: 800 }}>
-                    {scene.hud.label}｜ゴム硬度目安
+                    {isSpace ? scene.hud.label : `${scene.hud.label}｜ゴム硬度目安`}
                   </span>
                   <span style={{ color: accent, fontSize: 54, fontWeight: 900 }}>
-                    {Math.round(interpolate(enter, [0, 1], [30, scene.hud.hardness]))}
+                    {Math.round(
+                      interpolate(enter, [0, 1], [isSpace ? 0 : 30, scene.hud.hardness])
+                    )}
                   </span>
                 </div>
                 <div
@@ -438,43 +444,64 @@ const LongSceneStage: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
                 >
                   <div
                     style={{
-                      width: `${interpolate(scene.hud.hardness, [30, 75], [10, 100], {
-                        extrapolateLeft: 'clamp',
-                        extrapolateRight: 'clamp',
-                      })}%`,
+                      width: `${interpolate(
+                        scene.hud.hardness,
+                        isSpace ? [0, 100] : [30, 75],
+                        isSpace ? [5, 100] : [10, 100],
+                        {
+                          extrapolateLeft: 'clamp',
+                          extrapolateRight: 'clamp',
+                        }
+                      )}%`,
                       height: '100%',
                       background: isWarning
                         ? 'linear-gradient(90deg, #f59e0b, #ef4444)'
                         : 'linear-gradient(90deg, #06b6d4, #22d3ee)',
                     }}
                   />
+                  {!isSpace && (
+                    <div
+                      style={{
+                        position: 'absolute',
+                        left: '66.6%',
+                        top: 0,
+                        bottom: 0,
+                        width: 4,
+                        backgroundColor: '#ffffff',
+                      }}
+                    />
+                  )}
+                </div>
+                {isSpace ? (
                   <div
                     style={{
-                      position: 'absolute',
-                      left: '66.6%',
-                      top: 0,
-                      bottom: 0,
-                      width: 4,
-                      backgroundColor: '#ffffff',
+                      marginTop: 18,
+                      fontSize: 26,
+                      color: accent,
+                      fontWeight: 900,
+                      lineHeight: 1.45,
                     }}
-                  />
-                </div>
-                <div
-                  style={{
-                    display: 'flex',
-                    justifyContent: 'space-between',
-                    marginTop: 14,
-                    fontSize: 24,
-                    color: '#cbd5e1',
-                    fontWeight: 700,
-                  }}
-                >
-                  <span>柔らかい（密着）</span>
-                  <span style={{ color: '#fca5a5' }}>▲ 硬度60の壁</span>
-                  <span style={{ color: accent, fontWeight: 900 }}>
+                  >
                     {scene.hud.status}
-                  </span>
-                </div>
+                  </div>
+                ) : (
+                  <div
+                    style={{
+                      display: 'flex',
+                      justifyContent: 'space-between',
+                      marginTop: 14,
+                      fontSize: 24,
+                      color: '#cbd5e1',
+                      fontWeight: 700,
+                    }}
+                  >
+                    <span>柔らかい（密着）</span>
+                    <span style={{ color: '#fca5a5' }}>▲ 硬度60の壁</span>
+                    <span style={{ color: accent, fontWeight: 900 }}>
+                      {scene.hud.status}
+                    </span>
+                  </div>
+                )}
               </div>
             )}
 
@@ -906,6 +933,10 @@ export const LongVideo: React.FC<Props> = ({ timeline }) => {
     return { file: 'audio/se_whoosh.wav', vol: 0.18 };
   };
 
+  const isSpace = Boolean(
+    timeline.meta.series_header?.includes('宇宙') || timeline.meta.id.startsWith('sp')
+  );
+
   return (
     <AbsoluteFill style={{ backgroundColor: '#060d1a', fontFamily: FONT_FAMILY }}>
       <Audio
@@ -929,7 +960,7 @@ export const LongVideo: React.FC<Props> = ({ timeline }) => {
             from={scene.start_frame}
             durationInFrames={scene.duration_frames}
           >
-            <LongSceneStage scene={scene} />
+            <LongSceneStage scene={scene} isSpace={isSpace} />
             <Audio src={staticFile(scene.audio_file)} volume={1.0} />
             <Audio src={staticFile(se.file)} volume={se.vol} />
           </Sequence>
