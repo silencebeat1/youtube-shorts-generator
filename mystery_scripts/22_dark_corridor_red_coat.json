@@ -1,0 +1,111 @@
+{
+  "video_meta": {
+    "id": "mystery_file22_dark_corridor_red_coat",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "停電ホテル・赤いコートの嘘",
+    "title": "【9割が見落とす】停電で真っ暗な廊下で「赤いコートの犯人を見た」男の嘘を1秒で見破った理由とは？ #Shorts",
+    "description": "【1分ミステリー File.22：停電ホテルの赤いコートの嘘】\n深夜のホテルで全館停電が起きた直後、廊下で盗難事件が発生した。\n容疑者の男は「ドアの隙間から覗いたら、真っ暗な廊下を赤いコートの男が走っていくのが見えた！」と証言したが、探偵は1秒で嘘を見抜いた！\nあなたは5秒以内に気づけるか？\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #謎解き #ミステリー #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": ["1分ミステリー", "推理", "謎解き", "ミステリー", "クイズ", "1分ミステリー探偵局", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m22_hook",
+      "badge": "File.22 停電ホテルの盗難事件",
+      "narration": "9わりが見落とす！深夜のホテルで停電が起き、廊下の部屋で宝石が盗まれた。男は「真っ暗な廊下を、赤いコートの怪しい男が走っていった」と証言したが、私はその一言で嘘だと見抜いた。",
+      "telop": "停電中の真っ暗な廊下で「赤いコートの男を見た」…\n探偵が男の証言を1秒で嘘だと見抜いた決定的な理由とは！？",
+      "highlight": "赤いコートの男を見た",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_hotel_corridor.jpg",
+      "video": "videos/flow_my_hotel_corridor.mp4",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "深夜2時、ホテルが全館停電し、非常灯すら消えて真っ暗に",
+        "男は「ドアから覗くと赤いコートの男が走っていった」と主張",
+        "だがその証言を聞いた探偵は、男こそが犯人だと断定した！"
+      ],
+      "title_card": {
+        "eyebrow": "🏨 9割が見落とす！ File.22",
+        "line1": "真っ暗な廊下に響く",
+        "line2": "目撃証言の真っ赤な嘘",
+        "accent": "5秒で矛盾を見抜けるか？"
+      }
+    },
+    {
+      "id": "m22_clue",
+      "badge": "目撃時の廊下の状況",
+      "narration": "状況を整理しよう。そのときホテルは完全に停電し、窓のない廊下は月明かりも入らない真っ暗闇だった。男は「目が慣れて少し輪郭が見えた。確かに赤いコートを着ていた」と言い張っている。さあ、5びょうで考えてみてくれ。",
+      "telop": "窓のない廊下は完全な停電で「真っ暗闇」だった！\n男は「少し目が慣れて、赤いコートの色が分かった」と証言",
+      "highlight": "赤いコートの色が分かった",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_hotel_corridor.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 窓のないホテルの廊下は停電で完全に真っ暗だった",
+        "② 懐中電灯やスマホの光も一切なかったと確認済み",
+        "③ 男は「暗闇で赤いコートの男を見た」と色を具体的に証言"
+      ]
+    },
+    {
+      "id": "m22_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "男の証言の決定的な矛盾に気づいたか？\nわかったらコメント欄へ書いてくれ！",
+      "highlight": "決定的な矛盾",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_hotel_corridor.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "嘘を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m22_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。人間の目は暗闇では色を識別できない！特に赤色は暗闇では真っ黒にしか見えないのだ。真っ暗な廊下で「赤いコート」と分かったのは、停電する前の明るい時に見ていたか、自分で罪をなすりつけるために作った嘘だからだ！",
+      "telop": "暗闇では人間の目は「色」を見分けられない（特に赤は黒に見える）！\n明るい時に知っていた＝停電を起こして盗んだ真犯人の嘘だ！",
+      "highlight": "暗闇では「色」を見分けられない",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_hotel_corridor.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人判明！",
+      "sub_text": "暗闇で「赤色」は見えない！",
+      "points": [
+        "暗所では色を感じる細胞が働かず、すべてモノクロの影に見える",
+        "特に赤色は光がない場所では「黒」にしか見えない性質がある",
+        "「赤いコート」と言い切ったこと自体が、作り話の決定的証拠！"
+      ]
+    },
+    {
+      "id": "m22_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5びょう以内に見抜けただろうか。次回の事件もお見逃しなく。高評価とチャンネル登録で待っていてくれ。",
+      "telop": "事件解決！5秒以内に見抜けたらコメントで教えてくれ！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "事件解決",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_hotel_corridor.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回も5秒で見抜けるか挑戦してくれ！"
+    }
+  ]
+}
