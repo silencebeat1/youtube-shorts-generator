@@ -747,7 +747,7 @@ const OutroCtaCard: React.FC<{ isAiLab?: boolean; isSpace?: boolean }> = ({
           }}
         >
           {isSpace
-            ? '🌌 宇宙と科学の「なぜ？」を毎日1分解説！'
+            ? '🌌 宇宙と科学の「なぜ？」を徹底解説！'
             : isAiLab
               ? '⚡ 最新AIトレンドを1分でキャッチ！'
               : '✔ 今日のポイントを忘れずチェック！'}
