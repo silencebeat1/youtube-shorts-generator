@@ -1011,8 +1011,9 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
         )
       )}
 
-      {/* 右上のチャンネルブランドバッジ */}
-      {!isCoverActive && (
+      {/* 右上のチャンネルブランドバッジ（1分AI速報ラボは非表示） */}
+      {!isCoverActive &&
+        !(timeline.meta.series_header?.includes('AI') || timeline.meta.id.startsWith('ai')) && (
         <div
           style={{
             position: 'absolute',
