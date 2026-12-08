@@ -25,6 +25,7 @@
     "scripts/20_wiper_blade_lift_winter.json",
     "scripts/21_car_wash_winter_salt.json",
     "scripts/22_tire_puncture_repair_kit.json",
-    "scripts/23_winter_tire_chain_rules.json"
+    "scripts/23_winter_tire_chain_rules.json",
+    "scripts/24_frozen_door_lock_ng.json"
   ]
 }
