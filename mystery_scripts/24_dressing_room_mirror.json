@@ -1,0 +1,110 @@
+{
+  "video_meta": {
+    "id": "mystery_file24_dressing_room_mirror",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "楽屋の鏡・左右逆の嘘",
+    "title": "【9割が見落とす】「大きな鏡越しに犯人を見た」目撃者の嘘を1秒で見破った理由とは？ #Shorts",
+    "description": "【1分ミステリー File.24：楽屋の鏡・左右逆の嘘】\n劇場の楽屋で盗難事件が起きた。\n目撃者を名乗る男は「大きな鏡越しに犯人を見た！右頬にホクロがある男だった！」と証言したが、探偵は1秒で男が犯人の共犯だと見抜いた！\nあなたは5秒以内に気づけるか？\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #謎解き #ミステリー #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": ["1分ミステリー", "推理", "謎解き", "ミステリー", "クイズ", "1分ミステリー探偵局", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m24_hook",
+      "badge": "File.24 楽屋の鏡事件",
+      "narration": "9わりが見落とす！劇場の楽屋で宝石が盗まれた。目撃者は「大きな鏡越しに犯人を見た。みぎの頬にほくろがあった」と証言したが、のちに捕まった犯人の左頬にほくろがあったのだ。",
+      "telop": "「大きな鏡越しに見た犯人は、右頬にホクロがあった！」\nしかし捕まった犯人のホクロは左頬…これって嘘？真実？",
+      "highlight": "大きな鏡越しに見た犯人",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_dressing_room.jpg",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "劇場の楽屋で起きた事件で、目撃者は「鏡越しに見た」と証言",
+        "男は「鏡の中の犯人の右側にホクロがあった」と断言",
+        "だが探偵は「鏡に映る向き」を考え、男の嘘を即座に見抜いた！"
+      ],
+      "title_card": {
+        "eyebrow": "🪞 9割が見落とす！ File.24",
+        "line1": "鏡越しに見た犯人",
+        "line2": "ホクロの位置の謎",
+        "accent": "5秒で矛盾を見抜けるか？"
+      }
+    },
+    {
+      "id": "m24_clue",
+      "badge": "鏡の映り方を整理しよう",
+      "narration": "よく整理してくれ。目撃者は「鏡の中の人物に向かって右側の頬、つまり犯人自身の右頬にほくろが見えた」と詳しく説明した。しかし実際に防犯カメラに映っていた犯人のほくろは、犯人自身の左頬だったのだ。さあ、5びょうで考えてみてくれ。",
+      "telop": "目撃者は「鏡の中で、犯人自身の右頬にホクロが見えた」と証言！\nでも本物の犯人は「左頬」にホクロがあった…なぜ矛盾する？",
+      "highlight": "鏡の中で、犯人自身の右頬",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_dressing_room.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 男は「鏡越しに、犯人の『右頬』のホクロを見た」と断言",
+        "② 鏡に正面から映った自分の顔を想像してみてほしい",
+        "③ もし犯人の『左頬』にホクロがあるなら、鏡にはどう映る？"
+      ]
+    },
+    {
+      "id": "m24_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "男の証言の決定的な矛盾に気づいたか？\nわかったらコメント欄へ書いてくれ！",
+      "highlight": "決定的な矛盾",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_dressing_room.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "嘘を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m24_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。鏡は「前後」が反転するため、自分の右頬は鏡の中でも同じ右側に映る！つまり本物の犯人が左頬にほくろがあるなら、鏡の中でも左頬に見えるはず。右頬と言ったのは、鏡を覗いたことすら嘘で、向かい合って直接話した共犯者だからだ！",
+      "telop": "鏡は右のものが右、左のものが左に映る（左右は逆にならない）！\n犯人の左頬＝鏡でも左のまま。「右」と言ったのは向かい合った証拠！",
+      "highlight": "鏡の中でも左頬のまま",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_dressing_room.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "共犯判明！",
+      "sub_text": "鏡と向かい合わせを勘違いした嘘！",
+      "points": [
+        "自分が鏡の前に立つと、自分の右頬は鏡の中の右側に見える",
+        "一方、人と直接向かい合うと相手の「左頬」が自分から見て右側になる",
+        "鏡越しと嘘をついたが、実際は直接向かい合っていた共犯者だった！"
+      ]
+    },
+    {
+      "id": "m24_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5びょう以内に見抜けただろうか。次回の事件もお見逃しなく。高評価とチャンネル登録で待っていてくれ。",
+      "telop": "事件解決！5秒以内に見抜けたらコメントで教えてくれ！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "事件解決",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_dressing_room.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回も5秒で見抜けるか挑戦してくれ！"
+    }
+  ]
+}
