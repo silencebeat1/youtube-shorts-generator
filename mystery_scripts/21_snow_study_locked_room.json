@@ -1,0 +1,111 @@
+{
+  "video_meta": {
+    "id": "mystery_file21_snow_study_window",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "吹雪の書斎・窓の外の嘘",
+    "title": "【9割が見落とす】吹雪の夜「被害者が窓を開けて雪を見ていた」男の嘘を1秒で見破った理由とは？ #Shorts",
+    "description": "【1分ミステリー File.21：吹雪の書斎と窓の外の嘘】\n猛吹雪の夜、山荘の書斎で主人が倒れていた。\n容疑者の男は「主人が外の雪を見ようと窓を全開にした瞬間、外から何者かに狙われたんだ！」と証言したが、窓枠を見た探偵は1秒で嘘を見抜いた！\nあなたは5秒以内に気づけるか？\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #謎解き #ミステリー #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": ["1分ミステリー", "推理", "謎解き", "ミステリー", "クイズ", "1分ミステリー探偵局", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m21_hook",
+      "badge": "File.21 吹雪の書斎事件",
+      "narration": "9わりが見落とす！猛吹雪のよる、山荘の書斎で主人が倒れていた。男は「主人が窓を全開にした瞬間、外から襲われた」と証言したが、私は窓の近くを見た瞬間、真っ赤な嘘だと見抜いた。",
+      "telop": "猛吹雪の夜「主人が窓を全開にした瞬間、外から襲われた」\n窓枠を見た探偵が1秒で男の嘘を見抜いた証拠とは！？",
+      "highlight": "窓枠を見た探偵",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_snow_cabin.jpg",
+      "video": "videos/flow_my_snow_study.mp4",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "外は横殴りの激しい猛吹雪が吹き荒れている夜だった",
+        "男は「主人が外の景色を見ようと窓を全開にした」と証言",
+        "だが書斎の窓辺を見た探偵は、男の嘘を即座に見破った！"
+      ],
+      "title_card": {
+        "eyebrow": "❄️ 9割が見落とす！ File.21",
+        "line1": "猛吹雪の書斎に",
+        "line2": "隠された真っ赤な嘘",
+        "accent": "5秒で矛盾を見抜けるか？"
+      }
+    },
+    {
+      "id": "m21_clue",
+      "badge": "窓枠と床の様子",
+      "narration": "現場をよく見てくれ。外は横殴りの猛吹雪で、部屋の窓は外に向けて大きく開くタイプではなく、引き戸の窓だ。ところが窓の下の床もカーペットもまったく濡れておらず、窓枠に積もっていたはずの雪のあとも一切なかったのだ。さあ、5びょうで考えてみてくれ。",
+      "telop": "外は横殴りの猛吹雪なのに、窓際の床もカーペットも乾いている！\nサッシの溝にも雪や水滴が一切入っていなかった！",
+      "highlight": "床もカーペットも乾いている",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_snow_cabin.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 外は風速20メートルの激しい横殴りの猛吹雪",
+        "② 男は「被害者が数分間、窓を全開にしていた」と主張",
+        "③ なのに窓辺の床にもカーペットにも雪も水滴もゼロだった"
+      ]
+    },
+    {
+      "id": "m21_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "男の証言の決定的な矛盾に気づいたか？\nわかったらコメント欄へ書いてくれ！",
+      "highlight": "決定的な矛盾",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_snow_cabin.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "嘘を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m21_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。猛吹雪の中で窓を全開にすれば、部屋の床やカーペットは吹き込んだ雪でびしょ濡れになるはずだ！一滴も濡れていないのは、窓が一度も開けられていない動かぬ証拠。外からの犯行に見せかけた内部の犯行だ！",
+      "telop": "猛吹雪の日に窓を全開にすれば室内は雪でびしょ濡れになる！\n一度も窓は開いていない＝外部犯に見せかけた内部犯の嘘だ！",
+      "highlight": "一度も窓は開いていない",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_snow_cabin.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人判明！",
+      "sub_text": "乾いた床が「窓を開けた」という嘘を暴いた！",
+      "points": [
+        "横殴りの吹雪で窓を開ければ、室内まで雪が吹き込む",
+        "床や窓枠がカラカラなのは、窓がずっと閉まっていた証拠",
+        "外部犯の仕業に見せかけるため、事件後に嘘をついたのだ！"
+      ]
+    },
+    {
+      "id": "m21_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5びょう以内に見抜けただろうか。次回の事件もお見逃しなく。高評価とチャンネル登録で待っていてくれ。",
+      "telop": "事件解決！5秒以内に見抜けたらコメントで教えてくれ！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "事件解決",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_snow_cabin.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回も5秒で見抜けるか挑戦してくれ！"
+    }
+  ]
+}
