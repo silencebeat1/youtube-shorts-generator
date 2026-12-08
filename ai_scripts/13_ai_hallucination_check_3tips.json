@@ -1,0 +1,82 @@
+{
+  "video_meta": {
+    "id": "ai13_ai_hallucination_check_3tips",
+    "series_header": "1分AI速報ラボ",
+    "title": "【知らずに使うと大恥】AIが堂々とつく「もっともらしい嘘」を一瞬で見抜く3つの習慣 #AI #リテラシー #Shorts",
+    "description": "生成AIはときどき、存在しない法律や間違った数字をまるで事実のように堂々と答える「ハルシネーション」を起こします。\nそのまま仕事やSNSで使って大恥をかかないために、プロが必ずやっているチェック習慣3選を1分で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:剣崎雌雄\n\n#生成AI #ハルシネーション #ChatGPT #ビジネススキル #1分AI速報ラボ #Shorts",
+    "tags": ["生成AI", "ハルシネーション", "ChatGPT", "ビジネススキル", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 21,
+    "speaker_name": "剣崎雌雄",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "ai13_hook",
+      "badge": "AIを丸信じすると危険！",
+      "narration": "1ぷんAI速報ラボ！AIの回答をそのままコピペして提出したら、存在しない法律やデタラメな数字が入っていた…そんな「AIのもっともらしい嘘」を防ぐ3つの習慣を解説します。",
+      "telop": "AIは堂々と「もっともらしい嘘」をつくことがある！\n仕事で大恥をかかないための検証習慣3選",
+      "highlight": "「もっともらしい嘘」を防ぐ",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai10_memory_brain.mp4",
+      "title_card": {
+        "eyebrow": "🛡️ 仕事で必須の防衛術",
+        "line1": "AIの「もっともらしい嘘」",
+        "line2": "一瞬で見抜く3つの習慣",
+        "accent": "ハルシネーション対策！"
+      }
+    },
+    {
+      "id": "ai13_chart",
+      "badge": "AIが嘘をつきやすいポイント",
+      "narration": "AIは言葉のつながりを確率で予測するため、とくに「最新の数字・人名・条文やURL」で嘘をつきやすい特徴があります。対策は「出典URLを出させて自分で開く」「わからない時は『不明』と答えさせる」ことです。",
+      "telop": "AIが嘘をつきやすいのは「最新情報・数字・固有名詞・URL」！\nプロンプトに「不確かなら推測せず不明と答えて」を入れるのが鉄則",
+      "highlight": "数字・固有名詞・URLに注意",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "chart": {
+        "title": "AIが間違えやすい情報ジャンル（要注意度）",
+        "subtitle": "文章の要約やアイデア出しは得意だが、事実確認は人間が必須",
+        "bars": [
+          { "label": "文章の要約・翻訳・アイデア出し", "value": 20, "max": 100, "display": "ミス少なめ◎", "color": "#22c55e" },
+          { "label": "統計データ・法律の条文・最新価格", "value": 85, "max": 100, "display": "要裏取り！", "color": "#f59e0b" },
+          { "label": "マイナーな人名・実在するURL", "value": 95, "max": 100, "display": "必ず開いて確認", "color": "#ef4444" }
+        ]
+      }
+    },
+    {
+      "id": "ai13_tips",
+      "badge": "今日からできるチェック習慣3選",
+      "narration": "さらに「今の発言に間違いや思い込みがないか、批判的にチェックして」とAI自身にツッコミを入れさせるのも超有効。最後は自分の目で一次情報を見る、これだけで事故はゼロにできます。",
+      "telop": "①「推測せず不明と答えて」を添える ② URLを必ずクリック確認\n③「今の回答の弱点・誤りを探して」と自己チェックさせる！",
+      "highlight": "自己チェックさせる",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "points": [
+        "① 「確実な根拠がない場合は『わかりません』と答えて」と指示する",
+        "② Web検索機能付きAIで「出典URLを貼って」と頼み、リンク先を見る",
+        "③ 最後に「今の回答で事実誤認になりそうな箇所を指摘して」と聞く"
+      ]
+    },
+    {
+      "id": "ai13_outro",
+      "badge": "最新AI活用術を毎日お届け",
+      "narration": "AIは優秀な下書き担当、最終チェックは人間！この役割分担で安全に使い倒しましょう。高評価とチャンネル登録よろしくお願いします！",
+      "telop": "AIは優秀な下書き担当、最終チェックは人間！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg"
+    }
+  ]
+}
