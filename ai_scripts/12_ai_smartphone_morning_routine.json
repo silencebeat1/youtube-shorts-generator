@@ -1,0 +1,81 @@
+{
+  "video_meta": {
+    "id": "ai12_smartphone_morning_routine",
+    "series_header": "1分AI速報ラボ",
+    "title": "【スマホ1台で完結】朝の支度が半分になる「AI時短モーニングルーティン」3選 #AI活用 #時短術 #Shorts",
+    "description": "朝の忙しい時間、ニュースチェックや予定の整理、頭の中のモヤモヤに時間を奪われていませんか？\nスマホのAI音声モードやカメラ機能だけで朝の生産性が劇的に上がる「AIモーニングルーティン」3選を1分で紹介します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:剣崎雌雄\n\n#生成AI #AI活用 #時短術 #モーニングルーティン #1分AI速報ラボ #Shorts",
+    "tags": ["生成AI", "AI活用", "時短術", "モーニングルーティン", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 21,
+    "speaker_name": "剣崎雌雄",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "ai12_hook",
+      "badge": "朝の30分が10分に！",
+      "narration": "1ぷんAI速報ラボ！朝の忙しい時間、スマホでニュースや予定をダラダラ見ていませんか？AIを朝の相棒にするだけで、支度のスピードが一気に変わります。",
+      "telop": "スマホ1台で朝の準備が半分になる！？\n真似するだけの「AI時短モーニングルーティン」3選！",
+      "highlight": "AI時短モーニングルーティン",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_voice_mode.jpg",
+      "video": "videos/flow_ai_phone_holo.mp4",
+      "title_card": {
+        "eyebrow": "☀️ スマホだけで完結！",
+        "line1": "朝が劇的にラクになる",
+        "line2": "AIモーニング習慣3選",
+        "accent": "音声だけで頭がスッキリ！"
+      }
+    },
+    {
+      "id": "ai12_chart",
+      "badge": "ハンズフリーで思考を整理",
+      "narration": "おすすめは3つ。歯磨きや着替え中に「今日やることを3つに絞って」と音声で相談すること。ニュースは「自分の業界に関係あるトピックだけ3行で」と要約させること。そして冷蔵庫を撮って献立を決めてもらうことです。",
+      "telop": "① 支度中に音声で今日のタスクを3つに整理\n② ニュースを3行要約 ③ 冷蔵庫の写真で5分レシピ提案！",
+      "highlight": "支度中に音声でタスク整理",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_voice_mode.jpg",
+      "chart": {
+        "title": "朝の迷い時間・情報収集の短縮イメージ",
+        "subtitle": "「何から手をつけるか」をAIに決めさせるのがコツ",
+        "bars": [
+          { "label": "スマホでダラダラ検索・SNS", "value": 30, "max": 100, "display": "約30分ロス", "color": "#ef4444" },
+          { "label": "AI音声で3行要約＆タスク決定", "value": 92, "max": 100, "display": "約5分で完了！", "color": "#22d3ee" }
+        ]
+      }
+    },
+    {
+      "id": "ai12_tips",
+      "badge": "明日の朝から試せる一言",
+      "narration": "画面を打つ必要はありません。AIアプリのマイクを押して「今から支度するから、今日の優先順位を一緒に決めて」と話しかけるだけで、最高の秘書が朝をスタートさせてくれます。",
+      "telop": "文字入力は不要！マイクを押して話しかけるだけ！\n「今日の優先順位を3つ決めて」が最強の朝の一言",
+      "highlight": "マイクを押して話しかけるだけ",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_daily_flow.jpg",
+      "points": [
+        "① 音声モードで「今日やることを3つ、優先度順に整理して」と話す",
+        "② 通勤中に「今日の最新テック・経済ニュースを3行で教えて」",
+        "③ 冷蔵庫をカメラで写して「この食材で10分で作れる朝食を提案して」"
+      ]
+    },
+    {
+      "id": "ai12_outro",
+      "badge": "最新AI活用術を毎日お届け",
+      "narration": "明日の朝、まず1つだけ試してみてください！最新AIの時短ワザを毎日お届けしていますので、高評価とチャンネル登録よろしくお願いします！",
+      "telop": "明日の朝から1つだけ試してみよう！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_voice_mode.jpg"
+    }
+  ]
+}
