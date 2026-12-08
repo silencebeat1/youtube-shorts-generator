@@ -9,6 +9,7 @@
     "ai_scripts/07_muse_voice_mode.json",
     "ai_scripts/08_muse_vs_chatgpt_gemini.json",
     "ai_scripts/09_muse_travel_booking.json",
-    "ai_scripts/10_muse_memory_focus.json"
+    "ai_scripts/10_muse_memory_focus.json",
+    "ai_scripts/11_ai_prompt_role_example_rule.json"
   ]
 }
