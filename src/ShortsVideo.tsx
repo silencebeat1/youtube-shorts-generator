@@ -770,7 +770,7 @@ const SpaceThumbnailCover: React.FC<{
             style={{ width: 68, height: 68, borderRadius: '50%', objectFit: 'cover' }}
           />
           <span style={{ color: '#ffffff', fontSize: 32, fontWeight: 900, letterSpacing: 1.5 }}>
-            1分宇宙・科学ラボ｜宇宙の謎を60秒で
+            宇宙・科学ラボ｜宇宙の謎をわかりやすく
           </span>
         </div>
       </div>
