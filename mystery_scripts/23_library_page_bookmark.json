@@ -1,0 +1,110 @@
+{
+  "video_meta": {
+    "id": "mystery_file23_library_page_bookmark",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "書庫の密室・19と20ページの嘘",
+    "title": "【9割が見落とす】「本の19ページと20ページの間に挟んだ」男の証言が1秒で嘘とバレた理由とは？ #Shorts",
+    "description": "【1分ミステリー File.23：書庫の密室・19ページと20ページの嘘】\n夜の図書館で貴重な古い設計図が盗まれた。\n容疑者の男は「昨日の昼、私が本を借りたとき、確かに19ページと20ページの間に挟んで戻した！」と無実を主張したが、探偵は1秒で嘘を見抜いた！\nあなたは5秒以内に気づけるか？\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #謎解き #ミステリー #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": ["1分ミステリー", "推理", "謎解き", "ミステリー", "クイズ", "1分ミステリー探偵局", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m23_hook",
+      "badge": "File.23 夜の図書館事件",
+      "narration": "9わりが見落とす！夜の図書館で極秘の紙が盗まれた。男は「昼間に私が19ページと20ページの間に挟んでおいた」と主張したが、私はその数字を聞いた瞬間、真っ赤な嘘だと見抜いた。",
+      "telop": "「19ページと20ページの間に挟んでおいた」…\n数字を聞いた探偵が1秒で男の嘘を見抜いた理由とは！？",
+      "highlight": "19ページと20ページの間",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_library_night.jpg",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "夜の図書館から、本に隠されていた極秘の設計図が消えた",
+        "男は「昨日の昼、19ページと20ページの間に挟んだ」と主張",
+        "だがその言葉を聞いた瞬間、探偵は男の嘘を完全に見抜いた！"
+      ],
+      "title_card": {
+        "eyebrow": "📖 9割が見落とす！ File.23",
+        "line1": "19ページと20ページ",
+        "line2": "隠された物理的な嘘",
+        "accent": "5秒で矛盾を見抜けるか？"
+      }
+    },
+    {
+      "id": "m23_clue",
+      "badge": "一般的な本のページ構造",
+      "narration": "手元の本を思い浮かべてくれ。その本は1ページから順番に数字が振られている、ごく普通の洋書だ。男は「別の誰かが抜いたのではないか、私は19ページと20ページの間に確かに挟んだ」と言い張っている。さあ、5びょうで考えてみてくれ。",
+      "telop": "1ページから普通に番号が振られた一般的な本！\n男は「19ページと20ページの間に紙を挟んだ」と言い張る…",
+      "highlight": "19ページと20ページの間",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_library_night.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 1ページ目から順番に印刷された一般的な製本の書籍",
+        "② 乱丁や落丁、ページ飛びなどは一切ない完全な本",
+        "③ 男は「19ページと20ページの間に挟んだ」と明言した"
+      ]
+    },
+    {
+      "id": "m23_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "男の証言の決定的な矛盾に気づいたか？\nわかったらコメント欄へ書いてくれ！",
+      "highlight": "決定的な矛盾",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_library_night.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "嘘を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m23_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。1ページ目が右側にある普通の本では、19ページと20ページは「同じ1枚の紙の表と裏」になっている！1枚の紙の表と裏の間に、紙を挟むことなど物理的に不可能だ！本を開いてすらいない、真っ赤な嘘だったのだ。",
+      "telop": "19ページと20ページは「同じ1枚の紙の表と裏」！\n同じ紙の表と裏の間にメモを挟むことは物理的に不可能だ！",
+      "highlight": "同じ1枚の紙の表と裏",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_library_night.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人判明！",
+      "sub_text": "19と20は同じ紙の表と裏！",
+      "points": [
+        "1ページから始まる本は「奇数ページが表・次の偶数が裏」になる",
+        "つまり19ページと20ページは1枚の紙の表裏で、間が存在しない",
+        "適当なページ番号を言ったせいで、真っ赤な嘘がバレたのだ！"
+      ]
+    },
+    {
+      "id": "m23_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5びょう以内に見抜けただろうか。次回の事件もお見逃しなく。高評価とチャンネル登録で待っていてくれ。",
+      "telop": "事件解決！5秒以内に見抜けたらコメントで教えてくれ！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "事件解決",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_library_night.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回も5秒で見抜けるか挑戦してくれ！"
+    }
+  ]
+}
