@@ -1,0 +1,80 @@
+{
+  "video_meta": {
+    "id": "sc28_snow_stuck_escape_rocking",
+    "title": "雪道でタイヤがハマって動かない！絶対にやってはいけないNG操作と正しい脱出ワザ #Shorts",
+    "description": "雪道でタイヤが空転して前に進めない（スタック）とき、思わずアクセルを思いっきり踏み込んでいませんか？\n実はそれ、雪を掘ってツルツルの氷に変えてしまい、さらに深くハマる最悪のNG行動です。正しい脱出手順とやってはいけないことを1分で解説します。\n\n※マフラーが雪で埋まった状態でのアイドリングは一酸化炭素中毒の危険があるため必ず除雪してください。\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#雪道 #スタック脱出 #冬ドライブ #安全運転 #車雑学 #Meritor #Shorts",
+    "tags": ["雪道", "スタック脱出", "冬ドライブ", "安全運転", "車雑学", "Meritor", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.10,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "sk01_hook",
+      "badge": "雪道のスタック脱出術",
+      "narration": "雪道でタイヤが空転して動けなくなったとき、アクセルを思いきり踏んでいませんか。実はそれ、タイヤの下をツルツルの氷にしてさらにハマる最悪の行動なんです。",
+      "telop": "雪でタイヤが空転！アクセル全開は「最悪のNG」\n知っておきたい正しいスタック脱出ワザを1分解説！",
+      "highlight": "アクセル全開は「最悪のNG」",
+      "visual_type": "hook_ice",
+      "image": "images/photo_winter_icy_road.jpg",
+      "video": "videos/flow_short_snow_pov_b.mp4",
+      "title_card": {
+        "eyebrow": "❄️ 雪道緊急マニュアル！",
+        "line1": "タイヤが空転して",
+        "line2": "ハマった時の脱出法",
+        "accent": "アクセル全開は絶対NG！"
+      }
+    },
+    {
+      "id": "sk02_ng",
+      "badge": "空転すると雪が磨かれて氷になる",
+      "narration": "タイヤを空転させると摩擦熱で雪が溶けて磨かれ、タイヤの真下に氷の穴ができます。まずはハンドルを真っ直ぐに戻し、駆動輪の前後の雪をスコップや手でしっかり取り除くのが鉄則です。",
+      "telop": "空転は摩擦熱で雪がツルツルの氷に変わる！\n① ハンドル真っ直ぐ ② タイヤ前後の雪をかくのが鉄則",
+      "highlight": "タイヤ前後の雪をかく",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_winter_icy_road.jpg",
+      "chart": {
+        "title": "雪道スタック時の脱出成功率イメージ",
+        "subtitle": "タイヤの下に摩擦材をかませてゆっくり発進するのが鍵",
+        "bars": [
+          { "label": "✅ 除雪＋砂・マットをかませる", "value": 90, "color": "#22c55e", "display": "摩擦が戻り脱出しやすい" },
+          { "label": "⚠️ アクセルをベタ踏みし続ける", "value": 10, "color": "#ef4444", "display": "亀の子状態で完全停止" }
+        ]
+      }
+    },
+    {
+      "id": "sk03_points",
+      "badge": "脱出のための3つの手順",
+      "narration": "除雪したら、砂や不要なタオル、緊急時は車のフロアマットなどを駆動輪の下に噛ませ、ごくゆっくり発進します。また車体のお腹が雪に乗ったら無理せずロードサービスを呼びましょう。",
+      "telop": "① 前後の雪をかいてハンドルを真っ直ぐに\n② 砂やマットをタイヤ下に敷く ③ マフラー周りの雪も確認！",
+      "highlight": "マフラー周りの雪も確認",
+      "visual_type": "summer_pros",
+      "image": "images/photo_snow_chain_jp.jpg",
+      "points": [
+        "① 空転させず、タイヤ前後の雪をかき出して道を作る",
+        "② 砂・段ボール・フロアマットなどを駆動輪に噛ませてゆっくり動く",
+        "③ 待つ間はマフラーが雪で塞がらないよう除雪（一酸化炭素中毒防止）"
+      ]
+    },
+    {
+      "id": "sk04_outro",
+      "badge": "まとめ・車に折りたたみスコップを",
+      "narration": "雪国に出かけるなら、折りたたみスコップと牽引ロープを積んでおくと安心です。安全で快適なカーライフを！高評価とチャンネル登録もお願いします。",
+      "telop": "折りたたみスコップを1本積んでおくと安心！\n高評価＆チャンネル登録よろしくお願いします！",
+      "highlight": "高評価＆チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/tire_safe_drive.jpg"
+    }
+  ]
+}
