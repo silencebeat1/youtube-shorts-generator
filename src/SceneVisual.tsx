@@ -154,8 +154,10 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader }) => {
             />
 
             {/* 新品 vs 劣化のラベルオーバーレイ */}
-            {(scene.visual_type === 'cross_section_new' ||
-              scene.visual_type === 'cross_section_old') && (
+            {!isSpace &&
+              !isAiLab &&
+              (scene.visual_type === 'cross_section_new' ||
+                scene.visual_type === 'cross_section_old') && (
               <div
                 style={{
                   position: 'absolute',
