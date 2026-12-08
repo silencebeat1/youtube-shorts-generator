@@ -53,8 +53,8 @@ VOICEVOX_EXACT_REPLACEMENTS = [
     ("Chrome", "クローム"),
     ("ChatGPT", "チャットジーピーティー"),
     ("Gemini", "ジェミニ"),
-    # 記号・間の取り方（中黒・スラッシュを自然な読点へ）
-    ("・", "、"),
+    ("宇宙・科学ラボ", "うちゅうかがくラボ"),
+    # 記号・間の取り方（スラッシュ・ダッシュ・三点リーダーは読点へ、中黒は息継ぎしないよう除去）
     ("／", "、"),
     ("——", "、"),
     ("…", "、"),
@@ -99,6 +99,9 @@ def normalize_for_voicevox(text: str) -> str:
     s = re.sub(r"(?<![0-9０-９.,])[4４](?:時|じ)(?!間?[0-9０-９])", "よじ", s)
     for src, dst in VOICEVOX_EXACT_REPLACEMENTS:
         s = s.replace(src, dst)
+    # カタカナ語や複合語の中黒「・」で不自然な息継ぎが入らないよう除去
+    s = re.sub(r"([ァ-ヶーヴ])・([ァ-ヶーヴ])", r"\1\2", s)
+    s = s.replace("・", "")
     # 連続読点やカギカッコ周りの不自然な間を整理
     s = re.sub(r"、{2,}", "、", s)
     s = s.replace("、」", "」").replace("「、", "「")
@@ -142,6 +145,8 @@ def synthesize_voicevox(
     query_data["intonationScale"] = config.get("intonationScale", 1.08)
     query_data["prePhonemeLength"] = config.get("prePhonemeLength", 0.08)
     query_data["postPhonemeLength"] = config.get("postPhonemeLength", 0.15)
+    if "pauseLengthScale" in query_data:
+        query_data["pauseLengthScale"] = config.get("pauseLengthScale", 0.78)
 
     # 2. 音声合成（WAVバイナリ取得）
     wav_bytes = http_post(
