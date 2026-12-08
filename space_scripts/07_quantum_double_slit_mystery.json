@@ -1,0 +1,78 @@
+{
+  "video_meta": {
+    "id": "sp07_quantum_double_slit_mystery",
+    "series_header": "宇宙・科学ラボ",
+    "title": "「見る」だけで結果が変わる！？量子力学最大の謎『二重スリット実験』がヤバすぎる #科学 #量子力学 #Shorts",
+    "description": "「人間が観測した瞬間だけ、ミクロの粒の振る舞いが変わる」――そんなSFのような現象が、実際の物理学の実験で何度も確認されています。\n有名な「二重スリット実験」の不可思議な仕組みを1分でわかりやすく解説します。\n\n【出典・参考文献】\n・Richard Feynman \"The Feynman Lectures on Physics\" Vol. III\n・日立製作所 外村彰博士らによる単一電子の二重スリット実験（1989年）\n\n▼ 音声クレジット：VOICEVOX:玄野武宏\n\n#量子力学 #二重スリット実験 #科学 #物理学 #雑学 #宇宙科学ラボ #Shorts",
+    "tags": ["量子力学", "二重スリット実験", "科学", "物理学", "雑学", "宇宙科学ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 11,
+    "speaker_name": "玄野武宏",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.10,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.10,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "sp07_hook",
+      "badge": "量子力学最大のミステリー",
+      "narration": "誰も見ていないときと、見ているときで、結果がまったく変わってしまう。そんなホラーのような現象が、ミクロの世界で実際に起きています。",
+      "telop": "「見ているか・見ていないか」で結果が変わる！？\n物理学最大の謎『二重スリット実験』",
+      "highlight": "『二重スリット実験』",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp_quantum_particles.mp4",
+      "title_card": {
+        "eyebrow": "⚛️ 宇宙・科学ラボ",
+        "line1": "「見る」と結果が変わる",
+        "line2": "二重スリット実験の謎",
+        "accent": "ミクロの世界はまるで魔法？"
+      }
+    },
+    {
+      "id": "sp07_wave",
+      "badge": "観測しないとき：波のように振る舞う",
+      "narration": "2つの細いすき間が空いた板に向かって、電子を1つぶずつ発射します。すると、1つぶずつ撃ったはずなのに、奥の壁には波がぶつかり合ったようなしま模様が現れます。",
+      "telop": "電子を1粒ずつ撃っても、奥の壁に「波の干渉縞」が出現！\nまるで1粒の電子が2つの隙間を同時に通ったかのよう…",
+      "highlight": "波の干渉縞",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_blackhole.jpg",
+      "video": "videos/flow_sp_quantum_particles.mp4",
+      "stat_badge": {
+        "label": "観測装置を置かない場合",
+        "value": "電子は「波」として振る舞い縞模様を作る"
+      }
+    },
+    {
+      "id": "sp07_observe",
+      "badge": "観測した瞬間：ただの粒に変わる！",
+      "narration": "ところが「どっちのすき間を通ったか」を調べるため、すき間の横にセンサーを置いて観測した瞬間、しま模様が消え、ただの2本線の粒の跡に変わってしまうのです。",
+      "telop": "隙間を「観測」した瞬間、縞模様が消えて2本線の粒に変化！\n※意識ではなく、測定の光などを当てる相互作用が鍵",
+      "highlight": "「観測」した瞬間に変化",
+      "visual_type": "summer_pros",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "points": [
+        "① 観測しない：電子は「波」の性質を持ち、干渉縞を作る",
+        "② 観測する：位置が特定され「粒」の性質だけが現れる",
+        "③ この性質は現在の半導体や量子コンピュータ研究にも直結！"
+      ]
+    },
+    {
+      "id": "sp07_outro",
+      "badge": "まとめ・日常の常識が通じない世界",
+      "narration": "ミクロの世界は、私たちの常識をはるかに超えていますよね。科学の不思議な話が面白かったかたは、高評価とチャンネル登録をお願いします。",
+      "telop": "私たちの常識が通じない量子の世界！\n高評価＆チャンネル登録で、科学の不思議をお届け！",
+      "highlight": "高評価＆チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg"
+    }
+  ]
+}
