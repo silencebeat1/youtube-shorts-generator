@@ -1,0 +1,81 @@
+{
+  "video_meta": {
+    "id": "sc25_winter_sidemirror_heater_trick",
+    "title": "知らないと損！冬の朝「凍ったサイドミラー」を一瞬で溶かす隠れスイッチとは？ #Shorts",
+    "description": "冬の朝、サイドミラーが白く曇ったり凍ったりして後ろが見えない！そんなとき、手で拭いたりお湯をかけたりしていませんか？\n実は多くの車に「ミラーの氷を一瞬で溶かす隠れスイッチ」が標準装備されているんです。知らないと損する使い方を1分で解説します。\n\n※車種やグレードによって装備の有無が異なります。\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#車メンテナンス #冬ドライブ #サイドミラー #隠れ機能 #車雑学 #Meritor #Shorts",
+    "tags": ["車メンテナンス", "冬ドライブ", "サイドミラー", "隠れ機能", "車雑学", "Meritor", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.10,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "sm01_hook",
+      "badge": "冬の朝の視界トラブル",
+      "narration": "冬の朝、サイドミラーが凍ったり曇ったりして、後ろがまったく見えないことありませんか。実は、お湯もスクレーパーも使わず、ボタン1つで溶かす機能があるんです。",
+      "telop": "冬の朝「凍ったサイドミラー」を一瞬で溶かす！\n意外と知らない車の標準スイッチとは？",
+      "highlight": "ボタン1つで溶かす機能",
+      "visual_type": "hook_ice",
+      "image": "images/photo_ac_defogger_jp.jpg",
+      "video": "videos/flow_short_snow_pov_a.mp4",
+      "title_card": {
+        "eyebrow": "🪞 知らないと損する標準機能！",
+        "line1": "凍ったサイドミラーを",
+        "line2": "一瞬で溶かす裏ワザ",
+        "accent": "お湯・力任せは絶対NG！"
+      }
+    },
+    {
+      "id": "sm02_switch",
+      "badge": "リアガラスの電熱線と連動！",
+      "narration": "そのスイッチとは、後ろのガラスの曇りを取る「リアデフォッガー」です。多くの車では、このスイッチを押すだけでサイドミラー内蔵のヒーターも同時にオンになり、数ぶんで氷や水滴が消えます。",
+      "telop": "正解は「リアデフォッガー（後部ガラスの曇り取り）」！\n多くの車でサイドミラーヒーターも同時にONになる！",
+      "highlight": "「リアデフォッガー」",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_ac_defogger_jp.jpg",
+      "chart": {
+        "title": "サイドミラーの氷・曇り対策比較",
+        "subtitle": "ミラーのガラス割れ・モーター故障を防ぐには？",
+        "bars": [
+          { "label": "✅ リアデフォッガーを押す", "value": 96, "color": "#22c55e", "display": "安全＆視界クリア" },
+          { "label": "⚠️ 硬いヘラで無理やり削る", "value": 30, "color": "#f59e0b", "display": "傷・角度ズレの元" },
+          { "label": "⚠️ 熱湯を直接かける", "value": 10, "color": "#ef4444", "display": "ガラス割れ・再凍結" }
+        ]
+      }
+    },
+    {
+      "id": "sm03_points",
+      "badge": "使うときの3つの注意点",
+      "narration": "ただしミラーに傷をつけないよう、硬いもので削るのはエヌジー。また、車種によっては別スイッチの場合や非搭載のグレードもあるため、自分の車のマークを確認しておきましょう。",
+      "telop": "ミラーヒーター活用のポイント3選！\n① 扇形マークと四角マークの違いを確認 ② 自動オフ後も再確認",
+      "highlight": "自分の車のマークを確認",
+      "visual_type": "summer_pros",
+      "image": "images/photo_snow_windshield_jp.jpg",
+      "points": [
+        "① 四角い枠に波線の「リアデフォッガー」を押すと連動する車種が多い",
+        "② 一部の車種ではドアミラー調整スイッチ付近に専用ボタンがある",
+        "③ ヒーター搭載車に親水フィルムを貼る場合は耐熱対応かを要確認"
+      ]
+    },
+    {
+      "id": "sm04_outro",
+      "badge": "まとめ・冬もクリアな後方視界",
+      "narration": "後方確認の視界がクリアなら、冬の車線変更や駐車も安心です。安全で快適なカーライフを！高評価とチャンネル登録もお願いします。",
+      "telop": "リアデフォッガー連動で冬の朝も視界クリア！\n高評価＆チャンネル登録よろしくお願いします！",
+      "highlight": "高評価＆チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/tire_safe_drive.jpg"
+    }
+  ]
+}
