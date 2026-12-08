@@ -194,26 +194,39 @@ const LongThumbnail16x9: React.FC<{ timeline: TimelineData }> = ({ timeline }) =
           </div>
         </div>
 
-        <div
-          style={{
-            display: 'flex',
-            alignItems: 'center',
-            gap: 18,
-            padding: '12px 32px 12px 16px',
-            borderRadius: 999,
-            backgroundColor: 'rgba(5,8,18,0.94)',
-            border: '4px solid #a3e635',
-            boxShadow: '0 0 24px rgba(163,230,53,0.5)',
-          }}
-        >
-          <Img
-            src={staticFile('images/meritor_dog_icon.jpg')}
-            style={{ width: 84, height: 84, borderRadius: '50%', objectFit: 'cover' }}
-          />
-          <span style={{ color: '#ffffff', fontSize: 42, fontWeight: 900 }}>
-            Meritor 構造解説
-          </span>
-        </div>
+        {(() => {
+          const isSpace = Boolean(
+            timeline.meta.series_header?.includes('宇宙') ||
+              timeline.meta.series_header?.includes('科学') ||
+              timeline.meta.id.startsWith('sp')
+          );
+          return (
+            <div
+              style={{
+                display: 'flex',
+                alignItems: 'center',
+                gap: 18,
+                padding: '12px 32px 12px 16px',
+                borderRadius: 999,
+                backgroundColor: 'rgba(5,8,18,0.94)',
+                border: isSpace ? '4px solid #a855f7' : '4px solid #a3e635',
+                boxShadow: isSpace
+                  ? '0 0 24px rgba(168,85,247,0.55)'
+                  : '0 0 24px rgba(163,230,53,0.5)',
+              }}
+            >
+              <Img
+                src={staticFile(
+                  isSpace ? 'images/space/space_lab_icon.jpg' : 'images/meritor_dog_icon.jpg'
+                )}
+                style={{ width: 84, height: 84, borderRadius: '50%', objectFit: 'cover' }}
+              />
+              <span style={{ color: '#ffffff', fontSize: 42, fontWeight: 900 }}>
+                {isSpace ? '1分宇宙・科学ラボ 特集' : 'Meritor 構造解説'}
+              </span>
+            </div>
+          );
+        })()}
       </div>
     </AbsoluteFill>
   );
@@ -922,7 +935,10 @@ export const LongVideo: React.FC<Props> = ({ timeline }) => {
               fontWeight: 900,
             }}
           >
-            {currentScene?.badge || 'Meritor 完全解説'}
+            {currentScene?.badge ||
+              (timeline.meta.series_header?.includes('宇宙') || timeline.meta.id.startsWith('sp')
+                ? '1分宇宙・科学ラボ'
+                : 'Meritor 完全解説')}
           </div>
 
           <div
@@ -936,15 +952,22 @@ export const LongVideo: React.FC<Props> = ({ timeline }) => {
               padding: '8px 20px 8px 10px',
               borderRadius: 999,
               backgroundColor: 'rgba(15,23,42,0.9)',
-              border: '2px solid rgba(251,191,36,0.7)',
+              border:
+                timeline.meta.series_header?.includes('宇宙') || timeline.meta.id.startsWith('sp')
+                  ? '2px solid rgba(168,85,247,0.78)'
+                  : '2px solid rgba(251,191,36,0.7)',
             }}
           >
             <Img
-              src={staticFile('images/meritor_dog_icon.jpg')}
+              src={staticFile(
+                timeline.meta.series_header?.includes('宇宙') || timeline.meta.id.startsWith('sp')
+                  ? 'images/space/space_lab_icon.jpg'
+                  : 'images/meritor_dog_icon.jpg'
+              )}
               style={{ width: 44, height: 44, borderRadius: '50%', objectFit: 'cover' }}
             />
             <span style={{ color: '#f8fafc', fontSize: 24, fontWeight: 900 }}>
-              Meritor
+              {timeline.meta.series_header || 'Meritor'}
             </span>
           </div>
         </>
