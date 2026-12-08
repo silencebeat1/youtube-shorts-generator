@@ -1,0 +1,81 @@
+{
+  "video_meta": {
+    "id": "ai14_ai_meeting_minutes_10sec",
+    "series_header": "1分AI速報ラボ",
+    "title": "【残業ゼロへ】会議の議事録を「10秒」で終わらせる！AIコピペ整理術を1分解説 #AI活用 #仕事術 #Shorts",
+    "description": "会議が終わったあとの議事録作成に30分〜1時間かけていませんか？\n文字起こしデータをそのままAIに投げて「決定事項・担当者・期限」の3点だけを10秒で抜き出すプロンプト術を1分で解説します！\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:剣崎雌雄\n\n#生成AI #議事録 #仕事術 #残業削減 #1分AI速報ラボ #Shorts",
+    "tags": ["生成AI", "議事録", "仕事術", "残業削減", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 21,
+    "speaker_name": "剣崎雌雄",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "ai14_hook",
+      "badge": "会議後の面倒な作業をゼロに",
+      "narration": "1ぷんAI速報ラボ！会議が終わったあと、メモを見返して議事録をまとめるのに30ぷんもかけていませんか？実はAIに投げるだけで、たった10びょうで完璧に終わります。",
+      "telop": "会議の議事録づくりに30分かけていませんか？\nAIで「10秒」で終わらせるコピペ整理術を1分解説！",
+      "highlight": "「10秒」で終わらせる",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_daily_flow.jpg",
+      "video": "videos/flow_ai_tasks.mp4",
+      "title_card": {
+        "eyebrow": "📝 残業を減らすAI仕事術",
+        "line1": "会議の議事録を",
+        "line2": "10秒で終わらせる方法",
+        "accent": "決定事項と担当者を即抽出！"
+      }
+    },
+    {
+      "id": "ai14_chart",
+      "badge": "ただ「要約して」はNG！",
+      "narration": "コツは「要約して」と頼まないこと。ただ要約すると誰が何をやるかが抜けます。「決定事項・宿題・担当者・期限」の4列の表にさせて、未定の項目は「未定」と書かせるのがポイントです。",
+      "telop": "「要約して」だけはNG！\n「決定事項・ネクストアクション・担当者・期限」の表にさせる！",
+      "highlight": "決定事項・担当者・期限の表",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_daily_flow.jpg",
+      "chart": {
+        "title": "議事録作成にかかる時間（1時間会議あたり）",
+        "subtitle": "音声文字起こし＋構造化プロンプトで圧倒的に時短",
+        "bars": [
+          { "label": "手作業でメモを見返して清書", "value": 90, "max": 100, "display": "約30〜45分", "color": "#ef4444" },
+          { "label": "AIに構造化させて微調整のみ", "value": 15, "max": 100, "display": "約1〜3分！", "color": "#22d3ee" }
+        ]
+      }
+    },
+    {
+      "id": "ai14_tips",
+      "badge": "そのまま使える議事録プロンプト",
+      "narration": "さらに最後に「この議事録から漏れている決定事項や、曖昧なまま終わった論点も3つ挙げて」と付け加えれば、会議の抜け漏れ防止までAIが自動でやってくれます。",
+      "telop": "① 文字起こし（個人名・機密は伏せる）を貼る\n②「決定事項・担当者・期限の表」＋「曖昧な論点」を出力！",
+      "highlight": "曖昧な論点も自動抽出",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "points": [
+        "① 社内の機密情報や個人名は伏せ字にしてからAIに入力する",
+        "② 「①決定事項 ②ネクストアクション（担当者・期限）の表にまとめて」",
+        "③ 「決めきれず保留になった論点も最後に箇条書きで出して」"
+      ]
+    },
+    {
+      "id": "ai14_outro",
+      "badge": "最新AI活用術を毎日お届け",
+      "narration": "これだけで会議のあとの疲労感が激減します！最新AIの時短テクを毎日お届けしていますので、高評価とチャンネル登録よろしくお願いします！",
+      "telop": "会議後の疲労感をAIでゼロにしよう！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_daily_flow.jpg"
+    }
+  ]
+}
