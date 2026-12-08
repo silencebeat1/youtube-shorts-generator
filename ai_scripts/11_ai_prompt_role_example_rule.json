@@ -1,0 +1,82 @@
+{
+  "video_meta": {
+    "id": "ai11_prompt_3elements_magic",
+    "series_header": "1分AI速報ラボ",
+    "title": "【AIの回答が別次元に】誰でも1分で使える「プロンプト黄金の3要素」とは？ #AI活用 #仕事効率化 #Shorts",
+    "description": "「AIに頼んでも、なんだか浅い当たり障りのない回答しか返ってこない…」そんな悩みを一瞬で解決する「プロンプト黄金の3要素（役割・前提条件・出力形式）」を1分でわかりやすく解説します！\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:剣崎雌雄\n\n#生成AI #プロンプト #ChatGPT #仕事効率化 #1分AI速報ラボ #Shorts",
+    "tags": ["生成AI", "プロンプト", "ChatGPT", "仕事効率化", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 21,
+    "speaker_name": "剣崎雌雄",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "ai11_hook",
+      "badge": "AIが急に賢くなるコツ",
+      "narration": "1ぷんAI速報ラボ！AIに質問しても「なんだか浅い回答しか返ってこない」と感じていませんか？実はたった3つの要素を足すだけで、プロの回答に激変します。",
+      "telop": "AIの回答が浅い原因は「聞き方」にあった！？\nたった3つ足すだけでプロ品質になる黄金プロンプト！",
+      "highlight": "たった3つ足すだけ",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai_tasks.mp4",
+      "title_card": {
+        "eyebrow": "✨ 1分で劇的レベルアップ",
+        "line1": "AIの回答が変わる",
+        "line2": "黄金のプロンプト3要素",
+        "accent": "今日からコピペで使える！"
+      }
+    },
+    {
+      "id": "ai11_chart",
+      "badge": "指示の出し方で精度が激変",
+      "narration": "その3要素とは「役割・前提・出力形式」です。ただ「企画を考えて」ではなく「あなたはプロの編集者です。30代向けに、表形式で5案出して」と伝えるだけで、修正の手間が一気に消えます。",
+      "telop": "黄金の3要素＝「①役割・②前提ターゲット・③出力形式」！\n曖昧な丸投げをやめるだけで修正の手間が激減する",
+      "highlight": "役割・前提・出力形式",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "chart": {
+        "title": "プロンプトの書き方による出力の満足度",
+        "subtitle": "3要素を揃えるだけで1発で使える回答が出やすくなる",
+        "bars": [
+          { "label": "丸投げ（例：企画考えて）", "value": 35, "max": 100, "display": "浅く一般的", "color": "#94a3b8" },
+          { "label": "役割＋ターゲットを指定", "value": 72, "max": 100, "display": "かなり実用的", "color": "#22d3ee" },
+          { "label": "役割＋前提＋出力形式・例を指定", "value": 95, "max": 100, "display": "そのまま使える！", "color": "#c084fc" }
+        ]
+      }
+    },
+    {
+      "id": "ai11_tips",
+      "badge": "そのまま使えるテンプレート",
+      "narration": "さらに強いのが「理想の具体例を1つ見せる」こと。過去のメールや文章を1つ貼って「このトーンに合わせて」と添えれば、あなた専用の文章を1発で書いてくれます。",
+      "telop": "①「あなたは〇〇のプロ」②「誰向け・何文字で」\n③「箇条書き／表形式で」＋理想の例を1つ添える！",
+      "highlight": "理想の例を1つ添える",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_daily_flow.jpg",
+      "points": [
+        "【役割】あなたは経験豊富な〇〇の専門家です",
+        "【前提】初心者向けに、専門用語を使わず300字以内で",
+        "【形式】結論→理由→具体例の順で箇条書きにして"
+      ]
+    },
+    {
+      "id": "ai11_outro",
+      "badge": "最新AI活用術を毎日お届け",
+      "narration": "まずは次の質問から「役割と形式」を1行足してみてください！この動画が役立ったかたは、高評価とチャンネル登録よろしくお願いします！",
+      "telop": "まずは「役割＋出力形式」の1行を足してみよう！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg"
+    }
+  ]
+}
