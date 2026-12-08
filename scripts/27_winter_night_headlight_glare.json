@@ -1,0 +1,80 @@
+{
+  "video_meta": {
+    "id": "sc27_winter_night_headlight_glare",
+    "title": "冬の夜道「対向車のライトが眩しすぎる」とき絶対にやってはいけない見方とは？ #Shorts",
+    "description": "冬の夜は日没が早く、濡れた路面やLEDヘッドライトの反射で対向車が異常に眩しく感じることがあります。\nこのとき、人間の本能でやってしまいがちな危険な視線の向け方と、一瞬で安全にやり過ごすコツを1分で解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#安全運転 #夜道 #ヘッドライト #幻惑 #車雑学 #Meritor #Shorts",
+    "tags": ["安全運転", "夜道", "ヘッドライト", "幻惑", "車雑学", "Meritor", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.10,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "ng01_hook",
+      "badge": "冬の夜道の危険な眩しさ",
+      "narration": "冬の夜道で対向車のライトが眩しすぎるとき、つい光を見てしまっていませんか。それ、一瞬で目がくらんで歩行者を見落とす危険な現象につながるんです。",
+      "telop": "対向車のライトが眩しすぎるとき「光を見る」のは危険！\n目がくらむ『幻惑』から身を守る正しい視線のコツ",
+      "highlight": "「光を見る」のは危険",
+      "visual_type": "hook_ice",
+      "image": "images/photo_led_headlight_snow_jp.jpg",
+      "video": "videos/flow_long_night_highway.mp4",
+      "title_card": {
+        "eyebrow": "🌙 夜の安全運転ワザ！",
+        "line1": "対向車のライトが眩しい",
+        "line2": "絶対NGな見方とは？",
+        "accent": "歩行者を見落とさない視線術"
+      }
+    },
+    {
+      "id": "ng02_gaze",
+      "badge": "ライトを直視すると数秒間真っ白に",
+      "narration": "強い光を直視すると、通り過ぎたあとも数びょうかん視界が真っ白になる「グレア現象」が起きます。正解は、対向車のライトから視線をそらし、自分の車線の「左側の白線」を見ることです。",
+      "telop": "強い光を直視すると数秒間視界が真っ白に！\n正解は「自分の車線の左側（路肩の白線）」へ視線を逃がす",
+      "highlight": "「左側の白線」へ視線を逃がす",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_led_headlight_snow_jp.jpg",
+      "chart": {
+        "title": "眩しい対向車が来たときの視線の安全性",
+        "subtitle": "「見た方向にハンドルが寄る」癖も防げる",
+        "bars": [
+          { "label": "✅ 左側の白線・路肩を見る", "value": 95, "color": "#22c55e", "display": "車線維持＆幻惑防止" },
+          { "label": "⚠️ 眩しいライトを直視する", "value": 15, "color": "#ef4444", "display": "数秒間ほぼ盲目状態" }
+        ]
+      }
+    },
+    {
+      "id": "ng03_points",
+      "badge": "眩しさを倍増させるガラスの汚れ",
+      "narration": "さらに見落としがちなのが、フロントガラスの「内側の曇りと汚れ」。手垢やホコリが付いていると光が乱反射して何ばいも眩しくなるため、内側をマイクロファイバーで拭くだけで劇的に見やすくなります。",
+      "telop": "実はフロントガラス「内側」の汚れが乱反射の原因！\n内窓を拭くだけで夜道の対向車の眩しさが劇的に軽減",
+      "highlight": "「内側」の汚れが乱反射の原因",
+      "visual_type": "summer_pros",
+      "image": "images/headlight_snow_film_compare.jpg",
+      "points": [
+        "① 対向車が来たら「左前方の白線」を見て車線位置をキープ",
+        "② フロントガラスの「内側」を定期的に拭いて乱反射をカット",
+        "③ 雨や雪の夜はスピードを落とし、蒸発現象にも注意する"
+      ]
+    },
+    {
+      "id": "ng04_outro",
+      "badge": "まとめ・視線を左へ＆内窓清掃",
+      "narration": "「左の白線を見る」と「内窓を拭く」。この2つだけで夜の運転がぐっと楽になります。安全で快適なカーライフを！高評価とチャンネル登録もお願いします。",
+      "telop": "「左の白線を見る＆内窓を拭く」で夜道が安心に！\n高評価＆チャンネル登録よろしくお願いします！",
+      "highlight": "高評価＆チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/tire_safe_drive.jpg"
+    }
+  ]
+}
