@@ -1,0 +1,78 @@
+{
+  "video_meta": {
+    "id": "sp09_time_slows_in_space_relativity",
+    "series_header": "宇宙・科学ラボ",
+    "title": "実はスマホのGPSも使ってる！「宇宙に行くと時間が遅れる」SFみたいな本当の話 #宇宙 #相対性理論 #Shorts",
+    "description": "映画『インターステラー』のように、宇宙へ行く速さや重力の違いによって時間の進み方が変わるのはSFではなく紛れもない現実です。\n実は私たちのスマホの地図アプリも、この「相対性理論」の補正なしには使えない理由を1分で解説します。\n\n【出典・参考文献】\n・Albert Einstein (1905/1915) 特殊・一般相対性理論\n・Neil Ashby \"Relativity in the Global Positioning System\" (Living Reviews in Relativity)\n\n▼ 音声クレジット：VOICEVOX:玄野武宏\n\n#宇宙 #相対性理論 #GPS #科学 #雑学 #宇宙科学ラボ #Shorts",
+    "tags": ["宇宙", "相対性理論", "GPS", "科学", "雑学", "宇宙科学ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 11,
+    "speaker_name": "玄野武宏",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.10,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.10,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "sp09_hook",
+      "badge": "時間は絶対ではない！",
+      "narration": "宇宙に行くと時間の進みかたが変わる。これ、SF映画の話ではなく、なんとあなたのスマホの地図アプリでも毎日使われている現実の物理法則なんです。",
+      "telop": "宇宙で時間の進み方が変わるのはSFじゃない！\n実はあなたの「スマホのGPS」も毎日その補正を使っている",
+      "highlight": "「スマホのGPS」も毎日使用",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_spaceship.jpg",
+      "video": "videos/flow_sp_quantum_particles.mp4",
+      "title_card": {
+        "eyebrow": "⏱️ 宇宙・科学ラボ",
+        "line1": "宇宙に行くと時間がズレる",
+        "line2": "身近すぎる証拠とは？",
+        "accent": "相対性理論とスマホのGPS"
+      }
+    },
+    {
+      "id": "sp09_theory",
+      "badge": "時間がズレる2つのルール",
+      "narration": "アインシュタインの相対性理論によると、2つのルールがあります。ひとつは「速く動くほど時間は遅くなる」。もうひとつは「重力が強い場所ほど時間は遅くなる」という法則です。",
+      "telop": "相対性理論の2大ルール：\n① 速く動くほど時間は遅れる ② 重力が強いほど時間は遅れる",
+      "highlight": "速さ・重力で時間が遅れる",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_blackhole.jpg",
+      "video": "videos/flow_sp03_blackhole.mp4",
+      "stat_badge": {
+        "label": "国際宇宙ステーション（ISS）の飛行士",
+        "value": "約半年滞在で地上より約0.005秒若い！"
+      }
+    },
+    {
+      "id": "sp09_gps",
+      "badge": "GPS衛星は1日38マイクロ秒ズレる",
+      "narration": "上空約2万キロを飛ぶGPS衛星は、速さで時間が遅れる一方、重力が弱いため時間が速く進み、差し引き1にち38マイクロびょう進みます。もし補正しないと位置が1にちで10キロ以上も狂うのです。",
+      "telop": "GPS衛星は地上より「1日38マイクロ秒」時計が進む！\n相対性理論の補正なしでは、1日で位置が10km以上ズレる！",
+      "highlight": "1日で位置が10km以上ズレる",
+      "visual_type": "summer_pros",
+      "image": "images/space/bg_space_spaceship.jpg",
+      "points": [
+        "① 高速移動（時速約1.4万km）で時計が「1日7マイクロ秒遅れる」",
+        "② 上空で地球の重力が弱く時計が「1日45マイクロ秒進む」",
+        "③ 合計＋38マイクロ秒を常に補正するからカーナビが正確に動く！"
+      ]
+    },
+    {
+      "id": "sp09_outro",
+      "badge": "まとめ・スマホの中に宇宙物理学",
+      "narration": "毎日の地図アプリの裏で、アインシュタインの理論が働いていると思うとロマンがありますよね。面白かったかたは、高評価とチャンネル登録をお願いします。",
+      "telop": "スマホの地図アプリは相対性理論の結晶！\n高評価＆チャンネル登録で、科学の面白さをお届け！",
+      "highlight": "高評価＆チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg"
+    }
+  ]
+}
