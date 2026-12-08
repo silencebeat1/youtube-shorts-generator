@@ -1,0 +1,78 @@
+{
+  "video_meta": {
+    "id": "sp10_neutron_star_density_shock",
+    "series_header": "宇宙・科学ラボ",
+    "title": "スプーン1杯で「数億トン」！？宇宙一ヤバい高密度天体『中性子星』の正体 #宇宙 #科学 #Shorts",
+    "description": "ブラックホールの手前で踏みとどまった星が姿を変える、宇宙で最も硬く、最も重い高密度天体「中性子星」。\n直径わずか20kmなのに太陽より重い、想像を絶するその正体を1分で解説します。\n\n【出典・参考文献】\n・NASA Goddard Space Flight Center \"Neutron Stars\"\n・ESA Science & Exploration \"Pulsars and Neutron Stars\"\n\n▼ 音声クレジット：VOICEVOX:玄野武宏\n\n#宇宙 #中性子星 #科学 #雑学 #天文学 #宇宙科学ラボ #Shorts",
+    "tags": ["宇宙", "中性子星", "科学", "雑学", "天文学", "宇宙科学ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 11,
+    "speaker_name": "玄野武宏",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.10,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.10,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "sp10_hook",
+      "badge": "宇宙一の高密度モンスター",
+      "narration": "もしティースプーンいっぱいすくっただけで、重さが数億トンにもなる物体が宇宙にあるとしたら、信じられますか。その名は「ちゅうせいしせい」です。",
+      "telop": "ティースプーン1杯で「数億トン〜数十億トン」！？\n宇宙一の高密度天体『中性子星』のヤバすぎる正体",
+      "highlight": "ティースプーン1杯で数億トン",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_blackhole.jpg",
+      "video": "videos/flow_sp_solar_flare.mp4",
+      "title_card": {
+        "eyebrow": "💫 宇宙・科学ラボ",
+        "line1": "スプーン1杯で数億トン",
+        "line2": "中性子星のヤバい正体",
+        "accent": "直径20kmに太陽の質量を圧縮！"
+      }
+    },
+    {
+      "id": "sp10_how",
+      "badge": "原子のスキマが消滅した星",
+      "narration": "ふだんの物質は原子の中がスカスカですが、巨大な星が超新星爆発を起こして自分の重力で押し潰されると、電子と陽子が合体してスキマのない「ちゅうせいし」のかたまりになります。",
+      "telop": "超新星爆発の圧力で原子のスキマが消滅！\n太陽より重い星が「東京23区ほどの直径約20km」にギュッと圧縮",
+      "highlight": "直径約20kmにギュッと圧縮",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp_quantum_particles.mp4",
+      "stat_badge": {
+        "label": "中性子星のサイズと重さ",
+        "value": "直径 約20km × 太陽の1.4〜2倍の質量"
+      }
+    },
+    {
+      "id": "sp10_extreme",
+      "badge": "重力も回転スピードも異常レベル",
+      "narration": "その結果、角砂糖サイズでエベレスト山なみの重さに。しかもフィギュアスケートのスピンのように縮んで回転が速くなり、1びょう間に700かい以上も回転する個体まで見つかっています。",
+      "telop": "① 角砂糖サイズで数億〜数十億トン（エベレスト並み）\n② 表面重力は地球の約2,000億倍 ③ 1秒に700回転超も存在！",
+      "highlight": "1秒に700回転超",
+      "visual_type": "summer_pros",
+      "image": "images/space/bg_space_blackhole.jpg",
+      "points": [
+        "角砂糖1個分で地球上の全人類の合計体重すら軽く上回る重さ",
+        "1秒に何百回転もしながら電波を放つ「パルサー」は宇宙の灯台",
+        "中性子星どうしが衝突すると、金やプラチナなどの重い元素が誕生！"
+      ]
+    },
+    {
+      "id": "sp10_outro",
+      "badge": "まとめ・金やプラチナのふるさと",
+      "narration": "なんと指輪の金やプラチナも、中性子星の衝突から生まれたと考えられています。宇宙のロマンを感じたかたは、ぜひ高評価とチャンネル登録をお願いします。",
+      "telop": "金やプラチナも中性子星の衝突から誕生！\n高評価＆チャンネル登録で、宇宙の雑学をお届け！",
+      "highlight": "高評価＆チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg"
+    }
+  ]
+}
