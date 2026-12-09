@@ -184,6 +184,58 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader }) => {
         </>
       )}
 
+      {/* 3D奥行き（パララックス）手前レイヤー（透過PNG等） */}
+      {scene.foreground_image && !isSquareDiagram && (() => {
+        const p = Math.min(1, frame / Math.max(1, scene.duration_frames));
+        const motion = scene.foreground_motion || 'approach';
+        const fgScale =
+          motion === 'approach'
+            ? interpolate(p, [0, 1], [0.88, 1.15])
+            : interpolate(p, [0, 1], [0.96, 1.06]);
+        const fgX =
+          motion === 'drift_right'
+            ? interpolate(p, [0, 1], [-44, 44])
+            : motion === 'drift_left'
+              ? interpolate(p, [0, 1], [44, -44])
+              : Math.sin(frame * 0.04) * 10;
+        const fgY =
+          motion === 'float'
+            ? Math.sin(frame * 0.065) * 24
+            : interpolate(p, [0, 1], [16, -18]) + Math.sin(frame * 0.05) * 10;
+        const rotY =
+          motion === 'approach'
+            ? interpolate(p, [0, 1], [-7, 7])
+            : Math.sin(frame * 0.045) * 5;
+        const rotX = interpolate(p, [0, 1], [5, -3]);
+        return (
+          <div
+            style={{
+              position: 'absolute',
+              top: 320,
+              left: 0,
+              right: 0,
+              display: 'flex',
+              justifyContent: 'center',
+              alignItems: 'center',
+              pointerEvents: 'none',
+              perspective: 1200,
+              zIndex: 2,
+            }}
+          >
+            <Img
+              src={staticFile(scene.foreground_image)}
+              style={{
+                width: '92%',
+                maxHeight: 740,
+                objectFit: 'contain',
+                transform: `perspective(1200px) translate3d(${fgX}px, ${fgY}px, 0) scale(${fgScale}) rotateY(${rotY}deg) rotateX(${rotX}deg)`,
+                filter: 'drop-shadow(0 28px 54px rgba(0, 0, 0, 0.9))',
+              }}
+            />
+          </div>
+        );
+      })()}
+
       {/* 上下グラデーション（文字の視認性向上） */}
       <div
         style={{
