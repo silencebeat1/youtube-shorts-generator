@@ -1,0 +1,26 @@
+name: Daily Watchdog & Auto-Retry
+
+on:
+  schedule:
+    # 毎日 22:30 JST (13:30 UTC) にその日の全チャンネル実行結果を点検し、失敗があれば自動再実行
+    - cron: '30 13 * * *'
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  watchdog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check today's runs and auto-retry failed workflows
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 check_and_retry_workflows.py --retry --max-retries 1
