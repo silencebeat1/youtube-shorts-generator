@@ -899,16 +899,52 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
         src={staticFile(poseImg)}
         style={{
           position: 'absolute',
-          bottom: 430,
+          bottom: stage === 'solved' ? 530 : 430,
           right: isCenteredChar ? 210 : 12,
-          width: isCenteredChar ? 640 : 500,
-          height: isCenteredChar ? 880 : 780,
+          width: isCenteredChar ? (stage === 'solved' ? 580 : 640) : 500,
+          height: isCenteredChar ? (stage === 'solved' ? 780 : 880) : 780,
           objectFit: 'contain',
           transform: `translateY(${breathe}px) scale(${0.92 + 0.08 * charPop})`,
           filter: 'drop-shadow(0 18px 28px rgba(0,0,0,0.75))',
           zIndex: 15,
         }}
       />
+
+      {/* 高評価・チャンネル登録 CTA ボタン（解決・エンディングシーン） */}
+      {(stage === 'solved' || scene.visual_type === 'outro_cta') && (
+        <div
+          style={{
+            position: 'absolute',
+            left: 36,
+            right: 136,
+            bottom: 685,
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+            gap: 10,
+            zIndex: 32,
+            transform: `scale(${charPop * (1 + Math.sin(frame * 0.2) * 0.03)})`,
+          }}
+        >
+          <div
+            style={{
+              padding: '18px 36px',
+              borderRadius: 999,
+              background: 'linear-gradient(90deg, #dc2626 0%, #ef4444 55%, #f59e0b 100%)',
+              border: '4px solid #fef08a',
+              color: '#ffffff',
+              fontSize: 36,
+              fontWeight: 900,
+              letterSpacing: 1,
+              boxShadow: '0 14px 34px rgba(220, 38, 38, 0.55), 0 4px 14px rgba(0,0,0,0.85)',
+              textShadow: '0 3px 8px rgba(0,0,0,0.75)',
+              whiteSpace: 'nowrap',
+            }}
+          >
+            🔔 チャンネル登録・👍 高評価よろしく！
+          </div>
+        </div>
+      )}
 
       {/* 音声リズム波形バー（シンキングタイム以外の会話中に表示） */}
       {stage !== 'countdown' && <VoiceWaveBar accent="#facc15" bottom={474} />}
