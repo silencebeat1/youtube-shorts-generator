@@ -622,6 +622,31 @@ const SpaceThumbnailCover: React.FC<{
         />
       )}
 
+      {scene.foreground_image && (
+        <div
+          style={{
+            position: 'absolute',
+            top: 340,
+            left: 0,
+            right: 0,
+            display: 'flex',
+            justifyContent: 'center',
+            pointerEvents: 'none',
+          }}
+        >
+          <Img
+            src={staticFile(scene.foreground_image)}
+            style={{
+              width: '92%',
+              maxHeight: 740,
+              objectFit: 'contain',
+              transform: `scale(${zoom * 1.04})`,
+              filter: 'drop-shadow(0 24px 48px rgba(0, 0, 0, 0.9))',
+            }}
+          />
+        </div>
+      )}
+
       <div
         style={{
           position: 'absolute',
