@@ -1,0 +1,80 @@
+{
+  "video_meta": {
+    "id": "sp11_saturn_rings_disappearing",
+    "series_header": "宇宙・科学ラボ",
+    "title": "実はあと数億年で消える！？「土星の輪」が消滅している衝撃の理由を1分解説 #宇宙 #土星 #Shorts",
+    "description": "美しい氷のリングで知られる「土星」ですが、実はその象徴ともいえる輪が、今この瞬間も猛スピードで消え続けていることをご存じですか？\nNASAの探査機カッシーニの観測で判明した「リング・レイン（輪の雨）」の正体と、土星の輪が消滅するまでのタイムラインを1分で解説します。\n\n【出典・参考文献】\n・NASA / JPL \"Ring Rain\" (Cassini Mission & Keck Observatory / Icarus 2018)\n・James O'Donoghue et al. (2018) \"Observations of the chemical and thermal response of 'ring rain' on Saturn's ionosphere\"\n\n▼ 音声クレジット：VOICEVOX:玄野武宏\n\n#宇宙 #土星 #科学 #雑学 #NASA #宇宙科学ラボ #Shorts",
+    "tags": ["宇宙", "土星", "科学", "雑学", "NASA", "宇宙科学ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 11,
+    "speaker_name": "玄野武宏",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.10,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.10,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "sp11_hook",
+      "badge": "土星の輪が消え続けている！？",
+      "narration": "太陽系で一番美しい星、土星。実はあの象徴的な「土星の輪」が、今この瞬間もものすごい勢いで消え続けているって知っていましたか。",
+      "telop": "太陽系で最も美しい「土星の輪」が消えている！？\nあと数億年で輪が完全に消滅する衝撃の理由とは",
+      "highlight": "「土星の輪」が消えている",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_saturn_nebula.jpg",
+      "foreground_image": "images/space/fg_saturn_rings.png",
+      "foreground_motion": "approach",
+      "title_card": {
+        "eyebrow": "🪐 宇宙・科学ラボ",
+        "line1": "あと数億年で消滅！？",
+        "line2": "土星の輪が消える理由",
+        "accent": "毎秒10トンが消えている！"
+      }
+    },
+    {
+      "id": "sp11_rain",
+      "badge": "毎秒10トン！リング・レインの正体",
+      "narration": "NASAの探査機カッシーニの観測で判明したのは、輪を作る氷の粒が、土星の強い重力と磁力に引かれて「氷の雨」となって土星本体へ降り注いでいるという事実です。",
+      "telop": "原因は「リング・レイン（輪の雨）」！\n氷の粒が土星の重力・磁力に引かれて本体へ落下中",
+      "highlight": "「リング・レイン（輪の雨）」",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_saturn_nebula.jpg",
+      "foreground_image": "images/space/fg_saturn_rings.png",
+      "foreground_motion": "float",
+      "stat_badge": {
+        "label": "土星に降り注ぐ「輪の雨」の量",
+        "value": "約 30分で五輪プール1杯分（毎秒数〜10トン）"
+      }
+    },
+    {
+      "id": "sp11_timeline",
+      "badge": "実は輪は「最近の風景」だった",
+      "narration": "その量は30ぷんでオリンピック用プール1ぱい分。およそ1億年から3億ねんで輪は消えると予測されています。実は土星の長い歴史から見れば、今の美しい輪を見られること自体が超レアな奇跡のタイミングなのです。",
+      "telop": "あと約1億〜3億年で土星の輪は完全に消滅と予測！\n今私たちが土星の輪を見られるのは宇宙史の超レアな奇跡",
+      "highlight": "約1億〜3億年で完全に消滅",
+      "visual_type": "summer_pros",
+      "image": "images/space/bg_space_saturn_nebula.jpg",
+      "points": [
+        "① 輪の誕生は恐竜がいた約1億年〜数億年前という説も有力",
+        "② 毎秒数トン〜10トンもの氷が「リング・レイン」として落下中",
+        "③ 将来は木星や天王星のように、ほぼ輪のない姿に戻る可能性大"
+      ]
+    },
+    {
+      "id": "sp11_outro",
+      "badge": "まとめ・今だけの土星の姿",
+      "narration": "次に夜空や写真で土星を見たら、「今だけの限定の姿」を思い出してみてください。面白かったかたは、ぜひ高評価とチャンネル登録をお願いします。",
+      "telop": "今の美しい土星は「宇宙史の期間限定」の姿！\n高評価＆チャンネル登録で、宇宙の雑学をお届け！",
+      "highlight": "高評価＆チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_saturn_nebula.jpg"
+    }
+  ]
+}
