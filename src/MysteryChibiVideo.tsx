@@ -970,7 +970,7 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
 
 export const MysteryChibiVideo: React.FC<Props> = ({ timeline }) => {
   const frame = useCurrentFrame();
-  const { durationInFrames } = useVideoConfig();
+  const { fps, durationInFrames } = useVideoConfig();
   const isCoverActive = frame < COVER_FRAMES;
   const firstScene = timeline.scenes[0];
 
