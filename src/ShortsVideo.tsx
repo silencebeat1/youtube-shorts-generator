@@ -626,7 +626,7 @@ const SpaceThumbnailCover: React.FC<{
         <div
           style={{
             position: 'absolute',
-            top: 340,
+            top: 930,
             left: 0,
             right: 0,
             display: 'flex',
@@ -637,8 +637,8 @@ const SpaceThumbnailCover: React.FC<{
           <Img
             src={staticFile(scene.foreground_image)}
             style={{
-              width: '92%',
-              maxHeight: 740,
+              width: '84%',
+              maxHeight: 520,
               objectFit: 'contain',
               transform: `scale(${zoom * 1.04})`,
               filter: 'drop-shadow(0 24px 48px rgba(0, 0, 0, 0.9))',
@@ -836,6 +836,7 @@ const TelopOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
             letterSpacing: 1.5,
             fontFamily: FONT_FAMILY,
             boxShadow: '0 8px 24px rgba(0, 0, 0, 0.45)',
+            zIndex: 40,
           }}
         >
           {scene.badge}
@@ -854,6 +855,7 @@ const TelopOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
           alignItems: 'center',
           transform: `scale(${interpolate(pop, [0, 1], [1.22, 1])})`,
           opacity: interpolate(pop, [0, 1], [0, 1]),
+          zIndex: 40,
         }}
       >
         <div
