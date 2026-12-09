@@ -26,6 +26,7 @@
     "scripts/21_car_wash_winter_salt.json",
     "scripts/22_tire_puncture_repair_kit.json",
     "scripts/23_winter_tire_chain_rules.json",
-    "scripts/24_frozen_door_lock_ng.json"
+    "scripts/24_frozen_door_lock_ng.json",
+    "scripts/25_winter_sidemirror_heater_trick.json"
   ]
 }
