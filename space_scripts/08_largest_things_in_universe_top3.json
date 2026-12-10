@@ -3,21 +3,28 @@
     "id": "sp08_largest_things_in_universe_top3",
     "series_header": "宇宙・科学ラボ",
     "title": "大きすぎて脳がバグる！宇宙で発見された「巨大すぎる天体・構造」TOP3 #宇宙 #雑学 #Shorts",
-    "description": "地球や太陽が砂粒のように見えてしまうほど、宇宙には桁違いの巨大さを持つ天体や構造が存在します！\n現在までに観測された宇宙の超巨大スケールTOP3を1分で紹介します。\n\n【出典・参考文献】\n・ESA / NASA: Stephenson 2-18・超大質量ブラックホール TON 618\n・Horváth et al. (2013): ヘルクレス座・かんむり座グレートウォール（Hercules–Corona Borealis Great Wall）\n\n▼ 音声クレジット：VOICEVOX:玄野武宏\n\n#宇宙 #雑学 #ブラックホール #宇宙科学ラボ #科学 #Shorts",
-    "tags": ["宇宙", "雑学", "ブラックホール", "宇宙科学ラボ", "科学", "Shorts"],
+    "description": "地球や太陽が砂粒のように見えてしまうほど、宇宙には桁違いの巨大さを持つ天体や構造が存在します！\n現在までに観測された宇宙の超巨大スケールTOP3を1分で紹介します。\n\n【出典・参考文献】\n・ESA / NASA: Stephenson 2-18・超大質量ブラックホール TON 618\n・Horváth et al. (2013): ヘルクレス座・かんむり座グレートウォール（Hercules–Corona Borealis Great Wall）\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #雑学 #ブラックホール #宇宙科学ラボ #科学 #Shorts",
+    "tags": [
+      "宇宙",
+      "雑学",
+      "ブラックホール",
+      "宇宙科学ラボ",
+      "科学",
+      "Shorts"
+    ],
     "fps": 30,
     "width": 1080,
     "height": 1920
   },
   "voicevox_config": {
-    "speaker_id": 11,
-    "speaker_name": "玄野武宏",
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
     "style_name": "ノーマル",
-    "speedScale": 1.20,
+    "speedScale": 1.2,
     "pitchScale": 0.0,
-    "intonationScale": 1.10,
+    "intonationScale": 1.1,
     "prePhonemeLength": 0.05,
-    "postPhonemeLength": 0.10,
+    "postPhonemeLength": 0.1,
     "padding_sec": 0.16
   },
   "scenes": [
@@ -47,7 +54,11 @@
       "image": "images/space/bg_space_night_sky.jpg",
       "video": "videos/flow_sp_solar_flare.mp4",
       "rank_tabs": {
-        "items": ["第3位 巨大恒星", "第2位 超巨大BH", "第1位 ？？？"],
+        "items": [
+          "第3位 巨大恒星",
+          "第2位 超巨大BH",
+          "第1位 ？？？"
+        ],
         "active_index": 0
       },
       "stat_badge": {
@@ -65,7 +76,11 @@
       "image": "images/space/bg_space_blackhole.jpg",
       "video": "videos/flow_sp03_blackhole.mp4",
       "rank_tabs": {
-        "items": ["第3位 巨大恒星", "第2位 超巨大BH", "第1位 ？？？"],
+        "items": [
+          "第3位 巨大恒星",
+          "第2位 超巨大BH",
+          "第1位 ？？？"
+        ],
         "active_index": 1
       },
       "stat_badge": {
@@ -83,7 +98,11 @@
       "image": "images/space/bg_space_night_sky.jpg",
       "video": "videos/flow_sp04_galaxies.mp4",
       "rank_tabs": {
-        "items": ["第3位 巨大恒星", "第2位 超巨大BH", "第1位 100億光年の壁"],
+        "items": [
+          "第3位 巨大恒星",
+          "第2位 超巨大BH",
+          "第1位 100億光年の壁"
+        ],
         "active_index": 2
       },
       "stat_badge": {
