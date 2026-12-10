@@ -3,21 +3,29 @@
     "id": "sp10_neutron_star_density_shock",
     "series_header": "宇宙・科学ラボ",
     "title": "スプーン1杯で「数億トン」！？宇宙一ヤバい高密度天体『中性子星』の正体 #宇宙 #科学 #Shorts",
-    "description": "ブラックホールの手前で踏みとどまった星が姿を変える、宇宙で最も硬く、最も重い高密度天体「中性子星」。\n直径わずか20kmなのに太陽より重い、想像を絶するその正体を1分で解説します。\n\n【出典・参考文献】\n・NASA Goddard Space Flight Center \"Neutron Stars\"\n・ESA Science & Exploration \"Pulsars and Neutron Stars\"\n\n▼ 音声クレジット：VOICEVOX:玄野武宏\n\n#宇宙 #中性子星 #科学 #雑学 #天文学 #宇宙科学ラボ #Shorts",
-    "tags": ["宇宙", "中性子星", "科学", "雑学", "天文学", "宇宙科学ラボ", "Shorts"],
+    "description": "ブラックホールの手前で踏みとどまった星が姿を変える、宇宙で最も硬く、最も重い高密度天体「中性子星」。\n直径わずか20kmなのに太陽より重い、想像を絶するその正体を1分で解説します。\n\n【出典・参考文献】\n・NASA Goddard Space Flight Center \"Neutron Stars\"\n・ESA Science & Exploration \"Pulsars and Neutron Stars\"\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #中性子星 #科学 #雑学 #天文学 #宇宙科学ラボ #Shorts",
+    "tags": [
+      "宇宙",
+      "中性子星",
+      "科学",
+      "雑学",
+      "天文学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
     "fps": 30,
     "width": 1080,
     "height": 1920
   },
   "voicevox_config": {
-    "speaker_id": 11,
-    "speaker_name": "玄野武宏",
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
     "style_name": "ノーマル",
-    "speedScale": 1.20,
+    "speedScale": 1.2,
     "pitchScale": 0.0,
-    "intonationScale": 1.10,
+    "intonationScale": 1.1,
     "prePhonemeLength": 0.05,
-    "postPhonemeLength": 0.10,
+    "postPhonemeLength": 0.1,
     "padding_sec": 0.16
   },
   "scenes": [
