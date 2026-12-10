@@ -39,7 +39,7 @@
       "top_label": "地球 ↔ 月",
       "visual_type": "hook_ice",
       "image": "images/space/long_space_earth_voyager_16x9.jpg",
-      "video": "videos/flow_spl01_voyager.mp4",
+      "video": "videos/flow_sp07b_earth_moon.mp4",
       "diagram": "earth_moon_gap"
     },
     {
@@ -51,7 +51,7 @@
       "telop_style": "normal",
       "visual_type": "hook_ice",
       "image": "images/space/long_space_earth_voyager_16x9.jpg",
-      "video": "videos/flow_spl01_voyager.mp4"
+      "video": "videos/flow_sp07b_earth_moon.mp4"
     },
     {
       "id": "sp07b_03_distance",
@@ -63,7 +63,7 @@
       "top_label": "約38万4,400km",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_night_sky.jpg",
-      "video": "videos/flow_sp04_galaxies.mp4"
+      "video": "videos/flow_sp07b_earth_moon.mp4"
     },
     {
       "id": "sp07b_04_shock",
