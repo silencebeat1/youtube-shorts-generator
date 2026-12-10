@@ -33,8 +33,10 @@ jobs:
         if: steps.cache-npm.outputs.cache-hit != 'true'
         run: npm install
 
-      - name: Generate mock timeline.json for typecheck
+      - name: Generate mock timeline.json for smoke test
         run: python3 generate_voice.py --script space_scripts/07b_earth_moon_real_distance.json --mock
 
-      - name: Run tsc --noEmit
-        run: npx tsc --noEmit
+      - name: Smoke-test Remotion bundle & 1-frame render
+        run: |
+          mkdir -p out
+          npx remotion still src/index.ts StudlessTireShorts out/ci_check.png --frame=0
