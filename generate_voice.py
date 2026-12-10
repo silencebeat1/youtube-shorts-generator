@@ -288,6 +288,9 @@ def generate_voice(script_path: str, voicevox_url: str, speaker_override: int | 
             "chart": scene.get("chart"),
             "rank_tabs": scene.get("rank_tabs"),
             "stat_badge": scene.get("stat_badge"),
+            "diagram": scene.get("diagram"),
+            "telop_style": scene.get("telop_style", "normal"),
+            "top_label": scene.get("top_label", ""),
         })
         current_frame += duration_frames
         print(f"生成完了: {scene_id} (音声 {audio_sec:.2f}秒 / シーン {total_scene_sec:.2f}秒 / {duration_frames}f)")
@@ -300,6 +303,7 @@ def generate_voice(script_path: str, voicevox_url: str, speaker_override: int | 
             "template": meta.get("template", "default"),
             "series_header": meta.get("series_header", ""),
             "episode_subtitle": meta.get("episode_subtitle", ""),
+            "viral_mode": bool(meta.get("viral_mode", False)),
             "fps": fps,
             "width": int(meta.get("width", 1080)),
             "height": int(meta.get("height", 1920)),
