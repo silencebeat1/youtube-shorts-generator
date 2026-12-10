@@ -20,9 +20,166 @@ import {
 interface Props {
   scene: TimelineScene;
   seriesHeader?: string;
+  viralMode?: boolean;
 }
 
-export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader }) => {
+const ViralSpaceDiagram: React.FC<{
+  type: NonNullable<TimelineScene['diagram']>;
+  frame: number;
+  fps: number;
+}> = ({ type, frame, fps }) => {
+  const appear = spring({ frame, fps, config: { damping: 14, stiffness: 140 } });
+
+  if (type === 'earth_moon_gap') {
+    const planets = [
+      { name: '水', r: 9, color: '#9ca3af', cx: 235 },
+      { name: '金', r: 16, color: '#fde68a', cx: 274 },
+      { name: '火', r: 12, color: '#f97316', cx: 315 },
+      { name: '木', r: 78, color: '#d97706', cx: 422 },
+      { name: '土', r: 64, color: '#eab308', cx: 586, ring: true },
+      { name: '天', r: 30, color: '#38bdf8', cx: 702 },
+      { name: '海', r: 29, color: '#3b82f6', cx: 775 },
+    ];
+    return (
+      <svg width="1080" height="608" viewBox="0 0 1080 608" style={{ position: 'absolute', inset: 0 }}>
+        {/* 地球と月をつなぐ距離ライン */}
+        <line
+          x1="125"
+          y1="305"
+          x2="955"
+          y2="305"
+          stroke="#fde047"
+          strokeWidth="4"
+          strokeDasharray="12 10"
+          opacity={0.75}
+        />
+        {/* 地球 */}
+        <g transform={`scale(${0.85 + 0.15 * appear})`} style={{ transformOrigin: '115px 305px' }}>
+          <circle cx="115" cy="305" r="46" fill="#2563eb" stroke="#93c5fd" strokeWidth="4" />
+          <ellipse cx="105" cy="295" rx="18" ry="11" fill="#22c55e" opacity="0.85" />
+          <ellipse cx="128" cy="318" rx="14" ry="9" fill="#22c55e" opacity="0.8" />
+          <text x="115" y="395" textAnchor="middle" fill="#ffffff" fontSize="34" fontWeight="900" stroke="#020617" strokeWidth="7" paintOrder="stroke">
+            地球
+          </text>
+        </g>
+        {/* 月 */}
+        <g transform={`scale(${0.85 + 0.15 * appear})`} style={{ transformOrigin: '965px 305px' }}>
+          <circle cx="965" cy="305" r="24" fill="#cbd5e1" stroke="#f8fafc" strokeWidth="3" />
+          <circle cx="958" cy="298" r="5" fill="#94a3b8" />
+          <circle cx="972" cy="312" r="4" fill="#94a3b8" />
+          <text x="965" y="395" textAnchor="middle" fill="#ffffff" fontSize="34" fontWeight="900" stroke="#020617" strokeWidth="7" paintOrder="stroke">
+            月
+          </text>
+        </g>
+        {/* 間にすっぽり入る全7惑星 */}
+        {planets.map((p, idx) => {
+          const pPop = spring({
+            frame: Math.max(0, frame - (8 + idx * 4)),
+            fps,
+            config: { damping: 12, stiffness: 170 },
+          });
+          return (
+            <g
+              key={p.name}
+              transform={`translate(0, ${(1 - pPop) * 40}) scale(${pPop})`}
+              style={{ transformOrigin: `${p.cx}px 305px` }}
+            >
+              {p.ring && (
+                <ellipse
+                  cx={p.cx}
+                  cy="305"
+                  rx={p.r * 1.55}
+                  ry={p.r * 0.42}
+                  fill="none"
+                  stroke="#fef08a"
+                  strokeWidth="8"
+                  transform={`rotate(-16 ${p.cx} 305)`}
+                  opacity="0.9"
+                />
+              )}
+              <circle cx={p.cx} cy="305" r={p.r} fill={p.color} stroke="#ffffff" strokeWidth="2.5" />
+              <text
+                x={p.cx}
+                y={305 - p.r - 14}
+                textAnchor="middle"
+                fill="#fde047"
+                fontSize="26"
+                fontWeight="900"
+                stroke="#020617"
+                strokeWidth="6"
+                paintOrder="stroke"
+              >
+                {p.name}
+              </text>
+            </g>
+          );
+        })}
+        {/* 上部距離アノテーション */}
+        <g opacity={appear}>
+          <path d="M 115 150 L 115 128 L 965 128 L 965 150" fill="none" stroke="#ff3b30" strokeWidth="5" />
+          <text
+            x="540"
+            y="112"
+            textAnchor="middle"
+            fill="#fde047"
+            fontSize="44"
+            fontWeight="900"
+            stroke="#020617"
+            strokeWidth="10"
+            paintOrder="stroke"
+          >
+            約38万4,400km（全惑星が収まる！）
+          </text>
+        </g>
+      </svg>
+    );
+  }
+
+  if (type === 'sun_mass_9986') {
+    return (
+      <svg width="1080" height="608" viewBox="0 0 1080 608" style={{ position: 'absolute', inset: 0 }}>
+        <g transform={`scale(${0.9 + 0.1 * appear})`} style={{ transformOrigin: '540px 310px' }}>
+          <circle cx="540" cy="310" r="168" fill="#f97316" stroke="#fde047" strokeWidth="8" />
+          <text x="540" y="325" textAnchor="middle" fill="#fde047" fontSize="64" fontWeight="900" stroke="#020617" strokeWidth="12" paintOrder="stroke">
+            太陽
+          </text>
+          <text x="540" y="105" textAnchor="middle" fill="#ff3b30" fontSize="58" fontWeight="900" stroke="#020617" strokeWidth="12" paintOrder="stroke">
+            約99.86%
+          </text>
+          <line x1="540" y1="118" x2="540" y2="145" stroke="#ff3b30" strokeWidth="6" />
+        </g>
+        <circle cx="240" cy="320" r="24" fill="#d97706" stroke="#ffffff" strokeWidth="3" />
+        <circle cx="845" cy="320" r="18" fill="#eab308" stroke="#ffffff" strokeWidth="3" />
+        <circle cx="170" cy="320" r="7" fill="#38bdf8" />
+        <text x="240" y="388" textAnchor="middle" fill="#ffffff" fontSize="28" fontWeight="900" stroke="#020617" strokeWidth="6" paintOrder="stroke">
+          他の全惑星 0.14%
+        </text>
+      </svg>
+    );
+  }
+
+  // solar_oort_zoom: 黄色い円と拡大線によるスケール比較
+  return (
+    <svg width="1080" height="608" viewBox="0 0 1080 608" style={{ position: 'absolute', inset: 0 }}>
+      <g opacity={appear}>
+        {/* 右側：巨大領域 */}
+        <circle cx="710" cy="310" r="210" fill="rgba(56,189,248,0.16)" stroke="#93c5fd" strokeWidth="5" strokeDasharray="10 8" />
+        <circle cx="710" cy="310" r="26" fill="rgba(250,204,21,0.35)" stroke="#fde047" strokeWidth="6" />
+        {/* 黄色い拡大ライン */}
+        <line x1="710" y1="284" x2="275" y2="165" stroke="#fde047" strokeWidth="7" />
+        <line x1="710" y1="336" x2="275" y2="455" stroke="#fde047" strokeWidth="7" />
+        {/* 左側：拡大された太陽系 */}
+        <circle cx="275" cy="310" r="145" fill="rgba(15,23,42,0.88)" stroke="#fde047" strokeWidth="8" />
+        <circle cx="275" cy="310" r="110" fill="none" stroke="rgba(255,255,255,0.28)" strokeWidth="2" />
+        <circle cx="275" cy="310" r="72" fill="none" stroke="rgba(255,255,255,0.35)" strokeWidth="2" />
+        <circle cx="275" cy="310" r="38" fill="none" stroke="rgba(255,255,255,0.45)" strokeWidth="2" />
+        <circle cx="275" cy="310" r="16" fill="#facc15" />
+      </g>
+    </svg>
+  );
+};
+
+export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader, viralMode = false }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const isSpace = Boolean(
@@ -47,6 +204,132 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader }) => {
     fps,
     config: { damping: 16, stiffness: 120 },
   });
+
+  // バズ仕様（中央16:9集中図解＋上下深宇宙背景＋枠なし極太デカ文字）
+  if (viralMode) {
+    return (
+      <div
+        style={{
+          position: 'absolute',
+          inset: 0,
+          backgroundColor: '#02040f',
+          overflow: 'hidden',
+        }}
+      >
+        {/* 上下を包む深宇宙の星空背景 */}
+        <Img
+          src={staticFile('images/space/bg_space_night_sky.jpg')}
+          style={{
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
+            filter: 'brightness(0.46) contrast(1.12)',
+            transform: `scale(${1.04 + (zoom - 1) * 0.5})`,
+          }}
+        />
+        <AmbientMotionOverlay theme="space" />
+
+        {/* 画面ど真ん中の 16:9 集中ビジュアル＆図解ウィンドウ（UIと一切被らない黄金領域） */}
+        <div
+          style={{
+            position: 'absolute',
+            top: 520,
+            left: 0,
+            width: 1080,
+            height: 608,
+            overflow: 'hidden',
+            backgroundColor: '#040814',
+            boxShadow: '0 0 60px rgba(0, 0, 0, 0.92)',
+          }}
+        >
+          {scene.video ? (
+            <Loop durationInFrames={Math.max(1, Math.round(fps * 8))}>
+              <OffthreadVideo
+                src={staticFile(scene.video)}
+                muted
+                style={{
+                  width: '100%',
+                  height: '100%',
+                  objectFit: 'cover',
+                  transform: `scale(${zoom})`,
+                  filter: scene.diagram ? 'brightness(0.52) contrast(1.15)' : 'brightness(0.92) contrast(1.1)',
+                }}
+              />
+            </Loop>
+          ) : (
+            <Img
+              src={staticFile(scene.image)}
+              style={{
+                width: '100%',
+                height: '100%',
+                objectFit: 'cover',
+                transform: `scale(${zoom})`,
+                filter: scene.diagram ? 'brightness(0.45) contrast(1.15)' : 'brightness(0.9) contrast(1.1)',
+              }}
+            />
+          )}
+
+          {/* 中央16:9の上に重ねる直感SVG図解 */}
+          {scene.diagram && <ViralSpaceDiagram type={scene.diagram} frame={frame} fps={fps} />}
+
+          {/* 図解上部の黄色い極太ラベル（例：「太陽系」「地球 ↔ 月」） */}
+          {scene.top_label && (
+            <div
+              style={{
+                position: 'absolute',
+                top: 22,
+                left: 0,
+                right: 0,
+                textAlign: 'center',
+                fontFamily: FONT_FAMILY,
+                fontSize: 64,
+                fontWeight: 900,
+                color: '#fde047',
+                WebkitTextStroke: '14px #020617',
+                paintOrder: 'stroke fill',
+                textShadow: '0 8px 24px rgba(0,0,0,0.9)',
+                transform: `scale(${0.92 + 0.08 * enter})`,
+              }}
+            >
+              {scene.top_label}
+            </div>
+          )}
+        </div>
+
+        {/* エンディングCTAピル（outro_cta 時のみ） */}
+        {scene.visual_type === 'outro_cta' && (
+          <div
+            style={{
+              position: 'absolute',
+              top: 1210,
+              left: 0,
+              right: 0,
+              display: 'flex',
+              justifyContent: 'center',
+              zIndex: 35,
+              transform: `scale(${enter})`,
+            }}
+          >
+            <div
+              style={{
+                padding: '18px 42px',
+                borderRadius: 999,
+                background: 'linear-gradient(90deg, #dc2626 0%, #ef4444 55%, #f59e0b 100%)',
+                border: '4px solid #fef08a',
+                color: '#ffffff',
+                fontSize: 36,
+                fontWeight: 900,
+                fontFamily: FONT_FAMILY,
+                boxShadow: '0 14px 36px rgba(220,38,38,0.55)',
+              }}
+            >
+              🔔 チャンネル登録・👍 高評価よろしく！
+            </div>
+          </div>
+        )}
+      </div>
+    );
+  }
 
   const isSquareDiagram =
     !scene.chart &&
