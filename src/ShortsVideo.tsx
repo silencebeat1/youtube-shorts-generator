@@ -803,7 +803,10 @@ const SpaceThumbnailCover: React.FC<{
   );
 };
 
-const TelopOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
+const TelopOverlay: React.FC<{ scene: TimelineScene; viralMode?: boolean }> = ({
+  scene,
+  viralMode = false,
+}) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
@@ -816,6 +819,77 @@ const TelopOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
   const lines = scene.telop.split('\n');
   const highlight = scene.highlight || '';
   const line2Delay = Math.max(12, Math.floor(scene.duration_frames * 0.34));
+
+  if (viralMode) {
+    const isHookRed = scene.telop_style === 'hook_red';
+    const isImpactYellow = scene.telop_style === 'impact_yellow';
+    const vLen = (s: string) =>
+      Array.from(s).reduce((acc, ch) => acc + (/[\x20-\x7e]/.test(ch) ? 0.58 : 1), 0);
+    const maxLen = Math.max(1, ...lines.map(vLen));
+    const fontSize = isHookRed
+      ? Math.min(104, Math.max(72, Math.floor(860 / maxLen)))
+      : Math.min(68, Math.max(46, Math.floor(860 / maxLen)));
+
+    return (
+      <div
+        style={{
+          position: 'absolute',
+          top: isHookRed ? 1020 : 1035,
+          left: 48,
+          right: 120,
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+          gap: 10,
+          transform: `scale(${interpolate(pop, [0, 1], [1.14, 1])})`,
+          opacity: interpolate(pop, [0, 1], [0, 1]),
+          zIndex: 45,
+          pointerEvents: 'none',
+        }}
+      >
+        {lines.map((line, idx) => {
+          const parts = highlight && line.includes(highlight) ? line.split(highlight) : [line];
+          return (
+            <div
+              key={idx}
+              style={{
+                fontFamily: FONT_FAMILY,
+                fontSize,
+                fontWeight: 900,
+                lineHeight: 1.25,
+                textAlign: 'center',
+                color: isHookRed ? '#ff2d20' : isImpactYellow ? '#fde047' : '#ffffff',
+                WebkitTextStroke: isHookRed ? '18px #020617' : '15px #020617',
+                paintOrder: 'stroke fill',
+                textShadow: '0 8px 24px rgba(0, 0, 0, 0.95)',
+                borderBottom: isHookRed ? '7px solid #ff2d20' : 'none',
+                paddingBottom: isHookRed ? 6 : 0,
+                whiteSpace: maxLen <= 16 ? 'nowrap' : 'normal',
+              }}
+            >
+              {parts.length === 1 ? (
+                line
+              ) : (
+                <>
+                  {parts[0]}
+                  <span
+                    style={{
+                      color: '#ff2d20',
+                      borderBottom: '6px solid #ff2d20',
+                      paddingBottom: 2,
+                    }}
+                  >
+                    {highlight}
+                  </span>
+                  {parts.slice(1).join(highlight)}
+                </>
+              )}
+            </div>
+          );
+        })}
+      </div>
+    );
+  }
 
   return (
     <>
@@ -1012,16 +1086,20 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
             from={scene.start_frame}
             durationInFrames={scene.duration_frames}
           >
-            <SceneVisual scene={scene} seriesHeader={timeline.meta.series_header} />
-            <TelopOverlay scene={scene} />
+            <SceneVisual
+              scene={scene}
+              seriesHeader={timeline.meta.series_header}
+              viralMode={Boolean(timeline.meta.viral_mode)}
+            />
+            <TelopOverlay scene={scene} viralMode={Boolean(timeline.meta.viral_mode)} />
             <Audio src={staticFile(scene.audio_file)} volume={1.0} />
             <Audio src={staticFile(se.file)} volume={se.vol} />
           </Sequence>
         );
       })}
 
-      {/* 冒頭 2.5秒のサムネイル専用カバー（宇宙科学・AI速報ラボ・Meritorで完全差別化） */}
-      {isCoverActive && firstScene && (
+      {/* 冒頭 2.5秒のサムネイル専用カバー（viral_mode時は0秒目から即本編フックで開始！） */}
+      {!timeline.meta.viral_mode && isCoverActive && firstScene && (
         (timeline.meta.series_header?.includes('宇宙') ||
           timeline.meta.series_header?.includes('科学') ||
           timeline.meta.id.startsWith('sp')) ? (
@@ -1038,8 +1116,9 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
         )
       )}
 
-      {/* 右上のチャンネルブランドバッジ（1分AI速報ラボは非表示） */}
-      {!isCoverActive &&
+      {/* 右上のチャンネルブランドバッジ（AI速報ラボ・viral_mode時は非表示） */}
+      {!timeline.meta.viral_mode &&
+        !isCoverActive &&
         !(timeline.meta.series_header?.includes('AI') || timeline.meta.id.startsWith('ai')) && (
         <div
           style={{
