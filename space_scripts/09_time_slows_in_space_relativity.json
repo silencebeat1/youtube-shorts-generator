@@ -3,21 +3,29 @@
     "id": "sp09_time_slows_in_space_relativity",
     "series_header": "宇宙・科学ラボ",
     "title": "実はスマホのGPSも使ってる！「宇宙に行くと時間が遅れる」SFみたいな本当の話 #宇宙 #相対性理論 #Shorts",
-    "description": "映画『インターステラー』のように、宇宙へ行く速さや重力の違いによって時間の進み方が変わるのはSFではなく紛れもない現実です。\n実は私たちのスマホの地図アプリも、この「相対性理論」の補正なしには使えない理由を1分で解説します。\n\n【出典・参考文献】\n・Albert Einstein (1905/1915) 特殊・一般相対性理論\n・Neil Ashby \"Relativity in the Global Positioning System\" (Living Reviews in Relativity)\n\n▼ 音声クレジット：VOICEVOX:玄野武宏\n\n#宇宙 #相対性理論 #GPS #科学 #雑学 #宇宙科学ラボ #Shorts",
-    "tags": ["宇宙", "相対性理論", "GPS", "科学", "雑学", "宇宙科学ラボ", "Shorts"],
+    "description": "映画『インターステラー』のように、宇宙へ行く速さや重力の違いによって時間の進み方が変わるのはSFではなく紛れもない現実です。\n実は私たちのスマホの地図アプリも、この「相対性理論」の補正なしには使えない理由を1分で解説します。\n\n【出典・参考文献】\n・Albert Einstein (1905/1915) 特殊・一般相対性理論\n・Neil Ashby \"Relativity in the Global Positioning System\" (Living Reviews in Relativity)\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #相対性理論 #GPS #科学 #雑学 #宇宙科学ラボ #Shorts",
+    "tags": [
+      "宇宙",
+      "相対性理論",
+      "GPS",
+      "科学",
+      "雑学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
     "fps": 30,
     "width": 1080,
     "height": 1920
   },
   "voicevox_config": {
-    "speaker_id": 11,
-    "speaker_name": "玄野武宏",
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
     "style_name": "ノーマル",
-    "speedScale": 1.20,
+    "speedScale": 1.2,
     "pitchScale": 0.0,
-    "intonationScale": 1.10,
+    "intonationScale": 1.1,
     "prePhonemeLength": 0.05,
-    "postPhonemeLength": 0.10,
+    "postPhonemeLength": 0.1,
     "padding_sec": 0.16
   },
   "scenes": [
