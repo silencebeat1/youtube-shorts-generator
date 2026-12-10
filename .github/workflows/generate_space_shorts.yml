@@ -9,9 +9,9 @@ on:
         required: false
         default: ""
       speaker_id:
-        description: "VOICEVOX 話者ID（デフォルト 11: 玄野武宏・ノーマル）"
+        description: "VOICEVOX 話者ID（デフォルト 13: 青山龍星・ノーマル）"
         required: false
-        default: "11"
+        default: "13"
 
 permissions:
   contents: write
@@ -84,7 +84,7 @@ jobs:
         env:
           SCRIPT_FILE: ${{ steps.pick.outputs.script_file }}
         run: |
-          python3 generate_voice.py --script "$SCRIPT_FILE" --speaker "${{ github.event.inputs.speaker_id || '11' }}"
+          python3 generate_voice.py --script "$SCRIPT_FILE" --speaker "${{ github.event.inputs.speaker_id || '13' }}"
           python3 generate_sfx_bgm.py
 
       - name: Render 9:16 MP4 with Remotion
