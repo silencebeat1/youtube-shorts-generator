@@ -529,13 +529,9 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader, viralMode = 
         <RankTabsBar items={scene.rank_tabs.items} activeIndex={scene.rank_tabs.active_index} />
       )}
 
-      {/* 冒頭フックシーン：2.5秒カバー後は動くSVG図解アニメーションを表示（宇宙・科学は映像主役） */}
-      {scene.title_card && (
-        frame >= 75 ? (
-          isSpace ? null : isAiLab ? <AiNetworkDiagram /> : <CarMotionDiagram />
-        ) : (
-          <ShortsTitleCard titleCard={scene.title_card} />
-        )
+      {/* 冒頭フックシーン：2.5秒カバー後は固定汎用イラストを被せず、各話専用のFlow動画・写真を主役にする */}
+      {scene.title_card && frame < 75 && (
+        <ShortsTitleCard titleCard={scene.title_card} />
       )}
 
       {/* ゴム硬度メーターHUD（新品 vs 経年劣化） */}
