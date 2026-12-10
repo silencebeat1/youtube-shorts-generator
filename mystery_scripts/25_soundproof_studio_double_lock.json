@@ -1,0 +1,110 @@
+{
+  "video_meta": {
+    "id": "mystery_file25_soundproof_studio_thunder",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "防音スタジオ・通話と雷鳴の罠",
+    "title": "【本格推理】「被害者と通話中に雷が鳴った」完全アリバイの罠を1秒で見破った理由とは？ #Shorts",
+    "description": "【1分ミステリー File.25：防音スタジオ・通話と雷鳴の罠】\n深夜1時、窓ひとつない完全防音の地下録音スタジオで宝石が盗まれた。\n容疑者の男は「午前1時に別の町を歩いていた時、被害者と電話をしていて『今、雷がすごいな』と会話した！」と完璧な通話履歴を証拠にアリバイを主張。\nしかし探偵は、この2つの事実から男の巧妙なトリックを1秒で見抜いた！\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #本格ミステリー #謎解き #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": ["1分ミステリー", "推理", "本格ミステリー", "謎解き", "クイズ", "1分ミステリー探偵局", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m25_hook",
+      "badge": "File.25 防音スタジオの通話トリック",
+      "narration": "本格ミステリー！深夜1じ、窓のない完全防音の地下スタジオで事件が起きた。男は「別の町を歩きながら、被害者と電話で『雷がすごいな』と話した」と通話履歴を見せたが、私はその瞬間、男の巧妙な罠を見抜いた。",
+      "telop": "完全防音の地下スタジオ事件！「通話中に被害者が雷の話をした」\n完璧な通話履歴の罠を探偵が1秒で見抜いた理由とは！？",
+      "highlight": "完全防音の地下スタジオ",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "深夜1時、窓が一切ない完全防音の地下スタジオで事件発生",
+        "男は「別の町で外を歩きながら被害者と通話していた」と主張",
+        "通話履歴の時刻も合っているのに、探偵は嘘を見抜いた！"
+      ],
+      "title_card": {
+        "eyebrow": "⚡ 本格推理！ File.25",
+        "line1": "防音スタジオの通話",
+        "line2": "雷鳴が暴いた完璧な嘘",
+        "accent": "2つの矛盾に5秒で気づけるか？"
+      }
+    },
+    {
+      "id": "m25_clue",
+      "badge": "通話履歴とスタジオの秘密",
+      "narration": "手がかりを整理しよう。被害者のスマホからは確かに深夜1じに発信があり、街ではちょうど激しい雷雨が起きていた。男は「被害者がスタジオの中から『今そっちも雷がすごいだろ、ここもゴロゴロ鳴ってる』と言ったんだ」と証言している。さあ、5びょうで考えてみてくれ。",
+      "telop": "男は「スタジオ内の被害者が『ここも雷が鳴ってる』と言った」と証言！\nしかし現場は窓のない完全防音の地下室…なぜ矛盾する？",
+      "highlight": "ここも雷が鳴ってる",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 被害者がいたスタジオは窓ゼロ・完全防音の地下録音室",
+        "② 男は「被害者から『こっちも雷が鳴ってる』と聞いた」と証言",
+        "③ 確かに深夜1時に外で雷は鳴っており、発信履歴も残っていた"
+      ]
+    },
+    {
+      "id": "m25_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "男の証言と現場の「2つの矛盾」に気づいたか？\nわかったらコメント欄へ書いてくれ！",
+      "highlight": "2つの矛盾",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "罠を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m25_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。完全防音の地下スタジオの中では、外の雷の音など絶対に聞こえない！つまり男は犯行後にスタジオから出たあと、自分で被害者のスマホに自動発信のタイマーを仕掛けておいて、外の雷を聞いた自分の体験をうっかり「被害者が言った」と口を滑らせたのだ！",
+      "telop": "完全防音の地下室で外の雷が聞こえるはずがない！\nタイマー発信で通話履歴を偽装し、外の記憶を口を滑らせた嘘だ！",
+      "highlight": "タイマー発信で偽装",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "トリック解明！",
+      "sub_text": "防音室×偽装通話の二重トリックを論破！",
+      "points": [
+        "完全防音＆窓なしの地下室に、外の雷鳴は一切届かない",
+        "発信履歴は、犯行後に男がタイマー等で自動発信させた偽装工作",
+        "自分が外にいた時刻の雷を「被害者が聞いた」と作り話して自滅！"
+      ]
+    },
+    {
+      "id": "m25_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5びょう以内に見抜けただろうか。次回の事件もお見逃しなく。高評価とチャンネル登録で待っていてくれ。",
+      "telop": "事件解決！5秒以内に見抜けたらコメントで教えてくれ！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "事件解決",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_office.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回も5秒で見抜けるか挑戦してくれ！"
+    }
+  ]
+}
