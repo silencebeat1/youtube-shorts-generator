@@ -1,0 +1,110 @@
+{
+  "video_meta": {
+    "id": "mystery_file26_elevator_stop_log_trap",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "深夜エレベーター・5階の空白",
+    "title": "【本格推理】「1階で待っていたら10階から犯人が降りてきた」男の嘘を停止ログが暴いた理由とは？ #Shorts",
+    "description": "【1分ミステリー File.26：深夜エレベーター・5階の空白】\n深夜2時、10階建てマンションの最上階で盗難事件が起きた。\n5階に住む男は「1階ロビーで荷物を待っていたら、エレベーターが10階から一気に降りてきて、黒い帽子の男が飛び出して逃げた！」と証言。\nだがエレベーターの運行ログを見た探偵は、男の巧妙なアリバイ工作を見破った！\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #本格ミステリー #謎解き #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": ["1分ミステリー", "推理", "本格ミステリー", "謎解き", "クイズ", "1分ミステリー探偵局", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m26_hook",
+      "badge": "File.26 深夜エレベーターの空白",
+      "narration": "本格ミステリー！深夜2じ、10かい建てマンションの最上階で盗難事件が起きた。5かいに住む男は「1かいで待っていたら、10かいから一気にエレベーターが降りてきた」と証言したが、私は運行ログを見て犯人を断定した。",
+      "telop": "「1階で待っていたら10階から一気に降りてきた」\nエレベーターの停止ログが暴いた、5階住人の巧妙な嘘とは！？",
+      "highlight": "エレベーターの停止ログ",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_elevator_night.jpg",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "深夜2時、10階で盗難事件が発生（エレベーターは1基のみ）",
+        "5階住人の男は「ずっと1階ロビーで待っていた」と主張",
+        "「10階から一気に降りてきて男が逃げた」と証言したが…？"
+      ],
+      "title_card": {
+        "eyebrow": "🛗 本格推理！ File.26",
+        "line1": "深夜エレベーター",
+        "line2": "5階に消えた空白の10秒",
+        "accent": "運行ログが暴くアリバイ工作！"
+      }
+    },
+    {
+      "id": "m26_clue",
+      "badge": "運行ログと防犯カメラの記録",
+      "narration": "記録を見てくれ。深夜2じ、エレベーターは確かに10かいを出発した。しかし「一気に降りてきた」という男の証言に反し、途中で「5かい」に10びょう間だけ停止してドアが開閉していたのだ。しかも、その時間に1かいの外へ逃げた人物はカメラに映っていない。さあ、5びょうで考えてみてくれ。",
+      "telop": "ログでは10階を出たあと「5階で10秒停止＆ドア開閉」していた！\nしかも1階の玄関カメラには誰も外へ出た記録がなかった！",
+      "highlight": "5階で10秒停止＆ドア開閉",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_elevator_night.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 男は「10階から止まらずに1階まで降りてきた」と証言",
+        "② 実際は「5階（男の自宅階）」で10秒停止しドアが開閉",
+        "③ 1階に到着した時、外へ出た人物はカメラに映っていない"
+      ]
+    },
+    {
+      "id": "m26_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "5階の停止と「消えた犯人」の正体に気づいたか？\nわかったらコメント欄へ書いてくれ！",
+      "highlight": "5階の停止",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_elevator_night.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "真相を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m26_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。犯人は10かいから乗った男自身だ！男は盗んだ宝石を持ってエレベーターで降りる途中、5かいの自分の部屋の前で止まって宝石を部屋へ投げ込み、そのまま1かいへ降りて「1かいで待っていた目撃者」になりすましたのだ！誰も外へ逃げていないのも、1かいへ降りたのが男ひとりだったからだ！",
+      "telop": "5階の住人である男自身が10階から乗り、5階で盗品を自宅に隠した！\nそのまま1階へ降りて「1階で待っていた目撃者」を演じたのだ！",
+      "highlight": "5階で盗品を自宅に隠した",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_elevator_night.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "トリック解明！",
+      "sub_text": "5階の10秒停止が自作自演を完全に証明！",
+      "points": [
+        "10階から乗ったのは別の誰かではなく、5階に住む男自身",
+        "途中の5階で10秒だけ停めて盗品を自分の部屋に放り込んだ",
+        "1階で降りて「10階から逃げた犯人を見た」と嘘の通報をした！"
+      ]
+    },
+    {
+      "id": "m26_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5びょう以内に見抜けただろうか。次回の事件もお見逃しなく。高評価とチャンネル登録で待っていてくれ。",
+      "telop": "事件解決！5秒以内に見抜けたらコメントで教えてくれ！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "事件解決",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_elevator_night.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回も5秒で見抜けるか挑戦してくれ！"
+    }
+  ]
+}
