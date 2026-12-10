@@ -50,7 +50,7 @@
       "telop_style": "normal",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_night_sky.jpg",
-      "video": "videos/flow_sp_solar_flare.mp4",
+      "video": "videos/flow_sp07c_sun_planets.mp4",
       "diagram": "sun_mass_9986"
     },
     {
@@ -62,7 +62,7 @@
       "telop_style": "normal",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_night_sky.jpg",
-      "video": "videos/flow_sp_solar_flare.mp4"
+      "video": "videos/flow_sp07c_sun_planets.mp4"
     },
     {
       "id": "sp07c_04_oort",
