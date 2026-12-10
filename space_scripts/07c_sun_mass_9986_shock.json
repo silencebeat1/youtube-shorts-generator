@@ -1,0 +1,82 @@
+{
+  "video_meta": {
+    "id": "sp07c_sun_mass_9986_shock",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "太陽系の本当のサイズがヤバすぎる… #宇宙 #太陽系 #雑学 #Shorts",
+    "description": "地球や巨大な木星・土星を含む太陽系ですが、実はその重さの「約99.86%」は太陽たった1つで占められています！\nさらに太陽系の本当の端（オールトの雲）までの途方もないサイズを、直感的な図解で1分解説します。\n\n本チャンネルの動画は、AI生成技術をビジュアル素材として活用していますが、台本・数値の算出・図解・比喩表現は複数の公的文献を調査した上で一から構成・制作している独自の教育的コンテンツです。\n\n【出典・参考文献】\n・NASA Solar System Exploration（太陽質量比 約99.86% / オールトの雲 推定半径 約2,000〜100,000 AU）\n\n▼ 音声クレジット：VOICEVOX:玄野武宏\n\n#宇宙 #太陽系 #太陽 #雑学 #科学 #宇宙科学ラボ #Shorts",
+    "tags": ["宇宙", "太陽系", "太陽", "雑学", "科学", "宇宙科学ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 11,
+    "speaker_name": "玄野武宏",
+    "style_name": "ノーマル",
+    "speedScale": 1.24,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.12
+  },
+  "scenes": [
+    {
+      "id": "sp07c_01_hook",
+      "badge": "太陽系の本当の姿",
+      "narration": "知ってるか。太陽系の本当の姿は、お前が思ってる1000ばい以上ヤバいんだ。",
+      "telop": "知ってるか？",
+      "telop_style": "hook_red",
+      "top_label": "太陽系",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "diagram": "solar_oort_zoom"
+    },
+    {
+      "id": "sp07c_02_sun_mass",
+      "badge": "太陽が99.86%",
+      "narration": "太陽系には地球も巨大な木星もあるけど、実は太陽系全体の重さのうち、約99.86パーセントは太陽だけで占めているんだ。",
+      "telop": "太陽だけで全体の\n約99.86%を占める",
+      "highlight": "約99.86%",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp_solar_flare.mp4",
+      "diagram": "sun_mass_9986"
+    },
+    {
+      "id": "sp07c_03_earth",
+      "badge": "地球はゴミ粒以下",
+      "narration": "残りのたった0.14パーセントの中に、木星も土星も、そして僕らの地球も全部入っている。太陽の体積は、地球が130まん個入る大きさなんだ。",
+      "telop": "太陽の中に地球が\n130万個も入る！",
+      "highlight": "130万個",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp_solar_flare.mp4"
+    },
+    {
+      "id": "sp07c_04_oort",
+      "badge": "本当の果てオールトの雲",
+      "narration": "しかも一番遠い海王星ですら、まだ太陽系のほんの中心部。本当の果て「オールトの雲」までは、光の速さでも1ねん以上かかるんだ。",
+      "telop": "本当の果てまでは\n光速でも1年以上！",
+      "highlight": "光速でも1年以上！",
+      "telop_style": "normal",
+      "top_label": "オールトの雲",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "diagram": "solar_oort_zoom"
+    },
+    {
+      "id": "sp07c_05_outro",
+      "badge": "まとめ",
+      "narration": "宇宙のスケールがバグりすぎて面白いよな。気になったかたは、高評価とチャンネル登録よろしく。",
+      "telop": "太陽系は想像の\n数千倍広大だった！",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp04_galaxies.mp4"
+    }
+  ]
+}
