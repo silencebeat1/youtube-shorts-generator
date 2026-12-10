@@ -1,0 +1,93 @@
+{
+  "video_meta": {
+    "id": "sp07b_earth_moon_real_distance",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "地球と月の本当の距離がヤバい… #宇宙 #科学 #雑学 #Shorts",
+    "description": "教科書やイラストで見る「地球と月」はすぐ隣に見えますが、実際の距離は想像を絶するほど離れています！\n地球と月の間にある約38万4,400kmの空間に、実は太陽系の「あるモノ」が全部すっぽり入ってしまう衝撃のスケールを1分で解説します。\n\n本チャンネルの動画は、AI生成技術をビジュアル素材として活用していますが、台本・数値の算出・図解・比喩表現は複数の公的文献を調査した上で一から構成・制作している独自の教育的コンテンツです。\n\n【出典・参考文献】\n・NASA Planetary Fact Sheet（地球〜月平均距離 384,400km / 太陽系7惑星の平均直径合計 約380,000km）\n\n▼ 音声クレジット：VOICEVOX:玄野武宏\n\n#宇宙 #地球 #月 #雑学 #科学 #宇宙科学ラボ #Shorts",
+    "tags": ["宇宙", "地球", "月", "雑学", "科学", "宇宙科学ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 11,
+    "speaker_name": "玄野武宏",
+    "style_name": "ノーマル",
+    "speedScale": 1.24,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.12
+  },
+  "scenes": [
+    {
+      "id": "sp07b_01_hook",
+      "badge": "地球と月の本当の距離",
+      "narration": "知ってるか。地球と月の本当の距離が、想像以上にヤバいんだ。",
+      "telop": "知ってるか？",
+      "telop_style": "hook_red",
+      "top_label": "地球 ↔ 月",
+      "visual_type": "hook_ice",
+      "image": "images/space/long_space_earth_voyager_16x9.jpg",
+      "video": "videos/flow_spl01_voyager.mp4",
+      "diagram": "earth_moon_gap"
+    },
+    {
+      "id": "sp07b_02_myth",
+      "badge": "イラストの錯覚",
+      "narration": "教科書やイラストだと、地球のすぐ横に月が描かれてるよな。でもあれ、大ウソなんだ。",
+      "telop": "教科書のイラストは\n実は大ウソ！",
+      "highlight": "大ウソ！",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/space/long_space_earth_voyager_16x9.jpg",
+      "video": "videos/flow_spl01_voyager.mp4"
+    },
+    {
+      "id": "sp07b_03_distance",
+      "badge": "地球30個分の距離",
+      "narration": "実際の距離は、およそ38まん4千400キロ。地球を横に30こ並べないと、月まで届かないんだ。",
+      "telop": "地球を横に30個\n並べないと届かない",
+      "highlight": "横に30個",
+      "telop_style": "normal",
+      "top_label": "約38万4,400km",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp04_galaxies.mp4"
+    },
+    {
+      "id": "sp07b_04_shock",
+      "badge": "全惑星がすっぽり入る",
+      "narration": "しかもこの隙間に、太陽系のほかの惑星、水星・金星・火星・木星・土星・天王星・海王星のすべてを横に並べても、なんと全部すっぽり入ってしまうんだ。",
+      "telop": "太陽系の全7惑星が\n全部すっぽり入る！",
+      "highlight": "全部すっぽり入る！",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "diagram": "earth_moon_gap"
+    },
+    {
+      "id": "sp07b_05_car",
+      "badge": "車だと半年",
+      "narration": "時速100キロの車で休まず走っても、月に着くまで約半年。宇宙の広さは、一番近い月でさえバグってるんだよな。",
+      "telop": "時速100kmの車でも\n到着まで約半年！",
+      "highlight": "約半年！",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/space/long_space_spaceship_16x9.jpg",
+      "video": "videos/flow_spl01_starship.mp4"
+    },
+    {
+      "id": "sp07b_06_outro",
+      "badge": "まとめ",
+      "narration": "知らなかったかたは、高評価とチャンネル登録で、次の宇宙雑学も待っててくれ。",
+      "telop": "宇宙の広さは\n一番近い月でも桁違い！",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp04_galaxies.mp4"
+    }
+  ]
+}
