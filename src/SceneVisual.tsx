@@ -17,6 +17,9 @@ import {
   VoiceWaveBar,
 } from './MotionGraphics';
 
+const FONT_FAMILY =
+  '"Noto Sans CJK JP", "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif';
+
 interface Props {
   scene: TimelineScene;
   seriesHeader?: string;
