@@ -33,5 +33,8 @@ jobs:
         if: steps.cache-npm.outputs.cache-hit != 'true'
         run: npm install
 
+      - name: Generate mock timeline.json for typecheck
+        run: python3 generate_voice.py --script space_scripts/07b_earth_moon_real_distance.json --mock
+
       - name: Run tsc --noEmit
         run: npx tsc --noEmit
