@@ -1,0 +1,110 @@
+{
+  "video_meta": {
+    "id": "mystery_file28_cafe_hot_coffee_temp",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "深夜のカフェ・熱々コーヒーの矛盾",
+    "title": "【本格推理】「被害者が10分前に自分で混ぜていた」店員の完璧な証言を1秒で崩した2つの矛盾とは？ #Shorts",
+    "description": "【1分ミステリー File.28：深夜のカフェ・熱々コーヒーの矛盾】\n深夜のカフェで、ホットコーヒーを一口飲んだ常連客が突然意識を失った。\n店員は「あのお客様は席に置いてあった砂糖を10分前に自分で入れてかき混ぜていた。私はキッチンにいて触れていない！」と主張。\nしかしテーブルとカップを調べた探偵は、2つの矛盾から店員が真犯人だと即座に断定した！\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #本格ミステリー #謎解き #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": ["1分ミステリー", "推理", "本格ミステリー", "謎解き", "クイズ", "1分ミステリー探偵局", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m28_hook",
+      "badge": "File.28 深夜カフェの毒物事件",
+      "narration": "本格ミステリー！深夜のカフェでホットコーヒーを飲んだ客が倒れた。店員は「客が10ぷん前に自分で何かを入れて混ぜていた」と主張したが、私はカップとテーブルを見て、店員が犯人だと1びょうで断定した。",
+      "telop": "「客が10分前に自分で何かを入れてかき混ぜていた」\n店員の証言を1秒で崩したカップとテーブルの2つの矛盾とは！？",
+      "highlight": "カップとテーブルの2つの矛盾",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_night_cafe.jpg",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "深夜のカフェでホットコーヒーを一口飲んだ客が倒れた",
+        "店員は「10分前に客が自分で混ぜてから飲んだ」と証言",
+        "だが探偵はカップとテーブルを見て店員の嘘を即座に暴いた！"
+      ],
+      "title_card": {
+        "eyebrow": "☕ 本格推理！ File.28",
+        "line1": "深夜カフェの毒杯",
+        "line2": "熱々コーヒーが語る嘘",
+        "accent": "2つの矛盾に5秒で気づけるか？"
+      }
+    },
+    {
+      "id": "m28_clue",
+      "badge": "カップの温度とテーブルの上",
+      "narration": "よく見てくれ。客が倒れてすぐ探偵がカップを触ると、中身は「ヤケドしそうなほど熱々」で、かき混ぜたような泡が表面にまだ残っていた。しかもテーブルの上にはスプーンもマドラーも1ぽんも置かれておらず、袋入りの砂糖もすべて未開封のままだったのである。さあ、5びょうで考えてみてくれ。",
+      "telop": "① 10分前に出したはずのコーヒーが「ヤケドするほど熱々＆泡あり」\n② テーブルにスプーンもマドラーも無く、砂糖もすべて未開封！",
+      "highlight": "熱々＆スプーンが1本も無い",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_night_cafe.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 店員の証言通りなら、カップは10分以上放置されていたはず",
+        "② 実際は「今淹れたばかりの熱々」で表面に混ぜた泡があった",
+        "③ しかもテーブル上にスプーンやマドラーが1本も無かった"
+      ]
+    },
+    {
+      "id": "m28_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "熱々のコーヒーと消えたスプーンが示す真相に気づいたか？\nわかったらコメント欄へ書いてくれ！",
+      "highlight": "熱々のコーヒー",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_night_cafe.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "嘘を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m28_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。10ぷんも放置すればコーヒーはぬるくなり泡も消える。今も熱々なのは、客が倒れる直前に出された証拠！さらにテーブルにスプーンが無いのに底に毒が混ざっていたのは、店員自身がキッチンで熱々のコーヒーに毒を混ぜてから運んだ決定的な証拠なのだ！",
+      "telop": "今も熱々なのは「直前に出された」証拠（10分前の嘘が崩壊）！\nスプーンも無い＝キッチンで混ぜて運んだ店員が真犯人だ！",
+      "highlight": "キッチンで混ぜて運んだ店員",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_night_cafe.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人確定！",
+      "sub_text": "温度×スプーン不在の二重矛盾で完全論破！",
+      "points": [
+        "10分放置すれば冷めるはずが熱々＝提供直後に飲んだ動かぬ証拠",
+        "テーブルにマドラー等がない以上、客が自分で底まで混ぜるのは不可能",
+        "キッチンの奥で混ぜて出した店員の自作自演だった！"
+      ]
+    },
+    {
+      "id": "m28_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5びょう以内に見抜けただろうか。次回の事件もお見逃しなく。高評価とチャンネル登録で待っていてくれ。",
+      "telop": "事件解決！5秒以内に見抜けたらコメントで教えてくれ！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "事件解決",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_night_cafe.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回も5秒で見抜けるか挑戦してくれ！"
+    }
+  ]
+}
