@@ -1,0 +1,110 @@
+{
+  "video_meta": {
+    "id": "mystery_file27_broken_clock_shadow_alibi",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "真冬の湖畔・時計台と影の嘘",
+    "title": "【本格推理】「午後4時に時計台の前で撮った」完璧なアリバイ写真を1秒で嘘と見抜いた理由とは？ #Shorts",
+    "description": "【1分ミステリー File.27：真冬の湖畔・時計台と影の嘘】\n真冬の午後4時、雪の湖畔の別荘で事件が起きた。\n容疑者の男は「その時間は遠くの町の広場にいた！証拠に午後4時05分の時計台の前で撮った写真がある」とアナログカメラの写真を提出。\n写真の加工も一切なし。なのになぜ探偵は1秒で「昼の12時に撮った偽装写真だ」と見抜けたのか？\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #本格ミステリー #謎解き #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": ["1分ミステリー", "推理", "本格ミステリー", "謎解き", "クイズ", "1分ミステリー探偵局", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m27_hook",
+      "badge": "File.27 真冬のアリバイ写真",
+      "narration": "本格ミステリー！真冬の午後4じ、雪の湖畔で事件が起きた。男は「遠くの広場で午後4じ05ふんに撮った写真がある」と証拠を出した。加工は一切なし。だが私は写真を見て、昼の12じに撮った偽装だと見抜いた。",
+      "telop": "真冬の「午後4時05分の時計台」の前で撮ったアリバイ写真！\n合成も加工もないのに、なぜ「昼の12時の偽装」とバレた！？",
+      "highlight": "「昼の12時の偽装」とバレた",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_winter_lake.jpg",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "真冬の日本、午後4時に起きた事件のアリバイ写真",
+        "写真には「4時05分」を指す広場の時計台がはっきり写っていた",
+        "画像加工はゼロなのに、探偵は撮影時刻が昼の12時だと見抜いた！"
+      ],
+      "title_card": {
+        "eyebrow": "🕰️ 本格推理！ File.27",
+        "line1": "午後4時の時計台写真",
+        "line2": "合成ゼロの偽装トリック",
+        "accent": "2つの違和感に5秒で気づけるか？"
+      }
+    },
+    {
+      "id": "m27_clue",
+      "badge": "時計台と周囲の風景をよく見ろ",
+      "narration": "写真と記録をよく見てくれ。実は広場の時計台は数にち前から故障して「4じ05ふん」で針が止まっていたのだ。さらにその日は快晴の真冬の日。写真に写った男と時計台の「影の長さ」は、ほんの数センチと極端に短く、足元に落ちていたのである。さあ、5びょうで考えてみてくれ。",
+      "telop": "① 時計台は故障して「4時05分」で針が止まっていた！\n② 快晴の真冬なのに、写真の中の「影が極端に短く真下にある」！",
+      "highlight": "影が極端に短く真下にある",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_winter_lake.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 男は「時計の針が4時05分だから夕方4時の証拠だ」と主張",
+        "② カメラの内部時計も、男があらかじめ4時05分に設定変更可能",
+        "③ しかし写真の空は明るく、人物の影が足元に短く落ちていた"
+      ]
+    },
+    {
+      "id": "m27_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "止まった時計台と「短い影」が示す本当の時刻に気づいたか？\nわかったらコメント欄へ書いてくれ！",
+      "highlight": "「短い影」が示す本当の時刻",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_winter_lake.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "嘘を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m27_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。真冬の午後4じは太陽が低く沈みかけて薄暗く、影は何メートルも長く伸びる時間帯だ！影が足元に短く落ちるのは太陽が一番高い「昼の12じ前後」だけ。男は時計台が4じ05ふんで止まっているのを利用し、昼に撮った写真でアリバイを偽装したのだ！",
+      "telop": "真冬の午後4時は薄暗く、影が何メートルも長く伸びる時間！\n影が足元に短い＝昼の12時に撮って止まった時計を利用した偽装だ！",
+      "highlight": "昼の12時に撮った偽装",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_winter_lake.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "トリック解明！",
+      "sub_text": "故障した時計×太陽の影が嘘を暴いた！",
+      "points": [
+        "真冬の16時は日の入り直前で、影は非常に長く伸び、空も暗い",
+        "影が真下に短いのは、太陽が南中する昼12時前後の動かぬ証拠",
+        "止まった時計台とカメラ設定を悪用した計画的アリバイ工作だった！"
+      ]
+    },
+    {
+      "id": "m27_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5びょう以内に見抜けただろうか。次回の事件もお見逃しなく。高評価とチャンネル登録で待っていてくれ。",
+      "telop": "事件解決！5秒以内に見抜けたらコメントで教えてくれ！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "事件解決",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_winter_lake.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回も5秒で見抜けるか挑戦してくれ！"
+    }
+  ]
+}
