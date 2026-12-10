@@ -69,6 +69,9 @@ export interface TimelineScene {
     label: string;
     value: string;
   } | null;
+  diagram?: 'earth_moon_gap' | 'sun_mass_9986' | 'solar_oort_zoom' | null;
+  telop_style?: 'hook_red' | 'normal' | 'impact_yellow';
+  top_label?: string;
 }
 
 export interface TimelineMeta {
@@ -77,6 +80,7 @@ export interface TimelineMeta {
   template?: string;
   series_header?: string;
   episode_subtitle?: string;
+  viral_mode?: boolean;
   fps: number;
   width: number;
   height: number;
