@@ -2,16 +2,10 @@
   "video_meta": {
     "id": "sp08_largest_things_in_universe_top3",
     "series_header": "宇宙・科学ラボ",
-    "title": "大きすぎて脳がバグる！宇宙で発見された「巨大すぎる天体・構造」TOP3 #宇宙 #雑学 #Shorts",
-    "description": "地球や太陽が砂粒のように見えてしまうほど、宇宙には桁違いの巨大さを持つ天体や構造が存在します！\n現在までに観測された宇宙の超巨大スケールTOP3を1分で紹介します。\n\n【出典・参考文献】\n・ESA / NASA: Stephenson 2-18・超大質量ブラックホール TON 618\n・Horváth et al. (2013): ヘルクレス座・かんむり座グレートウォール（Hercules–Corona Borealis Great Wall）\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #雑学 #ブラックホール #宇宙科学ラボ #科学 #Shorts",
-    "tags": [
-      "宇宙",
-      "雑学",
-      "ブラックホール",
-      "宇宙科学ラボ",
-      "科学",
-      "Shorts"
-    ],
+    "viral_mode": true,
+    "title": "大きすぎて脳がバグる！宇宙の巨大すぎる天体TOP3 #宇宙 #雑学 #Shorts",
+    "description": "地球や太陽が砂粒のように見えてしまうほど、宇宙には桁違いの巨大さを持つ天体や構造が存在します！\n現在までに観測された宇宙の超巨大スケールTOP3を40秒でわかりやすく解説します。\n\n本チャンネルの動画は、AI生成技術をビジュアル素材として活用していますが、台本・数値の算出・比喩表現は複数の公的文献を調査した上で一から構成・制作している独自の教育的コンテンツです。\n\n【出典・参考文献】\n・ESA / NASA: Stephenson 2-18・超大質量ブラックホール TON 618\n・Horváth et al. (2013): ヘルクレス座・かんむり座グレートウォール\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #雑学 #ブラックホール #宇宙科学ラボ #科学 #Shorts",
+    "tags": ["宇宙", "雑学", "ブラックホール", "宇宙科学ラボ", "科学", "Shorts"],
     "fps": 30,
     "width": 1080,
     "height": 1920
@@ -20,104 +14,70 @@
     "speaker_id": 13,
     "speaker_name": "青山龍星",
     "style_name": "ノーマル",
-    "speedScale": 1.2,
+    "speedScale": 1.24,
     "pitchScale": 0.0,
-    "intonationScale": 1.1,
-    "prePhonemeLength": 0.05,
-    "postPhonemeLength": 0.1,
-    "padding_sec": 0.16
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.12
   },
   "scenes": [
     {
-      "id": "sp08_hook",
-      "badge": "スケールが桁違いの宇宙",
-      "narration": "太陽は地球の約109ばいの直径がありますが、宇宙にはその太陽すら砂つぶに見える、巨大すぎる天体と構造があります。トップ3で紹介します。",
-      "telop": "太陽すら「砂粒」に見える！？\n宇宙のヤバすぎる超巨大スケール TOP3",
-      "highlight": "超巨大スケール TOP3",
-      "visual_type": "hook_ice",
-      "image": "images/space/bg_space_night_sky.jpg",
-      "video": "videos/flow_sp04_galaxies.mp4",
-      "title_card": {
-        "eyebrow": "🌌 宇宙・科学ラボ",
-        "line1": "大きすぎて脳がバグる",
-        "line2": "宇宙の巨大構造 TOP3",
-        "accent": "太陽が砂粒に見える世界"
-      }
-    },
-    {
-      "id": "sp08_rank3",
-      "badge": "第3位：最大級の恒星 スティーブンソン2-18",
-      "narration": "第3位、赤色超巨星スティーブンソン2の18。その半径は太陽の約2,150ばいと推定され、もし太陽の場所に置くと、土星の軌道まで飲み込んでしまうほどの巨大さです。",
-      "telop": "第3位：スティーブンソン2-18（赤色超巨星）\n半径は太陽の約2,150倍！太陽系に置くと土星軌道まで飲み込む",
-      "highlight": "太陽の約2,150倍",
-      "visual_type": "hook_ice",
-      "image": "images/space/bg_space_night_sky.jpg",
-      "video": "videos/flow_sp_solar_flare.mp4",
-      "rank_tabs": {
-        "items": [
-          "第3位 巨大恒星",
-          "第2位 超巨大BH",
-          "第1位 ？？？"
-        ],
-        "active_index": 0
-      },
-      "stat_badge": {
-        "label": "スティーブンソン2-18 の推定サイズ",
-        "value": "体積は太陽の約100億倍以上"
-      }
-    },
-    {
-      "id": "sp08_rank2",
-      "badge": "第2位：超大質量ブラックホール TON 618",
-      "narration": "第2位、超大質量ブラックホール、トン618。太陽の約660億ばいもの重さを持ち、光さえ抜け出せない事象の地平面の直径は、太陽から海王星までの距離の40ばい以上もあります。",
-      "telop": "第2位：超大質量ブラックホール「TON 618」\n太陽の約660億倍の質量！太陽系まるごと入る巨大さ",
-      "highlight": "太陽の約660億倍の質量",
+      "id": "sp08_01_hook",
+      "badge": "宇宙の巨大スケール",
+      "narration": "知ってるか。あの巨大な太陽すら砂つぶに見える、宇宙のヤバすぎる巨大天体トップ3を紹介するぞ。",
+      "telop": "知ってるか？",
+      "telop_style": "hook_red",
+      "top_label": "宇宙の巨大天体TOP3",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_blackhole.jpg",
-      "video": "videos/flow_sp03_blackhole.mp4",
-      "rank_tabs": {
-        "items": [
-          "第3位 巨大恒星",
-          "第2位 超巨大BH",
-          "第1位 ？？？"
-        ],
-        "active_index": 1
-      },
-      "stat_badge": {
-        "label": "TON 618 の事象の地平面の直径",
-        "value": "約 3,900億km（太陽系の何十倍も）"
-      }
+      "video": "videos/flow_sp03_blackhole.mp4"
     },
     {
-      "id": "sp08_rank1",
-      "badge": "第1位：宇宙最大の構造 グレートウォール",
-      "narration": "そして第1位、ヘルクレス座・かんむり座グレートウォール。無数の銀河が集まった巨大な壁で、その幅はなんと約100億こうねん。光の速さでも端から端まで100億ねんかかります。",
-      "telop": "第1位：ヘルクレス座・かんむり座グレートウォール\n観測史上最大の銀河の壁！全長「約100億光年」の超構造",
-      "highlight": "全長「約100億光年」",
+      "id": "sp08_02_rank3",
+      "badge": "第3位 巨大恒星",
+      "narration": "第3位、赤色超巨星スティーブンソン2の18。半径は太陽の約2,150ばい。太陽の場所に置けば、土星の軌道まで丸呑みにするんだ。",
+      "telop": "第3位：半径は太陽の\n約2,150倍！",
+      "highlight": "約2,150倍！",
+      "telop_style": "normal",
+      "top_label": "第3位 巨大恒星",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_night_sky.jpg",
-      "video": "videos/flow_sp04_galaxies.mp4",
-      "rank_tabs": {
-        "items": [
-          "第3位 巨大恒星",
-          "第2位 超巨大BH",
-          "第1位 100億光年の壁"
-        ],
-        "active_index": 2
-      },
-      "stat_badge": {
-        "label": "宇宙最大の構造の幅（推定）",
-        "value": "約 100億光年（観測可能な宇宙の約1割）"
-      }
+      "video": "videos/flow_sp07c_sun_planets.mp4"
     },
     {
-      "id": "sp08_outro",
-      "badge": "まとめ・宇宙は想像を超える",
-      "narration": "宇宙のスケールを知ると、日常の悩みも小さく見えてきますよね。面白かったかたは、高評価とチャンネル登録をよろしくお願いします。",
-      "telop": "観測可能な宇宙の約1割を占める巨大な壁まで存在！\n高評価＆チャンネル登録よろしくお願いします！",
-      "highlight": "高評価＆チャンネル登録",
+      "id": "sp08_03_rank2",
+      "badge": "第2位 超巨大ブラックホール",
+      "narration": "第2位、超大質量ブラックホール、トン618。重さは太陽の約660億ばい。太陽系が丸ごと何個も飲み込まれる怪物なんだ。",
+      "telop": "第2位：太陽の\n約660億倍の重さ！",
+      "highlight": "約660億倍",
+      "telop_style": "normal",
+      "top_label": "第2位 TON 618",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_blackhole.jpg",
+      "video": "videos/flow_sp03_blackhole.mp4"
+    },
+    {
+      "id": "sp08_04_rank1",
+      "badge": "第1位 宇宙最大の壁",
+      "narration": "そして第1位、無数の銀河が集まった壁、グレートウォール。その幅はなんと約100億こうねん。光の速さでも端から端まで100億ねんかかるんだ。",
+      "telop": "第1位：銀河の壁\n全長 約100億光年！",
+      "highlight": "約100億光年！",
+      "telop_style": "normal",
+      "top_label": "第1位 グレートウォール",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp04_galaxies.mp4"
+    },
+    {
+      "id": "sp08_05_outro",
+      "badge": "まとめ",
+      "narration": "宇宙のスケールを知ると日常の悩みも小さく見えるよな。気になったかたは、高評価とチャンネル登録よろしく。",
+      "telop": "宇宙の大きさは\n想像をはるかに超える！",
+      "telop_style": "impact_yellow",
       "visual_type": "outro_cta",
-      "image": "images/space/bg_space_night_sky.jpg"
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp04_galaxies.mp4"
     }
   ]
 }
