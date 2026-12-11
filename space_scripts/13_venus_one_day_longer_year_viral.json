@@ -5,7 +5,15 @@
     "viral_mode": true,
     "title": "「1日」が「1年」より長い星が太陽系にあるって知ってる？ #宇宙 #金星 #雑学 #Shorts",
     "description": "地球のすぐお隣の惑星「金星」ですが、実は太陽系で最も常識が通じない不思議な星なんです！\n「1日が1年より長い」「太陽が西から昇る」「表面温度460℃」という驚きの真実を40秒で解説します。\n\n本チャンネルの動画は、AI生成技術をビジュアル素材として活用していますが、台本・数値の算出・比喩表現は複数の公的文献を調査した上で一から構成・制作している独自の教育的コンテンツです。\n\n【出典・参考文献】\n・NASA Planetary Fact Sheet \"Venus\"（自転周期 243地球日・逆行 / 公転周期 224.7地球日）\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #金星 #太陽系 #雑学 #科学 #宇宙科学ラボ #Shorts",
-    "tags": ["宇宙", "金星", "太陽系", "雑学", "科学", "宇宙科学ラボ", "Shorts"],
+    "tags": [
+      "宇宙",
+      "金星",
+      "太陽系",
+      "雑学",
+      "科学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
     "fps": 30,
     "width": 1080,
     "height": 1920
@@ -31,7 +39,7 @@
       "top_label": "1日 ＞ 1年 の星",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_night_sky.jpg",
-      "video": "videos/flow_sp07c_sun_planets.mp4"
+      "video": "videos/flow_sp13_venus_reverse.mp4"
     },
     {
       "id": "sp13_02_rotation",
@@ -42,7 +50,7 @@
       "telop_style": "normal",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_night_sky.jpg",
-      "video": "videos/flow_sp_solar_flare.mp4"
+      "video": "videos/flow_sp13_venus_reverse.mp4"
     },
     {
       "id": "sp13_03_reverse",
@@ -54,7 +62,7 @@
       "top_label": "逆回転の惑星",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_spaceship.jpg",
-      "video": "videos/flow_spl01_starship.mp4"
+      "video": "videos/flow_sp13_venus_reverse.mp4"
     },
     {
       "id": "sp13_04_hell",
