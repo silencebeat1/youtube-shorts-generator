@@ -1,0 +1,80 @@
+{
+  "video_meta": {
+    "id": "sc30_hybrid_brake_pad_longlife",
+    "title": "なぜハイブリッド車は「10万km」走ってもブレーキパッドがほとんど減らないのか？1分解説 #Shorts",
+    "description": "ガソリン車なら3万〜5万kmで交換することが多いブレーキパッドですが、ハイブリッド車やEVは10万km走っても半分以上残っていることが珍しくありません！\nその秘密「回生ブレーキ」の仕組みと、逆に気をつけたい唯一の弱点を1分で解説します。\n\n※走行環境や車種によって摩耗度合いは異なります。\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#車メンテナンス #ハイブリッド車 #回生ブレーキ #ブレーキパッド #Meritor #Shorts",
+    "tags": ["車メンテナンス", "ハイブリッド車", "回生ブレーキ", "ブレーキパッド", "Meritor", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.10,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "hb01_hook",
+      "badge": "ブレーキパッドが長持ちする秘密",
+      "narration": "ハイブリッド車や電気自動車は、10まんキロ走ってもブレーキパッドがほとんど減らないって知っていましたか。実は、パッドを使わずに減速する仕組みがあるんです。",
+      "telop": "なぜハイブリッド車は10万km走ってもブレーキが減らない？\n秘密の「回生ブレーキ」と唯一の弱点を1分解説！",
+      "highlight": "10万km走っても減らない",
+      "visual_type": "hook_ice",
+      "image": "images/photo_ev_charging_jp.jpg",
+      "video": "videos/flow_long_night_highway.mp4",
+      "title_card": {
+        "eyebrow": "⚡ 知って得する車の仕組み！",
+        "line1": "ハイブリッド車はなぜ",
+        "line2": "ブレーキが減らない？",
+        "accent": "唯一の弱点もあわせて解説！"
+      }
+    },
+    {
+      "id": "hb02_regen",
+      "badge": "モーターで発電しながら減速！",
+      "narration": "ガソリン車はパッドの摩擦熱で車を止めますが、ハイブリッド車は減速時にモーターを発電機として回し、運動エネルギーを電気に変えてバッテリーへ回収する「回生ブレーキ」が主に働きます。",
+      "telop": "減速の大部分をモーターの発電抵抗（回生ブレーキ）が担当！\nパッドを擦るのは停止直前や急ブレーキ時だけだから超長寿命",
+      "highlight": "回生ブレーキが主に働く",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_ev_charging_jp.jpg",
+      "chart": {
+        "title": "ブレーキパッド交換サイクルの目安比較",
+        "subtitle": "通常減速をモーターが受け持つため摩耗が激減",
+        "bars": [
+          { "label": "✅ ハイブリッド車・EV（回生併用）", "value": 95, "color": "#22c55e", "display": "約10万km以上も多し" },
+          { "label": "一般的なガソリン車（摩擦主体）", "value": 45, "color": "#f59e0b", "display": "約3万〜5万km目安" }
+        ]
+      }
+    },
+    {
+      "id": "hb03_rust",
+      "badge": "減らないからこその「唯一の弱点」",
+      "narration": "ただし唯一の弱点は「使わなさすぎてブレーキローターがサビやすいこと」。特に雪国の融雪剤がついたあとは、サビで固着や異音が出やすいため、定期点検での清掃とグリスアップが大切です。",
+      "telop": "唯一の弱点：使わなさすぎて「ディスクのサビ・固着」が起きやすい！\n特に冬の融雪剤エリアは車検・点検時のメンテナンスが重要",
+      "highlight": "使わなさすぎてサビやすい",
+      "visual_type": "summer_pros",
+      "image": "images/photo_winter_car_wash_clean_jp.jpg",
+      "points": [
+        "① パッドの残量があっても、ローター表面のサビや段付きに注意",
+        "② 冬の雪道走行後は足回りを水洗いして融雪剤を落とすのが◎",
+        "③ たまに安全を確認した上でしっかり踏むと表面の薄サビが取れる"
+      ]
+    },
+    {
+      "id": "hb04_outro",
+      "badge": "まとめ・長持ちしつつサビ対策を",
+      "narration": "パッド代が浮くぶん、定期点検で足回りのサビケアをしておくと完璧です。安全で快適なカーライフを！高評価とチャンネル登録もお願いします。",
+      "telop": "減らないからこそ「サビ対策」がハイブリッド車のコツ！\n高評価＆チャンネル登録よろしくお願いします！",
+      "highlight": "高評価＆チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/tire_safe_drive.jpg"
+    }
+  ]
+}
