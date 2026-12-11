@@ -1,0 +1,82 @@
+{
+  "video_meta": {
+    "id": "ai15_nano_banana3_svg_layers",
+    "series_header": "1分AI速報ラボ",
+    "title": "【衝撃アプデ】Google Flow「Nano Banana 3」のSVG生成＆レイヤー分離がヤバすぎる！ #AI速報 #GoogleFlow #Shorts",
+    "description": "Googleの最新画像生成モデル「Nano Banana 3」がGoogle Flowに登場！\nなんと1枚の画像から背景・人物・文字を個別に分離するレイヤー抽出や、拡大しても劣化しないSVG出力、さらに最大8Kアップスケールまで対応した衝撃の進化を1分で解説します！\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:剣崎雌雄\n\n#NanoBanana3 #GoogleFlow #生成AI #AI速報 #1分AI速報ラボ #Shorts",
+    "tags": ["NanoBanana3", "GoogleFlow", "生成AI", "AI速報", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 21,
+    "speaker_name": "剣崎雌雄",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "ai15_hook",
+      "badge": "Google最新画像AIが解禁！",
+      "narration": "1ぷんAI速報ラボ！Googleの映像制作ツール「フロー」に、最新モデル「ナノバナナ3」が搭載されました。画像編集の常識がひっくり返る3つの神機能を1ぷんで解説します。",
+      "telop": "Google Flowに「Nano Banana 3」が電撃搭載！\nSVG出力＆レイヤー分離がヤバすぎる理由を1分解説",
+      "highlight": "SVG出力＆レイヤー分離",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai01_muse_intro.mp4",
+      "title_card": {
+        "eyebrow": "🍌 超最新AI速報！",
+        "line1": "Nano Banana 3が",
+        "line2": "Google Flowに登場！",
+        "accent": "SVG生成＆レイヤー分離解禁"
+      }
+    },
+    {
+      "id": "ai15_chart",
+      "badge": "ここが別次元に進化！",
+      "narration": "最大の衝撃は2つ。1つめは「要素の個別分離」。1枚の絵から背景・モノ・文字をバラバラのレイヤーに自動で分けられます。2つめは「SVG出力」。文字や図形をあとから自由に編集でき、拡大しても画質が劣化しません。",
+      "telop": "① 1枚の画像を「背景・モノ・文字」へ自動レイヤー分離！\n② SVG形式出力で、文字編集も拡大も劣化ゼロ！",
+      "highlight": "自動レイヤー分離＆SVG出力",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "chart": {
+        "title": "Nano Banana 3 で激変する制作ワークフロー",
+        "subtitle": "従来の「1枚絵ガチャ」から「編集できる素材生成」へ",
+        "bars": [
+          { "label": "レイヤー分解＆透過切り抜き", "value": 98, "max": 100, "display": "ワンクリック分離！", "color": "#22d3ee" },
+          { "label": "SVGベクター出力＆文字再編集", "value": 95, "max": 100, "display": "劣化ゼロで自在編集", "color": "#c084fc" },
+          { "label": "解像度（ネイティブ2K→最大8K）", "value": 100, "max": 100, "display": "8Kアップスケール！", "color": "#facc15" }
+        ]
+      }
+    },
+    {
+      "id": "ai15_tips",
+      "badge": "クリエイターが今すぐ使える活用法",
+      "narration": "動画サムネの文字だけ差し替えたり、分離したパーツを動かして立体アニメにしたり、プレゼン図解をSVGで一発生成したりと、仕事やSNS制作のスピードが一気に跳ね上がります。",
+      "telop": "サムネ修正・立体アニメ素材・仕事図解がすべて一瞬！\n有料ユーザー向けエディタで最大5枚の一括編集も対応",
+      "highlight": "仕事やSNS制作が爆速化",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_daily_flow.jpg",
+      "points": [
+        "① 透過背景のアイコン・キャラ素材を白フチなしで即生成",
+        "② 気に入った絵の一部だけ選んで色・位置・文字をピンポイント修正",
+        "③ 分離したレイヤーを動画ソフトで動かせば3D奥行き演出も簡単！"
+      ]
+    },
+    {
+      "id": "ai15_outro",
+      "badge": "最新AI速報を毎日お届け",
+      "narration": "もう「やり直しガチャ」の時代は終わりですね！これからも最新AIの進化を1ぷんでお届けしますので、高評価とチャンネル登録よろしくお願いします！",
+      "telop": "AI画像は「ガチャ」から「自在に編集」の時代へ！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg"
+    }
+  ]
+}
