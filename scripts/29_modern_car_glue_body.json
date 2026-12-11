@@ -3,7 +3,14 @@
     "id": "sc29_modern_car_glue_body",
     "title": "なぜ最新の車は「溶接」ではなく『接着剤』でくっつけているのか？衝撃の理由を1分解説 #Shorts",
     "description": "頑丈な鉄の塊に見える最新の車ですが、実は溶接の代わりに「構造用接着剤」でボディを貼り合わせる技術がどんどん増えています！\n「接着剤で大丈夫なの？」と思うかもしれませんが、実は溶接より強くて静かになる驚きの理由を1分で解説します。\n\n※一般的な自動車構造の解説です。\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#車雑学 #車メンテナンス #自動車構造 #接着剤 #Meritor #Shorts",
-    "tags": ["車雑学", "車メンテナンス", "自動車構造", "接着剤", "Meritor", "Shorts"],
+    "tags": [
+      "車雑学",
+      "車メンテナンス",
+      "自動車構造",
+      "接着剤",
+      "Meritor",
+      "Shorts"
+    ],
     "fps": 30,
     "width": 1080,
     "height": 1920
@@ -16,7 +23,7 @@
     "pitchScale": 0.0,
     "intonationScale": 1.08,
     "prePhonemeLength": 0.05,
-    "postPhonemeLength": 0.10,
+    "postPhonemeLength": 0.1,
     "padding_sec": 0.16
   },
   "scenes": [
@@ -28,7 +35,7 @@
       "highlight": "「接着剤」でくっついている",
       "visual_type": "hook_ice",
       "image": "images/photo_summer_highway.jpg",
-      "video": "videos/flow_long05_factory_glue.mp4",
+      "video": "videos/flow_car29_glue_xray.mp4",
       "title_card": {
         "eyebrow": "🔧 自動車工学の常識が変わった！",
         "line1": "最新車のボディは",
@@ -48,8 +55,18 @@
         "title": "スポット溶接 vs 構造用接着剤（併用）の特徴",
         "subtitle": "異なる金属（鉄とアルミなど）も繋げるのが大きな武器",
         "bars": [
-          { "label": "✅ 溶接＋構造用接着剤（面接合）", "value": 96, "color": "#22c55e", "display": "高剛性・高静粛性" },
-          { "label": "スポット溶接のみ（点接合）", "value": 68, "color": "#38bdf8", "display": "点と点に隙間・歪み" }
+          {
+            "label": "✅ 溶接＋構造用接着剤（面接合）",
+            "value": 96,
+            "color": "#22c55e",
+            "display": "高剛性・高静粛性"
+          },
+          {
+            "label": "スポット溶接のみ（点接合）",
+            "value": 68,
+            "color": "#38bdf8",
+            "display": "点と点に隙間・歪み"
+          }
         ]
       }
     },
