@@ -1,0 +1,80 @@
+{
+  "video_meta": {
+    "id": "sc29_modern_car_glue_body",
+    "title": "なぜ最新の車は「溶接」ではなく『接着剤』でくっつけているのか？衝撃の理由を1分解説 #Shorts",
+    "description": "頑丈な鉄の塊に見える最新の車ですが、実は溶接の代わりに「構造用接着剤」でボディを貼り合わせる技術がどんどん増えています！\n「接着剤で大丈夫なの？」と思うかもしれませんが、実は溶接より強くて静かになる驚きの理由を1分で解説します。\n\n※一般的な自動車構造の解説です。\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#車雑学 #車メンテナンス #自動車構造 #接着剤 #Meritor #Shorts",
+    "tags": ["車雑学", "車メンテナンス", "自動車構造", "接着剤", "Meritor", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.10,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "gb01_hook",
+      "badge": "最新車の意外すぎるボディ構造",
+      "narration": "最新の車のボディが、溶接だけでなく「接着剤」でくっつけられているって知っていましたか。実はこれ、強度も静かさも劇的に上がる最新技術なんです。",
+      "telop": "最新の車は溶接ではなく「接着剤」でくっついている！？\n強度も静粛性も上がる衝撃の理由を1分解説",
+      "highlight": "「接着剤」でくっついている",
+      "visual_type": "hook_ice",
+      "image": "images/photo_summer_highway.jpg",
+      "video": "videos/flow_long05_factory_glue.mp4",
+      "title_card": {
+        "eyebrow": "🔧 自動車工学の常識が変わった！",
+        "line1": "最新車のボディは",
+        "line2": "「接着剤」でできている？",
+        "accent": "溶接より強くて静かな理由"
+      }
+    },
+    {
+      "id": "gb02_compare",
+      "badge": "「点」の溶接 vs 「面」の接着",
+      "narration": "従来のスポット溶接は金属を「点」で留めるため、点と点の間にわずかな歪みが出ます。一方、構造用接着剤は「面」全体でガッチリ繋ぐため、ボディのねじれ剛性が大きくアップするんです。",
+      "telop": "溶接は「点」で留める vs 接着剤は「面」全体で繋ぐ！\nボディのねじれが減り、ハンドリングも乗り心地も劇的に向上",
+      "highlight": "「面」全体でガッチリ繋ぐ",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_summer_highway.jpg",
+      "chart": {
+        "title": "スポット溶接 vs 構造用接着剤（併用）の特徴",
+        "subtitle": "異なる金属（鉄とアルミなど）も繋げるのが大きな武器",
+        "bars": [
+          { "label": "✅ 溶接＋構造用接着剤（面接合）", "value": 96, "color": "#22c55e", "display": "高剛性・高静粛性" },
+          { "label": "スポット溶接のみ（点接合）", "value": 68, "color": "#38bdf8", "display": "点と点に隙間・歪み" }
+        ]
+      }
+    },
+    {
+      "id": "gb03_points",
+      "badge": "最新車が接着剤を使う3つのメリット",
+      "narration": "さらに鉄とアルミなど違う金属同士もサビを防ぎながら繋げるうえ、隙間が塞がるのでロードノイズも減り、車内がぐっと静かになります。",
+      "telop": "① ねじれ剛性UPで走りが安定 ② 鉄とアルミの異素材接合OK\n③ 隙間が減ってロードノイズも大幅カット！",
+      "highlight": "ロードノイズも大幅カット",
+      "visual_type": "summer_pros",
+      "image": "images/photo_summer_highway.jpg",
+      "points": [
+        "① 「面」で支えることでボディが歪みにくくハンドリングが向上",
+        "② 溶接しにくいアルミや樹脂と鉄をサビさせずに接合できる",
+        "③ 金属同士の微細な振動を吸収し、車内の静粛性が大幅アップ"
+      ]
+    },
+    {
+      "id": "gb04_outro",
+      "badge": "まとめ・見えない場所の最新技術",
+      "narration": "見えないボディの裏側で、車の進化はここまで進んでいます。安全で快適なカーライフを！高評価とチャンネル登録もお願いします。",
+      "telop": "見えないボディの裏側でここまで進化している！\n高評価＆チャンネル登録よろしくお願いします！",
+      "highlight": "高評価＆チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/tire_safe_drive.jpg"
+    }
+  ]
+}
