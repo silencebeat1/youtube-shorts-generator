@@ -3,7 +3,15 @@
     "id": "sc32_winter_heater_warm_fast",
     "title": "真冬の朝「車の暖房がなかなか温まらない」本当の理由と最速で温める裏ワザを1分解説 #Shorts",
     "description": "真冬の朝、エンジンをかけてすぐ暖房を全開にしても冷たい風しか出てこない…そんな経験ありませんか？\n実は車の暖房は「エンジンの熱」を使う仕組みのため、最初にやりがちなNG操作だと余計に温まりが遅くなります。最速で車内を温めるコツを1分で解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#車メンテナンス #冬ドライブ #カーエアコン #暖房 #車雑学 #Meritor #Shorts",
-    "tags": ["車メンテナンス", "冬ドライブ", "カーエアコン", "暖房", "車雑学", "Meritor", "Shorts"],
+    "tags": [
+      "車メンテナンス",
+      "冬ドライブ",
+      "カーエアコン",
+      "暖房",
+      "車雑学",
+      "Meritor",
+      "Shorts"
+    ],
     "fps": 30,
     "width": 1080,
     "height": 1920
@@ -16,7 +24,7 @@
     "pitchScale": 0.0,
     "intonationScale": 1.08,
     "prePhonemeLength": 0.05,
-    "postPhonemeLength": 0.10,
+    "postPhonemeLength": 0.1,
     "padding_sec": 0.16
   },
   "scenes": [
@@ -28,7 +36,7 @@
       "highlight": "すぐ全開にするのは逆効果",
       "visual_type": "hook_ice",
       "image": "images/photo_dashboard_warmup_jp.jpg",
-      "video": "videos/flow_short_engine_bay.mp4",
+      "video": "videos/flow_car32_cabin_airflow.mp4",
       "title_card": {
         "eyebrow": "🔥 冬の朝の快適ワザ！",
         "line1": "車の暖房を最速で",
@@ -48,8 +56,18 @@
         "title": "冬の朝の暖房・効率的な温め方比較",
         "subtitle": "停車アイドリングよりゆっくり走り出す方が圧倒的に速い",
         "bars": [
-          { "label": "✅ AUTO設定＋ゆっくり走り出す", "value": 95, "color": "#22c55e", "display": "数分でポカポカ！" },
-          { "label": "⚠️ 停まったまま風量MAXで待つ", "value": 30, "color": "#f59e0b", "display": "冷風＋ガソリン消費" }
+          {
+            "label": "✅ AUTO設定＋ゆっくり走り出す",
+            "value": 95,
+            "color": "#22c55e",
+            "display": "数分でポカポカ！"
+          },
+          {
+            "label": "⚠️ 停まったまま風量MAXで待つ",
+            "value": 30,
+            "color": "#f59e0b",
+            "display": "冷風＋ガソリン消費"
+          }
         ]
       }
     },
