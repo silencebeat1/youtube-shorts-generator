@@ -1,0 +1,81 @@
+{
+  "video_meta": {
+    "id": "sp13_venus_one_day_longer_year_viral",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "「1日」が「1年」より長い星が太陽系にあるって知ってる？ #宇宙 #金星 #雑学 #Shorts",
+    "description": "地球のすぐお隣の惑星「金星」ですが、実は太陽系で最も常識が通じない不思議な星なんです！\n「1日が1年より長い」「太陽が西から昇る」「表面温度460℃」という驚きの真実を40秒で解説します。\n\n本チャンネルの動画は、AI生成技術をビジュアル素材として活用していますが、台本・数値の算出・比喩表現は複数の公的文献を調査した上で一から構成・制作している独自の教育的コンテンツです。\n\n【出典・参考文献】\n・NASA Planetary Fact Sheet \"Venus\"（自転周期 243地球日・逆行 / 公転周期 224.7地球日）\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #金星 #太陽系 #雑学 #科学 #宇宙科学ラボ #Shorts",
+    "tags": ["宇宙", "金星", "太陽系", "雑学", "科学", "宇宙科学ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.24,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.12
+  },
+  "scenes": [
+    {
+      "id": "sp13_01_hook",
+      "badge": "時間がバグったお隣の星",
+      "narration": "知ってるか。地球のすぐお隣の惑星「金星」では、なんと1にちが1ねんより長いんだ。",
+      "telop": "知ってるか？",
+      "telop_style": "hook_red",
+      "top_label": "1日 ＞ 1年 の星",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp07c_sun_planets.mp4"
+    },
+    {
+      "id": "sp13_02_rotation",
+      "badge": "自転243日 vs 公転225日",
+      "narration": "金星が太陽の周りを1しゅうする「1ねん」は約225にち。ところが金星自身が1かいてんする「1にち」は、なんと約243にちもかかるんだ。",
+      "telop": "1年＝約225日なのに\n1日＝約243日かかる！",
+      "highlight": "1日＝約243日",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp_solar_flare.mp4"
+    },
+    {
+      "id": "sp13_03_reverse",
+      "badge": "しかも逆回転している！",
+      "narration": "しかも金星は地球とは真逆に回っているため、太陽は「西から昇って東へ沈む」。昔、巨大な天体がぶつかって回転がひっくり返ったと考えられているんだ。",
+      "telop": "地球と真逆の回転で\n太陽が「西から昇る」！",
+      "highlight": "「西から昇る」！",
+      "telop_style": "normal",
+      "top_label": "逆回転の惑星",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_spaceship.jpg",
+      "video": "videos/flow_spl01_starship.mp4"
+    },
+    {
+      "id": "sp13_04_hell",
+      "badge": "灼熱460℃の硫酸の雲",
+      "narration": "さらに分厚い二酸化炭素のせいで、表面温度は鉛さえ溶ける約460ど。美しい明けの明星の正体は、太陽系一過酷な灼熱の星なんだ。",
+      "telop": "表面温度は鉛も溶ける\n約460℃の灼熱地獄！",
+      "highlight": "約460℃",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_blackhole.jpg",
+      "video": "videos/flow_sp07c_sun_planets.mp4"
+    },
+    {
+      "id": "sp13_05_outro",
+      "badge": "まとめ",
+      "narration": "すぐ隣の星なのに常識がまるで通じないよな。面白かったかたは、高評価とチャンネル登録よろしく。",
+      "telop": "すぐ隣の金星は\n常識が通じない不思議な星！",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp04_galaxies.mp4"
+    }
+  ]
+}
