@@ -1,0 +1,80 @@
+{
+  "video_meta": {
+    "id": "sc31_windshield_fog_clear_fast",
+    "title": "冬のフロントガラスが「一瞬で真っ白に曇る」原因と最速で消すスイッチ操作を1分解説 #Shorts",
+    "description": "冬の運転中、突然フロントガラスが真っ白に曇って前が見えなくなりヒヤッとした経験はありませんか？\n実は「内気循環」と「A/Cオフ」のまま暖房をつけているのが最大の原因！最速で視界をクリアにする正しいスイッチ操作を1分で解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#車メンテナンス #冬ドライブ #窓の曇り #エアコン #安全運転 #Meritor #Shorts",
+    "tags": ["車メンテナンス", "冬ドライブ", "窓の曇り", "エアコン", "安全運転", "Meritor", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.10,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "wf01_hook",
+      "badge": "冬ドライブの危険な視界不良",
+      "narration": "冬の運転中にフロントガラスが一瞬で真っ白に曇って焦ったこと、ありませんか。実はそれ、暖房のスイッチ設定が1つズレているだけで起きるんです。",
+      "telop": "フロントガラスが一瞬で真っ白に曇る本当の理由！\n最速で視界をクリアにする3つのスイッチ操作を1分解説",
+      "highlight": "最速で視界をクリアにする",
+      "visual_type": "hook_ice",
+      "image": "images/photo_ac_defogger_jp.jpg",
+      "video": "videos/flow_short_snow_pov_a.mp4",
+      "title_card": {
+        "eyebrow": "🌫️ 雨・雪の日に超重要！",
+        "line1": "フロントガラスの曇りを",
+        "line2": "一瞬で消す正解スイッチ",
+        "accent": "A/Cと外気導入がカギ！"
+      }
+    },
+    {
+      "id": "wf02_cause",
+      "badge": "内気循環＋A/Cオフが曇りの元",
+      "narration": "車内に人が乗ると呼吸や濡れた靴から大量の湿気が出ます。それを内気循環で閉じ込めると、冷たいガラスに触れて一気に結露するのです。解決は「フロントデフロスター」をオンにして「外気導入」＋「A/Cオン」にするだけ。",
+      "telop": "正解は「デフロスターON ＋ 外気導入 ＋ A/C（除湿）ON」！\nA/Cは冷房ではなく「除湿機能」なので暖房中でも必須",
+      "highlight": "外気導入＋A/C（除湿）ON",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_ac_defogger_jp.jpg",
+      "chart": {
+        "title": "フロントガラスの曇り解消スピード比較",
+        "subtitle": "外気の乾いた空気＋A/C除湿で数秒〜十数秒でクリア",
+        "bars": [
+          { "label": "✅ デフロスター＋外気導入＋A/C ON", "value": 96, "color": "#22c55e", "display": "最速で視界クリア！" },
+          { "label": "⚠️ 内気循環＋A/C OFFのまま暖房", "value": 15, "color": "#ef4444", "display": "湿気がこもり悪化" }
+        ]
+      }
+    },
+    {
+      "id": "wf03_points",
+      "badge": "さらに曇りにくくする裏ワザ",
+      "narration": "さらにガラスの内側がホコリや手垢で汚れていると、水滴がくっつきやすくなって曇りが倍増します。月に1かい内窓を乾拭きするだけで驚くほど曇りにくくなりますよ。",
+      "telop": "① 扇形マーク（フロントデフロスター）を押すだけで連動する車も多い\n② 内窓の汚れを拭くだけで、そもそも曇りにくくなる！",
+      "highlight": "内窓を拭くと曇りにくい",
+      "visual_type": "summer_pros",
+      "image": "images/photo_snow_windshield_jp.jpg",
+      "points": [
+        "① 迷ったら「扇形＋波線」のフロントデフロスターボタンを押す",
+        "② 冬でも曇ったら必ず「外気導入」と「A/Cオン」を確認する",
+        "③ 内側のガラスを手やタオルでこすると油膜で余計に曇るのでNG"
+      ]
+    },
+    {
+      "id": "wf04_outro",
+      "badge": "まとめ・迷ったら扇形ボタン",
+      "narration": "運転中に曇ったら「扇形ボタン・外気導入・A/Cオン」を思い出してください。安全で快適なカーライフを！高評価とチャンネル登録もお願いします。",
+      "telop": "曇ったら「扇形ボタン・外気導入・A/Cオン」！\n高評価＆チャンネル登録よろしくお願いします！",
+      "highlight": "高評価＆チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/tire_safe_drive.jpg"
+    }
+  ]
+}
