@@ -1,0 +1,80 @@
+{
+  "video_meta": {
+    "id": "sc32_winter_heater_warm_fast",
+    "title": "真冬の朝「車の暖房がなかなか温まらない」本当の理由と最速で温める裏ワザを1分解説 #Shorts",
+    "description": "真冬の朝、エンジンをかけてすぐ暖房を全開にしても冷たい風しか出てこない…そんな経験ありませんか？\n実は車の暖房は「エンジンの熱」を使う仕組みのため、最初にやりがちなNG操作だと余計に温まりが遅くなります。最速で車内を温めるコツを1分で解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#車メンテナンス #冬ドライブ #カーエアコン #暖房 #車雑学 #Meritor #Shorts",
+    "tags": ["車メンテナンス", "冬ドライブ", "カーエアコン", "暖房", "車雑学", "Meritor", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.10,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "wh01_hook",
+      "badge": "冬の朝、暖房が冷たい理由",
+      "narration": "真冬の朝、車に乗ってすぐ暖房の風量を最大にしていませんか。実はそれ、冷たい風が吹き続けるだけでなく、エンジンが温まるのも遅くなるんです。",
+      "telop": "冬の朝に暖房をすぐ全開にするのは逆効果！？\n車内を最速でポカポカにする正しい手順を1分解説",
+      "highlight": "すぐ全開にするのは逆効果",
+      "visual_type": "hook_ice",
+      "image": "images/photo_dashboard_warmup_jp.jpg",
+      "video": "videos/flow_short_engine_bay.mp4",
+      "title_card": {
+        "eyebrow": "🔥 冬の朝の快適ワザ！",
+        "line1": "車の暖房を最速で",
+        "line2": "温める正しい手順とは？",
+        "accent": "すぐ風量MAXは実はNG！"
+      }
+    },
+    {
+      "id": "wh02_reason",
+      "badge": "暖房は「エンジンの熱」を使う",
+      "narration": "ガソリン車やハイブリッド車の暖房は、エンジンを冷やす冷却水の熱を利用して温風を作ります。つまり、水温が上がる前に風を強く当てると熱が奪われて、余計に温まりにくくなるのです。",
+      "telop": "車の暖房は「エンジンの冷却水の熱」で空気を温める仕組み！\n水温計の青いマークが消えるまではAUTO任せか風量弱めが正解",
+      "highlight": "エンジンの冷却水の熱",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_dashboard_warmup_jp.jpg",
+      "chart": {
+        "title": "冬の朝の暖房・効率的な温め方比較",
+        "subtitle": "停車アイドリングよりゆっくり走り出す方が圧倒的に速い",
+        "bars": [
+          { "label": "✅ AUTO設定＋ゆっくり走り出す", "value": 95, "color": "#22c55e", "display": "数分でポカポカ！" },
+          { "label": "⚠️ 停まったまま風量MAXで待つ", "value": 30, "color": "#f59e0b", "display": "冷風＋ガソリン消費" }
+        ]
+      }
+    },
+    {
+      "id": "wh03_points",
+      "badge": "最速で温める3つのポイント",
+      "narration": "最速のコツは3つ。エアコンをAUTOにして任せること、視界が確保できたら優しく走り出すこと、そして温風が出始めたら窓が曇らない範囲で内気循環とシートヒーターを活用することです。",
+      "telop": "① エアコンはAUTO任せ ② 視界確保後すぐ優しく走り出す\n③ 温風が出たら足元中心＋シートヒーターで即ぽかぽか！",
+      "highlight": "AUTO任せ＆優しく走り出す",
+      "visual_type": "summer_pros",
+      "image": "images/photo_ac_defogger_jp.jpg",
+      "points": [
+        "① AUTOエアコンは水温が上がるまで自動で冷風を止めてくれる",
+        "② 長い暖機より、ゆっくり走り出す方がエンジンが早く温まる",
+        "③ シートヒーター搭載車はエンジン冷間時でも数十秒で暖かい！"
+      ]
+    },
+    {
+      "id": "wh04_outro",
+      "badge": "まとめ・冬の朝を快適に",
+      "narration": "明日の朝はぜひAUTO設定でゆっくり発進を試してみてください。安全で快適なカーライフを！高評価とチャンネル登録もお願いします。",
+      "telop": "明日の朝は「AUTO＋ゆっくり発進」で即ぽかぽか！\n高評価＆チャンネル登録よろしくお願いします！",
+      "highlight": "高評価＆チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/tire_safe_drive.jpg"
+    }
+  ]
+}
