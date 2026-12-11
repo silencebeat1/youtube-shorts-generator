@@ -30,6 +30,7 @@
     "scripts/25_winter_sidemirror_heater_trick.json",
     "scripts/26_winter_idle_stop_disable.json",
     "scripts/27_winter_night_headlight_glare.json",
-    "scripts/28_snow_stuck_escape_rocking.json"
+    "scripts/28_snow_stuck_escape_rocking.json",
+    "scripts/long_01_winter_tire_complete_guide.json"
   ]
 }
