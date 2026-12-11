@@ -3,7 +3,15 @@
     "id": "sc31_windshield_fog_clear_fast",
     "title": "冬のフロントガラスが「一瞬で真っ白に曇る」原因と最速で消すスイッチ操作を1分解説 #Shorts",
     "description": "冬の運転中、突然フロントガラスが真っ白に曇って前が見えなくなりヒヤッとした経験はありませんか？\n実は「内気循環」と「A/Cオフ」のまま暖房をつけているのが最大の原因！最速で視界をクリアにする正しいスイッチ操作を1分で解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#車メンテナンス #冬ドライブ #窓の曇り #エアコン #安全運転 #Meritor #Shorts",
-    "tags": ["車メンテナンス", "冬ドライブ", "窓の曇り", "エアコン", "安全運転", "Meritor", "Shorts"],
+    "tags": [
+      "車メンテナンス",
+      "冬ドライブ",
+      "窓の曇り",
+      "エアコン",
+      "安全運転",
+      "Meritor",
+      "Shorts"
+    ],
     "fps": 30,
     "width": 1080,
     "height": 1920
@@ -16,7 +24,7 @@
     "pitchScale": 0.0,
     "intonationScale": 1.08,
     "prePhonemeLength": 0.05,
-    "postPhonemeLength": 0.10,
+    "postPhonemeLength": 0.1,
     "padding_sec": 0.16
   },
   "scenes": [
@@ -28,7 +36,7 @@
       "highlight": "最速で視界をクリアにする",
       "visual_type": "hook_ice",
       "image": "images/photo_ac_defogger_jp.jpg",
-      "video": "videos/flow_short_snow_pov_a.mp4",
+      "video": "videos/flow_car31_defrost_clear.mp4",
       "title_card": {
         "eyebrow": "🌫️ 雨・雪の日に超重要！",
         "line1": "フロントガラスの曇りを",
@@ -48,8 +56,18 @@
         "title": "フロントガラスの曇り解消スピード比較",
         "subtitle": "外気の乾いた空気＋A/C除湿で数秒〜十数秒でクリア",
         "bars": [
-          { "label": "✅ デフロスター＋外気導入＋A/C ON", "value": 96, "color": "#22c55e", "display": "最速で視界クリア！" },
-          { "label": "⚠️ 内気循環＋A/C OFFのまま暖房", "value": 15, "color": "#ef4444", "display": "湿気がこもり悪化" }
+          {
+            "label": "✅ デフロスター＋外気導入＋A/C ON",
+            "value": 96,
+            "color": "#22c55e",
+            "display": "最速で視界クリア！"
+          },
+          {
+            "label": "⚠️ 内気循環＋A/C OFFのまま暖房",
+            "value": 15,
+            "color": "#ef4444",
+            "display": "湿気がこもり悪化"
+          }
         ]
       }
     },
