@@ -58,7 +58,8 @@
         "スポット溶接は数センチ間隔の「点」で鉄板を接合する方式",
         "点と点の間が走行中の振動でわずかにたわみ、剛性ロスが起きる",
         "構造用接着剤を併用すると隙間なく「面」で密着し、ねじれに強くなる"
-      ]
+      ],
+      "video": "videos/flow_car29_glue_xray.mp4"
     },
     {
       "id": "lg05_03_strength_mystery",
@@ -72,7 +73,8 @@
         "label": "構造用接着剤",
         "hardness": 95,
         "status": "塗装炉の熱で硬化！溶接と併用で衝突安全性も大幅UP"
-      }
+      },
+      "video": "videos/flow_car29_glue_xray.mp4"
     },
     {
       "id": "lg05_04_different_metals",
