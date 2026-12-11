@@ -22,7 +22,7 @@ interface Props {
 const FONT_FAMILY =
   '"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif';
 
-const COVER_FRAMES = 75; // 冒頭 2.5秒（タイトルをしっかり読み切れる長さ）
+const COVER_FRAMES = 0; // 0秒目から即本編フック開始（スワイプ離脱対策）
 
 const POSE_MAP: Record<string, string> = {
   explain: 'images/mystery/detective_explain.png',
@@ -872,15 +872,79 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
       )}
       {stage === 'solved' && <SparklesOverlay />}
 
-      {/* ステージ別ビジュアル */}
-      {stage === 'floorplan' && <FloorplanCard />}
-      {stage === 'suspects' && <SuspectsCard />}
-      {stage === 'watch_clue' && <WatchClueCard />}
-      {stage === 'clue_board' && <ForensicClueBoard scene={scene} accent="#facc15" />}
-      {stage === 'evidence_photo' && <ForensicClueBoard scene={scene} accent="#38bdf8" />}
-      {stage === 'reveal_board' && <ForensicClueBoard scene={scene} accent="#ef4444" />}
-      {stage === 'countdown' && <CountdownTimerBadge durationFrames={scene.duration_frames} />}
-      {stage === 'reveal' && <CulpritRevealStage />}
+      {/* ステージ別ビジュアル（冒頭フックシーンは文字だらけのボードを避け、特大フック見出しで即引き込む） */}
+      {scene.title_card ? (
+        <div
+          style={{
+            position: 'absolute',
+            top: 310,
+            left: 44,
+            right: 44,
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+            gap: 14,
+            transform: `scale(${0.9 + 0.1 * charPop})`,
+            zIndex: 22,
+          }}
+        >
+          <div
+            style={{
+              backgroundColor: '#dc2626',
+              color: '#ffffff',
+              fontSize: 34,
+              fontWeight: 900,
+              padding: '8px 28px',
+              borderRadius: 999,
+              border: '3px solid #fef08a',
+              boxShadow: '0 10px 26px rgba(0,0,0,0.8)',
+            }}
+          >
+            {scene.title_card.eyebrow}
+          </div>
+          <div
+            style={{
+              fontSize: 78,
+              fontWeight: 900,
+              color: '#ffffff',
+              WebkitTextStroke: '16px #020617',
+              paintOrder: 'stroke fill',
+              textShadow: '0 10px 28px rgba(0,0,0,0.95)',
+              textAlign: 'center',
+              lineHeight: 1.15,
+            }}
+          >
+            {scene.title_card.line1}
+          </div>
+          <div
+            style={{
+              fontSize: 84,
+              fontWeight: 900,
+              color: '#ff2d20',
+              WebkitTextStroke: '18px #020617',
+              paintOrder: 'stroke fill',
+              textShadow: '0 10px 28px rgba(0,0,0,0.95)',
+              borderBottom: '7px solid #ff2d20',
+              paddingBottom: 6,
+              textAlign: 'center',
+              lineHeight: 1.15,
+            }}
+          >
+            {scene.title_card.line2}
+          </div>
+        </div>
+      ) : (
+        <>
+          {stage === 'floorplan' && <FloorplanCard />}
+          {stage === 'suspects' && <SuspectsCard />}
+          {stage === 'watch_clue' && <WatchClueCard />}
+          {stage === 'clue_board' && <ForensicClueBoard scene={scene} accent="#facc15" />}
+          {stage === 'evidence_photo' && <ForensicClueBoard scene={scene} accent="#38bdf8" />}
+          {stage === 'reveal_board' && <ForensicClueBoard scene={scene} accent="#ef4444" />}
+          {stage === 'countdown' && <CountdownTimerBadge durationFrames={scene.duration_frames} />}
+          {stage === 'reveal' && <CulpritRevealStage />}
+        </>
+      )}
 
       {/* マンガ風バースト見出し */}
       {scene.burst_text && (
@@ -949,18 +1013,14 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
       {/* 音声リズム波形バー（シンキングタイム以外の会話中に表示） */}
       {stage !== 'countdown' && <VoiceWaveBar accent="#facc15" bottom={474} />}
 
-      {/* 下部セーフゾーン・くっきりテロップ（1文字折り返し防止の自動サイズ調整） */}
+      {/* 下部セーフゾーン・枠なし極太フチくっきりテロップ */}
       <div
         style={{
           position: 'absolute',
           left: 36,
           right: 136,
-          bottom: 500,
-          backgroundColor: 'rgba(15, 23, 42, 0.92)',
-          border: '4px solid #facc15',
-          borderRadius: 22,
-          padding: '18px 22px',
-          boxShadow: '0 14px 36px rgba(0,0,0,0.85)',
+          bottom: 510,
+          padding: '8px 12px',
           zIndex: 30,
         }}
       >
@@ -968,8 +1028,8 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
           const vLen = (s: string) =>
             Array.from(s).reduce((acc, ch) => acc + (/[\x20-\x7e]/.test(ch) ? 0.6 : 1), 0);
           const maxLen = Math.max(1, ...lines.map(vLen));
-          const autoSize = Math.min(38, Math.max(26, Math.floor(830 / maxLen)));
-          const keepSingle = maxLen <= 28;
+          const autoSize = Math.min(44, Math.max(30, Math.floor(860 / maxLen)));
+          const keepSingle = maxLen <= 24;
           return lines.map((line, i) => {
             const parts = hl && line.includes(hl) ? line.split(hl) : [line];
             return (
@@ -979,11 +1039,13 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
                   fontSize: autoSize,
                   fontWeight: 900,
                   color: '#ffffff',
-                  lineHeight: 1.38,
+                  lineHeight: 1.32,
                   textAlign: 'center',
                   whiteSpace: keepSingle ? 'nowrap' : 'normal',
                   textWrap: 'balance',
-                  textShadow: '0 3px 8px rgba(0,0,0,0.95)',
+                  WebkitTextStroke: '11px #020617',
+                  paintOrder: 'stroke fill',
+                  textShadow: '0 6px 18px rgba(0,0,0,0.95)',
                 }}
               >
                 {parts.length === 1 ? (
@@ -991,7 +1053,16 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
                 ) : (
                   <>
                     {parts[0]}
-                    <span style={{ color: '#fde047', fontSize: autoSize + 3 }}>{hl}</span>
+                    <span
+                      style={{
+                        color: '#fde047',
+                        fontSize: autoSize + 4,
+                        borderBottom: '5px solid #ff2d20',
+                        paddingBottom: 2,
+                      }}
+                    >
+                      {hl}
+                    </span>
                     {parts.slice(1).join(hl)}
                   </>
                 )}
