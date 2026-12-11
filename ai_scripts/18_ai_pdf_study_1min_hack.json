@@ -1,0 +1,82 @@
+{
+  "video_meta": {
+    "id": "ai18_ai_pdf_study_1min_hack",
+    "series_header": "1分AI速報ラボ",
+    "title": "【読書・勉強が3倍速に】分厚いPDFや論文を「1分」で完全理解するAI勉強法3ステップ #AI活用 #勉強法 #Shorts",
+    "description": "仕事のマニュアルや分厚いPDF資料、最初から最後まで全部読んでいませんか？\n生成AIに資料を読み込ませて「全体像の3行要約→具体例→確認クイズ」の3ステップで頭に入れる最強のAI勉強法を1分で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:剣崎雌雄\n\n#生成AI #AI勉強法 #リスキリング #仕事効率化 #1分AI速報ラボ #Shorts",
+    "tags": ["生成AI", "AI勉強法", "リスキリング", "仕事効率化", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 21,
+    "speaker_name": "剣崎雌雄",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "ai18_hook",
+      "badge": "長い資料を1分で攻略！",
+      "narration": "1ぷんAI速報ラボ！50ページのPDF資料や分厚いマニュアル、1ページ目から順番に読んで眠くなっていませんか？AIを使えばたった1ぷんで本質を掴めます。",
+      "telop": "分厚いPDFや専門資料を1ページ目から読むのは損！？\nAIで理解スピードが3倍になる勉強法を1分解説",
+      "highlight": "理解スピードが3倍になる",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_memory_focus.jpg",
+      "video": "videos/flow_ai10_memory_brain.mp4",
+      "title_card": {
+        "eyebrow": "📚 勉強・仕事が爆速化",
+        "line1": "分厚いPDF資料を",
+        "line2": "1分で理解するAI術",
+        "accent": "記憶に残る3ステップ活用法"
+      }
+    },
+    {
+      "id": "ai18_chart",
+      "badge": "読むだけより「クイズ化」が最強",
+      "narration": "コツは要約だけで終わらせないこと。①中学生でもわかる3行要約を出させ、②自分の仕事に当てはめた具体例を作らせ、③最後に「3択クイズを3問出して」とテストさせるだけで定着率が別次元になります。",
+      "telop": "要約だけで終わらせず「自分向けの例え＋3択クイズ」まで作る！\nアウトプットを挟むだけで記憶の定着率が劇的にアップ",
+      "highlight": "3択クイズで定着率UP",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_memory_focus.jpg",
+      "chart": {
+        "title": "資料の学習スタイル別・理解の定着イメージ",
+        "subtitle": "AIに先生役をやらせてクイズ形式で学ぶのが最短",
+        "bars": [
+          { "label": "最初から最後まで黙々と読むだけ", "value": 30, "max": 100, "display": "途中で眠くなる…", "color": "#94a3b8" },
+          { "label": "AIに要約だけ出させて眺める", "value": 58, "max": 100, "display": "分かった気になりがち", "color": "#facc15" },
+          { "label": "AI要約＋具体例＋3択クイズで実践", "value": 95, "max": 100, "display": "短時間で完全定着！", "color": "#22d3ee" }
+        ]
+      }
+    },
+    {
+      "id": "ai18_tips",
+      "badge": "そのまま使える3ステップ指示",
+      "narration": "さらに「専門用語が出てきたら必ず日常の例えで言い換えて」と一言添えておけば、苦手な分野でもスラスラ頭に入ってきます。",
+      "telop": "①「結論を3行で」②「日常の例えで説明して」\n③「理解度チェックの3択クイズを3問出して」で完璧！",
+      "highlight": "日常の例えで説明して",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_daily_flow.jpg",
+      "points": [
+        "① PDFを添付して「重要な結論だけ3行＋箇条書き5つでまとめて」",
+        "② 「難しい専門用語は、日常の例え話に言い換えて解説して」",
+        "③ 「最後にこの資料の要点を試す3択クイズを3問出して採点して」"
+      ]
+    },
+    {
+      "id": "ai18_outro",
+      "badge": "最新AI速報を毎日お届け",
+      "narration": "今日から読む前にまずAIへ投げてみてください！これからも役立つAI活用術を1ぷんでお届けしますので、チャンネル登録よろしくお願いします！",
+      "telop": "AIを専属の家庭教師にして学習効率を3倍に！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_memory_focus.jpg"
+    }
+  ]
+}
