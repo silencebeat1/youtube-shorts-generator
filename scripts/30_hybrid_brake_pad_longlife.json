@@ -3,7 +3,14 @@
     "id": "sc30_hybrid_brake_pad_longlife",
     "title": "なぜハイブリッド車は「10万km」走ってもブレーキパッドがほとんど減らないのか？1分解説 #Shorts",
     "description": "ガソリン車なら3万〜5万kmで交換することが多いブレーキパッドですが、ハイブリッド車やEVは10万km走っても半分以上残っていることが珍しくありません！\nその秘密「回生ブレーキ」の仕組みと、逆に気をつけたい唯一の弱点を1分で解説します。\n\n※走行環境や車種によって摩耗度合いは異なります。\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#車メンテナンス #ハイブリッド車 #回生ブレーキ #ブレーキパッド #Meritor #Shorts",
-    "tags": ["車メンテナンス", "ハイブリッド車", "回生ブレーキ", "ブレーキパッド", "Meritor", "Shorts"],
+    "tags": [
+      "車メンテナンス",
+      "ハイブリッド車",
+      "回生ブレーキ",
+      "ブレーキパッド",
+      "Meritor",
+      "Shorts"
+    ],
     "fps": 30,
     "width": 1080,
     "height": 1920
@@ -16,7 +23,7 @@
     "pitchScale": 0.0,
     "intonationScale": 1.08,
     "prePhonemeLength": 0.05,
-    "postPhonemeLength": 0.10,
+    "postPhonemeLength": 0.1,
     "padding_sec": 0.16
   },
   "scenes": [
@@ -28,7 +35,7 @@
       "highlight": "10万km走っても減らない",
       "visual_type": "hook_ice",
       "image": "images/photo_ev_charging_jp.jpg",
-      "video": "videos/flow_long_night_highway.mp4",
+      "video": "videos/flow_car30_regen_brake.mp4",
       "title_card": {
         "eyebrow": "⚡ 知って得する車の仕組み！",
         "line1": "ハイブリッド車はなぜ",
@@ -48,8 +55,18 @@
         "title": "ブレーキパッド交換サイクルの目安比較",
         "subtitle": "通常減速をモーターが受け持つため摩耗が激減",
         "bars": [
-          { "label": "✅ ハイブリッド車・EV（回生併用）", "value": 95, "color": "#22c55e", "display": "約10万km以上も多し" },
-          { "label": "一般的なガソリン車（摩擦主体）", "value": 45, "color": "#f59e0b", "display": "約3万〜5万km目安" }
+          {
+            "label": "✅ ハイブリッド車・EV（回生併用）",
+            "value": 95,
+            "color": "#22c55e",
+            "display": "約10万km以上も多し"
+          },
+          {
+            "label": "一般的なガソリン車（摩擦主体）",
+            "value": 45,
+            "color": "#f59e0b",
+            "display": "約3万〜5万km目安"
+          }
         ]
       }
     },
