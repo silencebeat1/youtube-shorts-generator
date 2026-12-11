@@ -1,0 +1,81 @@
+{
+  "video_meta": {
+    "id": "ai16_nano_banana3_8k_transparent",
+    "series_header": "1分AI速報ラボ",
+    "title": "【もうPhotoshop不要？】Nano Banana 3の「透過PNG一発生成＆部分編集」活用術3選 #AI #画像生成 #Shorts",
+    "description": "Googleの最新画像AI「Nano Banana 3」で特に実務に効くのが、最初から透明背景（透過PNG）で作れる機能と、画像の一部だけを選んで直すピンポイント編集！\nYouTubeサムネや資料作成が劇的にラクになる活用術3選を1分で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:剣崎雌雄\n\n#NanoBanana3 #画像生成AI #透過PNG #時短術 #1分AI速報ラボ #Shorts",
+    "tags": ["NanoBanana3", "画像生成AI", "透過PNG", "時短術", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 21,
+    "speaker_name": "剣崎雌雄",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "ai16_hook",
+      "badge": "切り抜き作業がゼロになる！",
+      "narration": "1ぷんAI速報ラボ！AIで作った画像の背景をわざわざ切り抜いていませんか？最新の「ナノバナナ3」なら、最初から透明背景で一発生成できるんです。",
+      "telop": "面倒な「背景切り抜き作業」がもう不要に！？\nNano Banana 3の実務で効く神ワザ3選を1分解説",
+      "highlight": "背景切り抜き作業が不要",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_spaces_app.jpg",
+      "video": "videos/flow_ai_phone_holo.mp4",
+      "title_card": {
+        "eyebrow": "✂️ 切り抜き作業ゼロへ",
+        "line1": "Nano Banana 3の",
+        "line2": "透過PNG＆部分編集術",
+        "accent": "資料・サムネ制作が爆速に！"
+      }
+    },
+    {
+      "id": "ai16_chart",
+      "badge": "従来AIとの決定的な違い",
+      "narration": "これまでの画像AIは背景込みの1枚絵しか出せず、あとから直すのに手間がかかりました。ナノバナナ3は最初から透過PNG出力に対応し、光や影を保ったままモノの位置や色だけを変えられます。",
+      "telop": "ネイティブ透過PNG＋光と影を保ったまま配置＆色変更！\n「少しだけ直したい」が1回で決まるのが最大の強み",
+      "highlight": "光と影を保ったまま修正",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_spaces_app.jpg",
+      "chart": {
+        "title": "素材1点をつくる所要時間の比較イメージ",
+        "subtitle": "切り抜き・やり直しガチャの時間がほぼ消滅",
+        "bars": [
+          { "label": "従来（生成→やり直し→手動切り抜き）", "value": 85, "max": 100, "display": "約15〜20分", "color": "#94a3b8" },
+          { "label": "Nano Banana 3（透過生成→部分調整）", "value": 18, "max": 100, "display": "約1〜2分！", "color": "#22d3ee" }
+        ]
+      }
+    },
+    {
+      "id": "ai16_tips",
+      "badge": "すぐ使える3つの活用シーン",
+      "narration": "おすすめは3つ。スライドやサムネ用のアイコン量産、商品写真の背景差し替え、そして同じキャラの表情違いを最大14枚の参照画像で揃える使い方です。",
+      "telop": "① サムネ・資料用アイコンを透過で量産 ② 背景だけ差し替え\n③ 参照画像で同じキャラの別ポーズを統一感バッチリに作成！",
+      "highlight": "同じキャラで統一感バッチリ",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_daily_flow.jpg",
+      "points": [
+        "① スライド・YouTube用の切り抜きパーツを透過PNGで一発生成",
+        "② 写り込んだ不要なモノやロゴだけを自然に消去＆光を再計算",
+        "③ キャラや商品の見た目を維持したまま複数パターンの画像を作成"
+      ]
+    },
+    {
+      "id": "ai16_outro",
+      "badge": "最新AI速報を毎日お届け",
+      "narration": "画像編集のハードルが一気に下がりましたね！これからも最新AIの使い方を1ぷんでお届けしますので、チャンネル登録よろしくお願いします！",
+      "telop": "最新AIを使いこなして制作時間を一気に短縮しよう！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_spaces_app.jpg"
+    }
+  ]
+}
