@@ -1,0 +1,81 @@
+{
+  "video_meta": {
+    "id": "ai17_veo31_lite_10credits_tips",
+    "series_header": "1分AI速報ラボ",
+    "title": "【コスパ最強】Google Flow「Veo 3.1 Lite」たった10クレジットで映画級動画を作るコツ3選 #動画生成AI #Shorts",
+    "description": "Google Flowの軽量動画モデル「Veo 3.1 Lite」なら、8秒の高画質動画がたった10クレジット（毎日の無料枠50クレジットだけでも1日5本！）で作れます。\nクレジットを無駄にせず1発で映画級の映像を出すプロンプトのコツ3選を1分で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:剣崎雌雄\n\n#Veo3 #GoogleFlow #動画生成AI #AI動画 #1分AI速報ラボ #Shorts",
+    "tags": ["Veo3", "GoogleFlow", "動画生成AI", "AI動画", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 21,
+    "speaker_name": "剣崎雌雄",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "ai17_hook",
+      "badge": "1日5本タダで作れる動画AI！",
+      "narration": "1ぷんAI速報ラボ！動画生成AIは高いと思っていませんか？Googleフローの「ヴェオ3.1ライト」なら、8びょうの動画がたった10クレジットで作れるんです。",
+      "telop": "Google Flow「Veo 3.1 Lite」がコスパ最強！\n毎日50クレジット無料枠だけで1日5本も動画が作れる",
+      "highlight": "1日5本も動画が作れる",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_pricing_plans.jpg",
+      "video": "videos/flow_ai_tasks.mp4",
+      "title_card": {
+        "eyebrow": "🎬 コスパ最強の動画AI",
+        "line1": "たった10クレジットで",
+        "line2": "映画級AI動画を作るコツ",
+        "accent": "失敗ゼロのプロンプト術3選"
+      }
+    },
+    {
+      "id": "ai17_chart",
+      "badge": "なぜLiteモデルが最強なのか",
+      "narration": "上位モデルだと1本で何十クレジットも消えますが、ライトならわずか10クレジット。しかも「動きをシンプルに指定する」だけで、SNSやショート動画の背景ならプロ顔負けの映像が出ます。",
+      "telop": "上位モデルより圧倒的に低コストで量産可能！\nSNS・ショート動画・解説の背景素材ならLiteで十分すぎる品質",
+      "highlight": "わずか10クレジットで量産",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_pricing_plans.jpg",
+      "chart": {
+        "title": "毎日50無料クレジットで作れる8秒動画の本数",
+        "subtitle": "Veo 3.1 Lite（10クレジット）なら毎日5本生成できる",
+        "bars": [
+          { "label": "Veo 3.1 Lite（10クレジット）", "value": 100, "max": 100, "display": "毎日 5本生成！", "color": "#22d3ee" },
+          { "label": "高コスト上位モデル（50クレジット級）", "value": 20, "max": 100, "display": "毎日 1本のみ", "color": "#94a3b8" }
+        ]
+      }
+    },
+    {
+      "id": "ai17_tips",
+      "badge": "1発で成功させる3つの鉄則",
+      "narration": "コツは3つ。文字を入れないよう「no text」と必ず書くこと。カメラは「slow dolly」など1方向のゆっくりした動きに絞ること。そしてNano Banana 3で作った綺麗な1枚を開始フレームに使うことです。",
+      "telop": "①「no text」で文字崩れ防止 ② カメラは1方向のゆっくり移動\n③ Nano Banana 3で作った綺麗な画像を開始フレームに指定！",
+      "highlight": "開始フレームに画像を指定",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "points": [
+        "① プロンプト末尾に「no text, no watermark」を入れて崩れを防止",
+        "② 複雑なアクションより「slow camera drift / smooth zoom」が安定",
+        "③ まず画像AIで理想の1枚を作り、そこから動画化すると成功率9割超！"
+      ]
+    },
+    {
+      "id": "ai17_outro",
+      "badge": "最新AI速報を毎日お届け",
+      "narration": "この組み合わせだけで動画制作のコスパが激変します！ぜひ試してみてください。高評価とチャンネル登録もよろしくお願いします！",
+      "telop": "画像AI×Veo 3.1 Liteでコスパ最強の動画制作を！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_pricing_plans.jpg"
+    }
+  ]
+}
