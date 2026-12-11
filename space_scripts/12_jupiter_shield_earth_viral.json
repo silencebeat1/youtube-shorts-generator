@@ -5,7 +5,15 @@
     "viral_mode": true,
     "title": "もし「木星」がなかったら地球はとっくに滅んでいた… #宇宙 #木星 #雑学 #Shorts",
     "description": "太陽系最大の惑星「木星」は、ただ大きいだけではありません。実は地球にとって命の恩人とも呼べる巨大な盾の役割を果たしてきました！\n木星が消えたら地球に何が起きるのか、宇宙の奇跡のバランスを40秒で解説します。\n\n本チャンネルの動画は、AI生成技術をビジュアル素材として活用していますが、台本・数値の算出・比喩表現は複数の公的文献を調査した上で一から構成・制作している独自の教育的コンテンツです。\n\n【出典・参考文献】\n・NASA Solar System Exploration \"Jupiter\"\n・Shoemaker-Levy 9 木星衝突観測（1994年 NASA / JPL）\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #木星 #地球 #雑学 #科学 #宇宙科学ラボ #Shorts",
-    "tags": ["宇宙", "木星", "地球", "雑学", "科学", "宇宙科学ラボ", "Shorts"],
+    "tags": [
+      "宇宙",
+      "木星",
+      "地球",
+      "雑学",
+      "科学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
     "fps": 30,
     "width": 1080,
     "height": 1920
@@ -31,7 +39,7 @@
       "top_label": "地球を守る最強の盾",
       "visual_type": "hook_ice",
       "image": "images/space/long_space_earth_voyager_16x9.jpg",
-      "video": "videos/flow_sp07b_earth_moon.mp4"
+      "video": "videos/flow_sp12_jupiter_shield_a.mp4"
     },
     {
       "id": "sp12_02_size",
@@ -42,7 +50,7 @@
       "telop_style": "normal",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_night_sky.jpg",
-      "video": "videos/flow_sp07c_sun_planets.mp4"
+      "video": "videos/flow_sp12_jupiter_size.mp4"
     },
     {
       "id": "sp12_03_shield",
@@ -54,7 +62,7 @@
       "top_label": "宇宙の掃除機",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_blackhole.jpg",
-      "video": "videos/flow_sp_solar_flare.mp4"
+      "video": "videos/flow_sp12_jupiter_shield_b.mp4"
     },
     {
       "id": "sp12_04_1994",
@@ -65,7 +73,7 @@
       "telop_style": "normal",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_blackhole.jpg",
-      "video": "videos/flow_sp03_blackhole.mp4"
+      "video": "videos/flow_sp12_jupiter_shield_a.mp4"
     },
     {
       "id": "sp12_05_outro",
