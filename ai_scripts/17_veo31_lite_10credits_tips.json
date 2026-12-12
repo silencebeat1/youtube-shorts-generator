@@ -2,9 +2,16 @@
   "video_meta": {
     "id": "ai17_veo31_lite_10credits_tips",
     "series_header": "1分AI速報ラボ",
-    "title": "【コスパ最強】Google Flow「Veo 3.1 Lite」たった10クレジットで映画級動画を作るコツ3選 #動画生成AI #Shorts",
+    "title": "【コスパ最強】Google Flow「Veo 3.1 Lite」たった10クレジットで映画級動画を作るコツ3選 #動画生成AI #AI #生成AI",
     "description": "Google Flowの軽量動画モデル「Veo 3.1 Lite」なら、8秒の高画質動画がたった10クレジット（毎日の無料枠50クレジットだけでも1日5本！）で作れます。\nクレジットを無駄にせず1発で映画級の映像を出すプロンプトのコツ3選を1分で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:剣崎雌雄\n\n#Veo3 #GoogleFlow #動画生成AI #AI動画 #1分AI速報ラボ #Shorts",
-    "tags": ["Veo3", "GoogleFlow", "動画生成AI", "AI動画", "1分AI速報ラボ", "Shorts"],
+    "tags": [
+      "Veo3",
+      "GoogleFlow",
+      "動画生成AI",
+      "AI動画",
+      "1分AI速報ラボ",
+      "Shorts"
+    ],
     "fps": 30,
     "width": 1080,
     "height": 1920
@@ -49,8 +56,20 @@
         "title": "毎日50無料クレジットで作れる8秒動画の本数",
         "subtitle": "Veo 3.1 Lite（10クレジット）なら毎日5本生成できる",
         "bars": [
-          { "label": "Veo 3.1 Lite（10クレジット）", "value": 100, "max": 100, "display": "毎日 5本生成！", "color": "#22d3ee" },
-          { "label": "高コスト上位モデル（50クレジット級）", "value": 20, "max": 100, "display": "毎日 1本のみ", "color": "#94a3b8" }
+          {
+            "label": "Veo 3.1 Lite（10クレジット）",
+            "value": 100,
+            "max": 100,
+            "display": "毎日 5本生成！",
+            "color": "#22d3ee"
+          },
+          {
+            "label": "高コスト上位モデル（50クレジット級）",
+            "value": 20,
+            "max": 100,
+            "display": "毎日 1本のみ",
+            "color": "#94a3b8"
+          }
         ]
       }
     },
