@@ -4,7 +4,7 @@
     "series_header": "1分AI速報ラボ",
     "viral_mode": true,
     "title": "【実演映像がヤバい】Nano Banana 3の特徴をAI自身に動画化させたら次元が違った… #NanoBanana3 #GoogleFlow #AI",
-    "description": "Googleの最新画像モデル「Nano Banana 3」の凄さを、AI自身にデモ映像にしてもらいました！\n1枚のイラストが「背景・被写体・ライティング」の3層に瞬時に分離するレイヤー構造生成と、ワンクリックで綺麗な透過PNGに切り抜く背景除去機能を、実演映像とともに40秒で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:波音リツ\n\n#NanoBanana3 #GoogleFlow #生成AI #AI速報 #画像編集 #1分AI速報ラボ #Shorts",
+    "description": "Googleの最新画像モデル「Nano Banana 3」の凄さを、AI自身にデモ映像にしてもらいました！\n1枚のイラストが「背景・被写体・ライティング」の3層に瞬時に分離するレイヤー構造生成、ワンクリックで綺麗な透過PNGに切り抜く背景除去機能、さらにピンポイントの色変更・テキスト直接編集・SVGベクター出力まで、実演映像とともに約1分でじっくり解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:波音リツ\n\n#NanoBanana3 #GoogleFlow #生成AI #AI速報 #画像編集 #1分AI速報ラボ #Shorts",
     "tags": ["NanoBanana3", "GoogleFlow", "生成AI", "AI速報", "画像編集", "1分AI速報ラボ", "Shorts"],
     "fps": 30,
     "width": 1080,
@@ -14,67 +14,72 @@
     "speaker_id": 9,
     "speaker_name": "波音リツ",
     "style_name": "ノーマル",
-    "speedScale": 1.20,
+    "speedScale": 1.12,
     "pitchScale": 0.0,
-    "intonationScale": 1.10,
-    "prePhonemeLength": 0.04,
-    "postPhonemeLength": 0.08,
-    "padding_sec": 0.12
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.10,
+    "padding_sec": 0.22
   },
   "scenes": [
     {
       "id": "ai17b_01_hook",
       "badge": "Nano Banana 3 実演デモ",
-      "narration": "見てください。最新AI「ナノバナナスリー」の凄さを、AI自身に動画にしてもらったら、次元が違いました。",
+      "narration": "いっぷんAI速報ラボ。Googleの最新画像モデル「ナノバナナスリー」の凄さを、AI自身にデモ動画にしてもらったら、これまでの常識を覆す次元でした。",
       "telop": "これ、全部AI生成！",
       "telop_style": "hook_red",
       "top_label": "Nano Banana 3 実演",
       "visual_type": "hook_ice",
       "image": "images/ai_lab/bg_ai_agent_hub.jpg",
-      "video": "videos/flow_ai_nb3_layers.mp4"
+      "video": "videos/flow_ai_nb3_layers.mp4",
+      "video_rate": 0.80
     },
     {
       "id": "ai17b_02_layers",
       "badge": "3層レイヤー自動分離",
-      "narration": "1つめの衝撃が「レイヤー構造生成」。1枚の絵から、背景・被写体・ライティングを瞬時にバラバラの層に分離できます。",
+      "narration": "1つめの衝撃が「レイヤー構造生成」です。1枚の完成したイラストから、背景レイヤー・被写体レイヤー・そして光のライティングレイヤーまで、瞬時にバラバラの層へ自動分離できます。これならあとから一部だけを自由に編集できるんです。",
       "telop": "背景・被写体・光を\n自動で3層に分離！",
       "highlight": "自動で3層に分離！",
       "telop_style": "normal",
       "visual_type": "hook_ice",
       "image": "images/ai_lab/bg_ai_agent_hub.jpg",
-      "video": "videos/flow_ai_nb3_layers.mp4"
+      "video": "videos/flow_ai_nb3_layers.mp4",
+      "video_rate": 0.78
     },
     {
       "id": "ai17b_03_bgremove",
       "badge": "ワンクリック透過切り抜き",
-      "narration": "2つめが「背景除去と透過PNG出力」。面倒な切り抜き作業なしで、主役だけを白フチなしのまま綺麗に分離できるんです。",
+      "narration": "2つめが「背景除去と透過PNG出力」です。これまで手作業で時間がかかっていた切り抜き作業なしで、主役だけを白フチなしのまま綺麗に分離できます。サムネイルや資料用のパーツづくりが一瞬で終わりますよ。",
       "telop": "面倒な切り抜きゼロで\n綺麗な透過PNGが完成！",
       "highlight": "綺麗な透過PNG",
       "telop_style": "normal",
       "visual_type": "hook_ice",
       "image": "images/ai_lab/bg_ai_spaces_app.jpg",
-      "video": "videos/flow_ai_nb3_bgremove.mp4"
+      "video": "videos/flow_ai_nb3_bgremove.mp4",
+      "video_rate": 0.78
     },
     {
-      "id": "ai17b_04_impact",
+      "id": "ai17b_04_color_svg",
       "badge": "色変更・文字編集・SVG出力！",
-      "narration": "さらに3つめが、ピンポイントの色変更・文字の直接書き換え・そして劣化ゼロのSVGベクター出力。サムネも図解も編集スピードが桁違いに変わります。",
+      "narration": "そして3つめが、多彩な直接編集とベクター出力です。映像のように主役の色だけをマゼンタへ変更したり、画像の中のテキストを直接書き換えたり、さらには拡大しても一切劣化しないSVGベクター形式での書き出しまで対応しています。",
       "telop": "色変更・文字書き換え\nSVGベクター出力まで一発！",
       "highlight": "SVGベクター出力",
       "telop_style": "normal",
       "visual_type": "hook_ice",
       "image": "images/ai_lab/bg_ai_agent_hub.jpg",
-      "video": "videos/flow_ai_nb3_color_svg.mp4"
+      "video": "videos/flow_ai_nb3_color_svg.mp4",
+      "video_rate": 0.65
     },
     {
       "id": "ai17b_05_outro",
       "badge": "まとめ",
-      "narration": "最新AIの進化を毎日いっぷんでお届けしています。気になったかたは、高評価とチャンネル登録をお願いします。",
+      "narration": "もう画像生成のやり直しガチャの時代は終わりですね。最新AIの進化を毎日いっぷんでお届けしていますので、気になったかたは高評価とチャンネル登録をお願いします。",
       "telop": "AI画像は「自在に編集」の時代へ！",
       "telop_style": "impact_yellow",
       "visual_type": "outro_cta",
       "image": "images/ai_lab/bg_ai_agent_hub.jpg",
-      "video": "videos/flow_ai_nb3_bgremove.mp4"
+      "video": "videos/flow_ai_nb3_color_svg.mp4",
+      "video_rate": 0.75
     }
   ]
 }
