@@ -161,6 +161,234 @@ const ViralSpaceDiagram: React.FC<{
     );
   }
 
+  if (
+    type === 'star_scale_earth_jupiter' ||
+    type === 'star_scale_jupiter_sun' ||
+    type === 'star_scale_sun_betelgeuse' ||
+    type === 'star_scale_betelgeuse_stephenson'
+  ) {
+    const zoomAnim = interpolate(frame, [0, 120], [0.92, 1.04], { extrapolateRight: 'clamp' });
+    const configs = {
+      star_scale_earth_jupiter: {
+        note: '実際の写真（NASA）× 実寸半径比率',
+        leftName: '地球',
+        leftSub: '直径 1.27万km',
+        leftR: 18,
+        leftImg: 'images/space/nasa_earth.jpg',
+        leftColor: '#3b82f6',
+        rightName: '木星',
+        rightSub: '地球の約11倍',
+        rightR: 198,
+        rightImg: 'images/space/nasa_jupiter.jpg',
+        rightGrad: ['#d97706', '#92400e'],
+        bottomNote: '地球が約1,300個入る',
+      },
+      star_scale_jupiter_sun: {
+        note: '実際の写真（NASA）× 実寸半径比率',
+        leftName: '木星',
+        leftSub: '地球の11倍',
+        leftR: 20,
+        leftImg: 'images/space/nasa_jupiter.jpg',
+        leftColor: '#d97706',
+        rightName: '太陽',
+        rightSub: '地球の約109倍',
+        rightR: 202,
+        rightImg: 'images/space/nasa_sun.jpg',
+        rightGrad: ['#fde047', '#ea580c'],
+        bottomNote: '地球が約130万個入る',
+      },
+      star_scale_sun_betelgeuse: {
+        note: '※実寸比率（太陽は1ピクセル未満）',
+        leftName: '太陽',
+        leftSub: 'ほぼ点レベル',
+        leftR: 3,
+        leftImg: '',
+        leftColor: '#fef08a',
+        rightName: 'ベテルギウス',
+        rightSub: '太陽の約750倍',
+        rightR: 215,
+        rightImg: '',
+        rightGrad: ['#fb923c', '#991b1b'],
+        bottomNote: 'もう見えません。',
+      },
+      star_scale_betelgeuse_stephenson: {
+        note: '※実寸半径比率イメージ（観測史上最大級）',
+        leftName: 'ベテルギウス',
+        leftSub: '太陽の750倍',
+        leftR: 72,
+        leftImg: '',
+        leftColor: '#ef4444',
+        rightName: 'スティーブンソン2-18',
+        rightSub: '太陽の約2,150倍',
+        rightR: 210,
+        rightImg: '',
+        rightGrad: ['#fde047', '#dc2626'],
+        bottomNote: '土星軌道まで飲み込む怪物',
+      },
+    } as const;
+    const cfg = configs[type];
+    const leftCx = 230;
+    const rightCx = 685;
+    const cy = 320;
+
+    return (
+      <div
+        style={{
+          position: 'absolute',
+          inset: 0,
+          backgroundColor: 'rgba(2, 4, 12, 0.72)',
+          overflow: 'hidden',
+        }}
+      >
+        {/* 左上の実寸・NASA注記 */}
+        <div
+          style={{
+            position: 'absolute',
+            top: 18,
+            left: 28,
+            fontFamily: FONT_FAMILY,
+            fontSize: 22,
+            fontWeight: 700,
+            color: 'rgba(226, 232, 240, 0.85)',
+            textShadow: '0 2px 8px rgba(0,0,0,0.9)',
+          }}
+        >
+          {cfg.note}
+        </div>
+
+        {/* 左の星（比較元の星） */}
+        <div
+          style={{
+            position: 'absolute',
+            left: leftCx - cfg.leftR,
+            top: cy - cfg.leftR,
+            width: cfg.leftR * 2,
+            height: cfg.leftR * 2,
+            borderRadius: '50%',
+            overflow: 'hidden',
+            background: cfg.leftImg
+              ? '#000'
+              : `radial-gradient(circle at 35% 35%, #fef08a, ${cfg.leftColor})`,
+            boxShadow: `0 0 ${cfg.leftR < 10 ? 16 : 36}px ${cfg.leftColor}`,
+            transform: `scale(${appear * zoomAnim})`,
+          }}
+        >
+          {cfg.leftImg && (
+            <Img
+              src={staticFile(cfg.leftImg)}
+              style={{ width: '100%', height: '100%', objectFit: 'cover', transform: 'scale(1.12)' }}
+            />
+          )}
+        </div>
+        {/* 左ラベル */}
+        <div
+          style={{
+            position: 'absolute',
+            left: leftCx - 160,
+            top: cy - Math.max(cfg.leftR, 38) - 74,
+            width: 320,
+            textAlign: 'center',
+            fontFamily: FONT_FAMILY,
+            opacity: appear,
+          }}
+        >
+          <div
+            style={{
+              fontSize: 34,
+              fontWeight: 900,
+              color: '#ffffff',
+              WebkitTextStroke: '7px #020617',
+              paintOrder: 'stroke fill',
+            }}
+          >
+            {cfg.leftName}
+          </div>
+          <div style={{ fontSize: 22, fontWeight: 800, color: '#93c5fd' }}>{cfg.leftSub}</div>
+        </div>
+
+        {/* 右の星（比較先の巨大な星） */}
+        <div
+          style={{
+            position: 'absolute',
+            left: rightCx - cfg.rightR,
+            top: cy - cfg.rightR,
+            width: cfg.rightR * 2,
+            height: cfg.rightR * 2,
+            borderRadius: '50%',
+            overflow: 'hidden',
+            background: cfg.rightImg
+              ? '#000'
+              : `radial-gradient(circle at 32% 30%, ${cfg.rightGrad[0]} 0%, ${cfg.rightGrad[1]} 75%, #450a0a 100%)`,
+            boxShadow: `0 0 70px ${cfg.rightGrad[0]}99`,
+            transform: `scale(${(0.86 + 0.14 * appear) * zoomAnim})`,
+          }}
+        >
+          {cfg.rightImg && (
+            <Img
+              src={staticFile(cfg.rightImg)}
+              style={{ width: '100%', height: '100%', objectFit: 'cover', transform: 'scale(1.08)' }}
+            />
+          )}
+        </div>
+        {/* 右ラベル */}
+        <div
+          style={{
+            position: 'absolute',
+            left: rightCx - 240,
+            top: 26,
+            width: 480,
+            textAlign: 'center',
+            fontFamily: FONT_FAMILY,
+            opacity: appear,
+          }}
+        >
+          <div
+            style={{
+              fontSize: 40,
+              fontWeight: 900,
+              color: '#fde047',
+              WebkitTextStroke: '9px #020617',
+              paintOrder: 'stroke fill',
+            }}
+          >
+            {cfg.rightName}
+          </div>
+          <div
+            style={{
+              fontSize: 26,
+              fontWeight: 900,
+              color: '#ffffff',
+              WebkitTextStroke: '6px #020617',
+              paintOrder: 'stroke fill',
+            }}
+          >
+            {cfg.rightSub}
+          </div>
+        </div>
+
+        {/* 下部ワンフレーズ（「もう見えません。」等） */}
+        <div
+          style={{
+            position: 'absolute',
+            bottom: 22,
+            left: 0,
+            right: 0,
+            textAlign: 'center',
+            fontFamily: FONT_FAMILY,
+            fontSize: 36,
+            fontWeight: 900,
+            color: '#ffffff',
+            WebkitTextStroke: '8px #020617',
+            paintOrder: 'stroke fill',
+            opacity: appear,
+          }}
+        >
+          {cfg.bottomNote}
+        </div>
+      </div>
+    );
+  }
+
   // solar_oort_zoom: 黄色い円と拡大線によるスケール比較
   return (
     <svg width="1080" height="608" viewBox="0 0 1080 608" style={{ position: 'absolute', inset: 0 }}>
