@@ -447,18 +447,20 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader, viralMode = 
           overflow: 'hidden',
         }}
       >
-        {/* 上下を包む深宇宙の星空背景 */}
+        {/* 上下を包む背景（宇宙＝深宇宙星空 / AI＝サイバー背景） */}
         <Img
-          src={staticFile('images/space/bg_space_night_sky.jpg')}
+          src={staticFile(
+            isAiLab ? 'images/ai_lab/bg_ai_agent_hub.jpg' : 'images/space/bg_space_night_sky.jpg'
+          )}
           style={{
             width: '100%',
             height: '100%',
             objectFit: 'cover',
-            filter: 'brightness(0.46) contrast(1.12)',
+            filter: isAiLab ? 'brightness(0.32) blur(8px)' : 'brightness(0.46) contrast(1.12)',
             transform: `scale(${1.04 + (zoom - 1) * 0.5})`,
           }}
         />
-        <AmbientMotionOverlay theme="space" />
+        <AmbientMotionOverlay theme={isAiLab ? 'ai' : 'space'} />
 
         {/* 画面ど真ん中の 16:9 集中ビジュアル＆図解ウィンドウ（UIと一切被らない黄金領域） */}
         <div
@@ -482,8 +484,8 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader, viralMode = 
                   width: '100%',
                   height: '100%',
                   objectFit: 'cover',
-                  transform: `scale(${zoom})`,
-                  filter: scene.diagram ? 'brightness(0.52) contrast(1.15)' : 'brightness(0.92) contrast(1.1)',
+                  transform: `scale(${isAiLab ? 1 + (zoom - 1) * 0.25 : zoom})`,
+                  filter: scene.diagram ? 'brightness(0.52) contrast(1.15)' : 'brightness(0.95) contrast(1.06)',
                 }}
               />
             </Loop>
