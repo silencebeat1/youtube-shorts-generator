@@ -91,9 +91,10 @@ jobs:
         if: steps.pick.outputs.script_file != ''
         run: |
           mkdir -p public/images/space
-          curl -fsSL --retry 2 "https://images-assets.nasa.gov/image/as17-148-22727/as17-148-22727~medium.jpg" -o public/images/space/nasa_earth.jpg || cp public/images/space/bg_space_water_planet.jpg public/images/space/nasa_earth.jpg
-          curl -fsSL --retry 2 "https://images-assets.nasa.gov/image/PIA02873/PIA02873~medium.jpg" -o public/images/space/nasa_jupiter.jpg || cp public/images/space/bg_space_diamond_rain.jpg public/images/space/nasa_jupiter.jpg
-          curl -fsSL --retry 2 "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001435/GSFC_20171208_Archive_e001435~medium.jpg" -o public/images/space/nasa_sun.jpg || cp public/images/space/bg_space_blackhole.jpg public/images/space/nasa_sun.jpg
+          curl -fsSL --retry 2 "https://svs.gsfc.nasa.gov/vis/a030000/a030600/a030613/blue_marble_apollo_17_19721207_print.jpg" -o public/images/space/nasa_earth.jpg || curl -fsSL --retry 2 "https://images-assets.nasa.gov/image/as17-148-22727/as17-148-22727~medium.jpg" -o public/images/space/nasa_earth.jpg
+          curl -fsSL --retry 2 "https://svs.gsfc.nasa.gov/vis/a030000/a030300/a030319/jupiter-cassini_print.jpg" -o public/images/space/nasa_jupiter.jpg || curl -fsSL --retry 2 "https://solarviews.com/raw/jup/PIA02873.jpg" -o public/images/space/nasa_jupiter.jpg
+          curl -fsSL --retry 2 "https://sdo.gsfc.nasa.gov/assets/img/latest/latest_1024_0304.jpg" -o public/images/space/nasa_sun.jpg || curl -fsSL --retry 2 "https://sdo.gsfc.nasa.gov/assets/img/latest/latest_512_0171.jpg" -o public/images/space/nasa_sun.jpg
+          file public/images/space/nasa_*.jpg
           ls -lh public/images/space/nasa_*.jpg
 
       - name: Render 9:16 MP4 with Remotion
