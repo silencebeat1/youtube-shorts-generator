@@ -69,7 +69,15 @@ export interface TimelineScene {
     label: string;
     value: string;
   } | null;
-  diagram?: 'earth_moon_gap' | 'sun_mass_9986' | 'solar_oort_zoom' | null;
+  diagram?:
+    | 'earth_moon_gap'
+    | 'sun_mass_9986'
+    | 'solar_oort_zoom'
+    | 'star_scale_earth_jupiter'
+    | 'star_scale_jupiter_sun'
+    | 'star_scale_sun_betelgeuse'
+    | 'star_scale_betelgeuse_stephenson'
+    | null;
   telop_style?: 'hook_red' | 'normal' | 'impact_yellow';
   top_label?: string;
 }
