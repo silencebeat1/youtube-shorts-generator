@@ -1,0 +1,81 @@
+{
+  "video_meta": {
+    "id": "ai20_ai_mail_reply_3sec_pro",
+    "series_header": "1分AI速報ラボ",
+    "title": "【角が立たない神返信】断りづらいメールや謝罪文をAIに3秒で書かせるコツ #ビジネスメール #AI活用 #時短",
+    "description": "「丁寧にお断りしたい」「クレームや遅れの謝罪メールが書けない…」そんな神経を使うメール作成を、AIに3秒で角が立たないプロ文章に仕上げさせるコツを1分で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:波音リツ\n\n#ビジネスメール #AI活用 #生成AI #仕事術 #時短 #1分AI速報ラボ #Shorts",
+    "tags": ["ビジネスメール", "AI活用", "生成AI", "仕事術", "時短", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.10,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "ai20_hook",
+      "badge": "気を使うメール作成を3秒に！",
+      "narration": "いっぷんAI速報ラボ！断りづらい仕事の依頼や、お詫びメールの文面で30ぷん悩んでいませんか。AIを使えば、相手を傷つけない完璧な返信が3びょうで作れます。",
+      "telop": "断りづらいメールの文面で30分悩んでいませんか？\n角が立たないプロ返信を3秒で作るAI活用術！",
+      "highlight": "角が立たないプロ返信",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_voice_mode.jpg",
+      "video": "videos/flow_ai_phone_holo.mp4",
+      "title_card": {
+        "eyebrow": "✉️ メンタル消費ゼロへ",
+        "line1": "断りづらいメールを",
+        "line2": "3秒で神返信にする術",
+        "accent": "クッション言葉も自動調整！"
+      }
+    },
+    {
+      "id": "ai20_chart",
+      "badge": "3パターン同時に作らせるのが鉄則",
+      "narration": "ポイントは「柔らかめ・標準・きっぱり」の3パターンを同時に出させること。相手の関係性に合わせて一番しっくりくる文面を選ぶだけで、ゼロから悩むストレスが消えます。",
+      "telop": "「柔らかめ・標準・きっぱり」の3パターンを同時に出させる！\n選ぶだけになるから、書くストレスが一気に消滅",
+      "highlight": "3パターンを同時に出させる",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_voice_mode.jpg",
+      "chart": {
+        "title": "難しいビジネスメール1通の作成ストレス比較",
+        "subtitle": "感情を挟まずAIに下書きを作らせるのが一番スマート",
+        "bars": [
+          { "label": "自分で何度も書き直して悩む", "value": 88, "max": 100, "display": "約15〜30分消耗", "color": "#ef4444" },
+          { "label": "AIに3トーン出させて微調整", "value": 15, "max": 100, "display": "約1分で送信完了！", "color": "#22d3ee" }
+        ]
+      }
+    },
+    {
+      "id": "ai20_tips",
+      "badge": "そのまま使える魔法のフレーズ",
+      "narration": "「今後の関係は良好に保ちつつ、今回の案件はお断りする返信を、丁寧め・標準・簡潔の3パターンで書いて」と伝えるだけで、クッション言葉も完璧に整えてくれます。",
+      "telop": "①「今後の関係は良好に保ちつつ」の一言を添える\n②「丁寧・標準・簡潔の3パターンで」と頼むだけで完璧！",
+      "highlight": "今後の関係は良好に保ちつつ",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "points": [
+        "① 箇条書きで本音だけ書く（例：予算が合わない・納期が無理）",
+        "② 「相手との関係を良好に保つトーンで3パターン書いて」と指示",
+        "③ 個人名や社名は伏せ字（〇〇様）にして入力すれば安全！"
+      ]
+    },
+    {
+      "id": "ai20_outro",
+      "badge": "最新AI速報を毎日お届け",
+      "narration": "悩むメールほどAIに下書きを任せるのがプロの習慣です。役立ったかたは、高評価とチャンネル登録をお願いします。",
+      "telop": "悩むメールほどAIに下書きを任せよう！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_voice_mode.jpg"
+    }
+  ]
+}
