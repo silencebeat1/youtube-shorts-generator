@@ -49,6 +49,7 @@ export interface TimelineScene {
     | 'outro_cta';
   image: string;
   video?: string;
+  video_rate?: number;
   foreground_image?: string;
   foreground_motion?: 'approach' | 'float' | 'drift_right' | 'drift_left';
   telop: string;
