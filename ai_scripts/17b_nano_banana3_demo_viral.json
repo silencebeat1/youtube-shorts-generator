@@ -57,14 +57,14 @@
     },
     {
       "id": "ai17b_04_impact",
-      "badge": "やり直しガチャの終了",
-      "narration": "もう画像生成のやり直しガチャは終わり。サムネ制作も動画の立体演出も、これからの編集スピードが桁違いに変わります。",
-      "telop": "サムネも立体動画も\n編集スピードが桁違いに！",
-      "highlight": "編集スピードが桁違い",
+      "badge": "色変更・文字編集・SVG出力！",
+      "narration": "さらに3つめが、ピンポイントの色変更・文字の直接書き換え・そして劣化ゼロのSVGベクター出力。サムネも図解も編集スピードが桁違いに変わります。",
+      "telop": "色変更・文字書き換え\nSVGベクター出力まで一発！",
+      "highlight": "SVGベクター出力",
       "telop_style": "normal",
       "visual_type": "hook_ice",
       "image": "images/ai_lab/bg_ai_agent_hub.jpg",
-      "video": "videos/flow_ai_nb3_layers.mp4"
+      "video": "videos/flow_ai_nb3_color_svg.mp4"
     },
     {
       "id": "ai17b_05_outro",
