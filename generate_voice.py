@@ -281,6 +281,7 @@ def generate_voice(script_path: str, voicevox_url: str, speaker_override: int | 
             "visual_type": scene["visual_type"],
             "image": scene.get("image", ""),
             "video": scene.get("video", ""),
+            "video_rate": scene.get("video_rate"),
             "foreground_image": scene.get("foreground_image", ""),
             "foreground_motion": scene.get("foreground_motion", ""),
             "telop": scene["telop"],
