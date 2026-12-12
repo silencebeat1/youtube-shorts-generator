@@ -9,9 +9,9 @@ on:
         required: false
         default: ""
       speaker_id:
-        description: "VOICEVOX 話者ID（デフォルト 21: 剣崎雌雄・ノーマル）"
+        description: "VOICEVOX 話者ID（デフォルト 21: 波音リツ・ノーマル）"
         required: false
-        default: "21"
+        default: "9"
 
 permissions:
   contents: write
@@ -84,7 +84,7 @@ jobs:
           python3 generate_sfx_bgm.py
           python3 generate_voice.py \
             --script "${{ steps.pick.outputs.script_file }}" \
-            --speaker "${{ github.event.inputs.speaker_id || '21' }}"
+            --speaker "${{ github.event.inputs.speaker_id || '9' }}"
 
       - name: Render AI Lab Shorts MP4 & Thumbnail with Remotion
         if: steps.pick.outputs.script_file != ''
