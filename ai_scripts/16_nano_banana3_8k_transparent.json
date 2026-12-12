@@ -4,7 +4,14 @@
     "series_header": "1分AI速報ラボ",
     "title": "【もうPhotoshop不要？】Nano Banana 3の「透過PNG一発生成＆部分編集」活用術3選 #AI #画像生成 #Shorts",
     "description": "Googleの最新画像AI「Nano Banana 3」で特に実務に効くのが、最初から透明背景（透過PNG）で作れる機能と、画像の一部だけを選んで直すピンポイント編集！\nYouTubeサムネや資料作成が劇的にラクになる活用術3選を1分で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:剣崎雌雄\n\n#NanoBanana3 #画像生成AI #透過PNG #時短術 #1分AI速報ラボ #Shorts",
-    "tags": ["NanoBanana3", "画像生成AI", "透過PNG", "時短術", "1分AI速報ラボ", "Shorts"],
+    "tags": [
+      "NanoBanana3",
+      "画像生成AI",
+      "透過PNG",
+      "時短術",
+      "1分AI速報ラボ",
+      "Shorts"
+    ],
     "fps": 30,
     "width": 1080,
     "height": 1920
@@ -29,7 +36,7 @@
       "highlight": "背景切り抜き作業が不要",
       "visual_type": "hook_ice",
       "image": "images/ai_lab/bg_ai_spaces_app.jpg",
-      "video": "videos/flow_ai_phone_holo.mp4",
+      "video": "videos/flow_ai16_holo_layers.mp4",
       "title_card": {
         "eyebrow": "✂️ 切り抜き作業ゼロへ",
         "line1": "Nano Banana 3の",
@@ -49,8 +56,20 @@
         "title": "素材1点をつくる所要時間の比較イメージ",
         "subtitle": "切り抜き・やり直しガチャの時間がほぼ消滅",
         "bars": [
-          { "label": "従来（生成→やり直し→手動切り抜き）", "value": 85, "max": 100, "display": "約15〜20分", "color": "#94a3b8" },
-          { "label": "Nano Banana 3（透過生成→部分調整）", "value": 18, "max": 100, "display": "約1〜2分！", "color": "#22d3ee" }
+          {
+            "label": "従来（生成→やり直し→手動切り抜き）",
+            "value": 85,
+            "max": 100,
+            "display": "約15〜20分",
+            "color": "#94a3b8"
+          },
+          {
+            "label": "Nano Banana 3（透過生成→部分調整）",
+            "value": 18,
+            "max": 100,
+            "display": "約1〜2分！",
+            "color": "#22d3ee"
+          }
         ]
       }
     },
