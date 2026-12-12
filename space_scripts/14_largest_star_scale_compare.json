@@ -1,0 +1,91 @@
+{
+  "video_meta": {
+    "id": "sp14_largest_star_scale_compare",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "宇宙で一番大きい星はどれ？地球から順番に並べてみたら… #宇宙 #星 #雑学",
+    "description": "地球から出発して、木星、太陽、そして夜空に輝く巨大な恒星たちまで、実際の半径の比率で順番に並べて比較してみました！\n\n木星の直径は地球の約11倍で、中に地球が約1,300個収まります。さらに太陽の直径は地球の約109倍で、地球が約130万個も入る巨大な星です。\n\nところが、冬の夜空のオリオン座で輝く赤い星「ベテルギウス」は直径が太陽の約750倍と推定され、太陽の場所に置くと水星・金星・地球・火星の軌道まで飲み込んでしまいます。\n\nそして現在見つかっている宇宙最大級の星が、たて座の方向にある赤色超巨星「スティーブンソン2-18（Stephenson 2-18）」。その直径は太陽の約2,150倍と推定され、太陽系の中心に置けば土星の軌道まで丸呑みにしてしまいます。\n\n※大きさの比較画面は、公的データの半径比率をもとに作成した教育的コンテンツです。地球・木星・太陽にはNASAの実際の観測写真を使用し、遠方の恒星はCG表現です。\n\n画像出典：NASA（アポロ17号 地球 as17-148-22727、カッシーニ 木星 PIA02873、SDO 太陽 GSFC_20171208_Archive_e001435）\n参考：NASA Planetary Fact Sheet / ESA / Fok et al. (2012)\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#大きさ比較 #ベテルギウス #太陽 #宇宙の大きさ #天文学 #宇宙解説 #宇宙科学ラボ #Shorts",
+    "tags": ["宇宙", "星", "雑学", "大きさ比較", "ベテルギウス", "太陽", "宇宙の大きさ", "天文学", "宇宙科学ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.24,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.12
+  },
+  "scenes": [
+    {
+      "id": "sp14_01_hook",
+      "badge": "宇宙で一番大きい星は？",
+      "narration": "知ってるか。地球から宇宙で一番大きい星まで、実際の比率で順番に並べると、脳が完全にバグるんだ。",
+      "telop": "知ってるか？",
+      "telop_style": "hook_red",
+      "top_label": "宇宙の星・実寸比較",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp07c_sun_planets.mp4"
+    },
+    {
+      "id": "sp14_02_earth_jupiter",
+      "badge": "地球 vs 木星",
+      "narration": "まずは地球と木星。木星の直径は地球の約11ばいで、中に地球が1,300こ以上もすっぽり入るんだ。",
+      "telop": "木星は地球の約11倍\n地球が1,300個入る！",
+      "highlight": "1,300個入る！",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "diagram": "star_scale_earth_jupiter"
+    },
+    {
+      "id": "sp14_03_jupiter_sun",
+      "badge": "木星 vs 太陽",
+      "narration": "次は木星と太陽。あの巨大な木星ですら、太陽の横ではただの豆つぶ。太陽には地球が約130まん個も入るんだ。",
+      "telop": "太陽は地球の約109倍\n地球が130万個入る！",
+      "highlight": "130万個入る！",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "diagram": "star_scale_jupiter_sun"
+    },
+    {
+      "id": "sp14_04_sun_betelgeuse",
+      "badge": "太陽 vs ベテルギウス",
+      "narration": "ところが冬のオリオン座の赤い星、ベテルギウスと比べると、あの巨大な太陽はもう1ピクセル未満で見えなくなるんだ。",
+      "telop": "ベテルギウスは太陽の750倍\n太陽はもう見えません！",
+      "highlight": "もう見えません！",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "diagram": "star_scale_sun_betelgeuse"
+    },
+    {
+      "id": "sp14_05_stephenson",
+      "badge": "宇宙最大級 スティーブンソン2-18",
+      "narration": "そして宇宙最大級の怪物、スティーブンソン2の18。直径は太陽の約2,150ばい。太陽の場所に置けば、土星の軌道まで丸呑みにするんだ。",
+      "telop": "最大級は太陽の約2,150倍\n土星軌道まで飲み込む！",
+      "highlight": "太陽の約2,150倍",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "diagram": "star_scale_betelgeuse_stephenson"
+    },
+    {
+      "id": "sp14_06_outro",
+      "badge": "まとめ",
+      "narration": "今夜の冬の夜空でオリオン座を見上げたら、ベテルギウスを探してみてくれ。面白かったかたは、高評価とチャンネル登録よろしく。",
+      "telop": "冬の夜空のオリオン座で\nベテルギウスを探してみよう！",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp04_galaxies.mp4"
+    }
+  ]
+}
