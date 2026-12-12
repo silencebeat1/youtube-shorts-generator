@@ -1,0 +1,81 @@
+{
+  "video_meta": {
+    "id": "ai19_ai_excel_formula_zero_stress",
+    "series_header": "1分AI速報ラボ",
+    "title": "【Excel関数はもう暗記不要】AIに丸投げして10秒で自動化シートを作る神ワザ3選 #Excel #AI活用 #時短",
+    "description": "VLOOKUPやIF関数、エラーの原因探しに何十分もかけていませんか？\n生成AIに「やりたいこと」を日本語で伝えるだけで、数式・マクロ・エラー修正まで10秒で終わらせる実践ワザ3選を1分で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:波音リツ\n\n#Excel #AI活用 #生成AI #仕事効率化 #時短 #1分AI速報ラボ #Shorts",
+    "tags": ["Excel", "AI活用", "生成AI", "仕事効率化", "時短", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.10,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "ai19_hook",
+      "badge": "Excel関数を暗記する時代は終了！",
+      "narration": "いっぷんAI速報ラボ！エクセルの関数を毎回検索して消耗していませんか。実は日本語で指示するだけで、数式もエラー修正も10びょうで終わるんです。",
+      "telop": "Excel関数を毎回ググっていませんか？\nAIに丸投げして10秒で終わらせる神ワザ3選！",
+      "highlight": "10秒で終わらせる神ワザ",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_daily_flow.jpg",
+      "video": "videos/flow_ai_tasks.mp4",
+      "title_card": {
+        "eyebrow": "📊 残業ゼロのExcel術",
+        "line1": "Excel関数は暗記不要",
+        "line2": "AI丸投げ自動化3選",
+        "accent": "コピペだけで10秒完了！"
+      }
+    },
+    {
+      "id": "ai19_chart",
+      "badge": "1発で動く数式を出させるコツ",
+      "narration": "コツは列の名前を伝えること。「A列に商品名、B列に売上があります。C列に1まん円以上なら『達成』と出す数式を作って」と頼めば、そのまま貼るだけの数式が1発で返ります。",
+      "telop": "コツは「A列＝〇〇、B列＝〇〇」と列構造を伝えるだけ！\nコピペ1発で動く正確な数式をすぐ作ってくれる",
+      "highlight": "列構造を伝えるだけ",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_daily_flow.jpg",
+      "chart": {
+        "title": "複雑なExcel集計・関数作成の所要時間",
+        "subtitle": "エラー画面をスクショして貼るだけでも原因を即特定",
+        "bars": [
+          { "label": "検索しながら手作業で関数を組む", "value": 90, "max": 100, "display": "約20〜30分", "color": "#94a3b8" },
+          { "label": "AIに列構成を伝えて数式を生成", "value": 12, "max": 100, "display": "約10秒で完了！", "color": "#22d3ee" }
+        ]
+      }
+    },
+    {
+      "id": "ai19_tips",
+      "badge": "今日から使える3つの指示",
+      "narration": "さらに「#N/Aエラーが出た数式を貼って原因を直す」「毎週の手作業をVBAマクロでボタン化する」ことも全部日本語だけで完結します。",
+      "telop": "① 列構成を伝えて数式生成 ② エラー数式を貼って即修正\n③ 毎週のコピペ作業をVBAマクロで1クリック自動化！",
+      "highlight": "エラー数式を貼って即修正",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "points": [
+        "① 「A列が日付、B列が金額。月別合計を出す数式を書いて」と指示",
+        "② エラーが出たら数式とエラー名を貼って「原因と修正版を教えて」",
+        "③ 機密データ自体は貼らず「ダミーの列名」だけ伝えるのが安全！"
+      ]
+    },
+    {
+      "id": "ai19_outro",
+      "badge": "最新AI速報を毎日お届け",
+      "narration": "関数の暗記はAIに任せて、本当に大事な仕事に時間を使いましょう。役立ったかたは、高評価とチャンネル登録をお願いします。",
+      "telop": "関数の暗記はAIに任せて仕事を爆速化しよう！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_daily_flow.jpg"
+    }
+  ]
+}
