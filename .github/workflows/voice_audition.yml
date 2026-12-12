@@ -46,10 +46,10 @@ jobs:
               return fallback
 
           CANDIDATES = [
-              (find_id("剣崎雌雄", 21), "A_kenzaki_mesuo", "エー、剣崎雌雄です。1分AI速報ラボ！メタの最新AIエージェント、ミューズに神アップデートが来ました。無料で使える新機能スペースを1分で解説します。"),
-              (find_id("四国めたん", 2), "B_shikoku_metan", "ビー、四国めたんです。1分AI速報ラボ！メタの最新AIエージェント、ミューズに神アップデートが来ました。無料で使える新機能スペースを1分で解説します。"),
-              (find_id("春日部つむぎ", 8), "C_kasukabe_tsumugi", "シー、春日部つむぎです。1分AI速報ラボ！メタの最新AIエージェント、ミューズに神アップデートが来ました。無料で使える新機能スペースを1分で解説します。"),
-              (find_id("白上虎太郎", 12), "D_shirakami_kotaro", "ディー、白上虎太郎です。1分AI速報ラボ！メタの最新AIエージェント、ミューズに神アップデートが来ました。無料で使える新機能スペースを1分で解説します。"),
+              (find_id("波音リツ", 9), "A_namine_ritsu", "エー、波音リツです。いっぷんAI速報ラボ！Googleフローに最新モデル、ナノバナナスリーが登場しました。画像編集の常識が変わる神機能をいっぷんで解説します。"),
+              (find_id("四国めたん", 2), "B_shikoku_metan", "ビー、四国めたんです。いっぷんAI速報ラボ！Googleフローに最新モデル、ナノバナナスリーが登場しました。画像編集の常識が変わる神機能をいっぷんで解説します。"),
+              (find_id("WhiteCUL", 23), "C_whitecul", "シー、ホワイトカルです。いっぷんAI速報ラボ！Googleフローに最新モデル、ナノバナナスリーが登場しました。画像編集の常識が変わる神機能をいっぷんで解説します。"),
+              (find_id("もち子", 20), "D_mochiko", "ディー、もち子です。いっぷんAI速報ラボ！Googleフローに最新モデル、ナノバナナスリーが登場しました。画像編集の常識が変わる神機能をいっぷんで解説します。"),
           ]
 
           def synth(speaker_id: int, text: str, out_path: str):
@@ -57,7 +57,7 @@ jobs:
               req = urllib.request.Request(q_url, data=b"", method="POST")
               with urllib.request.urlopen(req, timeout=60) as resp:
                   query = json.loads(resp.read().decode("utf-8"))
-              query["speedScale"] = 1.18
+              query["speedScale"] = 1.20
               s_url = f"{URL}/synthesis?speaker={speaker_id}"
               s_req = urllib.request.Request(
                   s_url,
@@ -83,7 +83,7 @@ jobs:
                   combined_frames.extend(b"\x00" * (nchannels * sampwidth * int(framerate * 0.9)))
               print(f"OK: {path}")
 
-          out_wav = "audition_out/voice_audition_ai_lab.wav"
+          out_wav = "audition_out/voice_audition_ai_lab_female.wav"
           with wave.open(out_wav, "wb") as out_wf:
               out_wf.setnchannels(nchannels)
               out_wf.setsampwidth(sampwidth)
@@ -102,13 +102,13 @@ jobs:
             exit 1
           fi
           if command -v ffmpeg >/dev/null 2>&1; then
-            ffmpeg -y -i audition_out/voice_audition_ai_lab.wav -b:a 192k audition_out/voice_audition_ai_lab.mp3
-            FILE="audition_out/voice_audition_ai_lab.mp3"
-            FNAME="voice_audition_ai_lab.mp3"
+            ffmpeg -y -i audition_out/voice_audition_ai_lab_female.wav -b:a 192k audition_out/voice_audition_ai_lab_female.mp3
+            FILE="audition_out/voice_audition_ai_lab_female.mp3"
+            FNAME="voice_audition_ai_lab_female.mp3"
             MIME="audio/mpeg"
           else
-            FILE="audition_out/voice_audition_ai_lab.wav"
-            FNAME="voice_audition_ai_lab.wav"
+            FILE="audition_out/voice_audition_ai_lab_female.wav"
+            FNAME="voice_audition_ai_lab_female.wav"
             MIME="audio/wav"
           fi
           TOKEN="${GAS_UPLOAD_TOKEN:-shorts-upload-secret-2026}"
