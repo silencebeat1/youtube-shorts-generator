@@ -1104,9 +1104,7 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
           timeline.meta.series_header?.includes('科学') ||
           timeline.meta.id.startsWith('sp')) ? (
           <SpaceThumbnailCover scene={firstScene} />
-        ) : (timeline.meta.series_header?.includes('AI') || timeline.meta.id.startsWith('ai')) ? (
-          <AiLabThumbnailCover scene={firstScene} videoTitle={timeline.meta.title} />
-        ) : (
+        ) : (timeline.meta.series_header?.includes('AI') || timeline.meta.id.startsWith('ai')) ? null : (
           <ThumbnailCover
             scene={firstScene}
             compareImage={coverCompareImage}
