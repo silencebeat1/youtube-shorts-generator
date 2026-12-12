@@ -1,0 +1,80 @@
+{
+  "video_meta": {
+    "id": "ai17b_nano_banana3_demo_viral",
+    "series_header": "1分AI速報ラボ",
+    "viral_mode": true,
+    "title": "【実演映像がヤバい】Nano Banana 3の特徴をAI自身に動画化させたら次元が違った… #NanoBanana3 #GoogleFlow #AI",
+    "description": "Googleの最新画像モデル「Nano Banana 3」の凄さを、AI自身にデモ映像にしてもらいました！\n1枚のイラストが「背景・被写体・ライティング」の3層に瞬時に分離するレイヤー構造生成と、ワンクリックで綺麗な透過PNGに切り抜く背景除去機能を、実演映像とともに40秒で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:波音リツ\n\n#NanoBanana3 #GoogleFlow #生成AI #AI速報 #画像編集 #1分AI速報ラボ #Shorts",
+    "tags": ["NanoBanana3", "GoogleFlow", "生成AI", "AI速報", "画像編集", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.10,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.12
+  },
+  "scenes": [
+    {
+      "id": "ai17b_01_hook",
+      "badge": "Nano Banana 3 実演デモ",
+      "narration": "見てください。最新AI「ナノバナナスリー」の凄さを、AI自身に動画にしてもらったら、次元が違いました。",
+      "telop": "これ、全部AI生成！",
+      "telop_style": "hook_red",
+      "top_label": "Nano Banana 3 実演",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai_nb3_layers.mp4"
+    },
+    {
+      "id": "ai17b_02_layers",
+      "badge": "3層レイヤー自動分離",
+      "narration": "1つめの衝撃が「レイヤー構造生成」。1枚の絵から、背景・被写体・ライティングを瞬時にバラバラの層に分離できます。",
+      "telop": "背景・被写体・光を\n自動で3層に分離！",
+      "highlight": "自動で3層に分離！",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai_nb3_layers.mp4"
+    },
+    {
+      "id": "ai17b_03_bgremove",
+      "badge": "ワンクリック透過切り抜き",
+      "narration": "2つめが「背景除去と透過PNG出力」。面倒な切り抜き作業なしで、主役だけを白フチなしのまま綺麗に分離できるんです。",
+      "telop": "面倒な切り抜きゼロで\n綺麗な透過PNGが完成！",
+      "highlight": "綺麗な透過PNG",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_spaces_app.jpg",
+      "video": "videos/flow_ai_nb3_bgremove.mp4"
+    },
+    {
+      "id": "ai17b_04_impact",
+      "badge": "やり直しガチャの終了",
+      "narration": "もう画像生成のやり直しガチャは終わり。サムネ制作も動画の立体演出も、これからの編集スピードが桁違いに変わります。",
+      "telop": "サムネも立体動画も\n編集スピードが桁違いに！",
+      "highlight": "編集スピードが桁違い",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai_nb3_layers.mp4"
+    },
+    {
+      "id": "ai17b_05_outro",
+      "badge": "まとめ",
+      "narration": "最新AIの進化を毎日いっぷんでお届けしています。気になったかたは、高評価とチャンネル登録をお願いします。",
+      "telop": "AI画像は「自在に編集」の時代へ！",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai_nb3_bgremove.mp4"
+    }
+  ]
+}
