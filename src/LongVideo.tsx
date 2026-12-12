@@ -271,12 +271,14 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
 
   const accent = isWarning ? '#f59e0b' : '#22d3ee';
 
+  const mediaZoom = scene.video?.includes('flow_car29_glue_xray') ? zoom * 1.26 : zoom;
+
   const commonMediaTransform =
     scene.visual_type === 'cross_section_new'
-      ? `scale(${zoom * 1.12}) translateX(10%)`
+      ? `scale(${mediaZoom * 1.12}) translateX(10%)`
       : scene.visual_type === 'cross_section_old'
-        ? `scale(${zoom * 1.12}) translateX(-10%)`
-        : `scale(${zoom})`;
+        ? `scale(${mediaZoom * 1.12}) translateX(-10%)`
+        : `scale(${mediaZoom})`;
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#060d1a', fontFamily: FONT_FAMILY }}>
@@ -291,7 +293,7 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
               height: '100%',
               objectFit: 'cover',
               filter: 'brightness(0.62)',
-              transform: `scale(${zoom})`,
+              transform: `scale(${mediaZoom})`,
             }}
           />
         </Loop>
