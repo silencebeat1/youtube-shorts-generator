@@ -87,6 +87,15 @@ jobs:
           python3 generate_voice.py --script "$SCRIPT_FILE" --speaker "${{ github.event.inputs.speaker_id || '13' }}"
           python3 generate_sfx_bgm.py
 
+      - name: Fetch NASA public-domain planet photos (Earth, Jupiter, Sun)
+        if: steps.pick.outputs.script_file != ''
+        run: |
+          mkdir -p public/images/space
+          curl -fsSL --retry 2 "https://images-assets.nasa.gov/image/as17-148-22727/as17-148-22727~medium.jpg" -o public/images/space/nasa_earth.jpg || cp public/images/space/bg_space_water_planet.jpg public/images/space/nasa_earth.jpg
+          curl -fsSL --retry 2 "https://images-assets.nasa.gov/image/PIA02873/PIA02873~medium.jpg" -o public/images/space/nasa_jupiter.jpg || cp public/images/space/bg_space_diamond_rain.jpg public/images/space/nasa_jupiter.jpg
+          curl -fsSL --retry 2 "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001435/GSFC_20171208_Archive_e001435~medium.jpg" -o public/images/space/nasa_sun.jpg || cp public/images/space/bg_space_blackhole.jpg public/images/space/nasa_sun.jpg
+          ls -lh public/images/space/nasa_*.jpg
+
       - name: Render 9:16 MP4 with Remotion
         if: steps.pick.outputs.script_file != ''
         run: |
