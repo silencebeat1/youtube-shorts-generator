@@ -476,9 +476,10 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader, viralMode = 
           }}
         >
           {scene.video ? (
-            <Loop durationInFrames={Math.max(1, Math.round(fps * 8))}>
+            <Loop durationInFrames={Math.max(1, Math.round((fps * 8) / (scene.video_rate || 1)))}>
               <OffthreadVideo
                 src={staticFile(scene.video)}
+                playbackRate={scene.video_rate || 1}
                 muted
                 style={{
                   width: '100%',
