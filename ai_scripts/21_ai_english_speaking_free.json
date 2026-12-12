@@ -1,0 +1,81 @@
+{
+  "video_meta": {
+    "id": "ai21_ai_english_speaking_free",
+    "series_header": "1分AI速報ラボ",
+    "title": "【英会話スクール不要？】スマホのAI音声モードで英語ペラペラになる最強練習法3選 #英語学習 #AI活用 #時短",
+    "description": "英会話スクールに通う時間もお金もない…そんな人こそ使いたいのがスマホのAI音声モード！\n恥ずかしさゼロで24時間いつでもネイティブ発音の相手になってくれる最強のAI英語練習法3選を1分で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット\nVOICEVOX:波音リツ\n\n#英語学習 #AI英会話 #AI活用 #生成AI #1分AI速報ラボ #Shorts",
+    "tags": ["英語学習", "AI英会話", "AI活用", "生成AI", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.20,
+    "pitchScale": 0.0,
+    "intonationScale": 1.10,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "ai21_hook",
+      "badge": "恥ずかしさゼロの英会話コーチ！",
+      "narration": "いっぷんAI速報ラボ！英語を話したいけど、人間の先生の前だと緊張して言葉が出ないかたは多いですよね。スマホのAI音声モードなら、毎日無料で最強の英会話コーチになります。",
+      "telop": "英語が話せない最大の壁は「恥ずかしさ」だった！？\nスマホのAI音声モードでペラペラになる練習法3選",
+      "highlight": "最強の英会話コーチ",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_voice_mode.jpg",
+      "video": "videos/flow_ai07_voice_intro.mp4",
+      "title_card": {
+        "eyebrow": "🗣️ 24時間いつでも無料練習",
+        "line1": "スマホAI音声で",
+        "line2": "英語を話す最強習慣",
+        "accent": "間違いを恐れず話せる！"
+      }
+    },
+    {
+      "id": "ai21_chart",
+      "badge": "なぜAI英会話は上達が速いのか",
+      "narration": "AIは何度噛んでも絶対に呆れず、予約も不要。さらに「今の私の英語、もっと自然な表現に言い換えて」と頼めば、会話のたびにネイティブ表現を即フィードバックしてくれます。",
+      "telop": "予約不要・24時間OK・何度間違えても恥ずかしくない！\n毎回「より自然なネイティブ表現」を即フィードバックしてくれる",
+      "highlight": "自然なネイティブ表現を即指導",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_voice_mode.jpg",
+      "chart": {
+        "title": "英語スピーキング練習の続けやすさ比較",
+        "subtitle": "毎日5分の「声に出す回数」が圧倒的に増えるのが鍵",
+        "bars": [
+          { "label": "スマホAI音声で毎日5分ロールプレイ", "value": 96, "max": 100, "display": "発話量が激増！", "color": "#22d3ee" },
+          { "label": "単語帳を眺めるだけのインプット", "value": 35, "max": 100, "display": "とっさに口が出ない" }
+        ]
+      }
+    },
+    {
+      "id": "ai21_tips",
+      "badge": "すぐ試せる3つのロールプレイ指示",
+      "narration": "おすすめは「カフェの店員役をやって」「中学生レベルの簡単な英語でゆっくり話して」「返答のあとに私の表現の直しを1つだけ教えて」の3点セットです。",
+      "telop": "①「カフェの店員役をやって」②「中学英語でゆっくり話して」\n③「返答のあとに私の表現を1つだけ添削して」が黄金ルール！",
+      "highlight": "中学英語でゆっくり話して",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_daily_flow.jpg",
+      "points": [
+        "① 「海外カフェの店員役になって、英語で注文を聞いて」と設定",
+        "② 「中学レベルの簡単な英語で、ゆっくり1文ずつ話して」と調整",
+        "③ 「会話のあと、もっと自然な言い方を1つだけ日本語で教えて」"
+      ]
+    },
+    {
+      "id": "ai21_outro",
+      "badge": "最新AI速報を毎日お届け",
+      "narration": "まずは今日の帰り道に3ぷんだけ話しかけてみてください。役立ったかたは、高評価とチャンネル登録をお願いします。",
+      "telop": "今日から1日3分、AIに英語で話しかけてみよう！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "チャンネル登録",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_voice_mode.jpg"
+    }
+  ]
+}
