@@ -38,7 +38,7 @@
       "highlight": "8分20秒後〜10億年後",
       "visual_type": "hook_ice",
       "image": "images/space/long_space_sun_vanish_dark_16x9.jpg",
-      "video": "videos/flow_sp07c_sun_planets.mp4",
+      "video": "videos/flow_spl03_earth_freeze.mp4",
       "title_card": {
         "eyebrow": "☀️ 宇宙・科学ラボ 完全シミュレーション",
         "line1": "もし太陽が突然消えたら",
@@ -111,6 +111,7 @@
       "highlight": "平均マイナス73℃・深海は凍らない",
       "visual_type": "hook_ice",
       "image": "images/space/long_space_frozen_earth_16x9.jpg",
+      "video": "videos/flow_spl03_earth_freeze.mp4",
       "points": [
         "1年後、地表平均気温は約マイナス73℃に達し、全海洋の表面が凍結",
         "分厚い氷が断熱材の役割を果たし、地球内部の熱を宇宙へ逃がさない",
@@ -159,7 +160,8 @@
       "telop": "1000年後：マイナス210℃以下で「窒素と酸素の空気」が凍り雪になって降る！\n地球の大気はすべて地面に積もり、地上は完全な真空の世界に",
       "highlight": "「空気の雪」が降り大気消滅",
       "visual_type": "hook_ice",
-      "image": "images/space/long_space_blackhole_16x9.jpg",
+      "image": "images/space/long_space_frozen_earth_16x9.jpg",
+      "video": "videos/flow_spl03_air_snow.mp4",
       "points": [
         "約マイナス196℃で窒素が液化し、約マイナス210℃以下で固体（雪）になる",
         "大気全体が凍って地表に降り積もり、厚さ約10mの「空気の雪原」を形成",
