@@ -1,0 +1,88 @@
+{
+  "video_meta": {
+    "id": "sp15_solar_system_true_size_remake",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "太陽系の本当のサイズがヤバすぎる…【完全版】 #宇宙 #太陽系 #雑学",
+    "description": "教科書に載っている太陽系は、実は本当の姿のほんの一部でしかありません！\n太陽が占める驚異の「約99.86%」の重さ、地球130万個分の大きさ、そしてボイジャー1号でも抜けるのに3万年かかる「オールトの雲」まで、大迫力ビジュアルで解説します。\n\n本チャンネルの動画は、AI生成技術をビジュアル素材として活用していますが、台本・数値の算出・構成は複数の公的文献を調査した上で一から制作している独自の教育的コンテンツです。\n\n【出典・参考文献】\n・NASA Solar System Exploration（太陽質量比 約99.86% / 太陽体積＝地球約130万個分 / オールトの雲 推定半径 約2,000〜100,000 AU・ボイジャー1号通過推定約3万年）\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #太陽系 #太陽 #オールトの雲 #雑学 #科学 #宇宙科学ラボ #Shorts",
+    "tags": [
+      "宇宙",
+      "太陽系",
+      "太陽",
+      "オールトの雲",
+      "雑学",
+      "科学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.24,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.12
+  },
+  "scenes": [
+    {
+      "id": "sp15_01_hook",
+      "badge": "太陽系の本当の姿",
+      "narration": "知ってるか。教科書に載っている太陽系は、本当の姿のほんの一部でしかないんだ。",
+      "telop": "知ってるか？",
+      "telop_style": "hook_red",
+      "top_label": "太陽系の本当の姿",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp15_solar_oort_zoom.mp4"
+    },
+    {
+      "id": "sp15_02_sun_mass",
+      "badge": "太陽が99.86%",
+      "narration": "地球も巨大な木星も土星もあるけど、実は太陽系全体の重さのうち、約99.86パーセントは太陽たった1つで占めているんだ。",
+      "telop": "太陽だけで全体の\n約99.86%の重さ！",
+      "highlight": "約99.86%",
+      "telop_style": "normal",
+      "top_label": "太陽＝全体の99.86%",
+      "visual_type": "hook_ice",
+      "image": "images/space/sp15_9x16_sun_vs_planets.jpg"
+    },
+    {
+      "id": "sp15_03_earth_tiny",
+      "badge": "地球130万個分",
+      "narration": "残りのたった0.14パーセントの中に、すべての惑星が入っている。太陽の大きさは、僕らの地球がなんと130まん個もすっぽり入るサイズなんだ。",
+      "telop": "太陽の中に地球が\n130万個も入る！",
+      "highlight": "130万個",
+      "telop_style": "normal",
+      "top_label": "地球130万個分",
+      "visual_type": "hook_ice",
+      "image": "images/space/sp15_9x16_sun_surface_earth.jpg"
+    },
+    {
+      "id": "sp15_04_oort_cloud",
+      "badge": "本当の果てオールトの雲",
+      "narration": "しかも一番遠い海王星ですら、まだ太陽系のほんの中心部。本当の果て「オールトの雲」を抜けるには、光の速さでも1ねん以上、探査機ボイジャー1ごうでも3まん年かかるんだ。",
+      "telop": "本当の果てまでは\nボイジャーでも3万年！",
+      "highlight": "3万年！",
+      "telop_style": "normal",
+      "top_label": "オールトの雲",
+      "visual_type": "hook_ice",
+      "image": "images/space/sp15_9x16_oort_milkyway.jpg"
+    },
+    {
+      "id": "sp15_05_outro",
+      "badge": "まとめ",
+      "narration": "宇宙のスケールがバグりすぎて面白いよな。面白かったかたは、高評価とチャンネル登録よろしく。",
+      "telop": "太陽系は想像の\n数千倍広大だった！",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/space/sp15_9x16_oort_cutaway.jpg"
+    }
+  ]
+}
