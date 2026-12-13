@@ -1,0 +1,113 @@
+{
+  "video_meta": {
+    "id": "sp18_voyager1_furthest_human_object_55s",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "人類史上もっとも遠くを飛ぶ探査機がヤバすぎる… #宇宙 #ボイジャー #雑学",
+    "description": "1977年に打ち上げられ、今この瞬間も秒速17kmで深宇宙を飛び続ける探査機「ボイジャー1号」！\n地球から240億km以上離れた現在地、通信に片道22時間以上かかる現実、そして「ゴールデンレコード」に込められた人類のメッセージまで55秒で解説します。\n\n本チャンネルの動画は、AI生成技術をビジュアル素材として活用していますが、台本・数値の算出・構成は複数の公的文献を調査した上で一から制作している独自の教育的コンテンツです。\n\n【出典・参考文献】\n・NASA JPL Voyager Mission Status（地球からの距離 約240〜250億km、光速片道通信 約22.5時間以上、時速約61,000km）\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #ボイジャー1号 #NASA #太陽系 #雑学 #科学 #宇宙科学ラボ #Shorts",
+    "tags": [
+      "宇宙",
+      "ボイジャー1号",
+      "NASA",
+      "太陽系",
+      "雑学",
+      "科学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp18_01_hook",
+      "badge": "人類史上もっとも遠い人工物",
+      "narration": "知ってるか。45ねん以上前に打ち上げられた日本の軽自動車ほどの機械が、今も人類史上もっとも遠い宇宙を飛び続けているんだ。",
+      "telop": "知ってるか？",
+      "telop_style": "hook_red",
+      "top_label": "ボイジャー1号の現在地",
+      "visual_type": "hook_ice",
+      "image": "images/space/long_space_earth_voyager_16x9.jpg",
+      "video": "videos/flow_spl01_voyager.mp4"
+    },
+    {
+      "id": "sp18_02_distance",
+      "badge": "地球から240億km以上",
+      "narration": "その名は「ボイジャー1ごう」。1977ねんに旅立ち、現在は地球から240おくキロ以上離れた太陽圏の外、星間空間を秒速約17キロで飛んでいるんだ。",
+      "telop": "地球から240億km以上！\n秒速17kmで星間空間へ",
+      "highlight": "240億km以上！",
+      "telop_style": "normal",
+      "top_label": "現在の距離：240億km超",
+      "visual_type": "hook_ice",
+      "image": "images/space/sp15_9x16_oort_cutaway.jpg"
+    },
+    {
+      "id": "sp18_03_comm",
+      "badge": "通信に往復45時間",
+      "narration": "あまりに遠すぎるため、光の速さで飛ぶ電波でさえ、地球から指令を送って返事が届くまでに、なんと往復で45じかん以上もかかるんだ。",
+      "telop": "光の速さの電波でも\n往復に45時間以上かかる！",
+      "highlight": "往復に45時間以上",
+      "telop_style": "normal",
+      "top_label": "超遠距離の通信",
+      "visual_type": "hook_ice",
+      "image": "images/space/long_space_earth_voyager_16x9.jpg",
+      "video": "videos/flow_spl01_voyager.mp4"
+    },
+    {
+      "id": "sp18_04_pale_blue_dot",
+      "badge": "ペイル・ブルー・ドット",
+      "narration": "1990ねん、ボイジャーが60おくキロ先から振り返って撮影した地球は、たった1ピクセルにも満たない「淡い青い点」にしか映らなかったんだ。",
+      "telop": "60億km先から撮った地球は\nたった1粒の「青い点」",
+      "highlight": "「青い点」",
+      "telop_style": "normal",
+      "top_label": "ペイル・ブルー・ドット",
+      "visual_type": "hook_ice",
+      "image": "images/space/sp15_9x16_sun_surface_earth.jpg"
+    },
+    {
+      "id": "sp18_05_golden_record",
+      "badge": "宇宙人へのメッセージ",
+      "narration": "機体には、地球の音楽や55言語のあいさつ、日本の尺八の音色まで刻んだ「ゴールデンレコード」が積まれている。いつか宇宙人に拾われる日のためにな。",
+      "telop": "55言語のあいさつを刻んだ\n「ゴールデンレコード」を搭載",
+      "highlight": "ゴールデンレコード",
+      "telop_style": "normal",
+      "top_label": "人類からのタイムカプセル",
+      "visual_type": "hook_ice",
+      "image": "images/space/long_space_spaceship_16x9.jpg",
+      "video": "videos/flow_spl01_starship.mp4"
+    },
+    {
+      "id": "sp18_06_oort",
+      "badge": "オールトの雲まで300年",
+      "narration": "電池はまもなく尽きるけれど、ボイジャーは止まらない。300ねん後にオールトの雲へ入り、そこを抜け切るのに3まんねんかけて銀河を旅し続けるんだ。",
+      "telop": "電池が尽きても止まらず\n3万年かけて太陽系の外へ！",
+      "highlight": "3万年かけて",
+      "telop_style": "normal",
+      "top_label": "永遠の星間飛行",
+      "visual_type": "hook_ice",
+      "image": "images/space/sp15_9x16_oort_milkyway.jpg"
+    },
+    {
+      "id": "sp18_07_outro",
+      "badge": "まとめ",
+      "narration": "人類がいなくなったあとも、僕らの存在を宇宙へ運び続けると思うと胸が熱くなるよな。面白かったかたは、高評価とチャンネル登録よろしく。",
+      "telop": "人類の証を乗せて飛ぶ\n永遠の宇宙旅行者！",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp04_galaxies.mp4"
+    }
+  ]
+}
