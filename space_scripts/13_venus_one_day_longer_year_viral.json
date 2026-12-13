@@ -71,9 +71,9 @@
       "telop": "表面温度は鉛も溶ける\n約460℃の灼熱地獄！",
       "highlight": "約460℃",
       "telop_style": "normal",
+      "top_label": "金星の表面（約460℃）",
       "visual_type": "hook_ice",
-      "image": "images/space/bg_space_blackhole.jpg",
-      "video": "videos/flow_sp07c_sun_planets.mp4"
+      "image": "images/space/bg_space_venus_surface.jpg"
     },
     {
       "id": "sp13_05_outro",
