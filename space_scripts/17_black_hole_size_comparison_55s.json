@@ -40,7 +40,7 @@
       "top_label": "ブラックホールの大きさ",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_blackhole.jpg",
-      "video": "videos/flow_sp03_blackhole.mp4"
+      "video": "videos/flow_sp17_ton618_scale.mp4"
     },
     {
       "id": "sp17_02_stellar",
@@ -87,7 +87,7 @@
       "top_label": "宇宙最大級 TON 618",
       "visual_type": "hook_ice",
       "image": "images/space/long_space_blackhole_16x9.jpg",
-      "video": "videos/flow_sp03_blackhole.mp4"
+      "video": "videos/flow_sp17_ton618_scale.mp4"
     },
     {
       "id": "sp17_06_light_weeks",
@@ -98,7 +98,8 @@
       "telop_style": "normal",
       "top_label": "脳がバグるサイズ",
       "visual_type": "hook_ice",
-      "image": "images/space/sp15_9x16_oort_milkyway.jpg"
+      "image": "images/space/sp15_9x16_oort_milkyway.jpg",
+      "video": "videos/flow_sp17_ton618_scale.mp4"
     },
     {
       "id": "sp17_07_outro",
