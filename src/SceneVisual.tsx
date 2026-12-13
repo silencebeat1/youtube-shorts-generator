@@ -463,13 +463,16 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader, viralMode = 
         <AmbientMotionOverlay theme={isAiLab ? 'ai' : 'space'} />
 
         {/* 画面ど真ん中の 16:9 集中ビジュアル＆図解ウィンドウ（UIと一切被らない黄金領域） */}
+        {(() => {
+          const isVenusVertical = Boolean(scene.video?.includes('flow_sp13_venus_reverse'));
+          return (
         <div
           style={{
             position: 'absolute',
-            top: 520,
+            top: isVenusVertical ? 420 : 520,
             left: 0,
             width: 1080,
-            height: 608,
+            height: isVenusVertical ? 700 : 608,
             overflow: 'hidden',
             backgroundColor: '#040814',
             boxShadow: '0 0 60px rgba(0, 0, 0, 0.92)',
@@ -485,7 +488,8 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader, viralMode = 
                   width: '100%',
                   height: '100%',
                   objectFit: 'cover',
-                  transform: `scale(${isAiLab ? 1 + (zoom - 1) * 0.25 : zoom})`,
+                  objectPosition: isVenusVertical ? '50% 56%' : '50% 50%',
+                  transform: `scale(${isVenusVertical ? 1 : isAiLab ? 1 + (zoom - 1) * 0.25 : zoom})`,
                   filter: scene.diagram ? 'brightness(0.52) contrast(1.15)' : 'brightness(0.95) contrast(1.06)',
                 }}
               />
@@ -529,6 +533,8 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader, viralMode = 
             </div>
           )}
         </div>
+          );
+        })()}
 
         {/* エンディングCTAピル（outro_cta 時のみ） */}
         {scene.visual_type === 'outro_cta' && (
