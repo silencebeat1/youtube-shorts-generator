@@ -40,7 +40,7 @@
       "top_label": "地球が突然止まったら",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_night_sky.jpg",
-      "video": "videos/flow_sp07b_earth_moon.mp4"
+      "video": "videos/flow_sp16_earth_stop_storm.mp4"
     },
     {
       "id": "sp16_02_speed",
@@ -63,7 +63,8 @@
       "telop_style": "normal",
       "top_label": "慣性の法則の恐怖",
       "visual_type": "hook_ice",
-      "image": "images/space/long_space_sun_vanish_dark_16x9.jpg"
+      "image": "images/space/long_space_sun_vanish_dark_16x9.jpg",
+      "video": "videos/flow_sp16_earth_stop_storm.mp4"
     },
     {
       "id": "sp16_04_tsunami",
@@ -74,7 +75,8 @@
       "telop_style": "normal",
       "top_label": "遠心力の消滅",
       "visual_type": "hook_ice",
-      "image": "images/space/bg_space_water_planet.jpg"
+      "image": "images/space/bg_space_water_planet.jpg",
+      "video": "videos/flow_sp16_earth_stop_storm.mp4"
     },
     {
       "id": "sp16_05_day_year",
