@@ -287,6 +287,7 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
         <Loop durationInFrames={Math.max(1, Math.round(fps * 8))}>
           <OffthreadVideo
             src={staticFile(scene.video)}
+            startFrom={scene.video.includes('flow_spl03_air_snow') ? Math.round(fps * 11) : 0}
             muted
             style={{
               width: '100%',
@@ -352,6 +353,7 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
               <Loop durationInFrames={Math.max(1, Math.round(fps * 8))}>
                 <OffthreadVideo
                   src={staticFile(scene.video)}
+                  startFrom={scene.video.includes('flow_spl03_air_snow') ? Math.round(fps * 11) : 0}
                   muted
                   style={{
                     width: '100%',
