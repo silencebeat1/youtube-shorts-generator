@@ -1,0 +1,113 @@
+{
+  "video_meta": {
+    "id": "sp16_if_earth_stopped_spinning_55s",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "もし地球の自転が「突然」止まったらどうなる？ #宇宙 #地球 #雑学",
+    "description": "もし今この瞬間、地球の自転がピタッと止まったら一体何が起きるのでしょうか？\n時速1,670kmの超音速暴風、大陸を飲み込む巨大津波、そして「1日が1年になる」灼熱と極寒の二極世界まで、最新科学で1分シミュレーションします！\n\n本チャンネルの動画は、AI生成技術をビジュアル素材として活用していますが、台本・数値の算出・構成は複数の公的文献を調査した上で一から制作している独自の教育的コンテンツです。\n\n【出典・参考文献】\n・NASA Earth Fact Sheet（地球赤道自転速度 約1,670 km/h＝約465 m/s）\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #地球 #もしも #科学 #雑学 #宇宙科学ラボ #Shorts",
+    "tags": [
+      "宇宙",
+      "地球",
+      "もしも",
+      "自転",
+      "科学",
+      "雑学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp16_01_hook",
+      "badge": "もし地球の自転が止まったら",
+      "narration": "知ってるか。もし地球の回転が今すぐピタッと止まったら、1びょう以内に世界中のすべてが吹き飛ぶんだ。",
+      "telop": "知ってるか？",
+      "telop_style": "hook_red",
+      "top_label": "地球が突然止まったら",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp07b_earth_moon.mp4"
+    },
+    {
+      "id": "sp16_02_speed",
+      "badge": "赤道は時速1,670km",
+      "narration": "普段はまったく感じないけれど、僕らが立つ地面は赤道付近で時速約1670キロ、音速を超える猛スピードで東へ回転し続けているんだ。",
+      "telop": "地面は時速1,670kmの\n超音速で回っている！",
+      "highlight": "時速1,670km",
+      "telop_style": "normal",
+      "top_label": "赤道の回転速度",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp07b_earth_moon.mp4"
+    },
+    {
+      "id": "sp16_03_wind",
+      "badge": "超音速の暴風",
+      "narration": "もし地面だけが急に止まると、慣性の法則で空気や海、建物や人間はそのまま東へすっ飛ぶ。地上を音速超えの暴風が吹き荒れ、あらゆる都市が消し飛ぶんだ。",
+      "telop": "空気も人間も東へ吹き飛び\n超音速の暴風が発生！",
+      "highlight": "超音速の暴風",
+      "telop_style": "normal",
+      "top_label": "慣性の法則の恐怖",
+      "visual_type": "hook_ice",
+      "image": "images/space/long_space_sun_vanish_dark_16x9.jpg"
+    },
+    {
+      "id": "sp16_04_tsunami",
+      "badge": "海が大陸を飲み込む",
+      "narration": "さらに恐ろしいのが海だ。地球の遠心力が消えた瞬間、赤道に集まっていた海水が一気に北極と南極へ押し寄せ、巨大な津波が大陸を丸ごと飲み込むんだ。",
+      "telop": "海水が北極と南極へ移動し\n大陸を飲み込む巨大津波！",
+      "highlight": "巨大津波！",
+      "telop_style": "normal",
+      "top_label": "遠心力の消滅",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_water_planet.jpg"
+    },
+    {
+      "id": "sp16_05_day_year",
+      "badge": "1日が1年になる",
+      "narration": "嵐が収まったあとも地獄は続く。自転が止まると、太陽の周りを1しゅうする間に昼と夜が1かいずつしか来ない。つまり「半年ずっと昼、半年ずっと夜」になるんだ。",
+      "telop": "半年ずっと灼熱の昼\n半年ずっと極寒の夜！",
+      "highlight": "半年ずっと",
+      "telop_style": "normal",
+      "top_label": "1日＝1年の世界",
+      "visual_type": "hook_ice",
+      "image": "images/space/long_space_frozen_earth_16x9.jpg"
+    },
+    {
+      "id": "sp16_06_magnetic",
+      "badge": "磁場も消滅する",
+      "narration": "しかも地球内部の液体金属の回転も弱まり、宇宙線から命を守っていた「磁場」まで消滅。地上は放射線が降り注ぐ死の星へと変わってしまうんだ。",
+      "telop": "地球を守る「磁場」も消え\n宇宙線が降り注ぐ星に…",
+      "highlight": "「磁場」も消え",
+      "telop_style": "normal",
+      "top_label": "磁気バリアの崩壊",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_blackhole.jpg",
+      "video": "videos/flow_sp07c_sun_planets.mp4"
+    },
+    {
+      "id": "sp16_07_outro",
+      "badge": "まとめ",
+      "narration": "僕らが今こうしていられるのは、地球が休まず回り続けているおかげなんだよな。面白かったかたは、高評価とチャンネル登録よろしく。",
+      "telop": "地球の自転は命を守る\n最強のシステムだった！",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp04_galaxies.mp4"
+    }
+  ]
+}
