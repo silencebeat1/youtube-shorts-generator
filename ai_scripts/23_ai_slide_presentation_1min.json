@@ -1,0 +1,85 @@
+{
+  "video_meta": {
+    "id": "ai23_ai_slide_presentation_1min",
+    "series_header": "1分AI速報ラボ",
+    "viral_mode": true,
+    "title": "AI資料作成のやり方 | プレゼン構成を1分で終わらせる3ステップ #AI活用 #資料作成 #時短",
+    "description": "パワーポイントやGoogleスライドの資料作成で何時間も悩んでいませんか？\nAIを使って「構成作り→各スライドの要点→グラフ案」まで1分で自動生成する最強の資料作成術を解説します！\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#AI活用 #資料作成 #スライド作成 #仕事術 #時短 #1分AI速報ラボ #Shorts",
+    "tags": ["AI活用", "資料作成", "スライド作成", "仕事術", "時短", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.10,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "ai23_01_hook",
+      "badge": "資料作成を1分で終わらせる！",
+      "narration": "プレゼン資料を真っ白なスライドから作り始めていませんか。AIで骨組みを1ぷんで終わらせる最強のやり方を教えます。",
+      "telop": "資料作成を1分で終わらせる\nAI活用術教えます！",
+      "telop_style": "hook_red",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai18_doc_scan_core.mp4",
+      "title_card": {
+        "eyebrow": "📊 パワポ・スライド時短術",
+        "line1": "最強AI資料作成の",
+        "line2": "やり方教えます",
+        "accent": "白紙から悩む時間ゼロへ！"
+      }
+    },
+    {
+      "id": "ai23_02_step1",
+      "badge": "ステップ1：メモを丸投げ",
+      "narration": "ステップ1は、思いついたメモを箇条書きのままAIに丸投げすること。「これを5まいのスライド構成に整理して」と頼むだけで全体の流れが完成します。",
+      "telop": "① メモを丸投げして\n「5枚の構成に整理して」",
+      "highlight": "「5枚の構成に整理して」",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai_tasks.mp4"
+    },
+    {
+      "id": "ai23_03_step2",
+      "badge": "ステップ2：1枚1メッセージ化",
+      "narration": "ステップ2は文字を減らす指示。「各スライドの見出しは15もじ以内、本文は3ぎょう以内で」と指定すると、プロが作ったような見やすいスライド文になります。",
+      "telop": "② 見出し15文字・本文3行以内\nプロ並みのスッキリ構成に！",
+      "highlight": "見出し15文字・本文3行",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai16_holo_layers.mp4"
+    },
+    {
+      "id": "ai23_04_step3",
+      "badge": "ステップ3：図解案まで出させる",
+      "narration": "ステップ3は「各ページに入れるべき図解やグラフのアイデアも教えて」と追加するだけ。あとはスライドに貼るだけで、2じかんかかっていた資料が10ぷんで終わります。",
+      "telop": "③ 図解＆グラフ案まで出力\n2時間の資料が10分で完成！",
+      "highlight": "2時間が10分で完成！",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai_phone_holo.mp4"
+    },
+    {
+      "id": "ai23_05_outro",
+      "badge": "まとめ",
+      "narration": "もう白紙のスライドの前で固まる必要はありません。参考になったかたは高評価とチャンネル登録をして、明日の資料作成から試してみてくださいね。",
+      "telop": "構成・要点・図解までAI任せ！\n明日の資料作成から試そう",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai18_doc_scan_core.mp4"
+    }
+  ]
+}
