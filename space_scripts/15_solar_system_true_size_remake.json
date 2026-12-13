@@ -4,7 +4,7 @@
     "series_header": "宇宙・科学ラボ",
     "viral_mode": true,
     "title": "太陽系の本当のサイズがヤバすぎる…【完全版】 #宇宙 #太陽系 #雑学",
-    "description": "教科書に載っている太陽系は、実は本当の姿のほんの一部でしかありません！\n太陽が占める驚異の「約99.86%」の重さ、地球130万個分の大きさ、そしてボイジャー1号でも抜けるのに3万年かかる「オールトの雲」まで、大迫力ビジュアルで解説します。\n\n本チャンネルの動画は、AI生成技術をビジュアル素材として活用していますが、台本・数値の算出・構成は複数の公的文献を調査した上で一から制作している独自の教育的コンテンツです。\n\n【出典・参考文献】\n・NASA Solar System Exploration（太陽質量比 約99.86% / 太陽体積＝地球約130万個分 / オールトの雲 推定半径 約2,000〜100,000 AU・ボイジャー1号通過推定約3万年）\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #太陽系 #太陽 #オールトの雲 #雑学 #科学 #宇宙科学ラボ #Shorts",
+    "description": "教科書に載っている太陽系は、実は本当の姿のほんの一部でしかありません！\n太陽が占める「約99.86%」の重さ、地球130万個分の大きさ、新幹線で1,700年かかる海王星、そしてボイジャー1号でも抜けるのに3万年かかる「オールトの雲」まで、大迫力ビジュアルで解説します。\n\n本チャンネルの動画は、AI生成技術をビジュアル素材として活用していますが、台本・数値の算出・構成は複数の公的文献を調査した上で一から制作している独自の教育的コンテンツです。\n\n【出典・参考文献】\n・NASA Solar System Exploration（太陽質量比 約99.86% / 太陽体積＝地球約130万個分 / 海王星平均距離 約45億km / オールトの雲 推定半径 約2,000〜100,000 AU・ボイジャー1号通過推定約3万年）\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #太陽系 #太陽 #オールトの雲 #雑学 #科学 #宇宙科学ラボ #Shorts",
     "tags": [
       "宇宙",
       "太陽系",
@@ -23,12 +23,12 @@
     "speaker_id": 13,
     "speaker_name": "青山龍星",
     "style_name": "ノーマル",
-    "speedScale": 1.24,
+    "speedScale": 1.16,
     "pitchScale": 0.0,
     "intonationScale": 1.12,
-    "prePhonemeLength": 0.04,
-    "postPhonemeLength": 0.08,
-    "padding_sec": 0.12
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.14
   },
   "scenes": [
     {
@@ -45,7 +45,7 @@
     {
       "id": "sp15_02_sun_mass",
       "badge": "太陽が99.86%",
-      "narration": "地球も巨大な木星も土星もあるけど、実は太陽系全体の重さのうち、約99.86パーセントは太陽たった1つで占めているんだ。",
+      "narration": "僕らの地球も巨大な木星も土星もあるけれど、実は太陽系全体の重さのうち、約99.86パーセントは太陽たった1つで占めているんだ。",
       "telop": "太陽だけで全体の\n約99.86%の重さ！",
       "highlight": "約99.86%",
       "telop_style": "normal",
@@ -56,7 +56,7 @@
     {
       "id": "sp15_03_earth_tiny",
       "badge": "地球130万個分",
-      "narration": "残りのたった0.14パーセントの中に、すべての惑星が入っている。太陽の大きさは、僕らの地球がなんと130まん個もすっぽり入るサイズなんだ。",
+      "narration": "残りのたった0.14パーセントの中に、すべての惑星が入っている。太陽の体積は、僕らの地球がなんと130まん個もすっぽり入るサイズなんだ。",
       "telop": "太陽の中に地球が\n130万個も入る！",
       "highlight": "130万個",
       "telop_style": "normal",
@@ -65,10 +65,33 @@
       "image": "images/space/sp15_9x16_sun_surface_earth.jpg"
     },
     {
-      "id": "sp15_04_oort_cloud",
+      "id": "sp15_04_neptune_distance",
+      "badge": "海王星まで45億km",
+      "narration": "さらに距離も異常だ。一番外側の惑星、海王星までは約45おくキロ。時速300キロの新幹線で休みなく走っても、約1700ねんかかるんだ。",
+      "telop": "一番遠い海王星まで\n新幹線で1,700年！",
+      "highlight": "1,700年！",
+      "telop_style": "normal",
+      "top_label": "海王星まで約45億km",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp15_solar_oort_zoom.mp4"
+    },
+    {
+      "id": "sp15_05_oort_reveal",
+      "badge": "まだほんの中心部",
+      "narration": "ところが、その海王星ですら、まだ太陽系のほんの中心部にすぎない。本当の外側には、氷の天体が球状に包み込む「オールトの雲」が広がっているんだ。",
+      "telop": "海王星ですらまだ\n太陽系の中心部！",
+      "highlight": "中心部！",
+      "telop_style": "normal",
+      "top_label": "まだほんの中心部",
+      "visual_type": "hook_ice",
+      "image": "images/space/sp15_9x16_oort_cutaway.jpg"
+    },
+    {
+      "id": "sp15_06_voyager_30000",
       "badge": "本当の果てオールトの雲",
-      "narration": "しかも一番遠い海王星ですら、まだ太陽系のほんの中心部。本当の果て「オールトの雲」を抜けるには、光の速さでも1ねん以上、探査機ボイジャー1ごうでも3まん年かかるんだ。",
-      "telop": "本当の果てまでは\nボイジャーでも3万年！",
+      "narration": "その本当の果てまでは、光の速さでも1ねん以上。秒速17キロで飛び続ける探査機ボイジャー1ごうでも、通り抜けるのに約3まんねんかかるんだ。",
+      "telop": "ボイジャー1号でも\n抜けるのに3万年！",
       "highlight": "3万年！",
       "telop_style": "normal",
       "top_label": "オールトの雲",
@@ -76,13 +99,14 @@
       "image": "images/space/sp15_9x16_oort_milkyway.jpg"
     },
     {
-      "id": "sp15_05_outro",
+      "id": "sp15_07_outro",
       "badge": "まとめ",
       "narration": "宇宙のスケールがバグりすぎて面白いよな。面白かったかたは、高評価とチャンネル登録よろしく。",
       "telop": "太陽系は想像の\n数千倍広大だった！",
       "telop_style": "impact_yellow",
       "visual_type": "outro_cta",
-      "image": "images/space/sp15_9x16_oort_cutaway.jpg"
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp04_galaxies.mp4"
     }
   ]
 }
