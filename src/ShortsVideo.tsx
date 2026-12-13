@@ -803,9 +803,117 @@ const SpaceThumbnailCover: React.FC<{
   );
 };
 
-const TelopOverlay: React.FC<{ scene: TimelineScene; viralMode?: boolean }> = ({
+const AiTopTitleBanner: React.FC<{ line1: string; line2: string }> = ({ line1, line2 }) => {
+  const vLen = (s: string) =>
+    Array.from(s).reduce((acc, ch) => acc + (/[\x20-\x7e]/.test(ch) ? 0.58 : 1), 0);
+  const f1 = Math.min(82, Math.max(54, Math.floor(880 / Math.max(1, vLen(line1)))));
+  const f2 = Math.min(90, Math.max(58, Math.floor(900 / Math.max(1, vLen(line2)))));
+
+  const keywordExactRe = /^(AI|ChatGPT|Gemini|Claude|Muse|Nano Banana 3|Flow|Excel|PDF)$/;
+  const line1Parts = line1.split(/(AI|ChatGPT|Gemini|Claude|Muse|Nano Banana 3|Flow|Excel|PDF)/g);
+
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        top: 138,
+        left: 36,
+        right: 36,
+        display: 'flex',
+        flexDirection: 'column',
+        alignItems: 'center',
+        textAlign: 'center',
+        zIndex: 55,
+        pointerEvents: 'none',
+      }}
+    >
+      {/* 1行目：極太ホワイト＋AIキーワードのみシアン水色強調 */}
+      <div
+        style={{
+          fontFamily: FONT_FAMILY,
+          fontSize: f1,
+          fontWeight: 900,
+          lineHeight: 1.12,
+          letterSpacing: -1,
+          color: '#ffffff',
+          WebkitTextStroke: '18px #090d16',
+          paintOrder: 'stroke fill',
+          textShadow: '0 8px 22px rgba(0, 0, 0, 0.92)',
+          whiteSpace: 'nowrap',
+        }}
+      >
+        {line1Parts.map((part, i) =>
+          keywordExactRe.test(part) ? (
+            <span key={i} style={{ color: '#38bdf8' }}>
+              {part}
+            </span>
+          ) : (
+            <React.Fragment key={i}>{part}</React.Fragment>
+          )
+        )}
+      </div>
+
+      {/* 2行目：黄色→オレンジの縦グラデーション＋極太黒フチ */}
+      <div style={{ position: 'relative', display: 'inline-block', marginTop: 4 }}>
+        <div
+          style={{
+            fontFamily: FONT_FAMILY,
+            fontSize: f2,
+            fontWeight: 900,
+            lineHeight: 1.12,
+            letterSpacing: -1,
+            color: '#090d16',
+            WebkitTextStroke: '20px #090d16',
+            paintOrder: 'stroke fill',
+            textShadow: '0 10px 26px rgba(0, 0, 0, 0.95)',
+            whiteSpace: 'nowrap',
+          }}
+        >
+          {line2}
+        </div>
+        <div
+          style={{
+            position: 'absolute',
+            inset: 0,
+            fontFamily: FONT_FAMILY,
+            fontSize: f2,
+            fontWeight: 900,
+            lineHeight: 1.12,
+            letterSpacing: -1,
+            background: 'linear-gradient(180deg, #fef08a 0%, #facc15 48%, #f97316 100%)',
+            WebkitBackgroundClip: 'text',
+            WebkitTextFillColor: 'transparent',
+            whiteSpace: 'nowrap',
+          }}
+        >
+          {line2}
+        </div>
+      </div>
+
+      {/* 下部の赤いアクセントライン */}
+      <div
+        style={{
+          marginTop: 10,
+          width: '72%',
+          height: 6,
+          borderRadius: 999,
+          background:
+            'linear-gradient(90deg, rgba(239,68,68,0) 0%, #ef4444 25%, #dc2626 50%, #ef4444 75%, rgba(239,68,68,0) 100%)',
+          boxShadow: '0 2px 12px rgba(239, 68, 68, 0.75)',
+        }}
+      />
+    </div>
+  );
+};
+
+const TelopOverlay: React.FC<{
+  scene: TimelineScene;
+  viralMode?: boolean;
+  hideTopBadge?: boolean;
+}> = ({
   scene,
   viralMode = false,
+  hideTopBadge = false,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -894,7 +1002,7 @@ const TelopOverlay: React.FC<{ scene: TimelineScene; viralMode?: boolean }> = ({
   return (
     <>
       {/* 上部セクションバッジ（YouTube上部UIを避けて配置） */}
-      {scene.badge && (
+      {!hideTopBadge && scene.badge && (
         <div
           style={{
             position: 'absolute',
@@ -1078,25 +1186,47 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
         }
       />
 
-      {timeline.scenes.map((scene, idx) => {
-        const se = pickSceneSe(scene, idx);
-        return (
-          <Sequence
-            key={scene.id}
-            from={scene.start_frame}
-            durationInFrames={scene.duration_frames}
-          >
-            <SceneVisual
-              scene={scene}
-              seriesHeader={timeline.meta.series_header}
-              viralMode={Boolean(timeline.meta.viral_mode)}
-            />
-            <TelopOverlay scene={scene} viralMode={Boolean(timeline.meta.viral_mode)} />
-            <Audio src={staticFile(scene.audio_file)} volume={1.0} />
-            <Audio src={staticFile(se.file)} volume={se.vol} />
-          </Sequence>
+      {(() => {
+        const isAiLabVideo = Boolean(
+          timeline.meta.series_header?.includes('AI') || timeline.meta.id.startsWith('ai')
         );
-      })}
+        const aiBannerLine1 = firstScene?.title_card?.line1;
+        const aiBannerLine2 = firstScene?.title_card?.line2;
+        const hasAiTopBanner = Boolean(isAiLabVideo && aiBannerLine1 && aiBannerLine2);
+
+        return (
+          <>
+            {timeline.scenes.map((scene, idx) => {
+              const se = pickSceneSe(scene, idx);
+              return (
+                <Sequence
+                  key={scene.id}
+                  from={scene.start_frame}
+                  durationInFrames={scene.duration_frames}
+                >
+                  <SceneVisual
+                    scene={scene}
+                    seriesHeader={timeline.meta.series_header}
+                    viralMode={Boolean(timeline.meta.viral_mode)}
+                  />
+                  <TelopOverlay
+                    scene={scene}
+                    viralMode={Boolean(timeline.meta.viral_mode)}
+                    hideTopBadge={hasAiTopBanner}
+                  />
+                  <Audio src={staticFile(scene.audio_file)} volume={1.0} />
+                  <Audio src={staticFile(se.file)} volume={se.vol} />
+                </Sequence>
+              );
+            })}
+
+            {/* AI速報ラボ専用：常時固定の2行極太グラデーション上部タイトル */}
+            {hasAiTopBanner && aiBannerLine1 && aiBannerLine2 && (
+              <AiTopTitleBanner line1={aiBannerLine1} line2={aiBannerLine2} />
+            )}
+          </>
+        );
+      })()}
 
       {/* 冒頭 2.5秒のサムネイル専用カバー（viral_mode時は0秒目から即本編フックで開始！） */}
       {!timeline.meta.viral_mode && isCoverActive && firstScene && (
