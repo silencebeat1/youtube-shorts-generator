@@ -1,0 +1,114 @@
+{
+  "video_meta": {
+    "id": "sp17_black_hole_size_comparison_55s",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "ブラックホールの本当のサイズがヤバすぎる… #宇宙 #ブラックホール #雑学",
+    "description": "光さえ逃げ出せない宇宙最強の怪物「ブラックホール」ですが、実はそのサイズには想像を絶する差があるんです！\n東京23区ほどの小型ブラックホールから、太陽660億個分・太陽系が丸ごと何個も飲み込まれる超巨大ブラックホール「TON 618」まで、スケール比較で解説します。\n\n本チャンネルの動画は、AI生成技術をビジュアル素材として活用していますが、台本・数値の算出・構成は複数の公的文献を調査した上で一から制作している独自の教育的コンテンツです。\n\n【出典・参考文献】\n・NASA / EHT (Event Horizon Telescope) Collaboration（いて座A* 約400万太陽質量 / M87* 約65億太陽質量 / TON 618 約400〜660億太陽質量）\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #ブラックホール #TON618 #スケール比較 #雑学 #科学 #宇宙科学ラボ #Shorts",
+    "tags": [
+      "宇宙",
+      "ブラックホール",
+      "TON618",
+      "スケール比較",
+      "雑学",
+      "科学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp17_01_hook",
+      "badge": "宇宙最大の怪物",
+      "narration": "知ってるか。宇宙で一番デカいブラックホールは、太陽系が丸ごと何十個もすっぽり入るサイズなんだ。",
+      "telop": "知ってるか？",
+      "telop_style": "hook_red",
+      "top_label": "ブラックホールの大きさ",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_blackhole.jpg",
+      "video": "videos/flow_sp03_blackhole.mp4"
+    },
+    {
+      "id": "sp17_02_stellar",
+      "badge": "小型ブラックホール",
+      "narration": "まず、普通の巨大な星が爆発してできるブラックホールは意外と小さい。直径はたった30キロほどで、東京23区にすっぽり収まる大きさなんだ。",
+      "telop": "普通のブラックホールは\n東京23区ほどの直径30km",
+      "highlight": "直径30km",
+      "telop_style": "normal",
+      "top_label": "恒星質量ブラックホール",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_blackhole.jpg",
+      "video": "videos/flow_sp03_blackhole.mp4"
+    },
+    {
+      "id": "sp17_03_sgr_a",
+      "badge": "天の川銀河の中心",
+      "narration": "ところが、僕らの天の川銀河の中心にある「いて座エースター」は別格だ。重さは太陽の約400まん個分、直径は約2400まんキロもあるんだ。",
+      "telop": "天の川銀河の中心は\n太陽の約400万個分！",
+      "highlight": "約400万個分！",
+      "telop_style": "normal",
+      "top_label": "いて座A*",
+      "visual_type": "hook_ice",
+      "image": "images/space/sp15_9x16_sun_vs_planets.jpg"
+    },
+    {
+      "id": "sp17_04_m87",
+      "badge": "史上初撮影M87*",
+      "narration": "さらに史上初めて撮影された「エム87スター」は、重さが太陽の約65おく個分。直径は太陽から海王星までの距離の、なんと4ばい以上もあるんだ。",
+      "telop": "M87*は太陽の65億個分！\n太陽系が丸ごと入る",
+      "highlight": "太陽の65億個分！",
+      "telop_style": "normal",
+      "top_label": "超巨大 M87*",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_blackhole.jpg",
+      "video": "videos/flow_sp15_solar_oort_zoom.mp4"
+    },
+    {
+      "id": "sp17_05_ton618",
+      "badge": "宇宙最大級TON 618",
+      "narration": "そしてラスボスが、宇宙最大級の怪物「トン618」。重さは太陽の約400おくから660おく個分。直径はなんと約3900おくキロと推定されているんだ。",
+      "telop": "怪物TON 618は\n太陽660億個分の重さ！",
+      "highlight": "太陽660億個分",
+      "telop_style": "normal",
+      "top_label": "宇宙最大級 TON 618",
+      "visual_type": "hook_ice",
+      "image": "images/space/long_space_blackhole_16x9.jpg",
+      "video": "videos/flow_sp03_blackhole.mp4"
+    },
+    {
+      "id": "sp17_06_light_weeks",
+      "badge": "光でも横切るのに2週間",
+      "narration": "その大きさは、太陽から海王星までを40かい以上並べた距離に匹敵する。秒速30まんキロの光でさえ、端から端まで横切るのに2しゅうかんかかるんだ。",
+      "telop": "光の速さで飛んでも\n横切るのに約2週間！",
+      "highlight": "約2週間！",
+      "telop_style": "normal",
+      "top_label": "脳がバグるサイズ",
+      "visual_type": "hook_ice",
+      "image": "images/space/sp15_9x16_oort_milkyway.jpg"
+    },
+    {
+      "id": "sp17_07_outro",
+      "badge": "まとめ",
+      "narration": "宇宙には僕らの想像をはるかに超える怪物が潜んでいるよな。面白かったかたは、高評価とチャンネル登録よろしく。",
+      "telop": "宇宙最大級の怪物は\n光でも2週間かかるサイズ！",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp04_galaxies.mp4"
+    }
+  ]
+}
