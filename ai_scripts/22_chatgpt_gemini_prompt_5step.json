@@ -1,0 +1,96 @@
+{
+  "video_meta": {
+    "id": "ai22_chatgpt_gemini_prompt_5step",
+    "series_header": "1分AI速報ラボ",
+    "viral_mode": true,
+    "title": "最強AIプロンプトの作り方 | 回答の精度が10倍変わる5ステップ #AI活用 #ChatGPT #プロンプト",
+    "description": "「AIに頼んでもイマイチな答えしか返ってこない…」そんな悩みを一発で解決する最強プロンプトの作り方5ステップを1分で解説します！\nChatGPTでもGeminiでもそのまま使える万能テンプレートです。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#AI活用 #ChatGPT #Gemini #プロンプト #仕事術 #1分AI速報ラボ #Shorts",
+    "tags": ["AI活用", "ChatGPT", "Gemini", "プロンプト", "仕事術", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.10,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "ai22_01_hook",
+      "badge": "回答精度が10倍変わる！",
+      "narration": "AIの答えがイマイチなのは、聞き方がもったいないだけ。回答の精度が10ばい変わる最強プロンプトの作り方を教えます。",
+      "telop": "最強プロンプトの作り方\n5ステップ教えます！",
+      "telop_style": "hook_red",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai10_memory_brain.mp4",
+      "title_card": {
+        "eyebrow": "⚡ ChatGPT / Gemini 共通",
+        "line1": "最強AIプロンプトの",
+        "line2": "作り方教えます",
+        "accent": "精度が10倍変わる5ステップ"
+      }
+    },
+    {
+      "id": "ai22_02_step1",
+      "badge": "ステップ1：役割を与える",
+      "narration": "ステップ1は役割を与えること。「あなたはプロの編集者です」と最初に1ぎょう入れるだけで、言葉のレベルが一気にプロ仕様に跳ね上がります。",
+      "telop": "① 最初にプロの役割を与える\n「あなたはプロの編集者です」",
+      "highlight": "プロの役割を与える",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai16_holo_layers.mp4"
+    },
+    {
+      "id": "ai22_03_step2",
+      "badge": "ステップ2：誰向けかを決める",
+      "narration": "ステップ2は対象者を絞ること。「初心者向けに」「30だいの会社員向けに」と伝えるだけで、専門用語の難しさがちょうど良く調整されます。",
+      "telop": "② 誰向けかをハッキリ指定\n「初心者向けにわかりやすく」",
+      "highlight": "誰向けかをハッキリ指定",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai_tasks.mp4"
+    },
+    {
+      "id": "ai22_04_step3",
+      "badge": "ステップ3：出力の形を指定",
+      "narration": "ステップ3は出力形式を指定すること。「箇条書きで3つ」「表にまとめて」と指定すれば、そのまま仕事にコピペできる見やすい形で返ってきます。",
+      "telop": "③ 出力の形を指定する\n「箇条書き3つ」「表で出力」",
+      "highlight": "出力の形を指定",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai18_doc_scan_core.mp4"
+    },
+    {
+      "id": "ai22_05_step45",
+      "badge": "ステップ4・5：NG条件と逆質問",
+      "narration": "仕上げのステップ4と5は、NG条件と逆質問。「抽象的な表現は禁止」「足りない情報があれば先に質問して」と足せば、1かい目でほぼ完璧な答えが出ます。",
+      "telop": "④ NG条件 ＋ ⑤ 逆質問\n「足りない情報は先に聞いて」",
+      "highlight": "「先に聞いて」",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai01_muse_intro.mp4"
+    },
+    {
+      "id": "ai22_06_outro",
+      "badge": "まとめ",
+      "narration": "この5ステップを辞書登録しておくだけで毎日の作業が劇的にラクになります。参考になったかたは高評価とチャンネル登録よろしく。",
+      "telop": "5ステップをテンプレ保存で\n毎日のAI作業が10倍ラクに！",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai10_memory_brain.mp4"
+    }
+  ]
+}
