@@ -438,6 +438,95 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader, viralMode = 
 
   // バズ仕様（中央16:9集中図解＋上下深宇宙背景＋枠なし極太デカ文字）
   if (viralMode) {
+    const isFullBleed9x16 =
+      !scene.video && !scene.diagram && Boolean(scene.image?.includes('_9x16_'));
+
+    if (isFullBleed9x16) {
+      return (
+        <div
+          style={{
+            position: 'absolute',
+            inset: 0,
+            backgroundColor: '#02040f',
+            overflow: 'hidden',
+          }}
+        >
+          <Img
+            src={staticFile(scene.image)}
+            style={{
+              width: '100%',
+              height: '100%',
+              objectFit: 'cover',
+              transform: `scale(${1 + (zoom - 1) * 0.85})`,
+              filter: 'brightness(0.95) contrast(1.06)',
+            }}
+          />
+          <AmbientMotionOverlay theme={isAiLab ? 'ai' : 'space'} />
+          <div
+            style={{
+              position: 'absolute',
+              inset: 0,
+              background:
+                'linear-gradient(180deg, rgba(2,4,15,0.28) 0%, rgba(2,4,15,0) 26%, rgba(2,4,15,0) 58%, rgba(2,4,15,0.72) 100%)',
+              pointerEvents: 'none',
+            }}
+          />
+          {scene.top_label && (
+            <div
+              style={{
+                position: 'absolute',
+                top: 230,
+                left: 0,
+                right: 0,
+                textAlign: 'center',
+                fontFamily: FONT_FAMILY,
+                fontSize: 64,
+                fontWeight: 900,
+                color: '#fde047',
+                WebkitTextStroke: '14px #020617',
+                paintOrder: 'stroke fill',
+                textShadow: '0 8px 24px rgba(0,0,0,0.9)',
+                transform: `scale(${0.92 + 0.08 * enter})`,
+                zIndex: 30,
+              }}
+            >
+              {scene.top_label}
+            </div>
+          )}
+          {scene.visual_type === 'outro_cta' && (
+            <div
+              style={{
+                position: 'absolute',
+                top: 1240,
+                left: 0,
+                right: 0,
+                display: 'flex',
+                justifyContent: 'center',
+                zIndex: 35,
+                transform: `scale(${enter})`,
+              }}
+            >
+              <div
+                style={{
+                  background: 'linear-gradient(90deg, #dc2626 0%, #ef4444 100%)',
+                  color: '#ffffff',
+                  fontFamily: FONT_FAMILY,
+                  fontSize: 40,
+                  fontWeight: 900,
+                  padding: '20px 56px',
+                  borderRadius: 999,
+                  boxShadow: '0 10px 30px rgba(220,38,38,0.55)',
+                  border: '4px solid rgba(255,255,255,0.9)',
+                }}
+              >
+                👍 高評価 ＆ チャンネル登録よろしく！
+              </div>
+            </div>
+          )}
+        </div>
+      );
+    }
+
     return (
       <div
         style={{
