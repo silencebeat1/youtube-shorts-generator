@@ -1,0 +1,105 @@
+{
+  "video_meta": {
+    "id": "sp21_andromeda_milkyway_collision_55s",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "45億年後に「アンドロメダ銀河」と衝突したら地球はどうなる？ #宇宙 #銀河 #雑学",
+    "description": "僕らの天の川銀河は、今この瞬間も秒速110kmで隣のアンドロメダ銀河と接近し続けています！\n45億年後に起きる銀河同士の大衝突で、実は「星同士はほぼ1つもぶつからない」という驚きの真実を55秒で解説します。\n\n本チャンネルの動画は、AI生成技術をビジュアル素材として活用していますが、台本・数値の算出・構成は複数の公的文献を調査した上で一から制作している独自の教育的コンテンツです。\n\n【出典・参考文献】\n・NASA / Hubble Space Telescope (van der Marel et al., 2012)（アンドロメダ銀河接近速度 約110 km/s・合体予想 約40〜45億年後）\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #アンドロメダ銀河 #天の川銀河 #銀河衝突 #科学 #雑学 #宇宙科学ラボ #Shorts",
+    "tags": ["宇宙", "アンドロメダ銀河", "天の川銀河", "銀河衝突", "科学", "雑学", "宇宙科学ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp21_01_hook",
+      "badge": "45億年後の銀河大衝突",
+      "narration": "知ってるか。僕らの天の川銀河は今この瞬間も、隣のアンドロメダ銀河と猛スピードで正面衝突に向かっているんだ。",
+      "telop": "知ってるか？",
+      "telop_style": "hook_red",
+      "top_label": "45億年後の大衝突",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp21_andromeda_collide.mp4"
+    },
+    {
+      "id": "sp21_02_speed",
+      "badge": "秒速110kmで接近中",
+      "narration": "そのスピードはなんと秒速約110キロ、時速40まんキロ。約250まん光年離れているけれど、およそ45おく年後にはついに2つの巨大な銀河が激突するんだ。",
+      "telop": "時速40万kmで接近中！\n45億年後に銀河が大激突",
+      "highlight": "時速40万km",
+      "telop_style": "normal",
+      "top_label": "超高速で接近中",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp21_andromeda_collide.mp4"
+    },
+    {
+      "id": "sp21_03_no_crash",
+      "badge": "星同士はぶつからない！？",
+      "narration": "「じゃあ地球も星とぶつかって木っ端微塵になるの？」と思うよな。ところが驚くことに、1ちょう個以上の星があるのに、星同士が直接ぶつかる確率はほぼゼロなんだ。",
+      "telop": "1兆個以上の星があるのに\n直接ぶつかる確率はほぼゼロ！",
+      "highlight": "確率はほぼゼロ！",
+      "telop_style": "normal",
+      "top_label": "信じられない真実",
+      "visual_type": "hook_ice",
+      "image": "images/space/sp15_9x16_oort_milkyway.jpg"
+    },
+    {
+      "id": "sp21_04_why_empty",
+      "badge": "宇宙はスカスカすぎる",
+      "narration": "理由は、星と星のあいだが途方もなくスカスカだから。もし太陽を1センチのビー玉に例えると、一番近い隣の星はなんと約300キロも先にポツンとあるだけなんだ。",
+      "telop": "太陽が1cmのビー玉なら\n隣の星は約300kmも先！",
+      "highlight": "約300kmも先！",
+      "telop_style": "normal",
+      "top_label": "スカスカの宇宙空間",
+      "visual_type": "hook_ice",
+      "image": "images/space/sp15_9x16_oort_cutaway.jpg"
+    },
+    {
+      "id": "sp21_05_night_sky",
+      "badge": "夜空が銀河で埋め尽くされる",
+      "narration": "だから2つの銀河は、幽霊のようにすり抜け合いながらゆっくり合体していく。そのころ地球から夜空を見上げると、空いっぱいに巨大な銀河が輝く絶景が広がるんだ。",
+      "telop": "幽霊のようにすり抜け合体！\n夜空いっぱいに輝く超絶景",
+      "highlight": "すり抜け合体！",
+      "telop_style": "normal",
+      "top_label": "空を覆うアンドロメダ",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp21_andromeda_collide.mp4"
+    },
+    {
+      "id": "sp21_06_milkomeda",
+      "badge": "新銀河ミルコメダ誕生",
+      "narration": "こうして数十億年かけて合体した2つの銀河は、巨大な楕円銀河「ミルコメダ」へと生まれ変わる。太陽系もそのまま外側の軌道へ弾き出されて生き残ると考えられているんだ。",
+      "telop": "合体後は超巨大銀河\n「ミルコメダ」が誕生！",
+      "highlight": "「ミルコメダ」",
+      "telop_style": "normal",
+      "top_label": "新しい銀河の誕生",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp04_galaxies.mp4"
+    },
+    {
+      "id": "sp21_07_outro",
+      "badge": "まとめ",
+      "narration": "銀河がぶつかっても星同士がほぼ当たらないなんて、宇宙の広さがバグりすぎだよな。面白かったかたは、高評価とチャンネル登録よろしく。",
+      "telop": "銀河が大衝突しても星は\nほとんどぶつからない！",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp21_andromeda_collide.mp4"
+    }
+  ]
+}
