@@ -1,0 +1,79 @@
+{
+  "video_meta": {
+    "id": "sc34_downhill_brake_fade_danger",
+    "title": "長い下り坂で「ブレーキを踏み続ける」と起きる恐怖！突然効かなくなるフェード現象とは？ #車 #安全運転 #雑学",
+    "description": "山道や高速道路の長い下り坂で、ずっとフットブレーキを踏みっぱなしにしていませんか？\n実はそれ、ブレーキが真っ赤に加熱して突然効かなくなる「フェード現象」や「ベーパーロック現象」の最大の原因なんです！命を守る正しい下り方を1分で解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#安全運転 #ブレーキ #フェード現象 #エンジンブレーキ #車メンテナンス #Meritor #Shorts",
+    "tags": ["安全運転", "ブレーキ", "フェード現象", "エンジンブレーキ", "車メンテナンス", "Meritor", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.15
+  },
+  "scenes": [
+    {
+      "id": "bf01_hook",
+      "badge": "長い下り坂の命取りNG運転",
+      "narration": "山道や高速の長い下り坂で、ずっとフットブレーキを踏み続けていませんか。実はそれ、ブレーキが突然まったく効かなくなる非常に危険な現象を引き起こします。",
+      "telop": "長い下り坂でブレーキを踏み続けるのは超危険！\n突然ペダルが効かなくなる恐怖の仕組みを解説",
+      "highlight": "突然まったく効かなくなる",
+      "visual_type": "hook_ice",
+      "image": "images/photo_snow_downhill_shift_jp.jpg",
+      "video": "videos/flow_car34_brake_fade.mp4",
+      "title_card": {
+        "eyebrow": "⚠️ 命を守るドライブ知識",
+        "line1": "長い下り坂でブレーキを",
+        "line2": "踏み続けると起きる恐怖",
+        "accent": "フェード現象を1分解説！"
+      }
+    },
+    {
+      "id": "bf02_fade",
+      "badge": "フェード現象の正体",
+      "narration": "ブレーキを踏み続けると、摩擦熱でディスクやパッドが数百度まで真っ赤に加熱します。すると摩擦材からガスが吹き出してツルツル滑り、強く踏んでも減速しなくなる「フェード現象」が起きるのです。",
+      "telop": "摩擦熱でブレーキが数百度に加熱しガスが発生！\nパッドが滑って効かなくなる「フェード現象」",
+      "highlight": "「フェード現象」",
+      "visual_type": "hook_ice",
+      "image": "images/photo_snow_downhill_shift_jp.jpg",
+      "video": "videos/flow_car34_brake_fade.mp4"
+    },
+    {
+      "id": "bf03_vapor",
+      "badge": "さらに怖いベーパーロック",
+      "narration": "さらに熱がブレーキオイルに伝わると、オイルが沸騰して配管の中に気泡が発生します。するとブレーキペダルを踏んでもスカスカと底まで抜けてしまう「ベーパーロック現象」に陥るのです。",
+      "telop": "ブレーキオイルが沸騰し気泡が発生すると\nペダルがスカスカになる「ベーパーロック現象」へ！",
+      "highlight": "ペダルがスカスカに",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_snow_downhill_shift_jp.jpg",
+      "video": "videos/flow_car34_brake_fade.mp4"
+    },
+    {
+      "id": "bf04_howto",
+      "badge": "正しい対策はエンジンブレーキ",
+      "narration": "防ぐ方法はとてもシンプル。長い下り坂ではシフトを「B」や「S」「L」、またはパドルシフトでギアを落とし、エンジンブレーキを併用してフットブレーキを休ませながら下るのが鉄則です。",
+      "telop": "対策：シフトを「B」「S」「L」へ下げて\nエンジンブレーキでフットブレーキを休ませよう！",
+      "highlight": "エンジンブレーキを併用",
+      "visual_type": "hook_ice",
+      "image": "images/photo_snow_downhill_shift_jp.jpg"
+    },
+    {
+      "id": "bf05_outro",
+      "badge": "まとめ",
+      "narration": "「長い下り坂はエンジンブレーキ」は命を守る基本ルール。焦げ臭いにおいがしたらすぐ安全な場所で休ませましょう。参考になったかたは高評価とチャンネル登録よろしく。快適なカーライフを！",
+      "telop": "長い下り坂は必ずエンジンブレーキを併用！\n焦げ臭い時はすぐ停車して冷まそう",
+      "highlight": "エンジンブレーキを併用",
+      "visual_type": "outro_cta",
+      "image": "images/photo_snow_downhill_shift_jp.jpg",
+      "video": "videos/flow_car34_brake_fade.mp4"
+    }
+  ]
+}
