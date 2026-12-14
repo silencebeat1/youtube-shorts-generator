@@ -1,0 +1,96 @@
+{
+  "video_meta": {
+    "id": "ai24_meta_muse_outage_breaking_1214",
+    "series_header": "1分AI速報ラボ",
+    "viral_mode": true,
+    "title": "Meta「Muse」大規模障害発生中 | ウォーミングアップ中から進まない原因と対処法 #Muse #Meta #AIニュース",
+    "description": "【緊急速報】2026年12月14日13時11分ごろから、MetaのAIエージェント「Muse」で世界規模の障害が発生しています。\n「待機中」「ウォーミングアップ中」を繰り返してチャットが開けない症状や、Instagram・Facebook・WhatsApp・Threadsを含むMeta全体の不具合状況、そして今絶対にやってはいけないNG行動と正しい対処法を1分でまとめました。\n\n【出典・確認ソース】\n・PC Watch / テクノエッジ / ITmedia AI+ / ASCII.jp（2026年12月14日報道）\n・Downdetector / Instatus / Meta Business Status\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#Muse #Meta #Instagram #AIニュース #障害 #1分AI速報ラボ #Shorts",
+    "tags": ["Muse", "Meta", "Instagram", "AIニュース", "障害", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.10,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "ai24_01_hook",
+      "badge": "緊急速報・Meta大規模障害",
+      "narration": "緊急速報です。12がつ14にち13じ過ぎから、メタのAIエージェント「ミューズ」で世界規模の障害が発生しています。",
+      "telop": "Meta「Muse」で\n世界規模の大規模障害が発生！",
+      "telop_style": "hook_red",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai01_muse_intro.mp4",
+      "title_card": {
+        "eyebrow": "🚨 12/14 緊急AI速報",
+        "line1": "Meta Muse 大規模障害",
+        "line2": "原因と対処法まとめ",
+        "accent": "ウォーミングアップ中で停止中"
+      }
+    },
+    {
+      "id": "ai24_02_symptom",
+      "badge": "画面が「ウォーミングアップ中」で停止",
+      "narration": "現在確認されている症状は、ページは開くものの「待機中」と「ウォーミングアップ中」を延々と繰り返し、チャットが読み込めない状態。障害監視サイトでは通常の500ばいの報告が急増しています。",
+      "telop": "「ウォーミングアップ中」で停止\n障害報告が通常の500倍に急増！",
+      "highlight": "通常の500倍",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai_phone_holo.mp4"
+    },
+    {
+      "id": "ai24_03_scope",
+      "badge": "インスタやWhatsAppにも波及",
+      "narration": "しかもミューズ単体ではありません。インスタグラム、フェイスブック、ワッツアップ、スレッズなどメタの主要サービス全体で同時多発的にエラーが拡大しており、日本だけでなくアメリカやアジア各地でも影響が出ています。",
+      "telop": "Instagram・Facebook・Threads等\nMeta全体で世界規模の障害に！",
+      "highlight": "Meta全体で世界規模",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai10_memory_brain.mp4"
+    },
+    {
+      "id": "ai24_04_ng_actions",
+      "badge": "今やってはいけないNG行動",
+      "narration": "ここで注意したいのが、スマホの故障やアカウント停止ではないということ。焦ってアプリを削除したり、何度もログアウトやパスワード変更をすると、復旧後にログインできなくなるリスクがあるので絶対にやめましょう。",
+      "telop": "⚠️ NG行動：アプリ削除や\nログアウト・連打送信は厳禁！",
+      "highlight": "アプリ削除・連打は厳禁！",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai_tasks.mp4"
+    },
+    {
+      "id": "ai24_05_action",
+      "badge": "正しい対処法",
+      "narration": "また「ウォーミングアップ中」に何度も指示を連打すると、復旧した瞬間に無料枠のトークンを一気に消費する恐れがあります。今は設定をいじらず、急ぎの作業はジェミニやチャットGPTなどで代用しながら復旧を待つのがベストです。",
+      "telop": "設定はいじらず復旧を待機！\n急ぎの作業はGemini等で代用を",
+      "highlight": "設定はいじらず待機！",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai01_muse_intro.mp4"
+    },
+    {
+      "id": "ai24_06_outro",
+      "badge": "まとめ",
+      "narration": "メタ公式からの詳しい原因発表はまだ出ていません。復旧情報や最新のAIニュースもすぐにお届けするので、高評価とチャンネル登録をしてお待ちくださいね。",
+      "telop": "最新AI速報＆復旧情報も発信！\n高評価・チャンネル登録よろしく",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai_phone_holo.mp4"
+    }
+  ]
+}
