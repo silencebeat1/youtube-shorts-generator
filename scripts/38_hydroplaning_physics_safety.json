@@ -1,0 +1,87 @@
+{
+  "video_meta": {
+    "id": "sc38_hydroplaning_physics_safety",
+    "title": "雨の日の高速で起きる「ハイドロプレーニング現象」の瞬間！ハンドルもブレーキも効かない恐怖 #車 #安全運転 #雑学",
+    "description": "雨の日の高速道路で、突然ハンドルもブレーキも一切効かなくなる「ハイドロプレーニング現象」！\nタイヤと路面の間に水の膜が入り込み、車が水上スキーのように浮き上がる本当の仕組みと、絶対にやってはいけないNG操作を1分で解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#ハイドロプレーニング #雨の日の運転 #タイヤ #安全運転 #車雑学 #Meritor #Shorts",
+    "tags": [
+      "ハイドロプレーニング",
+      "雨の日の運転",
+      "タイヤ",
+      "安全運転",
+      "車雑学",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.15
+  },
+  "scenes": [
+    {
+      "id": "hp01_hook",
+      "badge": "雨の高速で車が宙に浮く！？",
+      "narration": "雨の日の高速道路で、突然ハンドルもブレーキもまったく効かなくなる恐怖の現象を知っていますか。それが「ハイドロプレーニング現象」です。",
+      "telop": "雨の高速でハンドルもブレーキも効かなくなる！？\n車が水の上に浮く「ハイドロプレーニング」の恐怖",
+      "highlight": "車が水の上に浮く",
+      "visual_type": "hook_ice",
+      "image": "images/photo_black_ice_bridge_jp.jpg",
+      "video": "videos/flow_car38_hydroplaning.mp4",
+      "title_card": {
+        "eyebrow": "🌧️ 雨天ドライブの命綱",
+        "line1": "雨の高速で起きる",
+        "line2": "ハイドロプレーニング現象",
+        "accent": "起きた瞬間のNG操作とは？"
+      }
+    },
+    {
+      "id": "hp02_mechanism",
+      "badge": "タイヤと路面の間に水の膜",
+      "narration": "タイヤの溝には路面の雨水を外へかき出す役割があります。ところがスピードを出しすぎたり溝が減っていると排水が追いつかず、タイヤの下に水の膜が入り込んで、車が水上スキーのように浮き上がるのです。",
+      "telop": "タイヤの排水が追いつかず路面に「水の膜」が発生！\nゴムが地面から離れて制御不能になる",
+      "highlight": "路面に「水の膜」が発生！",
+      "visual_type": "hook_ice",
+      "image": "images/photo_black_ice_bridge_jp.jpg",
+      "video": "videos/flow_car38_hydroplaning.mp4"
+    },
+    {
+      "id": "hp03_ng",
+      "badge": "起きた瞬間の最悪NG操作",
+      "narration": "浮いた瞬間に一番やってはいけないのが、慌てて急ブレーキを踏んだりハンドルを大きく切ること。再びタイヤが路面を捉えた瞬間、車が横向きに大きくスピンしてしまいます。",
+      "telop": "⚠️ 浮いた瞬間の「急ブレーキ・急ハンドル」は厳禁！\nグリップが戻った瞬間に大スピンする原因になる",
+      "highlight": "急ブレーキ・急ハンドル厳禁",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_black_ice_bridge_jp.jpg",
+      "video": "videos/flow_car38_hydroplaning.mp4"
+    },
+    {
+      "id": "hp04_correct",
+      "badge": "正しい対処と予防策",
+      "narration": "もしフワッと浮く感覚がしたら、ハンドルを真っ直ぐ保ったままアクセルから足を離し、自然に速度が落ちるのを待つのが正解。予防には溝4ミリ以上と適正な空気圧のチェックが最強です。",
+      "telop": "正解：ハンドル真っ直ぐ＋アクセルオフで減速を待つ！\n予防は「残り溝4mm以上」と「適正な空気圧」",
+      "highlight": "アクセルオフで減速を待つ",
+      "visual_type": "hook_ice",
+      "image": "images/photo_black_ice_bridge_jp.jpg"
+    },
+    {
+      "id": "hp05_outro",
+      "badge": "まとめ",
+      "narration": "雨の高速ではスピードを控えめに、わだちの水たまりを避けて走るだけでリスクは激減します。参考になったかたは高評価とチャンネル登録よろしく。快適なカーライフを！",
+      "telop": "雨の高速は速度控えめ＆空気圧チェックが命綱！\nもし浮いたらアクセルオフで落ち着いて対処しよう",
+      "highlight": "速度控えめ＆空気圧チェック",
+      "visual_type": "outro_cta",
+      "image": "images/photo_black_ice_bridge_jp.jpg",
+      "video": "videos/flow_car38_hydroplaning.mp4"
+    }
+  ]
+}
