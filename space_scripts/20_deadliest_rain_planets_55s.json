@@ -1,0 +1,104 @@
+{
+  "video_meta": {
+    "id": "sp20_deadliest_rain_planets_55s",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "時速8,700kmで「ガラスの雨」が降る惑星がヤバすぎる… #宇宙 #惑星 #雑学",
+    "description": "地球の雨は優しい水ですが、宇宙には想像を絶する「地獄の雨」が降る惑星が実在します！\n時速8,700kmでガラスが横殴りに降る青い惑星「HD 189733b」や、溶けた鉄の雨が降る「WASP-76b」まで55秒で解説します。\n\n本チャンネルの動画は、AI生成技術をビジュアル素材として活用していますが、台本・数値の算出・構成は複数の公的文献を調査した上で一から制作している独自の教育的コンテンツです。\n\n【出典・参考文献】\n・NASA Exoplanet Exploration（HD 189733b 風速約2 km/s＝約8,700 km/h・ケイ酸塩ガラス雲 / WASP-76b 昼側約2,400℃・鉄の雨）\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #惑星 #系外惑星 #ガラスの雨 #科学 #雑学 #宇宙科学ラボ #Shorts",
+    "tags": ["宇宙", "惑星", "系外惑星", "ガラスの雨", "科学", "雑学", "宇宙科学ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp20_01_hook",
+      "badge": "宇宙最恐の地獄の雨",
+      "narration": "知ってるか。地球にそっくりな美しい青い星なのに、空から「ガラスの雨」が横殴りで降る惑星が実在するんだ。",
+      "telop": "知ってるか？",
+      "telop_style": "hook_red",
+      "top_label": "宇宙最恐の雨",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_diamond_rain.jpg",
+      "video": "videos/flow_sp20_glass_rain.mp4"
+    },
+    {
+      "id": "sp20_02_hd189733b",
+      "badge": "美しき地獄 HD 189733b",
+      "narration": "地球から約64光年先にある惑星「エイチディー189733ビー」。遠くから見ると深いコバルトブルーで、まるで海がある地球のように美しく見えるんだ。",
+      "telop": "地球そっくりの青い惑星\nHD 189733bの正体は…",
+      "highlight": "HD 189733b",
+      "telop_style": "normal",
+      "top_label": "64光年先の青い星",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_diamond_rain.jpg",
+      "video": "videos/flow_sp20_glass_rain.mp4"
+    },
+    {
+      "id": "sp20_03_glass_wind",
+      "badge": "時速8,700kmのガラス片",
+      "narration": "ところがその青い色は海ではなく、大気中に漂うガラスの粒。表面温度は約1000どに達し、音速の7ばい、時速約8700キロの暴風でガラスの雨が横向きに吹き荒れているんだ。",
+      "telop": "音速の7倍・時速8,700kmで\nガラスの雨が横殴りに降る！",
+      "highlight": "時速8,700km",
+      "telop_style": "normal",
+      "top_label": "音速の7倍の暴風",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_diamond_rain.jpg",
+      "video": "videos/flow_sp20_glass_rain.mp4"
+    },
+    {
+      "id": "sp20_04_iron_rain",
+      "badge": "溶けた鉄の雨 WASP-76b",
+      "narration": "さらにヤバい星がある。約640光年先の「ワスプ76ビー」だ。昼側の気温はなんと約2400どになり、鉄さえもドロドロに溶けて気体として空へ昇っていくんだ。",
+      "telop": "別の惑星WASP-76bでは\n昼に鉄が蒸発し空へ昇る！",
+      "highlight": "鉄が蒸発",
+      "telop_style": "normal",
+      "top_label": "気温2,400℃の星",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_venus_surface.jpg"
+    },
+    {
+      "id": "sp20_05_iron_night",
+      "badge": "夜に降る鉄の豪雨",
+      "narration": "そしてその鉄の雲が、少し冷えた夜の側へ運ばれると、空から真っ赤に溶けた「鉄の雨」がザァザァ降り注ぐんだ。傘をさしても一瞬で蒸発する地獄だよな。",
+      "telop": "夜の側では真っ赤に溶けた\n「鉄の雨」が降り注ぐ！",
+      "highlight": "「鉄の雨」",
+      "telop_style": "normal",
+      "top_label": "溶けた鉄の豪雨",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_venus_surface.jpg"
+    },
+    {
+      "id": "sp20_06_venus_acid",
+      "badge": "すぐ隣の金星も硫酸の雨",
+      "narration": "実は僕らのすぐ隣にあるきんせいでも、空から強酸性の「硫酸の雨」が降っている。地球のように穏やかな水の雨が降る星は、宇宙では超レアなんだ。",
+      "telop": "隣の金星でも「硫酸の雨」！\n水の雨が降る地球は超奇跡",
+      "highlight": "水の雨は超奇跡",
+      "telop_style": "normal",
+      "top_label": "地球という奇跡",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_venus_surface.jpg"
+    },
+    {
+      "id": "sp20_07_outro",
+      "badge": "まとめ",
+      "narration": "次に地球で雨が降ったら、水でよかったって少し感謝したくなるよな。面白かったかたは、高評価とチャンネル登録よろしく。",
+      "telop": "宇宙にはガラスや鉄の雨が\n降る地獄の星が実在した！",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp04_galaxies.mp4"
+    }
+  ]
+}
