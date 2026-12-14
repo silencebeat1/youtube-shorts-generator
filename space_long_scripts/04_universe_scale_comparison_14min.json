@@ -69,6 +69,7 @@
       "highlight": "木星に地球1,300個以上",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_saturn_nebula.jpg",
+      "video": "videos/flow_spl04_jupiter_saturn.mp4",
       "points": [
         "木星の直径は地球の約11倍、体積は地球が1,300個以上入る超巨大サイズ",
         "木星の「大赤斑」は地球がすっぽり入る規模の台風が数百年継続中",
@@ -113,7 +114,7 @@
       "highlight": "太陽が約100億個も入る！",
       "visual_type": "hook_ice",
       "image": "images/space/long_space_sun_vanish_dark_16x9.jpg",
-      "video": "videos/flow_sp07c_sun_planets.mp4",
+      "video": "videos/flow_spl04_stephenson_star.mp4",
       "points": [
         "ベテルギウスは太陽の約700〜900倍の直径（木星軌道付近まで到達）",
         "宇宙最大級の恒星「スティーブンソン2-18」は直径が太陽の約2,150倍",
