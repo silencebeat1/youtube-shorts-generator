@@ -1,0 +1,106 @@
+{
+  "video_meta": {
+    "id": "sp22_human_in_space_no_suit_55s",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "もし宇宙服なしで宇宙空間に出たらどうなる？ #宇宙 #科学 #雑学",
+    "description": "SF映画では「宇宙服なしで宇宙に出ると体が爆発する・一瞬で凍りつく」と描かれがちですが、実際の物理学ではまったく違います！\n15秒で意識喪失、唾液が沸騰、それでも約90秒以内なら生還できる驚きの真実を55秒で解説します。\n\n本チャンネルの動画は、AI生成技術をビジュアル素材として活用していますが、台本・数値の算出・構成は複数の公的文献を調査した上で一から制作している独自の教育的コンテンツです。\n\n【出典・参考文献】\n・NASA Human Research Program / Imagine the Universe! \"The Human Body in Space\"\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #宇宙服 #人体 #もしも #科学 #雑学 #宇宙科学ラボ #Shorts",
+    "tags": ["宇宙", "宇宙服", "人体", "もしも", "科学", "雑学", "宇宙科学ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp22_01_hook",
+      "badge": "宇宙服なしで宇宙に出たら",
+      "narration": "知ってるか。もし宇宙服なしで宇宙空間へ放り出されても、映画みたいに体が爆発することはないんだ。",
+      "telop": "知ってるか？",
+      "telop_style": "hook_red",
+      "top_label": "宇宙服なしで宇宙へ",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp22_space_vacuum.mp4"
+    },
+    {
+      "id": "sp22_02_no_explode",
+      "badge": "皮膚が強すぎて爆発しない",
+      "narration": "実は人間の皮膚と血管は想像以上に頑丈だ。真空に出ると体は約2ばい近くまでパンパンに膨らむけれど、破裂することなく圧力に耐えられるんだ。",
+      "telop": "体は約2倍に膨らむが\n皮膚が頑丈なので爆発しない！",
+      "highlight": "爆発しない！",
+      "telop_style": "normal",
+      "top_label": "映画のウソと真実",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp22_space_vacuum.mp4"
+    },
+    {
+      "id": "sp22_03_boil",
+      "badge": "口の中の水分が沸騰する",
+      "narration": "最初に起きるヤバい現象が「沸騰」だ。気圧がゼロになるため、舌の上の唾液や目の表面の涙が、体温のままブクブクと沸騰して蒸発し始めるんだ。",
+      "telop": "気圧ゼロで舌の唾液や涙が\n体温のままブクブク沸騰！",
+      "highlight": "体温のまま沸騰！",
+      "telop_style": "normal",
+      "top_label": "真空の恐怖",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp22_space_vacuum.mp4"
+    },
+    {
+      "id": "sp22_04_15sec",
+      "badge": "絶対に息を止めてはいけない",
+      "narration": "もし息を止めると肺が破裂するから、息は吐き出すしかない。すると血液から酸素が一気に抜けて、わずか15びょうほどで意識を失ってしまうんだ。",
+      "telop": "息を止めると肺が破裂！\nわずか約15秒で意識喪失",
+      "highlight": "約15秒で意識喪失",
+      "telop_style": "normal",
+      "top_label": "15秒のタイムリミット",
+      "visual_type": "hook_ice",
+      "image": "images/space/long_space_earth_voyager_16x9.jpg",
+      "video": "videos/flow_spl01_voyager.mp4"
+    },
+    {
+      "id": "sp22_05_no_freeze",
+      "badge": "一瞬では凍らない！",
+      "narration": "しかも意外なことに、一瞬で氷漬けにもならない。宇宙には熱を奪う空気がないため、体温が下がるのは非常にゆっくりで、凍りつくまで何時間もかかるんだ。",
+      "telop": "空気がないため熱が逃げず\n一瞬では凍りつかない！",
+      "highlight": "一瞬では凍らない！",
+      "telop_style": "normal",
+      "top_label": "真空は魔法瓶と同じ",
+      "visual_type": "hook_ice",
+      "image": "images/space/long_space_frozen_earth_16x9.jpg"
+    },
+    {
+      "id": "sp22_06_90sec",
+      "badge": "90秒以内なら助かる？",
+      "narration": "つまり、宇宙船へ引き戻して気圧と酸素を戻せれば、約90びょう以内なら後遺症なく生還できる可能性があると考えられているんだ。",
+      "telop": "約90秒以内に救出できれば\n生還できる可能性がある！",
+      "highlight": "約90秒以内なら生還",
+      "telop_style": "normal",
+      "top_label": "奇跡のタイムリミット",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp22_space_vacuum.mp4"
+    },
+    {
+      "id": "sp22_07_outro",
+      "badge": "まとめ",
+      "narration": "映画の常識と現実の科学って全然違って面白いよな。面白かったかたは、高評価とチャンネル登録よろしく。",
+      "telop": "宇宙では爆発も即凍結もしない\n最大の敵は15秒の酸欠だった！",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp04_galaxies.mp4"
+    }
+  ]
+}
