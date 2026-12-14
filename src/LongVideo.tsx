@@ -304,7 +304,9 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
                 ? Math.round(fps * 11)
                 : scene.video.includes('flow_sp21_andromeda_collide')
                   ? Math.round(fps * 14)
-                  : 0
+                  : scene.video.includes('flow_spl04_stephenson_star')
+                    ? Math.round(fps * 10.5)
+                    : 0
             }
             muted
             style={{
@@ -388,7 +390,9 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
                       ? Math.round(fps * 11)
                       : scene.video.includes('flow_sp21_andromeda_collide')
                         ? Math.round(fps * 14)
-                        : 0
+                        : scene.video.includes('flow_spl04_stephenson_star')
+                          ? Math.round(fps * 10.5)
+                          : 0
                   }
                   muted
                   style={{
