@@ -1,0 +1,96 @@
+{
+  "video_meta": {
+    "id": "ai25_meta_muse_recovered_breaking_1214",
+    "series_header": "1分AI速報ラボ",
+    "viral_mode": true,
+    "title": "Meta「Muse」大規模障害が復旧 | 原因と再開後に確認すべき3つのポイント #Muse #Meta #AIニュース",
+    "description": "【復旧速報】2026年12月14日13時ごろから世界規模で発生していたMeta（Muse・Instagram・Facebook・WhatsApp・Threads）の大規模障害について、Metaが復旧を発表し各サービスが順次正常に戻っています！\n現時点で判明している原因の有無と、MuseやSNSを再開した直後に必ず確認しておきたい3つの注意点を1分でまとめました。\n\n【出典・確認ソース】\n・Times of India / GadgetsNow / Hindustan Times / Newswire（2026年12月14日報道）\n・PC Watch / テクノエッジ / Downdetector\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#Muse #Meta #Instagram #AIニュース #障害復旧 #1分AI速報ラボ #Shorts",
+    "tags": ["Muse", "Meta", "Instagram", "AIニュース", "障害復旧", "1分AI速報ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.10,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "ai25_01_hook",
+      "badge": "復旧速報・Meta大規模障害",
+      "narration": "復旧速報です。12がつ14にち13じ頃から続いていたメタのAI「ミューズ」やインスタグラムの大規模障害について、メタが問題の解消を発表し、順次復旧しています。",
+      "telop": "Meta「Muse」大規模障害\nついに解消＆順次復旧！",
+      "telop_style": "hook_red",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai01_muse_intro.mp4",
+      "title_card": {
+        "eyebrow": "✅ 12/14 復旧速報",
+        "line1": "Meta Muse 障害復旧！",
+        "line2": "再開後の注意点3選",
+        "accent": "約3時間の大規模障害が収束"
+      }
+    },
+    {
+      "id": "ai25_02_cause",
+      "badge": "原因とセキュリティ情報",
+      "narration": "今回の障害は世界中で数万件以上の報告が相次ぎましたが、メタは詳しい技術的原因をまだ公表していません。なお、サイバー攻撃や個人情報流出を示す確認情報は出ていないため、過度な心配は不要です。",
+      "telop": "詳細な技術原因は未公表だが\nサイバー攻撃・流出の証拠なし！",
+      "highlight": "流出の証拠なし！",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai10_memory_brain.mp4"
+    },
+    {
+      "id": "ai25_03_check1",
+      "badge": "注意点1：まだ重い時は再読み込み",
+      "narration": "ここからは復旧直後に確認すべき3つのポイント。1つめ、まだミューズが「ウォーミングアップ中」のまま動かない場合は、アプリを1かい完全に閉じて再起動、ブラウザ版は再読み込みを試してください。",
+      "telop": "① まだ「ウォーミングアップ中」なら\nアプリ再起動・ブラウザ再読み込み",
+      "highlight": "アプリ再起動・再読み込み",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai_phone_holo.mp4"
+    },
+    {
+      "id": "ai25_04_check2",
+      "badge": "注意点2：タスクの重複チェック",
+      "narration": "2つめ、障害中にミューズへ何度も指示を送ってしまったかたは、アクティビティログを確認しましょう。同じタスクが重複実行されていないか、トークン消費に異常がないか見ておくと安心です。",
+      "telop": "② Museのアクティビティログ確認\n障害中の指示が重複していないかチェック",
+      "highlight": "アクティビティログ確認",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai_tasks.mp4"
+    },
+    {
+      "id": "ai25_05_check3",
+      "badge": "注意点3：便乗フィッシング詐欺",
+      "narration": "3つめが一番重要。大規模障害の直後は「アカウント復旧手続きはこちら」といった偽メールやDMが急増します。公式アプリ以外からの怪しいリンクには絶対にパスワードを入力しないでくださいね。",
+      "telop": "③ 便乗フィッシング詐欺に厳重注意！\n偽の「復旧リンク」は絶対に開かない",
+      "highlight": "偽の「復旧リンク」厳禁",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai16_holo_layers.mp4"
+    },
+    {
+      "id": "ai25_06_outro",
+      "badge": "まとめ",
+      "narration": "最新のAI速報やトラブル対策はこれからも最速でお届けします。役に立ったかたは、高評価とチャンネル登録よろしくお願いします。",
+      "telop": "最新AIニュースを最速お届け！\n高評価・チャンネル登録よろしく",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai01_muse_intro.mp4"
+    }
+  ]
+}
