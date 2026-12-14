@@ -497,11 +497,13 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader, viralMode = 
             <div
               style={{
                 position: 'absolute',
-                top: 1240,
+                top: 1210,
                 left: 0,
                 right: 0,
                 display: 'flex',
-                justifyContent: 'center',
+                flexDirection: 'column',
+                alignItems: 'center',
+                gap: 18,
                 zIndex: 35,
                 transform: `scale(${enter})`,
               }}
@@ -511,9 +513,9 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader, viralMode = 
                   background: 'linear-gradient(90deg, #dc2626 0%, #ef4444 100%)',
                   color: '#ffffff',
                   fontFamily: FONT_FAMILY,
-                  fontSize: 40,
+                  fontSize: 38,
                   fontWeight: 900,
-                  padding: '20px 56px',
+                  padding: '18px 48px',
                   borderRadius: 999,
                   boxShadow: '0 10px 30px rgba(220,38,38,0.55)',
                   border: '4px solid rgba(255,255,255,0.9)',
@@ -521,6 +523,24 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader, viralMode = 
               >
                 👍 高評価 ＆ チャンネル登録よろしく！
               </div>
+              {isSpace && (
+                <div
+                  style={{
+                    padding: '14px 36px',
+                    borderRadius: 999,
+                    background: 'rgba(15, 23, 42, 0.92)',
+                    border: '3px solid #facc15',
+                    color: '#fde047',
+                    fontFamily: FONT_FAMILY,
+                    fontSize: 32,
+                    fontWeight: 900,
+                    boxShadow: '0 10px 28px rgba(0, 0, 0, 0.75)',
+                    transform: `translateY(${Math.sin(frame * 0.24) * 6}px)`,
+                  }}
+                >
+                  ▼ 下の関連動画で14分完全版もチェック！
+                </div>
+              )}
             </div>
           )}
         </div>
@@ -646,11 +666,13 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader, viralMode = 
           <div
             style={{
               position: 'absolute',
-              top: 1210,
+              top: 1200,
               left: 0,
               right: 0,
               display: 'flex',
-              justifyContent: 'center',
+              flexDirection: 'column',
+              alignItems: 'center',
+              gap: 18,
               zIndex: 35,
               transform: `scale(${enter})`,
             }}
@@ -670,6 +692,24 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader, viralMode = 
             >
               🔔 チャンネル登録・👍 高評価よろしく！
             </div>
+            {isSpace && (
+              <div
+                style={{
+                  padding: '14px 36px',
+                  borderRadius: 999,
+                  background: 'rgba(15, 23, 42, 0.92)',
+                  border: '3px solid #facc15',
+                  color: '#fde047',
+                  fontFamily: FONT_FAMILY,
+                  fontSize: 32,
+                  fontWeight: 900,
+                  boxShadow: '0 10px 28px rgba(0, 0, 0, 0.75)',
+                  transform: `translateY(${Math.sin(frame * 0.24) * 6}px)`,
+                }}
+              >
+                ▼ 下の関連動画で14分完全版もチェック！
+              </div>
+            )}
           </div>
         )}
       </div>
