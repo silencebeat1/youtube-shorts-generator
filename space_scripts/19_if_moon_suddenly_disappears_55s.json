@@ -1,0 +1,105 @@
+{
+  "video_meta": {
+    "id": "sp19_if_moon_suddenly_disappears_55s",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "もし月が「突然」消えたら地球はどうなる？ #宇宙 #月 #雑学",
+    "description": "毎晩当たり前のように浮かぶ「月」がもし今すぐ消えてしまったら、地球には想像を絶する異変が起きます！\n超巨大津波、四季の完全崩壊、そして1日が8時間になる超暴風の世界まで、55秒でシミュレーションします。\n\n本チャンネルの動画は、AI生成技術をビジュアル素材として活用していますが、台本・数値の算出・構成は複数の公的文献を調査した上で一から制作している独自の教育的コンテンツです。\n\n【出典・参考文献】\n・NASA Lunar Science / Laskar et al. (1993) \"Stabilization of the Earth's obliquity by the Moon\" Nature 361\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #月 #地球 #もしも #科学 #雑学 #宇宙科学ラボ #Shorts",
+    "tags": ["宇宙", "月", "地球", "もしも", "科学", "雑学", "宇宙科学ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp19_01_hook",
+      "badge": "もし月が突然消えたら",
+      "narration": "知ってるか。もし夜空の「月」が今すぐ消えたら、地球の気候も時間もすべて崩壊するんだ。",
+      "telop": "知ってるか？",
+      "telop_style": "hook_red",
+      "top_label": "もし月が消えたら",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp19_moon_vanish.mp4"
+    },
+    {
+      "id": "sp19_02_dark_night",
+      "badge": "真っ暗な夜と津波",
+      "narration": "月が消えて1.3びょう後、まず夜空が漆黒の闇になる。さらに月の引力に引っ張られていた海水が一気に戻り、世界中の沿岸を巨大な波が襲うんだ。",
+      "telop": "1.3秒後に夜が漆黒の闇へ\nさらに海水が戻り大津波！",
+      "highlight": "大津波！",
+      "telop_style": "normal",
+      "top_label": "引力の消滅",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp19_moon_vanish.mp4"
+    },
+    {
+      "id": "sp19_03_tides",
+      "badge": "潮の満ち引きが消える",
+      "narration": "その後、海の潮の満ち引きが約3ぶんの1に弱まる。潮の干満に頼って生きていた干潟の生き物やサンゴ、海の生態系が次々と崩壊していくんだ。",
+      "telop": "潮の満ち引きが激減し\n海の生態系が大崩壊！",
+      "highlight": "海の生態系が大崩壊！",
+      "telop_style": "normal",
+      "top_label": "干満の消滅",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_water_planet.jpg"
+    },
+    {
+      "id": "sp19_04_axis_chaos",
+      "badge": "地軸が暴走して四季崩壊",
+      "narration": "本当に恐ろしいのはここからだ。実は月は、地球の傾き23.4どを安定させる重りの役割をしている。月がないと地球はコマのようにグラグラ傾き始めるんだ。",
+      "telop": "地球の傾きが暴走し\n春夏秋冬が完全に崩壊！",
+      "highlight": "春夏秋冬が完全に崩壊！",
+      "telop_style": "normal",
+      "top_label": "地軸の暴走",
+      "visual_type": "hook_ice",
+      "image": "images/space/long_space_frozen_earth_16x9.jpg",
+      "video": "videos/flow_sp19_moon_vanish.mp4"
+    },
+    {
+      "id": "sp19_05_climate",
+      "badge": "氷河期と灼熱地獄",
+      "narration": "その結果、赤道が凍りつく氷河期になったり、北極が灼熱の砂漠になったりと、地球全体の気候がめちゃくちゃに狂ってしまうんだ。",
+      "telop": "赤道が凍り、北極が灼熱に！\n気候が完全に狂う世界",
+      "highlight": "気候が完全に狂う",
+      "telop_style": "normal",
+      "top_label": "異常気象の連続",
+      "visual_type": "hook_ice",
+      "image": "images/space/long_space_frozen_earth_16x9.jpg"
+    },
+    {
+      "id": "sp19_06_fast_day",
+      "badge": "もし最初から月がなかったら",
+      "narration": "しかも月は地球の回転にブレーキをかけてきた。もし最初から月がなければ、地球の1にちはたった6じかんから8じかんになり、時速数百キロの暴風が吹き荒れていたんだ。",
+      "telop": "月がなければ1日は6〜8時間\n毎日が超暴風の世界だった！",
+      "highlight": "1日は6〜8時間",
+      "telop_style": "normal",
+      "top_label": "回転ブレーキの役割",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp16_earth_stop_storm.mp4"
+    },
+    {
+      "id": "sp19_07_outro",
+      "badge": "まとめ",
+      "narration": "僕らが穏やかな四季を楽しめるのは、月という最高の相棒がいるおかげなんだよな。面白かったかたは、高評価とチャンネル登録よろしく。",
+      "telop": "月は地球の気候と命を守る\n最強の守護神だった！",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp04_galaxies.mp4"
+    }
+  ]
+}
