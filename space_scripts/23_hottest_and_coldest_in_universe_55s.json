@@ -1,0 +1,105 @@
+{
+  "video_meta": {
+    "id": "sp23_hottest_and_coldest_in_universe_55s",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "宇宙一「熱い星」と宇宙一「冷たい場所」の差がバグすぎる… #宇宙 #科学 #雑学",
+    "description": "地球の気温はせいぜいマイナス90℃〜プラス55℃ほどですが、宇宙の温度スケールは桁違いです！\n表面温度20万℃を超える灼熱の星「WR 102」から、宇宙空間そのものより冷たいマイナス272℃の「ブーメラン星雲」まで55秒で解説します。\n\n本チャンネルの動画は、AI生成技術をビジュアル素材として活用していますが、台本・数値の算出・構成は複数の公的文献を調査した上で一から制作している独自の教育的コンテンツです。\n\n【出典・参考文献】\n・NASA / ESA Hubble & ALMA Observatory（WR 102 表面温度 約200,000 K / ブーメラン星雲 約1 K＝−272℃ / 宇宙背景放射 2.7 K）\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #ブーメラン星雲 #温度 #絶対零度 #科学 #雑学 #宇宙科学ラボ #Shorts",
+    "tags": ["宇宙", "ブーメラン星雲", "温度", "絶対零度", "科学", "雑学", "宇宙科学ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp23_01_hook",
+      "badge": "宇宙の温度がバグすぎる",
+      "narration": "知ってるか。宇宙には表面温度が20まん度の灼熱の星もあれば、宇宙そのものより冷たい不思議な場所もあるんだ。",
+      "telop": "知ってるか？",
+      "telop_style": "hook_red",
+      "top_label": "宇宙の温度の限界",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp23_hot_cold_space.mp4"
+    },
+    {
+      "id": "sp23_02_sun_vs_wr102",
+      "badge": "宇宙一熱い星 WR 102",
+      "narration": "まず僕らの太陽の表面は約6000ど。これでも十分ヤバいけれど、いて座の方向にある星「ダブリューアール102」は次元が違うんだ。",
+      "telop": "太陽の表面は約6,000℃だが\n宇宙には桁違いの星がある！",
+      "highlight": "桁違いの星",
+      "telop_style": "normal",
+      "top_label": "太陽＝約6,000℃",
+      "visual_type": "hook_ice",
+      "image": "images/space/sp15_9x16_sun_surface_earth.jpg"
+    },
+    {
+      "id": "sp23_03_200k",
+      "badge": "表面温度なんと20万℃",
+      "narration": "なんと表面温度は約20まん度、太陽の30ばい以上だ。あまりに熱すぎて青白く輝き、あと数千年以内に超新星爆発を起こすと言われているんだ。",
+      "telop": "WR 102は表面温度20万℃！\n太陽の30倍以上の超灼熱",
+      "highlight": "表面温度20万℃！",
+      "telop_style": "normal",
+      "top_label": "宇宙一熱い星 WR 102",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp23_hot_cold_space.mp4"
+    },
+    {
+      "id": "sp23_04_coldest",
+      "badge": "宇宙で一番冷たい場所",
+      "narration": "一方、宇宙で一番冷たい天然の場所が、地球から約5000光年先にある「ブーメラン星雲」だ。その温度はなんとマイナス272どなんだ。",
+      "telop": "宇宙一冷たいブーメラン星雲\n温度はなんとマイナス272℃！",
+      "highlight": "マイナス272℃！",
+      "telop_style": "normal",
+      "top_label": "ブーメラン星雲",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp23_hot_cold_space.mp4"
+    },
+    {
+      "id": "sp23_05_colder_than_space",
+      "badge": "宇宙空間より冷たい謎",
+      "narration": "驚くことに、何もない深宇宙の温度はマイナス270.4ど。つまりブーメラン星雲は、宇宙空間そのものより冷たく、絶対零度まであとたった1どなんだ。",
+      "telop": "何もない宇宙より冷たい！\n絶対零度まであとたった1℃",
+      "highlight": "あとたった1℃",
+      "telop_style": "normal",
+      "top_label": "絶対零度−273.15℃",
+      "visual_type": "hook_ice",
+      "image": "images/space/long_space_frozen_earth_16x9.jpg"
+    },
+    {
+      "id": "sp23_06_why_cold",
+      "badge": "巨大な天然の冷蔵庫",
+      "narration": "理由は、死にゆく星が時速約60まんキロで猛烈にガスを噴き出し、急激に膨張して冷えているから。まるで宇宙サイズの巨大なエアコンなんだよな。",
+      "telop": "時速60万kmのガス膨張で\n宇宙サイズの天然冷蔵庫に！",
+      "highlight": "天然冷蔵庫",
+      "telop_style": "normal",
+      "top_label": "超冷却のメカニズム",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp23_hot_cold_space.mp4"
+    },
+    {
+      "id": "sp23_07_outro",
+      "badge": "まとめ",
+      "narration": "20まん度からマイナス272どまである宇宙の中で、地球の気温って本当に奇跡だよな。面白かったかたは、高評価とチャンネル登録よろしく。",
+      "telop": "20万℃から−272℃まで！\n宇宙の温度差は桁違いだった",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp04_galaxies.mp4"
+    }
+  ]
+}
