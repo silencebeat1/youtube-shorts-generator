@@ -1,0 +1,79 @@
+{
+  "video_meta": {
+    "id": "sc33_cooling_fan_after_engine_off",
+    "title": "エンジンを切ったのに「ファンが回り続ける」本当の理由！故障？そのまま放置でOK？ #車 #メンテナンス #雑学",
+    "description": "車を停めてエンジンを切ったのに、ボンネットの中から「ブォーン！」と大きなファン音が回り続けて焦ったことはありませんか？\n実はそれ、故障ではなく愛車を守る超重要な機能なんです！放置していいケースと、本当に点検が必要な危険サインを1分で解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#車メンテナンス #カーライフ #エンジン #冷却ファン #車雑学 #Meritor #Shorts",
+    "tags": ["車メンテナンス", "カーライフ", "エンジン", "冷却ファン", "車雑学", "Meritor", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.15
+  },
+  "scenes": [
+    {
+      "id": "cf01_hook",
+      "badge": "エンジンを切ったのに轟音！？",
+      "narration": "車を停めてエンジンを切ったのに、ボンネットの中からブォーンと大きな音が鳴り続けて焦ったことはありませんか。実はそれ、故障ではなく車を守る大事な機能なんです。",
+      "telop": "エンジンを切ったのにファンが回り続ける！？\n故障じゃない！愛車を守る重要な仕組みを解説",
+      "highlight": "故障じゃない！",
+      "visual_type": "hook_ice",
+      "image": "images/photo_car_battery_jp.jpg",
+      "video": "videos/flow_car33_cooling_fan.mp4",
+      "title_card": {
+        "eyebrow": "🚗 知っておきたい車の仕組み",
+        "line1": "エンジン停止後に",
+        "line2": "ファンが回る本当の理由",
+        "accent": "放置でOK？危険なサインは？"
+      }
+    },
+    {
+      "id": "cf02_reason",
+      "badge": "アフタークーリング機能",
+      "narration": "走行直後のエンジンは数百どもの熱を持っています。急に車を停めると走行風が当たらなくなり、熱がこもって部品が傷むため、電動ファンが自動で回って熱を逃がしているのです。",
+      "telop": "停車直後は走行風が止まりエンジンに熱がこもる！\n電動ファンが自動で余熱を冷ます「正常な動作」",
+      "highlight": "自動で余熱を冷ます",
+      "visual_type": "hook_ice",
+      "image": "images/photo_car_battery_jp.jpg",
+      "video": "videos/flow_car33_cooling_fan.mp4"
+    },
+    {
+      "id": "cf03_time",
+      "badge": "数分で自動停止すれば正常",
+      "narration": "特に夏場の渋滞後や坂道を登ったあと、ターボ車やディーゼル車のすす焼き再生の途中などでよく作動します。通常は1ぷんから数分で勝手に止まるので、そのまま車を離れて問題ありません。",
+      "telop": "通常は1〜数分で自動停止するから放置でOK！\n坂道・渋滞後・ターボ車などで特によく作動する",
+      "highlight": "1〜数分で自動停止",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_dashboard_warmup_jp.jpg",
+      "video": "videos/flow_car33_cooling_fan.mp4"
+    },
+    {
+      "id": "cf04_danger",
+      "badge": "本当に危険な2つのサイン",
+      "narration": "ただし要注意なのが、10ぷん以上たっても全く止まらない場合や、メーターに赤い水温警告灯がついている場合。センサー故障や冷却水不足の恐れがあり、バッテリー上がりの原因にもなります。",
+      "telop": "⚠️ 10分以上止まらない・水温警告灯が点灯は異常！\nセンサー故障や冷却水不足の恐れがあるため即点検へ",
+      "highlight": "10分以上止まらない",
+      "visual_type": "hook_ice",
+      "image": "images/photo_dashboard_warning_lights_jp.jpg"
+    },
+    {
+      "id": "cf05_outro",
+      "badge": "まとめ",
+      "narration": "数分で止まれば愛車が自分でクールダウンしている証拠です。安心して見守りつつ、長引く時だけ点検しましょう。参考になったかたは高評価とチャンネル登録よろしく。快適なカーライフを！",
+      "telop": "数分で止まれば正常なクールダウン！\n長引く時だけ整備工場で点検しよう",
+      "highlight": "正常なクールダウン",
+      "visual_type": "outro_cta",
+      "image": "images/photo_car_battery_jp.jpg",
+      "video": "videos/flow_car33_cooling_fan.mp4"
+    }
+  ]
+}
