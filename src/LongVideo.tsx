@@ -282,12 +282,30 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#060d1a', fontFamily: FONT_FAMILY }}>
-      {/* 背景のぼかし環境レイヤー（video があれば Google Flow 等の MP4 を8秒ループ再生） */}
+      {/* 背景のぼかし環境レイヤー（video があれば Google Flow 等の MP4 をループ再生） */}
       {scene.video && !hasRightPanel ? (
-        <Loop durationInFrames={Math.max(1, Math.round(fps * 8))}>
+        <Loop
+          durationInFrames={Math.max(
+            1,
+            Math.round(
+              fps *
+                (scene.video.includes('flow_sp21_andromeda_collide')
+                  ? 5
+                  : scene.video.includes('flow_sp24_light_speed_slow')
+                    ? 7
+                    : 8)
+            )
+          )}
+        >
           <OffthreadVideo
             src={staticFile(scene.video)}
-            startFrom={scene.video.includes('flow_spl03_air_snow') ? Math.round(fps * 11) : 0}
+            startFrom={
+              scene.video.includes('flow_spl03_air_snow')
+                ? Math.round(fps * 11)
+                : scene.video.includes('flow_sp21_andromeda_collide')
+                  ? Math.round(fps * 14)
+                  : 0
+            }
             muted
             style={{
               width: '100%',
@@ -350,10 +368,28 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
             }}
           >
             {scene.video ? (
-              <Loop durationInFrames={Math.max(1, Math.round(fps * 8))}>
+              <Loop
+                durationInFrames={Math.max(
+                  1,
+                  Math.round(
+                    fps *
+                      (scene.video.includes('flow_sp21_andromeda_collide')
+                        ? 5
+                        : scene.video.includes('flow_sp24_light_speed_slow')
+                          ? 7
+                          : 8)
+                  )
+                )}
+              >
                 <OffthreadVideo
                   src={staticFile(scene.video)}
-                  startFrom={scene.video.includes('flow_spl03_air_snow') ? Math.round(fps * 11) : 0}
+                  startFrom={
+                    scene.video.includes('flow_spl03_air_snow')
+                      ? Math.round(fps * 11)
+                      : scene.video.includes('flow_sp21_andromeda_collide')
+                        ? Math.round(fps * 14)
+                        : 0
+                  }
                   muted
                   style={{
                     width: '100%',
