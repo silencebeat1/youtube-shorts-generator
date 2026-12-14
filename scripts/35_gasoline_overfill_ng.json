@@ -1,0 +1,79 @@
+{
+  "video_meta": {
+    "id": "sc35_gasoline_overfill_ng",
+    "title": "ガソリンの「継ぎ足し給油」が絶対NGな本当の理由！修理費数万円の故障リスクとは？ #車 #メンテナンス #雑学",
+    "description": "セルフガソリンスタンドで「カチッ」と自動で止まったあと、キリのいい金額まで継ぎ足し給油していませんか？\n実はそれ、車の内部装置「キャニスター」を壊して修理費数万円コースになる超NG行為なんです！正しい給油のコツを1分で解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#給油 #ガソリンスタンド #車メンテナンス #キャニスター #車雑学 #Meritor #Shorts",
+    "tags": ["給油", "ガソリンスタンド", "車メンテナンス", "キャニスター", "車雑学", "Meritor", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.15
+  },
+  "scenes": [
+    {
+      "id": "gf01_hook",
+      "badge": "満タン後の「もうひと押し」はNG！",
+      "narration": "セルフのガソリンスタンドで、カチッと自動で止まったあとに、キリのいい金額まで継ぎ足し給油していませんか。実はそれ、愛車を故障させる超NG行為なんです。",
+      "telop": "自動で止まったあとの「継ぎ足し給油」は絶対NG！\n修理費数万円の故障を招く本当の理由を解説",
+      "highlight": "「継ぎ足し給油」は絶対NG！",
+      "visual_type": "hook_ice",
+      "image": "images/photo_winter_fuel_gauge_jp.jpg",
+      "video": "videos/flow_car35_overfill_fuel.mp4",
+      "title_card": {
+        "eyebrow": "⛽ セルフ給油の落とし穴",
+        "line1": "ガソリンの継ぎ足し給油が",
+        "line2": "絶対NGな本当の理由",
+        "accent": "カチッと止まったら終了！"
+      }
+    },
+    {
+      "id": "gf02_canister",
+      "badge": "キャニスターにガソリンが逆流",
+      "narration": "燃料タンクの上部には、気化したガソリンを吸着する「キャニスター」という活性炭の装置がつながっています。限界を超えて継ぎ足すと、液体のガソリンが配管から逆流して中を浸してしまうのです。",
+      "telop": "入れすぎると液体のガソリンが配管へ逆流！\n蒸気処理装置「キャニスター」が故障する原因に",
+      "highlight": "「キャニスター」が故障",
+      "visual_type": "hook_ice",
+      "image": "images/photo_winter_fuel_gauge_jp.jpg",
+      "video": "videos/flow_car35_overfill_fuel.mp4"
+    },
+    {
+      "id": "gf03_cost",
+      "badge": "警告灯点灯や吹きこぼれの危険",
+      "narration": "キャニスターが壊れると、エンジンチェックランプが点灯したり燃費が悪化したりして、交換費用は数万円かかります。さらに給油口からガソリンが吹きこぼれ、ボディの塗装を傷めたり火災の原因にもなります。",
+      "telop": "交換費用は数万円コース＆エンジン警告灯が点灯！\n吹きこぼれによる塗装ダメージや火災リスクも大",
+      "highlight": "交換費用は数万円コース",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_dashboard_warning_lights_jp.jpg",
+      "video": "videos/flow_car35_overfill_fuel.mp4"
+    },
+    {
+      "id": "gf04_rule",
+      "badge": "正しい給油の合図",
+      "narration": "ノズルを奥までしっかり差し込んで給油し、最初にカチッと自動で止まった位置がメーカー設計通りのベストな満タンです。そこでレバーを離して終了するのが一番安全で車に優しい方法です。",
+      "telop": "ノズルを奥まで差し込み「最初のカチッ」で終了！\nそこがメーカー設計通りのベストな満タン位置",
+      "highlight": "「最初のカチッ」で終了！",
+      "visual_type": "hook_ice",
+      "image": "images/photo_winter_fuel_gauge_jp.jpg"
+    },
+    {
+      "id": "gf05_outro",
+      "badge": "まとめ",
+      "narration": "端数が気になっても、カチッと止まったらそこでストップ。これだけで無駄な修理費と危険を防げます。参考になったかたは高評価とチャンネル登録よろしく。快適なカーライフを！",
+      "telop": "給油は「最初の自動停止」でピタッと終了！\n愛車と安全を守るシンプルな習慣",
+      "highlight": "最初の自動停止で終了",
+      "visual_type": "outro_cta",
+      "image": "images/photo_winter_fuel_gauge_jp.jpg",
+      "video": "videos/flow_car35_overfill_fuel.mp4"
+    }
+  ]
+}
