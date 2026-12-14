@@ -1,0 +1,79 @@
+{
+  "video_meta": {
+    "id": "sc36_windshield_hot_water_crack",
+    "title": "凍ったフロントガラスに「熱湯」をかけてはいけない本当の理由！修理費10万円超えの罠 #車 #冬対策 #雑学",
+    "description": "冬の朝、ガチガチに凍ったフロントガラスを急いで溶かそうと熱湯をかけていませんか？\n実はそれ、ガラスが一発でバキッとひび割れて修理費10万円超えになる最悪のNG行動なんです！安全かつ最速で霜を溶かす正しい方法を1分で解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#フロントガラス凍結 #冬ドライブ #車メンテナンス #霜取り #車雑学 #Meritor #Shorts",
+    "tags": ["フロントガラス凍結", "冬ドライブ", "車メンテナンス", "霜取り", "車雑学", "Meritor", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.15
+  },
+  "scenes": [
+    {
+      "id": "hw01_hook",
+      "badge": "冬の朝の最悪NG行動！",
+      "narration": "冬の朝、急いでいるからと凍ったフロントガラスに熱湯をかけていませんか。たった1かいかけただけで、修理費10まん円超えの悲劇が起きることがあるんです。",
+      "telop": "凍ったフロントガラスに熱湯は絶対NG！\n修理費10万円超えの悲劇を招く理由と正しい対策",
+      "highlight": "修理費10万円超え",
+      "visual_type": "hook_ice",
+      "image": "images/photo_snow_windshield_jp.jpg",
+      "video": "videos/flow_car36_hotwater_crack.mp4",
+      "title_card": {
+        "eyebrow": "❄️ 冬の朝のNG行動",
+        "line1": "凍ったガラスに熱湯を",
+        "line2": "絶対かけてはいけない理由",
+        "accent": "一発でヒビ割れ＆再凍結！"
+      }
+    },
+    {
+      "id": "hw02_crack",
+      "badge": "急激な温度差で一発ヒビ割れ",
+      "narration": "氷点下に冷え切ったガラスに熱湯をかけると、お湯が当たった部分だけが急激に膨張します。特に小さな飛び石キズがあると、そこから一気にクモの巣状のヒビが広がり、ガラス丸ごと交換になるのです。",
+      "telop": "急激な熱膨張でガラスに強烈な負荷がかかる！\n小さな飛び石キズから一気にヒビ割れ→交換10万円超",
+      "highlight": "一気にヒビ割れ",
+      "visual_type": "hook_ice",
+      "image": "images/photo_snow_windshield_jp.jpg",
+      "video": "videos/flow_car36_hotwater_crack.mp4"
+    },
+    {
+      "id": "hw03_refreeze",
+      "badge": "しかも直後に再凍結する",
+      "narration": "さらに厄介なのが、たとえ割れなくても、極寒の朝はかけたお湯が数分で再びガチガチに凍りつくこと。ワイパーゴムまでガラスに張り付いてちぎれてしまうダブルの落とし穴があります。",
+      "telop": "割れなくても数分で再凍結して視界ゼロに！\nワイパーゴムまで張り付き破損するダブルの罠",
+      "highlight": "数分で再凍結",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_wiper_lifted_snow_jp.jpg",
+      "video": "videos/flow_car36_hotwater_crack.mp4"
+    },
+    {
+      "id": "hw04_solution",
+      "badge": "安全＆最速の正しい溶かし方",
+      "narration": "一番安全で速いのは、市販の解氷スプレーを使うか、エアコンのフロントデフロスターを内気循環にして温める方法。ぬるま湯を使う場合も、ビニール袋に入れてガラスの上を滑らせるのがプロの裏ワザです。",
+      "telop": "正解：① 解氷スプレー ② デフロスター＋内気循環\nお湯はビニール袋に入れて表面を滑らせれば安心！",
+      "highlight": "解氷スプレー＋デフロスター",
+      "visual_type": "hook_ice",
+      "image": "images/photo_ac_defogger_jp.jpg"
+    },
+    {
+      "id": "hw05_outro",
+      "badge": "まとめ",
+      "narration": "忙しい朝ほど熱湯はグッとこらえて、解氷スプレーを1ぽん車に常備しておきましょう。参考になったかたは高評価とチャンネル登録よろしく。快適なカーライフを！",
+      "telop": "凍ったガラスに熱湯は絶対NG！\n解氷スプレー常備で冬の朝を安全に乗り切ろう",
+      "highlight": "解氷スプレーを常備",
+      "visual_type": "outro_cta",
+      "image": "images/photo_snow_windshield_jp.jpg",
+      "video": "videos/flow_car36_hotwater_crack.mp4"
+    }
+  ]
+}
