@@ -1,0 +1,105 @@
+{
+  "video_meta": {
+    "id": "sp24_why_speed_of_light_is_too_slow_55s",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "宇宙最速の「光」でさえ絶望的に遅く感じる理由… #宇宙 #光速 #雑学",
+    "description": "1秒で地球を7周半も回る宇宙最速の「光（秒速30万km）」ですが、宇宙のスケールで見ると驚くほどノロノロに感じます！\n月・太陽・木星・天の川銀河、そして宇宙の果てまで光で旅するとどれだけかかるのか55秒で体感します。\n\n本チャンネルの動画は、AI生成技術をビジュアル素材として活用していますが、台本・数値の算出・構成は複数の公的文献を調査した上で一から制作している独自の教育的コンテンツです。\n\n【出典・参考文献】\n・NASA Solar System Exploration（光速 299,792 km/s / 地球-月 1.3秒 / 太陽-地球 8分20秒 / 天の川銀河直径 約10万光年）\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #光の速さ #光速 #スケール比較 #科学 #雑学 #宇宙科学ラボ #Shorts",
+    "tags": ["宇宙", "光の速さ", "光速", "スケール比較", "科学", "雑学", "宇宙科学ラボ", "Shorts"],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp24_01_hook",
+      "badge": "宇宙最速の光が遅すぎる！？",
+      "narration": "知ってるか。1びょうで地球を7しゅう半も回る宇宙最速の「ひかり」でさえ、宇宙の広さの前ではカタツムリみたいに遅いんだ。",
+      "telop": "知ってるか？",
+      "telop_style": "hook_red",
+      "top_label": "光の速さは遅すぎる？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp24_light_speed_slow.mp4"
+    },
+    {
+      "id": "sp24_02_solar_system",
+      "badge": "太陽系の中ですら時間がかかる",
+      "narration": "光は秒速約30まんキロ。月までなら約1.3びょうで着くけれど、太陽から地球まで約8ぷん20びょう、もくせいまで約43ぷんもかかるんだ。",
+      "telop": "地球まで8分20秒\n木星までは約43分もかかる！",
+      "highlight": "約43分",
+      "telop_style": "normal",
+      "top_label": "秒速30万kmの旅",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp24_light_speed_slow.mp4"
+    },
+    {
+      "id": "sp24_03_neptune_oort",
+      "badge": "太陽系の外に出るだけで1年",
+      "narration": "一番遠い海王星まで約4じかん。さらに太陽系の本当の果て「オールトの雲」を抜けるだけでも、光の速さでなんと1ねん以上かかるんだ。",
+      "telop": "海王星まで4時間\n太陽系の果てまで1年以上！",
+      "highlight": "1年以上！",
+      "telop_style": "normal",
+      "top_label": "太陽系の出口まで",
+      "visual_type": "hook_ice",
+      "image": "images/space/sp15_9x16_oort_cutaway.jpg"
+    },
+    {
+      "id": "sp24_04_next_star",
+      "badge": "隣の星まで4.2年",
+      "narration": "そして太陽系を出て一番近いお隣の星、プロキシマ・ケンタウリへ行くだけで約4.2ねん。宇宙最速でも往復8ねん以上かかる計算になるんだ。",
+      "telop": "一番近いお隣の星まで\n光の速さでも片道4.2年！",
+      "highlight": "片道4.2年！",
+      "telop_style": "normal",
+      "top_label": "隣の恒星まで",
+      "visual_type": "hook_ice",
+      "image": "images/space/sp15_9x16_oort_milkyway.jpg"
+    },
+    {
+      "id": "sp24_05_milkyway",
+      "badge": "天の川銀河を横切るのに10万年",
+      "narration": "さらに僕らの天の川銀河を端から端まで横切るには、光の速さでも約10まんねん。隣のアンドロメダ銀河まではなんと250まんねんもかかるんだ。",
+      "telop": "天の川銀河の横断に10万年\n隣の銀河まで250万年！",
+      "highlight": "250万年！",
+      "telop_style": "normal",
+      "top_label": "銀河スケール",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp24_light_speed_slow.mp4"
+    },
+    {
+      "id": "sp24_06_never_reach",
+      "badge": "宇宙の果てには永遠に届かない",
+      "narration": "しかも宇宙そのものが光より速く膨張しているため、いま地球から光を飛ばしても、宇宙の90パーセント以上の場所には永遠に届かないんだ。",
+      "telop": "宇宙が光より速く膨張中！\n9割以上の場所へは永遠に届かない",
+      "highlight": "永遠に届かない",
+      "telop_style": "normal",
+      "top_label": "宇宙膨張の壁",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp04_galaxies.mp4"
+    },
+    {
+      "id": "sp24_07_outro",
+      "badge": "まとめ",
+      "narration": "宇宙最速の光ですら遅すぎるなんて、宇宙の広さにクラクラしてくるよな。面白かったかたは、高評価とチャンネル登録よろしく。",
+      "telop": "光速すらカタツムリに見える\n宇宙は絶望的なほど広大だった！",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp24_light_speed_slow.mp4"
+    }
+  ]
+}
