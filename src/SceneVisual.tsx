@@ -567,10 +567,25 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader, viralMode = 
             boxShadow: '0 0 60px rgba(0, 0, 0, 0.92)',
           }}
         >
-          {scene.video ? (
-            <Loop durationInFrames={Math.max(1, Math.round((fps * 8) / (scene.video_rate || 1)))}>
+          {scene.video ? (() => {
+            const v = scene.video;
+            const startSec = v.includes('flow_sp20_glass_rain')
+              ? 4.8
+              : v.includes('flow_sp21_andromeda_collide')
+                ? 14.0
+                : 0;
+            const durSec = v.includes('flow_sp20_glass_rain')
+              ? 4.2
+              : v.includes('flow_sp21_andromeda_collide')
+                ? 5.0
+                : v.includes('flow_sp24_light_speed_slow')
+                  ? 7.0
+                  : 8.0;
+            return (
+            <Loop durationInFrames={Math.max(1, Math.round((fps * durSec) / (scene.video_rate || 1)))}>
               <OffthreadVideo
                 src={staticFile(scene.video)}
+                startFrom={Math.round(fps * startSec)}
                 playbackRate={scene.video_rate || 1}
                 muted
                 style={{
@@ -583,7 +598,8 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader, viralMode = 
                 }}
               />
             </Loop>
-          ) : (
+            );
+          })() : (
             <Img
               src={staticFile(scene.image)}
               style={{
