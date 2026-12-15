@@ -5,7 +5,15 @@
     "viral_mode": true,
     "title": "AI資料作成のやり方 | プレゼン構成を1分で終わらせる3ステップ #AI活用 #資料作成 #時短",
     "description": "パワーポイントやGoogleスライドの資料作成で何時間も悩んでいませんか？\nAIを使って「構成作り→各スライドの要点→グラフ案」まで1分で自動生成する最強の資料作成術を解説します！\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#AI活用 #資料作成 #スライド作成 #仕事術 #時短 #1分AI速報ラボ #Shorts",
-    "tags": ["AI活用", "資料作成", "スライド作成", "仕事術", "時短", "1分AI速報ラボ", "Shorts"],
+    "tags": [
+      "AI活用",
+      "資料作成",
+      "スライド作成",
+      "仕事術",
+      "時短",
+      "1分AI速報ラボ",
+      "Shorts"
+    ],
     "fps": 30,
     "width": 1080,
     "height": 1920
@@ -16,7 +24,7 @@
     "style_name": "ノーマル",
     "speedScale": 1.18,
     "pitchScale": 0.0,
-    "intonationScale": 1.10,
+    "intonationScale": 1.1,
     "prePhonemeLength": 0.04,
     "postPhonemeLength": 0.08,
     "padding_sec": 0.14
@@ -25,7 +33,7 @@
     {
       "id": "ai23_01_hook",
       "badge": "資料作成を1分で終わらせる！",
-      "narration": "プレゼン資料を真っ白なスライドから作り始めていませんか。AIで骨組みを1ぷんで終わらせる最強のやり方を教えます。",
+      "narration": "プレゼン資料の骨組み、AIならたった1ぷんで終わります！まだ真っ白なスライドから作り始めていませんか。",
       "telop": "資料作成を1分で終わらせる\nAI活用術教えます！",
       "telop_style": "hook_red",
       "visual_type": "hook_ice",
@@ -74,7 +82,7 @@
     {
       "id": "ai23_05_outro",
       "badge": "まとめ",
-      "narration": "もう白紙のスライドの前で固まる必要はありません。参考になったかたは高評価とチャンネル登録をして、明日の資料作成から試してみてくださいね。",
+      "narration": "もう白紙のスライドの前で固まる必要はありません。明日の資料作成からぜひ試してみてください！",
       "telop": "構成・要点・図解までAI任せ！\n明日の資料作成から試そう",
       "telop_style": "impact_yellow",
       "visual_type": "outro_cta",

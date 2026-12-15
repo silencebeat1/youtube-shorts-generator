@@ -22,7 +22,7 @@ interface Props {
 const FONT_FAMILY =
   '"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif';
 
-const COVER_FRAMES = 75; // 冒頭 2.5秒（3行タイトルをしっかり読み切れる長さ＆サムネ自動選出も有利）
+const COVER_FRAMES = 3; // 冒頭 0.1秒（3フレーム）のみサムネ表紙を配置（スワイプ離脱を防ぎつつYouTubeフレーム選択で一発指定可能）
 
 const ThumbnailCover: React.FC<{
   scene: TimelineScene;
@@ -39,14 +39,17 @@ const ThumbnailCover: React.FC<{
   const titleCard = scene.title_card;
   if (!titleCard) return null;
 
-  const zoom = interpolate(frame, [0, COVER_FRAMES], [1, 1.035], {
+  const zoom = interpolate(frame, [0, Math.max(1, COVER_FRAMES)], [1, 1.035], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
   });
-  const fadeOut = interpolate(frame, [COVER_FRAMES - 6, COVER_FRAMES], [1, 0], {
-    extrapolateLeft: 'clamp',
-    extrapolateRight: 'clamp',
-  });
+  const fadeOut =
+    COVER_FRAMES <= 6
+      ? 1
+      : interpolate(frame, [COVER_FRAMES - 6, COVER_FRAMES], [1, 0], {
+          extrapolateLeft: 'clamp',
+          extrapolateRight: 'clamp',
+        });
 
   return (
     <AbsoluteFill
@@ -333,14 +336,17 @@ const AiLabThumbnailCover: React.FC<{
   const titleCard = scene.title_card;
   if (!titleCard) return null;
 
-  const zoom = interpolate(frame, [0, COVER_FRAMES], [1, 1.045], {
+  const zoom = interpolate(frame, [0, Math.max(1, COVER_FRAMES)], [1, 1.045], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
   });
-  const fadeOut = interpolate(frame, [COVER_FRAMES - 6, COVER_FRAMES], [1, 0], {
-    extrapolateLeft: 'clamp',
-    extrapolateRight: 'clamp',
-  });
+  const fadeOut =
+    COVER_FRAMES <= 6
+      ? 1
+      : interpolate(frame, [COVER_FRAMES - 6, COVER_FRAMES], [1, 0], {
+          extrapolateLeft: 'clamp',
+          extrapolateRight: 'clamp',
+        });
 
   // 動画テーマに応じて大きなAIキーワードバッジを自動判定（Museなら大きく「MUSE」表示！）
   const combined = `${videoTitle} ${titleCard.line1} ${titleCard.line2} ${titleCard.eyebrow}`.toLowerCase();
@@ -572,14 +578,17 @@ const SpaceThumbnailCover: React.FC<{
   const titleCard = scene.title_card;
   if (!titleCard) return null;
 
-  const zoom = interpolate(frame, [0, COVER_FRAMES], [1, 1.05], {
+  const zoom = interpolate(frame, [0, Math.max(1, COVER_FRAMES)], [1, 1.05], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
   });
-  const fadeOut = interpolate(frame, [COVER_FRAMES - 6, COVER_FRAMES], [1, 0], {
-    extrapolateLeft: 'clamp',
-    extrapolateRight: 'clamp',
-  });
+  const fadeOut =
+    COVER_FRAMES <= 6
+      ? 1
+      : interpolate(frame, [COVER_FRAMES - 6, COVER_FRAMES], [1, 0], {
+          extrapolateLeft: 'clamp',
+          extrapolateRight: 'clamp',
+        });
   const orbitDeg = frame * 1.4;
 
   const vLen = (s: string) =>
