@@ -211,6 +211,27 @@ def main():
         if len(chapters) > 1:
             description += "\n".join(chapters)
 
+    if (
+        "本動画では一部ビジュアル表現にAI生成技術を活用" not in description
+        and "独自の教育的コンテンツ" not in description
+    ):
+        series = str(meta.get("series_header", ""))
+        vid_id = str(meta.get("id", ""))
+        is_space = ("宇宙" in series) or ("科学" in series) or vid_id.startswith("sp") or ("space_" in args.script)
+        if is_space:
+            disclosure = (
+                "\n\n▼ 制作について\n"
+                "本動画では一部ビジュアル表現にAI生成技術を活用していますが、台本構成・数値の検証・独自の比喩表現および映像編集は、"
+                "NASA等の公的資料や科学文献をもとに一から調査・制作した教育的コンテンツです。"
+            )
+        else:
+            disclosure = (
+                "\n\n▼ 制作について\n"
+                "本動画では一部ビジュアル表現にAI生成技術を活用していますが、企画・台本構成・要点整理および映像編集は、"
+                "独自に調査・制作したオリジナル解説コンテンツです。"
+            )
+        description = description.rstrip() + disclosure
+
     token = get_access_token(client_id, client_secret, refresh_token)
     video_id = upload_video(
         access_token=token,

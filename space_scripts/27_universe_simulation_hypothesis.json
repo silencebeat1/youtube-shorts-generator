@@ -1,0 +1,93 @@
+{
+  "video_meta": {
+    "id": "sp27_universe_simulation_hypothesis",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "この宇宙が仮想現実かもしれない理由 #宇宙 #都市伝説 #科学",
+    "description": "僕らが生きるこの宇宙は、高度な文明が作った超巨大シミュレーション（仮想現実）なのか？\n光速の上限、量子力学の「見ていないと確定しない現象」、宇宙の最小ピクセルなど、物理学者が注目する3つの根拠を45秒で解説します！\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #シミュレーション仮説 #量子力学 #都市伝説 #科学 #宇宙雑学 #宇宙科学ラボ #Shorts",
+    "tags": [
+      "宇宙",
+      "シミュレーション仮説",
+      "量子力学",
+      "都市伝説",
+      "科学",
+      "宇宙雑学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.1
+  },
+  "scenes": [
+    {
+      "id": "sp27_01_hook",
+      "badge": "シミュレーション仮説",
+      "narration": "物理学者たちが本気で議論している「この宇宙がゲーム画面である」決定的なバグ、知ってるか？",
+      "telop": "この宇宙は誰かのゲーム画面？\n物理学者が震えた「3つのバグ」",
+      "telop_style": "hook_red",
+      "top_label": "宇宙は仮想現実なのか？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp_quantum_particles.mp4"
+    },
+    {
+      "id": "sp27_02_speed_limit",
+      "badge": "根拠① 光速という処理上限",
+      "narration": "1つめは「ひかりの速さ」に上限があること。宇宙では秒速30まんキロ以上は絶対に出せない。まるでコンピュータの処理落ちを防ぐための速度制限そっくりなんだ。",
+      "telop": "① 光速＝処理落ち防止の上限？\n秒速30万kmは絶対に超えられない",
+      "highlight": "処理落ち防止の速度制限？",
+      "telop_style": "normal",
+      "top_label": "宇宙は仮想現実なのか？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp24_light_speed_slow.mp4"
+    },
+    {
+      "id": "sp27_03_observer",
+      "badge": "根拠② 見ている時だけ描画",
+      "narration": "2つめは量子力学の奇妙な現象。ミクロの粒は「誰も見ていないとき」は曖昧な波のままで、観測した瞬間だけ1点に確定する。ゲームの省エネ描画とそっくりだ。",
+      "telop": "② 見た瞬間だけ現実が確定！？\nゲームの「省エネ描画」そっくり",
+      "highlight": "見ていない場所は描画しない？",
+      "telop_style": "impact_yellow",
+      "top_label": "宇宙は仮想現実なのか？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_blackhole.jpg",
+      "video": "videos/flow_sp03_blackhole.mp4"
+    },
+    {
+      "id": "sp27_04_pixel",
+      "badge": "根拠③ 宇宙にもピクセルがある",
+      "narration": "3つめは「プランク長」。この宇宙の空間は無限に細かく割れるわけではなく、それ以上割れない最小単位がある。つまり宇宙にも「画面のドット」が存在するんだ。",
+      "telop": "③ 空間にも最小のドットがある\nそれ以上割れない「プランク長」",
+      "highlight": "宇宙の最小ピクセル！？",
+      "telop_style": "normal",
+      "top_label": "宇宙は仮想現実なのか？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp17_ton618_scale.mp4"
+    },
+    {
+      "id": "sp27_05_outro",
+      "badge": "あなたはどう思う？",
+      "narration": "きみはこの世界が現実だと思うか、それとも仮想現実だと思うか。実際、",
+      "telop": "この宇宙は現実？仮想現実？\nあなたの考えをコメントで教えて👇",
+      "telop_style": "impact_yellow",
+      "top_label": "宇宙は仮想現実なのか？",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp_quantum_particles.mp4"
+    }
+  ]
+}

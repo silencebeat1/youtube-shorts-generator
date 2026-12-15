@@ -1,0 +1,104 @@
+{
+  "video_meta": {
+    "id": "sp25_why_aliens_never_visit_earth",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "宇宙人が地球に来ない絶望の理由 #宇宙 #宇宙人 #雑学",
+    "description": "宇宙には地球に似た惑星が数千億個もあると言われているのに、なぜ地球外生命体は一度も地球を訪れないのか？\nフェルミのパラドックス、絶望的な距離の壁、そして「暗黒森林理論」や「動物園仮説」まで45秒で考察します！\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #宇宙人 #フェルミのパラドックス #宇宙雑学 #科学 #都市伝説 #宇宙科学ラボ #Shorts",
+    "tags": [
+      "宇宙",
+      "宇宙人",
+      "フェルミのパラドックス",
+      "宇宙雑学",
+      "科学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.1
+  },
+  "scenes": [
+    {
+      "id": "sp25_01_hook",
+      "badge": "フェルミのパラドックス",
+      "narration": "この宇宙には地球みたいな星が数千億個もあるのに、なぜ宇宙人は1どたりとも来ないと思う？",
+      "telop": "地球に似た星は数千億個…\nなぜ宇宙人は1度も来ない？",
+      "telop_style": "hook_red",
+      "top_label": "宇宙人が来ない絶望の理由",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp04_galaxies.mp4"
+    },
+    {
+      "id": "sp25_02_distance",
+      "badge": "理由① 絶望的な距離の壁",
+      "narration": "1つめの理由は絶望的な距離だ。もし超高度な文明があっても、宇宙最速の「ひかり」すら超えられないため、隣の星系へ行くだけで何まん年もかかる。",
+      "telop": "① 距離が絶望的すぎる\n光速でも隣の星まで数万年！",
+      "highlight": "光速でも数万年！",
+      "telop_style": "normal",
+      "top_label": "宇宙人が来ない絶望の理由",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp24_light_speed_slow.mp4"
+    },
+    {
+      "id": "sp25_03_filter",
+      "badge": "理由② 文明の寿命が短すぎる",
+      "narration": "2つめは「グレート・フィルター」。高度な文明は宇宙へ進出する前に、核戦争や気候変動、AIの暴走などで自滅してしまうという恐ろしい仮説だ。",
+      "telop": "② 文明は宇宙に出る前に自滅？\n恐怖の「グレート・フィルター」",
+      "highlight": "宇宙に出る前に自滅？",
+      "telop_style": "normal",
+      "top_label": "宇宙人が来ない絶望の理由",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_blackhole.jpg",
+      "video": "videos/flow_sp16_earth_stop_storm.mp4"
+    },
+    {
+      "id": "sp25_04_dark_forest",
+      "badge": "理由③ 暗黒森林理論",
+      "narration": "3つめが一番ゾッとする「暗黒森林理論」。宇宙は狩人だらけの暗い森のようなもので、自分の位置をバラした文明から真っ先に滅ぼされるため、みんな息を潜めているという説だ。",
+      "telop": "③ 見つかったら即滅亡！？\n全員が隠れる「暗黒森林理論」",
+      "highlight": "全員が息を潜めている",
+      "telop_style": "impact_yellow",
+      "top_label": "宇宙人が来ない絶望の理由",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_blackhole.jpg",
+      "video": "videos/flow_sp03_blackhole.mp4"
+    },
+    {
+      "id": "sp25_05_zoo",
+      "badge": "理由④ 地球は保護区説",
+      "narration": "あるいは地球はすでに宇宙人に見つかっていて、人間が野生動物を観察するように、あえて干渉せず見守られているだけかもしれない。",
+      "telop": "④ 実はすでに観察されている？\n地球＝宇宙の「動物園仮説」",
+      "highlight": "地球は宇宙の保護区？",
+      "telop_style": "normal",
+      "top_label": "宇宙人が来ない絶望の理由",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_spaceship.jpg",
+      "video": "videos/flow_spl01_starship.mp4"
+    },
+    {
+      "id": "sp25_06_outro",
+      "badge": "あなたの説は？",
+      "narration": "きみは宇宙人がいると思うか？コメントで教えてくれ。だって、これだけ広いのに、",
+      "telop": "宇宙人はいる？いない？\nあなたの説をコメントで教えて👇",
+      "telop_style": "impact_yellow",
+      "top_label": "宇宙人が来ない絶望の理由",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp04_galaxies.mp4"
+    }
+  ]
+}

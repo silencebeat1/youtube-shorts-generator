@@ -1,0 +1,105 @@
+{
+  "video_meta": {
+    "id": "sp26_how_we_know_earth_is_46b_years",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "なぜ地球誕生は46億年前と分かる？ #宇宙 #地球 #雑学",
+    "description": "誰も見ていなかったはずの46億年前の地球誕生。科学者たちはどうやって地球の正確な年齢を突き止めたのか？\n地球の石では測れない理由と、答えを握っていた「宇宙からの隕石」の謎を45秒で解説します！\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #地球誕生 #46億年 #宇宙雑学 #科学 #豆知識 #宇宙科学ラボ #Shorts",
+    "tags": [
+      "宇宙",
+      "地球誕生",
+      "46億年",
+      "宇宙雑学",
+      "科学",
+      "豆知識",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.22,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.1
+  },
+  "scenes": [
+    {
+      "id": "sp26_01_hook",
+      "badge": "地球の年齢の謎",
+      "narration": "人類が誕生したのはたった数十万年前なのに、なぜ地球が46おく年前とピッタリ分かると思う？",
+      "telop": "人類の歴史は数十万年…\nなぜ地球「46億年前」と分かる？",
+      "telop_style": "hook_red",
+      "top_label": "地球46億年はどう測った？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp07b_earth_moon.mp4"
+    },
+    {
+      "id": "sp26_02_earth_rocks",
+      "badge": "地球の石では測れない！",
+      "narration": "実は、地球にある石を調べても本当の年齢は分からない。地球はマグマやプレートの動きで地面が何度も溶けて入れ替わり、誕生当時の石が消えてしまったからだ。",
+      "telop": "地球の石は溶けてリセット済み！\n誕生当時の石はもう残っていない",
+      "highlight": "誕生当時の石は消滅！",
+      "telop_style": "normal",
+      "top_label": "地球46億年はどう測った？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_venus_surface.jpg",
+      "video": "videos/flow_sp_solar_flare.mp4"
+    },
+    {
+      "id": "sp26_03_meteorite",
+      "badge": "答えは「宇宙の隕石」",
+      "narration": "そこで科学者たちが調べたのが、宇宙から落ちてきた「隕石」だ。隕石は地球とまったく同じ時期に太陽系のちりから生まれ、一度も溶けずに当時のまま残っている。",
+      "telop": "答えを握っていたのは「隕石」！\n太陽系誕生時のタイムカプセル",
+      "highlight": "宇宙からの隕石が証拠！",
+      "telop_style": "impact_yellow",
+      "top_label": "地球46億年はどう測った？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp12_jupiter_shield_a.mp4"
+    },
+    {
+      "id": "sp26_04_uranium",
+      "badge": "壊れない「ウラン時計」",
+      "narration": "隕石の中の「ウラン」という物質は、温度や圧力に関係なく、決まったスピードで少しずつ「鉛」に変化する。つまり宇宙で一番正確な天然のストップウォッチなんだ。",
+      "telop": "ウランが鉛に変わるスピードは一定\n誤差ほぼゼロの「天然時計」！",
+      "highlight": "天然のストップウォッチ",
+      "telop_style": "normal",
+      "top_label": "地球46億年はどう測った？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp_quantum_particles.mp4"
+    },
+    {
+      "id": "sp26_05_result",
+      "badge": "45億6,700万年前！",
+      "narration": "このウランと鉛の比率を世界中の隕石で測った結果、地球と太陽系の誕生は「45おく6700まん年前」、約46おく年前だと突き止められたんだ。",
+      "telop": "世界中の隕石から割り出した答え\n地球誕生＝約45億6,700万年前！",
+      "highlight": "45億6,700万年前！",
+      "telop_style": "impact_yellow",
+      "top_label": "地球46億年はどう測った？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp07c_sun_planets.mp4"
+    },
+    {
+      "id": "sp26_06_outro",
+      "badge": "知ってた？",
+      "narration": "空から降ってきた石が、地球の誕生日を教えてくれたんだ。考えてみれば不思議だよな、",
+      "telop": "隕石のウラン時計が証拠だった！\n知ってた人はコメントで教えて👇",
+      "telop_style": "impact_yellow",
+      "top_label": "地球46億年はどう測った？",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp07b_earth_moon.mp4"
+    }
+  ]
+}
