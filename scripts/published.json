@@ -36,6 +36,7 @@
     "scripts/30_hybrid_brake_pad_longlife.json",
     "scripts/31_windshield_fog_clear_fast.json",
     "scripts/32_winter_heater_warm_fast.json",
-    "scripts/33_cooling_fan_after_engine_off.json"
+    "scripts/33_cooling_fan_after_engine_off.json",
+    "scripts/34_downhill_brake_fade_danger.json"
   ]
 }
