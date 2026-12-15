@@ -1,0 +1,93 @@
+{
+  "video_meta": {
+    "id": "ai29_ai_3000yen_plan_2026dec",
+    "series_header": "1分AI速報ラボ",
+    "viral_mode": true,
+    "title": "月3,000円AIどれ選ぶ？ | ChatGPT・Claude・Gemini最新比較 #AI比較 #ChatGPT #Gemini",
+    "description": "2026年12月最新！月約3,000円の有料AIプラン「ChatGPT Plus」「Claude Pro」「Google AI Pro」から1つだけ選ぶならどれが最強？\n用途別に1分でズバリ結論を出します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#AI比較 #ChatGPT #Claude #Gemini #AI活用 #1分AI速報ラボ #Shorts",
+    "tags": [
+      "AI比較",
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "AI活用",
+      "1分AI速報ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "ai29_01_hook",
+      "badge": "2026年12月最新版！",
+      "narration": "月さんぜん円の有料AI、1つだけ課金するならどれが正解か迷っていませんか。2026ねん12がつ最新の結論をズバリ教えます！",
+      "telop": "月3,000円AI、1つ選ぶなら？\n2026年12月最新の結論を解説！",
+      "telop_style": "hook_red",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_3way_compare.jpg",
+      "video": "videos/flow_ai_nb3_color_svg.mp4",
+      "title_card": {
+        "eyebrow": "💰 月3,000円AI徹底比較",
+        "line1": "有料AI 1つだけ選ぶなら",
+        "line2": "用途別の最強はこれ",
+        "accent": "ChatGPT・Claude・Gemini"
+      }
+    },
+    {
+      "id": "ai29_02_chatgpt",
+      "badge": "① ChatGPT Plus",
+      "narration": "万能さと最新機能で選ぶならChatGPT Plus。GPT-6.3 AstraやWeb操作、ファイル編集まで1つの画面で全部こなせる圧倒的な総合力が強みです。",
+      "telop": "① ChatGPT Plus（万能型）\n最新モデル＋作業自動化が最強！",
+      "highlight": "迷ったら総合力No.1",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_3way_compare.jpg",
+      "video": "videos/flow_ai18_doc_scan_core.mp4"
+    },
+    {
+      "id": "ai29_03_claude",
+      "badge": "② Claude Pro",
+      "narration": "文章作成やプログラミング中心ならClaude Pro。自然な日本語表現と長文の読み解き精度が高く、仕事でそのまま使える文章が一発で出ます。",
+      "telop": "② Claude Pro（文章・開発）\n自然な日本語＆コード精度が抜群！",
+      "highlight": "文章・コードなら最強",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_pricing_plans.jpg",
+      "video": "videos/flow_ai_tasks.mp4"
+    },
+    {
+      "id": "ai29_04_gemini",
+      "badge": "③ Google AI Pro",
+      "narration": "コスパとGoogle連携ならGoogle AI Pro。ドライブ容量2テラバイト付きで、Gemini 4やNano Banana 3の画像・動画生成まで丸ごと使えます。",
+      "telop": "③ Google AI Pro（コスパ最強）\n2TB容量＋画像・動画生成も込み！",
+      "highlight": "2TB付きでコスパ最強",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_pricing_plans.jpg",
+      "video": "videos/flow_ai_nb3_bgremove.mp4"
+    },
+    {
+      "id": "ai29_05_outro",
+      "badge": "結論！",
+      "narration": "万能ならChatGPT、文章ならClaude、コスパと画像動画ならGemini。あなたのメイン作業に合う1つを選べば失敗しません！",
+      "telop": "万能＝ChatGPT / 文章＝Claude\nコスパ＆画像動画＝Gemini！",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_3way_compare.jpg",
+      "video": "videos/flow_ai_nb3_color_svg.mp4"
+    }
+  ]
+}

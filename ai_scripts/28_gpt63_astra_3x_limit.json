@@ -1,0 +1,93 @@
+{
+  "video_meta": {
+    "id": "ai28_gpt63_astra_3x_limit",
+    "series_header": "1分AI速報ラボ",
+    "viral_mode": true,
+    "title": "GPT-6.3 Astraが利用枠3倍 | 動画・音声理解が神進化した新モデル #ChatGPT #GPT63 #AI速報",
+    "description": "OpenAIが12月11日にリリースした最新モデル「GPT-6.3 Astra」を1分で解説！\n利用枠が前モデルの3倍に増え、動画や音声の理解力まで大幅アップした注目ポイントをまとめました。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#ChatGPT #GPT63 #Astra #OpenAI #AI速報 #1分AI速報ラボ #Shorts",
+    "tags": [
+      "ChatGPT",
+      "GPT63",
+      "Astra",
+      "OpenAI",
+      "AI速報",
+      "1分AI速報ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "ai28_01_hook",
+      "badge": "最新モデル速報！",
+      "narration": "OpenAIの最新モデル「GPT-6.3 Astra」が登場！なんと利用枠が一気に3ばいに増えて、動画や音声まで理解できるようになりました。",
+      "telop": "GPT-6.3 Astraが電撃登場！\n利用枠3倍＆動画・音声を理解",
+      "telop_style": "hook_red",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_memory_focus.jpg",
+      "video": "videos/flow_ai10_memory_brain.mp4",
+      "title_card": {
+        "eyebrow": "🚀 OpenAI最新モデル",
+        "line1": "GPT-6.3 Astra登場",
+        "line2": "利用枠3倍の神進化",
+        "accent": "動画・音声もまるごと理解！"
+      }
+    },
+    {
+      "id": "ai28_02_3x",
+      "badge": "進化① 利用枠が3倍",
+      "narration": "まず嬉しいのが、GPT-6.2 Astraと比べて利用枠が3ばいに拡大されたこと。PlusやProユーザーでも回数制限を気にせずガンガン使えるようになりました。",
+      "telop": "① 利用枠が前モデルの3倍！\n回数制限を気にせず使える",
+      "highlight": "利用枠が一気に3倍！",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_pricing_plans.jpg",
+      "video": "videos/flow_ai_nb3_layers.mp4"
+    },
+    {
+      "id": "ai28_03_media",
+      "badge": "進化② 動画と音声を理解",
+      "narration": "さらに画像だけでなく、動画や音声の理解力も大幅アップ。会議の録画や操作画面の動画をそのまま渡して、要点整理や改善案を出させる使い方が強力です。",
+      "telop": "② 動画＆音声をまるごと理解\n録画を渡すだけで要点整理！",
+      "highlight": "動画・音声を直接解析",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_voice_mode.jpg",
+      "video": "videos/flow_ai07_voice_intro.mp4"
+    },
+    {
+      "id": "ai28_04_price",
+      "badge": "進化③ 料金は据え置き",
+      "narration": "しかもAPIの料金は据え置き。旧世代のGPT-5系が12がつ11にちで終了した今、実務で使うなら最新世代への切り替えが必須になっています。",
+      "telop": "③ API料金はそのまま据え置き\nGPT-5終了で乗り換え必須！",
+      "highlight": "料金据え置きで高性能化",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai16_holo_layers.mp4"
+    },
+    {
+      "id": "ai28_05_outro",
+      "badge": "まとめ",
+      "narration": "文字だけでなく動画や音声までAIに丸投げできる時代。まずは手元の短い動画で精度を試してみてください！",
+      "telop": "利用枠3倍×動画理解が最強！\nまずは短い動画で試してみよう",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_memory_focus.jpg",
+      "video": "videos/flow_ai10_memory_brain.mp4"
+    }
+  ]
+}

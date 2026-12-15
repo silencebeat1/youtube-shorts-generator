@@ -1,0 +1,93 @@
+{
+  "video_meta": {
+    "id": "ai27_chatgpt_skydive_chat_work_merge",
+    "series_header": "1分AI速報ラボ",
+    "viral_mode": true,
+    "title": "ChatGPTに10倍速「Skydive」登場 | Mac操作＆タブ統合で仕事が激変 #ChatGPT #OpenAI #AI速報",
+    "description": "OpenAIが12月14日に大アップデート！Mac画面を10倍以上の速さで操作する「Skydive」と、Chat・Workタブ統合で何が変わるのか1分で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#ChatGPT #OpenAI #Skydive #AI速報 #仕事術 #1分AI速報ラボ #Shorts",
+    "tags": [
+      "ChatGPT",
+      "OpenAI",
+      "Skydive",
+      "AI速報",
+      "仕事術",
+      "1分AI速報ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "ai27_01_hook",
+      "badge": "ChatGPT大型アプデ！",
+      "narration": "ChatGPTが10ばい速でパソコンを操作する新機能「Skydive」を電撃リリース！しかも通常チャットの使い勝手も一気に変わりました。",
+      "telop": "10倍速PC操作「Skydive」登場！\nChatGPTが大型アップデート",
+      "telop_style": "hook_red",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai18_doc_scan_core.mp4",
+      "title_card": {
+        "eyebrow": "⚡ OpenAI 12月最新発表",
+        "line1": "ChatGPTに10倍速AI",
+        "line2": "Skydiveで仕事激変",
+        "accent": "画面操作＆タブ統合がヤバい！"
+      }
+    },
+    {
+      "id": "ai27_02_skydive",
+      "badge": "ポイント① Skydive",
+      "narration": "1つめはMac版アプリに登場したSkydive。従来のAI操作より10ばい以上速く、設定ボタンの位置を教えてくれたり、代わりに操作まで完了してくれます。",
+      "telop": "① Mac版に「Skydive」実装\n従来の10倍速で画面操作を代行！",
+      "highlight": "従来の10倍速で代行！",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_daily_flow.jpg",
+      "video": "videos/flow_ai_tasks.mp4"
+    },
+    {
+      "id": "ai27_03_merge",
+      "badge": "ポイント② タブ統合",
+      "narration": "2つめは、ChatとWorkのタブが1つに統合されたこと。特別なモードに切り替えなくても、普段の会話からそのままWeb操作やファイル編集ができます。",
+      "telop": "② ChatとWorkが1つに統合\n普段の会話から即ファイル編集！",
+      "highlight": "モード切替なしで作業！",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_spaces_app.jpg",
+      "video": "videos/flow_ai16_holo_layers.mp4"
+    },
+    {
+      "id": "ai27_04_auto",
+      "badge": "ポイント③ 自動切り替え",
+      "narration": "さらに難しい質問のときだけ、ChatGPTが自動で深い思考モードに切り替えてくれます。簡単なチャットは無制限のまま、複雑な仕事だけ賢く動く仕様です。",
+      "telop": "③ 難問だけ自動で深い思考へ\n普段使いはサクサク無制限！",
+      "highlight": "自動で最適モード切替",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_memory_focus.jpg",
+      "video": "videos/flow_ai10_memory_brain.mp4"
+    },
+    {
+      "id": "ai27_05_outro",
+      "badge": "まとめ",
+      "narration": "GoogleとOpenAIが同日にAIエージェントをぶつけてきた歴史的な1にち。今後の仕事術が一気に塗り替わります！",
+      "telop": "Google×OpenAIの全面対決！\nAIがPCを動かす新時代へ",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai18_doc_scan_core.mp4"
+    }
+  ]
+}

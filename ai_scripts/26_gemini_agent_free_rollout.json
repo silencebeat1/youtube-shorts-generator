@@ -1,0 +1,93 @@
+{
+  "video_meta": {
+    "id": "ai26_gemini_agent_free_rollout",
+    "series_header": "1分AI速報ラボ",
+    "viral_mode": true,
+    "title": "Gemini Agentが無料開放 | 買い物も予約も全自動のAI秘書がヤバい #Gemini #AI速報 #Google",
+    "description": "Googleが12月14日、買い物や電話予約まで自動でこなす「Gemini Agent」をGeminiアプリで無料提供開始！\n何ができて、いつ日本でも使えるのか1分でわかりやすく解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#Gemini #GeminiAgent #Google #AI速報 #AIエージェント #1分AI速報ラボ #Shorts",
+    "tags": [
+      "Gemini",
+      "GeminiAgent",
+      "Google",
+      "AI速報",
+      "AIエージェント",
+      "1分AI速報ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "ai26_01_hook",
+      "badge": "緊急AI速報！",
+      "narration": "GoogleのAI秘書「Gemini Agent」が、ついに無料で解禁されました！検索だけじゃなく、買い物や予約まで自動でやってくれます。",
+      "telop": "Gemini Agentがついに無料解禁！\n買い物も予約もAIが全自動！？",
+      "telop_style": "hook_red",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai_phone_holo.mp4",
+      "title_card": {
+        "eyebrow": "🔥 12月最新AI速報",
+        "line1": "Gemini Agent無料開放",
+        "line2": "買い物も予約も全自動",
+        "accent": "AI秘書時代がついに本格始動！"
+      }
+    },
+    {
+      "id": "ai26_02_what",
+      "badge": "何がすごい？",
+      "narration": "これまでのAIは「やり方を教えてくれる」だけでしたが、Gemini Agentは裏側でWebサイトを操作し、商品探しから電話での問い合わせまで代行します。",
+      "telop": "「教えるAI」から「動くAI」へ\nWeb操作や電話予約まで代行！",
+      "highlight": "「動くAI」へ進化！",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai_tasks.mp4"
+    },
+    {
+      "id": "ai26_03_rollout",
+      "badge": "対応エリアと今後",
+      "narration": "12がつ14にちからアメリカ・カナダ・オーストラリア・韓国で無料開放がスタート。法人向けはすでに全世界展開されており、日本への上陸も目前です。",
+      "telop": "12/14から米・韓などで無料開放\n日本の一般公開もいよいよ目前！",
+      "highlight": "日本上陸も目前！",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_daily_flow.jpg",
+      "video": "videos/flow_ai16_holo_layers.mp4"
+    },
+    {
+      "id": "ai26_04_safety",
+      "badge": "安全に使うコツ",
+      "narration": "決済や予約の確定前には必ず人間の承認を求める仕組みなので安心。今のうちにGeminiアプリを入れて、普段の予定管理に慣らしておくのがおすすめです。",
+      "telop": "決済前は必ず人間の確認あり！\n今のうちにGeminiアプリを準備",
+      "highlight": "必ず人間の確認あり",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai07_voice_intro.mp4"
+    },
+    {
+      "id": "ai26_05_outro",
+      "badge": "まとめ",
+      "narration": "無料でAI秘書を持てる時代がついに来ました。日本解禁の速報も見逃さないようチェックしておきましょう！",
+      "telop": "無料でAI秘書を持てる時代へ！\n日本解禁の速報をお見逃しなく",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai_phone_holo.mp4"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "video_meta": {
+    "id": "ai31_youtube_ai_music_monetize_stop",
+    "series_header": "1分AI速報ラボ",
+    "viral_mode": true,
+    "title": "YouTubeが完全AI曲の収益停止 | クリエイターが今すぐ知るべき新ルール #YouTube #AI音楽 #AI速報",
+    "description": "YouTubeが12月、完全AI生成の楽曲に対するサブスクリプション収益の分配を停止すると発表！\nAI活用クリエイターに影響はあるのか？生き残るための3つのポイントを1分で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#YouTube #AI音楽 #AI副業 #AI速報 #クリエイター #1分AI速報ラボ #Shorts",
+    "tags": [
+      "YouTube",
+      "AI音楽",
+      "AI副業",
+      "AI速報",
+      "クリエイター",
+      "1分AI速報ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "ai31_01_hook",
+      "badge": "クリエイター必見！",
+      "narration": "YouTubeが「完全AI生成の曲」へのサブスク収益分配を停止しました！AIでコンテンツを作っている人は今すぐルールを知っておく必要があります。",
+      "telop": "YouTubeが完全AI曲の収益停止！\nAIクリエイター必見の新ルール",
+      "telop_style": "hook_red",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai01_muse_intro.mp4",
+      "title_card": {
+        "eyebrow": "⚠️ YouTube規約の重要変化",
+        "line1": "完全AI曲の収益停止",
+        "line2": "生き残る3つの条件",
+        "accent": "AI副業・動画制作者は必見！"
+      }
+    },
+    {
+      "id": "ai31_02_what",
+      "badge": "何が起きた？",
+      "narration": "12がつに発表された新方針では、AIだけで量産された音楽トラックはYouTubeのサブスク収益の対象外に。量産スパム対策が一気に厳しくなりました。",
+      "telop": "AIだけで量産した音楽は\nサブスク収益の対象外に！",
+      "highlight": "量産スパム対策が厳格化",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai18_doc_scan_core.mp4"
+    },
+    {
+      "id": "ai31_03_ok",
+      "badge": "AI活用自体はNG？",
+      "narration": "ただし「AIを使ったら全部ダメ」ではありません。問題視されるのは、人間の工夫や編集がまったくない丸投げ量産コンテンツです。",
+      "telop": "AI利用そのものはOK！\nNGなのは「丸投げ量産」",
+      "highlight": "丸投げ量産がNG",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_daily_flow.jpg",
+      "video": "videos/flow_ai_nb3_layers.mp4"
+    },
+    {
+      "id": "ai31_04_survive",
+      "badge": "生き残る3つの条件",
+      "narration": "これからも伸びる条件は3つ。人間独自の企画や視点を入れること、構成や映像をしっかり編集すること、そして視聴者に役立つオリジナル価値を足すことです。",
+      "telop": "① 独自の企画・視点を入れる\n② 編集で仕上げる ③ 役立つ価値",
+      "highlight": "人間の企画×AIの速度",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai_nb3_bgremove.mp4"
+    },
+    {
+      "id": "ai31_05_outro",
+      "badge": "まとめ",
+      "narration": "「AIに丸投げ」の時代は終わり、「人間のアイデア×AIの制作力」が勝つ時代へ。今のうちに自分の強みを掛け合わせておきましょう！",
+      "telop": "丸投げ量産の時代は終了！\n人間の企画×AI制作力で勝とう",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai01_muse_intro.mp4"
+    }
+  ]
+}

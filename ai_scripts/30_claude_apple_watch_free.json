@@ -1,0 +1,93 @@
+{
+  "video_meta": {
+    "id": "ai30_claude_apple_watch_free",
+    "series_header": "1分AI速報ラボ",
+    "viral_mode": true,
+    "title": "Apple Watch版Claudeが無料解禁 | 腕時計に話すだけでAIが動く神アプデ #Claude #AppleWatch #AI速報",
+    "description": "AnthropicがApple Watch版Claudeを無料プラン含む全プランで解禁！\nスマホを取り出さずに腕時計から声で質問＆ツール承認までできる使い方を1分で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#Claude #AppleWatch #Anthropic #AI速報 #ガジェット #1分AI速報ラボ #Shorts",
+    "tags": [
+      "Claude",
+      "AppleWatch",
+      "Anthropic",
+      "AI速報",
+      "ガジェット",
+      "1分AI速報ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "ai30_01_hook",
+      "badge": "無料ユーザーもOK！",
+      "narration": "Apple Watchで使えるClaudeが、なんと無料プランでも解禁されました！スマホを出さずに、腕時計に話しかけるだけでAIが使えます。",
+      "telop": "Apple Watch版Claudeが無料解禁！\n腕時計に話すだけでAIが動く！",
+      "telop_style": "hook_red",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_voice_mode.jpg",
+      "video": "videos/flow_ai07_voice_intro.mp4",
+      "title_card": {
+        "eyebrow": "⌚ 全プラン対応の神アプデ",
+        "line1": "Apple Watch版Claude",
+        "line2": "無料プランでも解禁",
+        "accent": "手首から声でAIを操作！"
+      }
+    },
+    {
+      "id": "ai30_02_voice",
+      "badge": "できること① 音声会話",
+      "narration": "歩きながらや料理中でも、手首を上げて話しかけるだけで新しい相談をスタート。さっきスマホで話していた会話の続きもそのまま引き継げます。",
+      "telop": "① 手首を上げて声で相談\nスマホの会話の続きもOK！",
+      "highlight": "スマホ不要で会話再開",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_voice_mode.jpg",
+      "video": "videos/flow_ai_phone_holo.mp4"
+    },
+    {
+      "id": "ai30_03_approve",
+      "badge": "できること② ワンタップ承認",
+      "narration": "さらに便利なのが、AIが外部ツールを使う前の許可確認。パソコンを開かなくても、腕時計の画面でワンタップするだけで承認や拒否ができます。",
+      "telop": "② AIのツール実行を\n腕時計でワンタップ承認！",
+      "highlight": "手首でワンタップ承認",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_daily_flow.jpg",
+      "video": "videos/flow_ai_tasks.mp4"
+    },
+    {
+      "id": "ai30_04_req",
+      "badge": "使い方の条件",
+      "narration": "必要なのは最新のwatchOSとiPhoneのClaudeアプリだけ。Wi-Fiやセルラー通信があれば、iPhoneが手元になくても腕時計単体で動きます。",
+      "telop": "最新watchOS＋ClaudeアプリでOK\n通信があれば腕時計単体で動作！",
+      "highlight": "腕時計単体でも動く！",
+      "telop_style": "normal",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "video": "videos/flow_ai16_holo_layers.mp4"
+    },
+    {
+      "id": "ai30_05_outro",
+      "badge": "まとめ",
+      "narration": "課金なしで試せるのが最大のメリット。Apple Watchを持っているなら、今すぐ入れて手首AIを体験してみてください！",
+      "telop": "無料プランで今すぐ試せる！\nApple Watchに入れて体験しよう",
+      "telop_style": "impact_yellow",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_voice_mode.jpg",
+      "video": "videos/flow_ai07_voice_intro.mp4"
+    }
+  ]
+}
