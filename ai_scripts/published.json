@@ -23,6 +23,7 @@
     "ai_scripts/20_ai_mail_reply_3sec_pro.json",
     "ai_scripts/24_meta_muse_outage_breaking_1214.json",
     "ai_scripts/25_meta_muse_recovered_breaking_1214.json",
-    "ai_scripts/21_ai_english_speaking_free.json"
+    "ai_scripts/21_ai_english_speaking_free.json",
+    "ai_scripts/22_chatgpt_gemini_prompt_5step.json"
   ]
 }
