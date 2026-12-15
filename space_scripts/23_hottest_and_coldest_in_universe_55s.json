@@ -23,19 +23,19 @@
     "speaker_id": 13,
     "speaker_name": "青山龍星",
     "style_name": "ノーマル",
-    "speedScale": 1.16,
+    "speedScale": 1.22,
     "pitchScale": 0.0,
     "intonationScale": 1.12,
     "prePhonemeLength": 0.05,
     "postPhonemeLength": 0.09,
-    "padding_sec": 0.14
+    "padding_sec": 0.1
   },
   "scenes": [
     {
       "id": "sp23_01_hook",
       "badge": "宇宙の温度がバグすぎる",
-      "narration": "知ってるか。宇宙には表面温度が20まん度の灼熱の星もあれば、宇宙そのものより冷たい不思議な場所もあるんだ。",
-      "telop": "知ってるか？",
+      "narration": "太陽の表面は6000ど。じゃあ、宇宙で一番熱い星の表面温度は何どだと思う？",
+      "telop": "太陽の表面は6,000℃…\n宇宙で一番熱い星は、何度？",
       "telop_style": "hook_red",
       "top_label": "宇宙の温度の限界",
       "visual_type": "hook_ice",
@@ -103,7 +103,7 @@
     {
       "id": "sp23_07_outro",
       "badge": "まとめ",
-      "narration": "20まん度からマイナス272どまである宇宙の中で、地球の気温って本当に奇跡だよな。",
+      "narration": "灼熱の星から絶対零度ギリギリまで、地球の気温がいかに奇跡か分かるよな。だって、",
       "telop": "20万℃から−272℃まで！\n宇宙の温度差は桁違いだった",
       "telop_style": "impact_yellow",
       "visual_type": "outro_cta",

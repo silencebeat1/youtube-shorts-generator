@@ -23,19 +23,19 @@
     "speaker_id": 13,
     "speaker_name": "青山龍星",
     "style_name": "ノーマル",
-    "speedScale": 1.16,
+    "speedScale": 1.22,
     "pitchScale": 0.0,
     "intonationScale": 1.12,
     "prePhonemeLength": 0.05,
     "postPhonemeLength": 0.09,
-    "padding_sec": 0.14
+    "padding_sec": 0.1
   },
   "scenes": [
     {
       "id": "sp22_01_hook",
       "badge": "宇宙服なしで宇宙に出たら",
-      "narration": "知ってるか。もし宇宙服なしで宇宙空間へ放り出されても、映画みたいに体が爆発することはないんだ。",
-      "telop": "知ってるか？",
+      "narration": "もし宇宙服なしで宇宙空間に放り出されたら、人間はたった何秒で意識を失うと思う？",
+      "telop": "宇宙服なしで宇宙に出ると\n意識を失うまで…たった何秒？",
       "telop_style": "hook_red",
       "top_label": "宇宙服なしで宇宙へ",
       "visual_type": "hook_ice",
@@ -104,7 +104,7 @@
     {
       "id": "sp22_07_outro",
       "badge": "まとめ",
-      "narration": "映画の常識と現実の科学って、実はこんなに違って面白いんだよな。",
+      "narration": "映画みたいに爆発も即凍結もしない。現実の宇宙って想像と全然違うんだよな。たとえば、",
       "telop": "宇宙では爆発も即凍結もしない\n最大の敵は15秒の酸欠だった！",
       "telop_style": "impact_yellow",
       "visual_type": "outro_cta",

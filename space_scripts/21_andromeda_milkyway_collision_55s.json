@@ -23,19 +23,19 @@
     "speaker_id": 13,
     "speaker_name": "青山龍星",
     "style_name": "ノーマル",
-    "speedScale": 1.16,
+    "speedScale": 1.22,
     "pitchScale": 0.0,
     "intonationScale": 1.12,
     "prePhonemeLength": 0.05,
     "postPhonemeLength": 0.09,
-    "padding_sec": 0.14
+    "padding_sec": 0.1
   },
   "scenes": [
     {
       "id": "sp21_01_hook",
       "badge": "45億年後の銀河大衝突",
-      "narration": "知ってるか。僕らの天の川銀河は今この瞬間も、隣のアンドロメダ銀河と猛スピードで正面衝突に向かっているんだ。",
-      "telop": "知ってるか？",
+      "narration": "時速40まんキロで2つの巨大銀河が正面衝突したら、星同士は何個ぶつかると思う？",
+      "telop": "時速40万kmで銀河が正面衝突！\nぶつかる星の数は…何個？",
       "telop_style": "hook_red",
       "top_label": "45億年後の大衝突",
       "visual_type": "hook_ice",
@@ -103,7 +103,7 @@
     {
       "id": "sp21_07_outro",
       "badge": "まとめ",
-      "narration": "銀河がぶつかっても星同士がほぼ当たらないなんて、宇宙の広さがバグりすぎだよな。",
+      "narration": "実は僕らの天の川銀河も、今この瞬間まさに正面衝突に向かってるんだ。もしも、",
       "telop": "銀河が大衝突しても星は\nほとんどぶつからない！",
       "telop_style": "impact_yellow",
       "visual_type": "outro_cta",

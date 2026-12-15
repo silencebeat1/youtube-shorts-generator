@@ -23,19 +23,19 @@
     "speaker_id": 13,
     "speaker_name": "青山龍星",
     "style_name": "ノーマル",
-    "speedScale": 1.16,
+    "speedScale": 1.22,
     "pitchScale": 0.0,
     "intonationScale": 1.12,
     "prePhonemeLength": 0.05,
     "postPhonemeLength": 0.09,
-    "padding_sec": 0.14
+    "padding_sec": 0.1
   },
   "scenes": [
     {
       "id": "sp20_01_hook",
       "badge": "宇宙最恐の地獄の雨",
-      "narration": "知ってるか。地球にそっくりな美しい青い星なのに、空から「ガラスの雨」が横殴りで降る惑星が実在するんだ。",
-      "telop": "知ってるか？",
+      "narration": "地球にそっくりな青い星なのに、時速8700キロの暴風で降る「ヤバすぎる雨」の正体、わかるか。",
+      "telop": "地球そっくりの青い星…\n時速8,700kmで降る雨の正体は？",
       "telop_style": "hook_red",
       "top_label": "宇宙最恐の雨",
       "visual_type": "hook_ice",
@@ -102,7 +102,7 @@
     {
       "id": "sp20_07_outro",
       "badge": "まとめ",
-      "narration": "次に地球で雨が降ったら、水でよかったって少し感謝したくなるよな。",
+      "narration": "次に地球で雨が降ったら、水でよかったって感謝したくなるはず。だって宇宙には、",
       "telop": "宇宙にはガラスや鉄の雨が\n降る地獄の星が実在した！",
       "telop_style": "impact_yellow",
       "visual_type": "outro_cta",

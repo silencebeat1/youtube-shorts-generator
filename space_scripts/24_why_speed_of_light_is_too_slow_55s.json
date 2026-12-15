@@ -23,19 +23,19 @@
     "speaker_id": 13,
     "speaker_name": "青山龍星",
     "style_name": "ノーマル",
-    "speedScale": 1.16,
+    "speedScale": 1.22,
     "pitchScale": 0.0,
     "intonationScale": 1.12,
     "prePhonemeLength": 0.05,
     "postPhonemeLength": 0.09,
-    "padding_sec": 0.14
+    "padding_sec": 0.1
   },
   "scenes": [
     {
       "id": "sp24_01_hook",
       "badge": "宇宙最速の光が遅すぎる！？",
-      "narration": "知ってるか。1びょうで地球を7しゅう半も回る宇宙最速の「ひかり」でさえ、宇宙の広さの前ではカタツムリみたいに遅いんだ。",
-      "telop": "知ってるか？",
+      "narration": "1びょうで地球を7しゅう半も回る宇宙最速の「ひかり」でさえ、隣の銀河まで何ねんかかると思う？",
+      "telop": "1秒で地球を7周半する光…\n隣の銀河まで何年かかる？",
       "telop_style": "hook_red",
       "top_label": "光の速さは遅すぎる？",
       "visual_type": "hook_ice",
@@ -103,7 +103,7 @@
     {
       "id": "sp24_07_outro",
       "badge": "まとめ",
-      "narration": "宇宙最速の「ひかり」ですら遅すぎるなんて、宇宙の広さにクラクラしてくるよな。",
+      "narration": "宇宙最速の光ですらカタツムリに見えるほど、この宇宙は広すぎるんだ。実際、",
       "telop": "光速すらカタツムリに見える\n宇宙は絶望的なほど広大だった！",
       "telop_style": "impact_yellow",
       "visual_type": "outro_cta",
