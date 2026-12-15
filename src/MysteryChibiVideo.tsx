@@ -22,7 +22,7 @@ interface Props {
 const FONT_FAMILY =
   '"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif';
 
-const COVER_FRAMES = 0; // 0秒目から即本編フック開始（スワイプ離脱対策）
+const COVER_FRAMES = 3; // 冒頭0.1秒（3フレーム）のみサムネ表紙を配置（スワイプ離脱なし＆YouTubeフレーム選択で一発指定可能）
 
 const POSE_MAP: Record<string, string> = {
   explain: 'images/mystery/detective_explain.png',
@@ -555,14 +555,17 @@ const MysteryThumbnailCover: React.FC<{ scene: TimelineScene; seriesHeader: stri
   const titleCard = scene.title_card;
   if (!titleCard) return null;
 
-  const zoom = interpolate(frame, [0, COVER_FRAMES], [1, 1.04], {
+  const zoom = interpolate(frame, [0, Math.max(1, COVER_FRAMES)], [1, 1.04], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
   });
-  const fadeOut = interpolate(frame, [COVER_FRAMES - 6, COVER_FRAMES], [1, 0], {
-    extrapolateLeft: 'clamp',
-    extrapolateRight: 'clamp',
-  });
+  const fadeOut =
+    COVER_FRAMES <= 6
+      ? 1
+      : interpolate(frame, [COVER_FRAMES - 6, COVER_FRAMES], [1, 0], {
+          extrapolateLeft: 'clamp',
+          extrapolateRight: 'clamp',
+        });
 
   const bgSrc = scene.image || 'images/mystery/bg_office.jpg';
   const isCyanTheme = scene.id.startsWith('m05_') || bgSrc.includes('blackout');
