@@ -39,7 +39,7 @@
       "top_label": "宇宙人が来ない絶望の理由",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_night_sky.jpg",
-      "video": "videos/flow_sp04_galaxies.mp4"
+      "video": "videos/flow_sp25_aliens_earth.mp4"
     },
     {
       "id": "sp25_02_distance",
@@ -98,7 +98,7 @@
       "top_label": "宇宙人が来ない絶望の理由",
       "visual_type": "outro_cta",
       "image": "images/space/bg_space_night_sky.jpg",
-      "video": "videos/flow_sp04_galaxies.mp4"
+      "video": "videos/flow_sp25_aliens_earth.mp4"
     }
   ]
 }

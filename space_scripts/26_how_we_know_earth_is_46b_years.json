@@ -40,7 +40,7 @@
       "top_label": "地球46億年はどう測った？",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_night_sky.jpg",
-      "video": "videos/flow_sp07b_earth_moon.mp4"
+      "video": "videos/flow_sp26_earth_46b_meteor.mp4"
     },
     {
       "id": "sp26_02_earth_rocks",
@@ -64,7 +64,7 @@
       "top_label": "地球46億年はどう測った？",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_night_sky.jpg",
-      "video": "videos/flow_sp12_jupiter_shield_a.mp4"
+      "video": "videos/flow_sp26_earth_46b_meteor.mp4"
     },
     {
       "id": "sp26_04_uranium",
@@ -99,7 +99,7 @@
       "top_label": "地球46億年はどう測った？",
       "visual_type": "outro_cta",
       "image": "images/space/bg_space_night_sky.jpg",
-      "video": "videos/flow_sp07b_earth_moon.mp4"
+      "video": "videos/flow_sp26_earth_46b_meteor.mp4"
     }
   ]
 }
