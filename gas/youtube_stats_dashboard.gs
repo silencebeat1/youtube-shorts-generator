@@ -312,6 +312,9 @@ function getDashboardData() {
   return { lastUpdated, totals, cards };
 }
 
+const FAVICON_URL =
+  'https://raw.githubusercontent.com/silencebeat1/youtube-shorts-generator/main/public/images/dashboard_favicon.png';
+
 function doGet(e) {
   ensureSheets_();
   if (e && e.parameter && e.parameter.format === 'json') {
@@ -321,6 +324,7 @@ function doGet(e) {
   }
   const html = HtmlService.createHtmlOutput(buildHtml_())
     .setTitle('YouTube 4ch 成長ダッシュボード')
+    .setFaviconUrl(FAVICON_URL)
     .addMetaTag('viewport', 'width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no');
   return html;
 }
@@ -331,6 +335,8 @@ function buildHtml_() {
 <head>
 <meta charset="UTF-8">
 <meta name="theme-color" content="#0b1120">
+<link rel="icon" type="image/png" href="${FAVICON_URL}">
+<link rel="apple-touch-icon" href="${FAVICON_URL}">
 <style>
   :root {
     --bg: #0b1120;
