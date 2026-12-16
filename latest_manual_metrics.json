@@ -1,0 +1,33 @@
+{
+  "updated_at": "2026-12-16",
+  "channels": {
+    "space": {
+      "watch_hours": 219.0,
+      "views_28d": 27756,
+      "avg_view_duration": "0:54",
+      "stay_rate": 56.3,
+      "ctr": "2.8%"
+    },
+    "meritor": {
+      "watch_hours": 178.1,
+      "views_28d": 39917,
+      "avg_view_duration": "0:39",
+      "stay_rate": 37.7,
+      "ctr": "3.0%"
+    },
+    "mystery": {
+      "watch_hours": 24.2,
+      "views_28d": 6283,
+      "avg_view_duration": "0:47",
+      "stay_rate": 24.0,
+      "ctr": "2.8%"
+    },
+    "ai_lab": {
+      "watch_hours": 9.5,
+      "views_28d": 4603,
+      "avg_view_duration": "0:31",
+      "stay_rate": 18.8,
+      "ctr": "2.8%"
+    }
+  }
+}

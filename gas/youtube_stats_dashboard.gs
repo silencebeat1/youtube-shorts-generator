@@ -144,8 +144,18 @@ function doPost(e) {
         const subDelta = p ? Number(ch.subscribers) - p.subscribers : 0;
         const viewDelta = p ? Number(ch.views) - p.views : 0;
         const elapsed = calcElapsedDays_(cfg.start_date, dateStr);
-        const stayRate = p && p.stay_rate !== null ? p.stay_rate : '';
-        const swipeRate = p && p.swipe_rate !== null ? p.swipe_rate : '';
+        const stayRate =
+          ch.stay_rate !== undefined && ch.stay_rate !== null
+            ? Number(ch.stay_rate)
+            : p && p.stay_rate !== null
+              ? p.stay_rate
+              : '';
+        const swipeRate =
+          stayRate !== '' && !isNaN(Number(stayRate))
+            ? Math.round((100 - Number(stayRate)) * 10) / 10
+            : p && p.swipe_rate !== null
+              ? p.swipe_rate
+              : '';
         const watchHours =
           ch.watch_hours !== undefined && ch.watch_hours !== null
             ? Number(ch.watch_hours)
@@ -154,6 +164,7 @@ function doPost(e) {
               : '';
         const views28d = ch.views_28d !== undefined && ch.views_28d !== null ? Number(ch.views_28d) : '';
         const avgViewDuration = ch.avg_view_duration ? String(ch.avg_view_duration) : '';
+        const memo = ch.memo ? String(ch.memo) : '';
 
         logSheet.appendRow([
           recordedAt,
@@ -170,7 +181,7 @@ function doPost(e) {
           stayRate,
           swipeRate,
           watchHours,
-          '',
+          memo,
           views28d,
           avgViewDuration,
         ]);

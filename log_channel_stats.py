@@ -45,7 +45,7 @@ CHANNELS = [
         "key": "ai_lab",
         "name": "1分AI速報ラボ",
         "emoji": "⚡",
-        "start_date": "2026-12-02",
+        "start_date": "2026-12-03",
         "handle": "@1分AI速報ラボ",
         "analytics_token_env": "YOUTUBE_ANALYTICS_TOKEN_AI_LAB",
     },
@@ -247,10 +247,19 @@ def main() -> None:
     recorded_at = now_jst.strftime("%Y-%m-%d %H:%M")
     date_str = now_jst.strftime("%Y-%m-%d")
 
+    manual_map = {}
+    if os.path.exists("latest_manual_metrics.json"):
+        try:
+            with open("latest_manual_metrics.json", "r", encoding="utf-8") as mf:
+                manual_map = json.load(mf).get("channels", {})
+        except Exception:
+            pass
+
     records = []
     for ch in CHANNELS:
         try:
             st = fetch_public_channel_stats(ch["handle"])
+            mm = manual_map.get(ch["key"], {})
             rec = {
                 "key": ch["key"],
                 "name": ch["name"],
@@ -260,9 +269,11 @@ def main() -> None:
                 "subscribers": st["subscribers"],
                 "views": st["views"],
                 "videos": st["videos"],
-                "watch_hours": None,
-                "views_28d": None,
-                "avg_view_duration": "",
+                "watch_hours": mm.get("watch_hours"),
+                "views_28d": mm.get("views_28d"),
+                "avg_view_duration": mm.get("avg_view_duration", ""),
+                "stay_rate": mm.get("stay_rate"),
+                "memo": f"CTR {mm['ctr']}" if mm.get("ctr") else "",
             }
 
             rt = os.environ.get(ch["analytics_token_env"], "").strip()
