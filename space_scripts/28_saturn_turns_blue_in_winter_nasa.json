@@ -1,0 +1,102 @@
+{
+  "video_meta": {
+    "id": "sp28_saturn_turns_blue_in_winter_nasa",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "冬の土星は「青色」に変わる！NASAが撮った衝撃の真実 #宇宙 #土星 #NASA",
+    "description": "NASAの探査機カッシーニが撮影した、季節の変わり目の「土星」と最大の衛星「タイタン」の実写写真！\nなぜ黄金色の土星が冬になると神秘的な「青色」へ変化するのか？そして地球の約7.5年も続く土星の冬と、刃物のように薄い土星の輪の秘密を45秒で解説します。\n\n【出典・参考文献】\n・NASA / JPL-Caltech / Space Science Institute（Cassini PIA14922 / PIA17176：土星の公転周期 約29.5年・1季節 約7.5年・地軸の傾き 約26.7度・冬季半球のレイリー散乱）\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #土星 #NASA #タイタン #宇宙雑学 #科学 #宇宙科学ラボ #Shorts",
+    "tags": [
+      "宇宙",
+      "土星",
+      "NASA",
+      "タイタン",
+      "宇宙雑学",
+      "科学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp28_01_hook",
+      "badge": "NASA公式の衝撃写真",
+      "narration": "冬の土星は、黄金色から「ある色」に変わる。しかも土星の冬は、地球の何ねん分だと思う？",
+      "telop": "冬の土星は「ある色」に変わる！\nしかも土星の冬は地球の何年分？",
+      "telop_style": "hook_red",
+      "top_label": "冬の土星は「青く」なる！？",
+      "visual_type": "hook_ice",
+      "image": "images/space/nasa_cassini_saturn_titan_blue.jpg",
+      "video": "videos/flow_spl04_jupiter_saturn.mp4"
+    },
+    {
+      "id": "sp28_02_nasa_photo",
+      "badge": "NASAカッシーニ実写",
+      "narration": "これがNASAの探査機カッシーニが撮影した本物の土星だ。よく見ると、冬が近づいた半球が神秘的な「青色」に染まっている。",
+      "telop": "NASA探査機カッシーニの実写！\n冬の半球が神秘的な「青色」に",
+      "highlight": "冬の土星は「青色」に！",
+      "telop_style": "impact_yellow",
+      "top_label": "冬の土星は「青く」なる！？",
+      "visual_type": "hook_ice",
+      "image": "images/space/nasa_cassini_saturn_titan_blue.jpg"
+    },
+    {
+      "id": "sp28_03_why_blue",
+      "badge": "なぜ青くなるのか？",
+      "narration": "理由は土星の巨大な輪が落とす影にある。冬になると太陽光が届かなくなり、普段土星を黄色く見せている霞が消える。その結果、地球の青空と同じ現象が起きて青く輝くんだ。",
+      "telop": "輪の影で黄色い霞（かすみ）が減少\n地球の青空と同じ原理で青く輝く！",
+      "highlight": "地球の青空と同じ原理！",
+      "telop_style": "normal",
+      "top_label": "冬の土星は「青く」なる！？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_saturn_nebula.jpg",
+      "video": "videos/flow_sp05_diamond_rain.mp4"
+    },
+    {
+      "id": "sp28_04_winter_length",
+      "badge": "土星の冬は7.5年！",
+      "narration": "しかも土星が太陽を1しゅうするのは約29.5ねん。つまり土星の「冬」は、地球の約7.5ねんも続くんだ。",
+      "telop": "土星の1年＝地球の約29.5年\nなんと「冬」だけで約7.5年！",
+      "highlight": "冬だけで約7.5年続く！",
+      "telop_style": "impact_yellow",
+      "top_label": "冬の土星は「青く」なる！？",
+      "visual_type": "hook_ice",
+      "image": "images/space/nasa_cassini_saturn_titan_blue.jpg"
+    },
+    {
+      "id": "sp28_05_titan_ring",
+      "badge": "手前の星と「細い線」",
+      "narration": "さらに手前に浮かぶ丸い星は最大の衛星「タイタン」。そして土星の輪がたった1ぽんの細い線に見えるのは、直径28まんキロもあるのに厚さがわずか数十メートルしかないからだ。",
+      "telop": "手前の丸い星は衛星「タイタン」\n直径28万kmの輪は厚さ数十m！",
+      "highlight": "輪の厚さはわずか数十m！",
+      "telop_style": "normal",
+      "top_label": "冬の土星は「青く」なる！？",
+      "visual_type": "hook_ice",
+      "image": "images/space/nasa_cassini_saturn_titan_blue.jpg"
+    },
+    {
+      "id": "sp28_06_outro",
+      "badge": "あなたはどっち派？",
+      "narration": "黄金の土星と青い土星、きみはどっちが好きかコメントで教えてくれ。だって、",
+      "telop": "黄金の土星 vs 青い土星\nどっちが好き？コメントで教えて👇",
+      "telop_style": "impact_yellow",
+      "top_label": "冬の土星は「青く」なる！？",
+      "visual_type": "outro_cta",
+      "image": "images/space/nasa_cassini_saturn_titan_blue.jpg",
+      "video": "videos/flow_spl04_jupiter_saturn.mp4"
+    }
+  ]
+}
