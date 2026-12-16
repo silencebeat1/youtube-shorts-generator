@@ -1,0 +1,28 @@
+name: Sync 4-Channel YouTube Stats to Sheet (07:00 & 20:00 JST)
+
+on:
+  schedule:
+    # 朝イチ 07:00 JST (22:00 UTC) と 夜 20:00 JST (11:00 UTC) の1日2回
+    - cron: "0 22 * * *"
+    - cron: "0 11 * * *"
+  workflow_dispatch:
+
+jobs:
+  sync-stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch YouTube stats & push to Google Sheets
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN_SPACE: ${{ secrets.YOUTUBE_REFRESH_TOKEN_SPACE }}
+          YOUTUBE_REFRESH_TOKEN_MERITOR: ${{ secrets.YOUTUBE_REFRESH_TOKEN_MERITOR }}
+          YOUTUBE_REFRESH_TOKEN_MYSTERY: ${{ secrets.YOUTUBE_REFRESH_TOKEN_MYSTERY }}
+          YOUTUBE_REFRESH_TOKEN_AI_LAB: ${{ secrets.YOUTUBE_REFRESH_TOKEN_AI_LAB }}
+          STATS_WEBAPP_URL: ${{ secrets.STATS_WEBAPP_URL }}
+        run: python3 log_channel_stats.py
