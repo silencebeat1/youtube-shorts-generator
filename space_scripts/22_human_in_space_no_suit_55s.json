@@ -23,12 +23,13 @@
     "speaker_id": 13,
     "speaker_name": "青山龍星",
     "style_name": "ノーマル",
-    "speedScale": 1.22,
+    "speedScale": 1.14,
     "pitchScale": 0.0,
     "intonationScale": 1.12,
     "prePhonemeLength": 0.05,
     "postPhonemeLength": 0.09,
-    "padding_sec": 0.1
+    "pauseLengthScale": 0.88,
+    "padding_sec": 0.15
   },
   "scenes": [
     {
