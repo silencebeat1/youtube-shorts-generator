@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
-4チャンネルのYouTube公開統計（登録者数・総再生数・動画本数）を
-各チャンネルの公開 /about ページから自動取得し、Googleスプレッドシート（GAS Webアプリ）へ送信する。
+4チャンネルのYouTube統計を自動取得し、Googleスプレッドシート（GAS Webアプリ）へ送信する。
+- 登録者数・総再生数・動画本数：公開 /about ページから取得（OAuth不要で常時動作）
+- 総再生時間(h)・平均視聴時間・28日視聴回数：YouTube Analytics API v2（yt-analytics.readonly）から自動取得
 """
 
 import datetime
@@ -20,22 +21,25 @@ CHANNELS = [
         "key": "space",
         "name": "宇宙・科学ラボ",
         "emoji": "🌌",
-        "start_date": "2026-12-06",
+        "start_date": "2026-12-07",
         "handle": "@宇宙科学ラボ-u1h",
+        "analytics_token_env": "YOUTUBE_ANALYTICS_TOKEN_SPACE",
     },
     {
         "key": "meritor",
         "name": "Meritor",
         "emoji": "🚗",
-        "start_date": "2026-11-25",
+        "start_date": "2026-11-26",
         "handle": "@Meritor-d5b",
+        "analytics_token_env": "YOUTUBE_ANALYTICS_TOKEN_MERITOR",
     },
     {
         "key": "mystery",
         "name": "1分ミステリー探偵局",
         "emoji": "🔍",
-        "start_date": "2026-11-28",
+        "start_date": "2026-11-29",
         "handle": "@1分ミステリー探偵局",
+        "analytics_token_env": "YOUTUBE_ANALYTICS_TOKEN_MYSTERY",
     },
     {
         "key": "ai_lab",
@@ -43,6 +47,7 @@ CHANNELS = [
         "emoji": "⚡",
         "start_date": "2026-12-02",
         "handle": "@1分AI速報ラボ",
+        "analytics_token_env": "YOUTUBE_ANALYTICS_TOKEN_AI_LAB",
     },
 ]
 
@@ -103,7 +108,6 @@ def fetch_public_channel_stats(handle: str) -> dict:
 
     found: dict[str, str] = {}
 
-    # 1. Try parsing ytInitialData JSON
     m = re.search(r"var ytInitialData\s*=\s*(\{.*?\});</script>", html, re.S)
     if m:
         try:
@@ -116,7 +120,6 @@ def fetch_public_channel_stats(handle: str) -> dict:
         except Exception:
             pass
 
-    # 2. Regex fallbacks directly on HTML for maximum resilience
     for key in ("subscriberCountText", "viewCountText", "videoCountText"):
         if key not in found:
             rm = re.search(rf'"{key}"\s*:\s*"([^"]+)"', html)
@@ -148,7 +151,77 @@ def fetch_public_channel_stats(handle: str) -> dict:
         "subscribers": subs,
         "views": views,
         "videos": videos,
-        "raw": found,
+    }
+
+
+def get_access_token(client_id: str, client_secret: str, refresh_token: str) -> str:
+    data = urllib.parse.urlencode(
+        {
+            "client_id": client_id,
+            "client_secret": client_secret,
+            "refresh_token": refresh_token,
+            "grant_type": "refresh_token",
+        }
+    ).encode("utf-8")
+    req = urllib.request.Request(
+        "https://oauth2.googleapis.com/token",
+        data=data,
+        headers={"Content-Type": "application/x-www-form-urlencoded"},
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return json.loads(resp.read().decode("utf-8"))["access_token"]
+
+
+def query_yt_analytics(access_token: str, start_date: str, end_date: str) -> dict:
+    params = urllib.parse.urlencode(
+        {
+            "ids": "channel==MINE",
+            "startDate": start_date,
+            "endDate": end_date,
+            "metrics": "views,estimatedMinutesWatched,averageViewDuration",
+        }
+    )
+    url = f"https://youtubeanalytics.googleapis.com/v2/reports?{params}"
+    req = urllib.request.Request(
+        url,
+        headers={"Authorization": f"Bearer {access_token}"},
+        method="GET",
+    )
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    rows = data.get("rows", [])
+    if not rows:
+        return {"views": 0, "watch_hours": 0.0, "avg_view_sec": 0}
+    row = rows[0]
+    views = int(row[0] or 0)
+    minutes = float(row[1] or 0.0)
+    avg_sec = int(round(float(row[2] or 0.0)))
+    return {
+        "views": views,
+        "watch_hours": round(minutes / 60.0, 1),
+        "avg_view_sec": avg_sec,
+    }
+
+
+def format_mmss(sec: int) -> str:
+    if sec <= 0:
+        return ""
+    m, s = divmod(int(sec), 60)
+    return f"{m}:{s:02d}"
+
+
+def fetch_analytics_stats(client_id: str, client_secret: str, refresh_token: str, start_date: str, today_str: str) -> dict:
+    token = get_access_token(client_id, client_secret, refresh_token)
+    today_dt = datetime.date.fromisoformat(today_str)
+    d28_str = (today_dt - datetime.timedelta(days=27)).isoformat()
+
+    total = query_yt_analytics(token, start_date, today_str)
+    last28 = query_yt_analytics(token, d28_str, today_str)
+    return {
+        "watch_hours": total["watch_hours"],
+        "views_28d": last28["views"],
+        "avg_view_duration": format_mmss(last28["avg_view_sec"] or total["avg_view_sec"]),
     }
 
 
@@ -166,6 +239,8 @@ def post_to_gas(webapp_url: str, payload: dict) -> str:
 
 def main() -> None:
     webapp_url = os.environ.get("STATS_WEBAPP_URL", "").strip()
+    client_id = os.environ.get("YOUTUBE_CLIENT_ID", "").strip()
+    client_secret = os.environ.get("YOUTUBE_CLIENT_SECRET", "").strip()
 
     now_jst = datetime.datetime.now(JST)
     slot = "朝" if now_jst.hour < 15 else "夜"
@@ -185,12 +260,30 @@ def main() -> None:
                 "subscribers": st["subscribers"],
                 "views": st["views"],
                 "videos": st["videos"],
+                "watch_hours": None,
+                "views_28d": None,
+                "avg_view_duration": "",
             }
+
+            rt = os.environ.get(ch["analytics_token_env"], "").strip()
+            if client_id and client_secret and rt:
+                try:
+                    an = fetch_analytics_stats(client_id, client_secret, rt, ch["start_date"], date_str)
+                    rec.update(an)
+                    print(
+                        f"[OK+AN] {ch['emoji']} {ch['name']}: "
+                        f"subs={st['subscribers']:,}, views={st['views']:,}, "
+                        f"28d={an['views_28d']:,}, hours={an['watch_hours']}h, avg={an['avg_view_duration']}"
+                    )
+                except Exception as ae:
+                    print(f"[WARN-AN] Analytics failed for {ch['name']}: {ae}", file=sys.stderr)
+            else:
+                print(
+                    f"[OK] {ch['emoji']} {ch['name']}: "
+                    f"subs={st['subscribers']:,}, views={st['views']:,}, videos={st['videos']}"
+                )
+
             records.append(rec)
-            print(
-                f"[OK] {ch['emoji']} {ch['name']}: "
-                f"subs={st['subscribers']:,}, views={st['views']:,}, videos={st['videos']}"
-            )
         except Exception as e:
             print(f"[WARN] Failed to fetch {ch['name']} ({ch['handle']}): {e}", file=sys.stderr)
 

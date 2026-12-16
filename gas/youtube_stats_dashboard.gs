@@ -146,7 +146,14 @@ function doPost(e) {
         const elapsed = calcElapsedDays_(cfg.start_date, dateStr);
         const stayRate = p && p.stay_rate !== null ? p.stay_rate : '';
         const swipeRate = p && p.swipe_rate !== null ? p.swipe_rate : '';
-        const watchHours = p && p.watch_hours !== null ? p.watch_hours : '';
+        const watchHours =
+          ch.watch_hours !== undefined && ch.watch_hours !== null
+            ? Number(ch.watch_hours)
+            : p && p.watch_hours !== null
+              ? p.watch_hours
+              : '';
+        const views28d = ch.views_28d !== undefined && ch.views_28d !== null ? Number(ch.views_28d) : '';
+        const avgViewDuration = ch.avg_view_duration ? String(ch.avg_view_duration) : '';
 
         logSheet.appendRow([
           recordedAt,
@@ -164,6 +171,8 @@ function doPost(e) {
           swipeRate,
           watchHours,
           '',
+          views28d,
+          avgViewDuration,
         ]);
       });
 
@@ -263,6 +272,8 @@ function getDashboardData() {
       swipe_rate: row[12] === '' ? null : Number(row[12]),
       watch_hours: row[13] === '' ? null : Number(row[13]),
       memo: String(row[14] || ''),
+      views_28d: row.length > 15 && row[15] !== '' ? Number(row[15]) : null,
+      avg_view_duration: row.length > 16 ? String(row[16] || '') : '',
     };
     if (!historyByKey[key]) historyByKey[key] = [];
     historyByKey[key].push(item);
@@ -284,6 +295,8 @@ function getDashboardData() {
       swipe_rate: null,
       watch_hours: null,
       memo: '',
+      views_28d: null,
+      avg_view_duration: '',
     };
     const hist = (historyByKey[key] || []).slice(-14);
     return {
