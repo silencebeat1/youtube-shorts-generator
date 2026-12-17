@@ -131,6 +131,7 @@ jobs:
       - name: Upload to Google Drive via GAS Web App (if configured)
         if: steps.pick.outputs.script_file != ''
         id: gas_upload
+        continue-on-error: true
         env:
           GAS_UPLOAD_URL: ${{ secrets.GAS_UPLOAD_URL }}
           GAS_UPLOAD_TOKEN: ${{ secrets.GAS_UPLOAD_TOKEN }}
