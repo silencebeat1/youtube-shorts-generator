@@ -40,6 +40,7 @@
     "scripts/34_downhill_brake_fade_danger.json",
     "scripts/35_gasoline_overfill_ng.json",
     "scripts/36_windshield_hot_water_crack.json",
-    "scripts/37_parked_turned_steering_wear.json"
+    "scripts/37_parked_turned_steering_wear.json",
+    "scripts/38_hydroplaning_physics_safety.json"
   ]
 }
