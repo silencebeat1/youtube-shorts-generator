@@ -1,0 +1,93 @@
+{
+  "video_meta": {
+    "id": "sp32_how_solar_system_was_born",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "太陽系が誕生した衝撃の瞬間！地球は太陽の「残りカス」だった #宇宙 #太陽系 #雑学",
+    "description": "46億年前、暗い宇宙に漂っていた巨大なガスと塵の雲から、どのようにして太陽と地球は生まれたのか？\n太陽が全物質の99.86%を独り占めし、残ったわずか0.14%の「残りカス」がぶつかり合って惑星が誕生した壮大なプロセスを45秒で体感します。\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #太陽系 #地球誕生 #太陽 #宇宙雑学 #科学 #宇宙科学ラボ #Shorts",
+    "tags": [
+      "宇宙",
+      "太陽系",
+      "地球誕生",
+      "太陽",
+      "宇宙雑学",
+      "科学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp32_01_hook",
+      "badge": "46億年前の太陽系誕生",
+      "narration": "46おく年前、ガスと塵の渦から太陽が99.86パーセントを独り占めした。じゃあ地球は何から生まれたと思う？",
+      "telop": "46億年前、太陽が99.86%を独り占め…\n地球は何から生まれたと思う？",
+      "telop_style": "hook_red",
+      "top_label": "太陽系はどう誕生した？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp32_solar_system_birth.mp4"
+    },
+    {
+      "id": "sp32_02_collapse",
+      "badge": "① ガスと塵の巨大な渦",
+      "narration": "始まりは宇宙に漂っていた巨大なガスと塵の雲。近くの星が大爆発した衝撃波をきっかけに、雲は自分の重力で中心へ潰れながら猛スピードで回転し始めた。",
+      "telop": "① 超新星爆発の衝撃でガス雲が収縮\n猛スピードで回転する円盤に！",
+      "highlight": "回転するガスと塵の円盤",
+      "telop_style": "normal",
+      "top_label": "太陽系はどう誕生した？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp32_solar_system_birth.mp4"
+    },
+    {
+      "id": "sp32_03_sun_ignite",
+      "badge": "② 中心で太陽が点火！",
+      "narration": "中心に集まったガスは超高温・超高圧になり、ついに核融合がスタート。こうして太陽系の重さの99.86パーセントを占める太陽が輝き出したんだ。",
+      "telop": "② 中心が超高温になり核融合が点火！\n全物質の99.86%が太陽になった",
+      "highlight": "99.86%が太陽に！",
+      "telop_style": "impact_yellow",
+      "top_label": "太陽系はどう誕生した？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp_solar_flare.mp4"
+    },
+    {
+      "id": "sp32_04_leftovers",
+      "badge": "③ たった0.14%の残りカス",
+      "narration": "そして太陽になれなかったわずか0.14パーセントの残りカスが、円盤の中で何億かいも衝突と合体を繰り返し、木星や土星、そして僕らの地球が誕生した。",
+      "telop": "③ 残ったたった0.14%の塵が合体！\n木星・土星・地球が次々と誕生",
+      "highlight": "地球は0.14%の残りカス！",
+      "telop_style": "impact_yellow",
+      "top_label": "太陽系はどう誕生した？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp07c_sun_planets.mp4"
+    },
+    {
+      "id": "sp32_05_outro",
+      "badge": "星のかけらから生まれた僕ら",
+      "narration": "星のかけらが集まって僕らが生まれたと思うとすごいよな。きみはどう感じるかコメントで教えてくれ。だって、",
+      "telop": "地球は太陽の0.14%の残りカスだった！\nどう感じたかコメントで教えて👇",
+      "telop_style": "impact_yellow",
+      "top_label": "太陽系はどう誕生した？",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp32_solar_system_birth.mp4"
+    }
+  ]
+}

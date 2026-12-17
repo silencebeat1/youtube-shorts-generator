@@ -1,0 +1,94 @@
+{
+  "video_meta": {
+    "id": "sp33_solar_system_galactic_year",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "太陽系が銀河を1周するのに何年かかる？前回ここにいた時、地球には… #宇宙 #天の川銀河 #雑学",
+    "description": "僕らの太陽系は今この瞬間も、時速約80万kmという猛スピードで天の川銀河の中心を公転しています！\n銀河を1周する「1銀河年」は何年かかるのか？前回いま同じ場所にいたとき地球に何がいたのか？そして地球の「銀河年齢」が何歳なのか45秒で解説します。\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #天の川銀河 #銀河年 #太陽系 #恐竜 #宇宙雑学 #科学 #宇宙科学ラボ #Shorts",
+    "tags": [
+      "宇宙",
+      "天の川銀河",
+      "銀河年",
+      "太陽系",
+      "恐竜",
+      "宇宙雑学",
+      "科学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp33_01_hook",
+      "badge": "太陽系の超高速ドライブ",
+      "narration": "僕らの太陽系は今この瞬間も時速80まんキロで爆走している。じゃあ天の川銀河を1しゅうするのに何ねんかかると思う？",
+      "telop": "太陽系は時速80万kmで爆走中！\n天の川銀河を1周するのに何年？",
+      "telop_style": "hook_red",
+      "top_label": "太陽系が銀河を1周する時間",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp33_galactic_year_orbit.mp4"
+    },
+    {
+      "id": "sp33_02_speed",
+      "badge": "① 秒速230kmの猛スピード",
+      "narration": "僕らは普段まったく感じないが、太陽系は秒速約230キロ、新幹線の2500ばい以上のスピードで天の川銀河の中心を回り続けている。",
+      "telop": "① 秒速約230km（時速80万km）！\n新幹線の2,500倍以上の超高速",
+      "highlight": "新幹線の2,500倍の速さ！",
+      "telop_style": "normal",
+      "top_label": "太陽系が銀河を1周する時間",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp33_galactic_year_orbit.mp4"
+    },
+    {
+      "id": "sp33_03_230m",
+      "badge": "② 1周なんと約2億3,000万年",
+      "narration": "それでも銀河があまりに広大すぎるため、たった1しゅうするのに約2おく3000まん年もかかる。これを天文学では「1銀河年」と呼ぶんだ。",
+      "telop": "② たった1周で約2億3,000万年！\nこれが宇宙のカレンダー「1銀河年」",
+      "highlight": "1周＝約2億3,000万年！",
+      "telop_style": "impact_yellow",
+      "top_label": "太陽系が銀河を1周する時間",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp04_galaxies.mp4"
+    },
+    {
+      "id": "sp33_04_dino_20",
+      "badge": "③ 前回ここにいた時は恐竜時代",
+      "narration": "つまり、前回太陽系がいまと同じ場所にいたとき、地球にはまだ初期の恐竜が誕生したばかり。しかも地球誕生から46おく年たった今でも、太陽系はまだ銀河をたった20しゅうしかしていないんだ。",
+      "telop": "前回ここにいた時は「恐竜誕生の時代」\n地球は銀河年齢でまだ「20歳」！",
+      "highlight": "地球は銀河年齢でまだ20歳！",
+      "telop_style": "impact_yellow",
+      "top_label": "太陽系が銀河を1周する時間",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp33_galactic_year_orbit.mp4"
+    },
+    {
+      "id": "sp33_05_outro",
+      "badge": "銀河年齢20歳のロマン",
+      "narration": "地球が銀河の旅でまだ20さいだと思うとロマンがあるよな。きみはどう思ったかコメントで教えてくれ。実は、",
+      "telop": "恐竜がいたのは銀河の1周前…\nどう思ったかコメントで教えて👇",
+      "telop_style": "impact_yellow",
+      "top_label": "太陽系が銀河を1周する時間",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp33_galactic_year_orbit.mp4"
+    }
+  ]
+}
