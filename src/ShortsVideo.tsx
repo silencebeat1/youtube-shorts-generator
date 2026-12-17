@@ -1187,17 +1187,17 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
           timeline.meta.series_header?.includes('宇宙') ||
             timeline.meta.series_header?.includes('科学') ||
             timeline.meta.id.startsWith('sp')
-            ? 'audio/bgm_space.wav'
+            ? 'audio/bgm_space.mp3'
             : timeline.meta.series_header?.includes('AI') || timeline.meta.id.startsWith('ai')
-              ? 'audio/bgm_ai_lab.wav'
-              : 'audio/bgm_meritor.wav'
+              ? 'audio/bgm_ai_lab.mp3'
+              : 'audio/bgm_meritor.mp3'
         )}
         loop
         volume={(f) =>
           interpolate(
             f,
             [0, 15, Math.max(16, totalFrames - 36), totalFrames],
-            [0, 0.14, 0.14, 0],
+            [0, 0.12, 0.12, 0],
             { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }
           )
         }

@@ -995,13 +995,13 @@ export const LongVideo: React.FC<Props> = ({ timeline }) => {
   return (
     <AbsoluteFill style={{ backgroundColor: '#060d1a', fontFamily: FONT_FAMILY }}>
       <Audio
-        src={staticFile(isSpace ? 'audio/bgm_space.wav' : 'audio/bgm_meritor.wav')}
+        src={staticFile(isSpace ? 'audio/bgm_space.mp3' : 'audio/bgm_meritor.mp3')}
         loop
         volume={(f) =>
           interpolate(
             f,
             [0, 20, Math.max(21, totalFrames - 45), totalFrames],
-            [0, 0.11, 0.11, 0],
+            [0, 0.10, 0.10, 0],
             { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }
           )
         }
