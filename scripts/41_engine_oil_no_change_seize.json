@@ -1,0 +1,87 @@
+{
+  "video_meta": {
+    "id": "sc41_engine_oil_no_change_seize",
+    "title": "エンジンオイルを交換しないと中で起きる地獄！修理費50万円超えの瞬間 #車 #メンテナンス #雑学",
+    "description": "「まだ普通に走れるから大丈夫」とエンジンオイル交換をサボると、エンジン内部では想像を絶する地獄が起きています！\n真っ黒なスラッジが油路を詰まらせ、金属同士が焼き付いて廃車になる恐怖の仕組みと正しい交換目安を1分で解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#エンジンオイル #オイル交換 #車メンテナンス #故障 #車雑学 #Meritor #Shorts",
+    "tags": [
+      "エンジンオイル",
+      "オイル交換",
+      "車メンテナンス",
+      "故障",
+      "車雑学",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.12,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "eo41_01_hook",
+      "badge": "オイル無交換の恐怖",
+      "narration": "エンジンオイルを交換せず走り続けると、わずか数千円の節約で修理費50まん円超えの地獄が待っています！",
+      "telop": "オイル交換をサボった結果…\nエンジン内部で起きる修理費50万円の地獄",
+      "highlight": "修理費50万円超えの地獄",
+      "visual_type": "hook_ice",
+      "image": "images/photo_dashboard_warmup_jp.jpg",
+      "video": "videos/flow_car41_engine_oil_sludge.mp4",
+      "title_card": {
+        "eyebrow": "🔧 絶対サボっちゃダメ！",
+        "line1": "オイル無交換の末路",
+        "line2": "エンジン焼き付きの瞬間",
+        "accent": "数千円の節約が50万円の損失に"
+      }
+    },
+    {
+      "id": "eo41_02_sludge",
+      "badge": "変化① 真っ黒なスラッジ化",
+      "narration": "オイルは高温の中で金属の削りカスや燃えカスを抱え込み続けます。放置するとヘドロのような「スラッジ」に変わり、狭いオイルの通り道を塞いでしまいます。",
+      "telop": "① 劣化したオイルがヘドロ（スラッジ）化\n狭いオイル通路を完全に詰まらせる！",
+      "highlight": "ヘドロ状のスラッジが詰まる",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_dashboard_warmup_jp.jpg",
+      "video": "videos/flow_car41_engine_oil_sludge.mp4"
+    },
+    {
+      "id": "eo41_03_seize",
+      "badge": "変化② 金属同士が直接摩擦",
+      "narration": "油膜が切れた瞬間、1ぷん間に何千かいも動くピストンと金属パーツが直接こすれ合い、強烈な摩擦熱で溶けてくっつく「焼き付き」が発生します。",
+      "telop": "② 油膜が切れて金属同士が直接摩擦！\n高熱で溶けて固まる「エンジン焼き付き」",
+      "highlight": "金属が溶けて「焼き付き」",
+      "visual_type": "cross_section_old",
+      "image": "images/photo_dashboard_warmup_jp.jpg",
+      "video": "videos/flow_car33_cooling_fan.mp4"
+    },
+    {
+      "id": "eo41_04_interval",
+      "badge": "正しい交換の目安",
+      "narration": "目安は走行5000キロまたは半年から1ねんに1かい。特に近所の買い物など短距離ばかり走る車はオイルが劣化しやすいため早めの交換が安心です。",
+      "telop": "目安は「5,000km または 半年〜1年」！\n短距離が多い車ほど早めの交換が必須",
+      "highlight": "5,000km または 半年〜1年",
+      "visual_type": "summer_pros",
+      "image": "images/photo_dashboard_warmup_jp.jpg",
+      "video": "videos/flow_car41_engine_oil_sludge.mp4"
+    },
+    {
+      "id": "eo41_05_outro",
+      "badge": "愛車を守る習慣",
+      "narration": "エンジンオイルは人間の血液と同じ。異音が出てからではもう手遅れです。実は、",
+      "telop": "異音が出てからではもう手遅れ！\n愛車のオイル交換時期をチェックしよう",
+      "visual_type": "outro_cta",
+      "image": "images/photo_dashboard_warmup_jp.jpg",
+      "video": "videos/flow_car41_engine_oil_sludge.mp4"
+    }
+  ]
+}

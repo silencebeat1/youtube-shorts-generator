@@ -1,0 +1,87 @@
+{
+  "video_meta": {
+    "id": "sc40_tire_standing_wave_burst",
+    "title": "高速道路でタイヤが突然バーストする恐怖の現象！「スタンディングウェーブ」の瞬間 #車 #タイヤ #安全運転",
+    "description": "高速道路を走っている最中にタイヤが突然破裂（バースト）する最大の原因「スタンディングウェーブ現象」！\n空気圧が低いまま高速走行するとタイヤが波打ち、わずか数分で発熱・破裂してしまう恐怖の仕組みを1分で解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#タイヤバースト #スタンディングウェーブ #空気圧 #高速道路 #安全運転 #車雑学 #Meritor #Shorts",
+    "tags": [
+      "タイヤバースト",
+      "スタンディングウェーブ",
+      "空気圧",
+      "高速道路",
+      "安全運転",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.12,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sw40_01_hook",
+      "badge": "高速バースト直前の瞬間",
+      "narration": "高速道路でタイヤが突然「波打ち始めて」数分で破裂する恐怖の現象、知っていますか？それが「スタンディングウェーブ現象」です。",
+      "telop": "高速でタイヤが波打って数分で破裂！\n恐怖の「スタンディングウェーブ現象」",
+      "highlight": "波打って数分で破裂！",
+      "visual_type": "hook_ice",
+      "image": "images/photo_black_ice_bridge_jp.jpg",
+      "video": "videos/flow_car40_standing_wave.mp4",
+      "title_card": {
+        "eyebrow": "⚠️ 高速道路の命取り",
+        "line1": "タイヤが波打って破裂",
+        "line2": "スタンディングウェーブ",
+        "accent": "原因はたった1つの見落とし！"
+      }
+    },
+    {
+      "id": "sw40_02_mechanism",
+      "badge": "なぜタイヤが波打つ？",
+      "narration": "原因は「空気圧不足」での高速走行。タイヤが潰れたまま超高速で回ると、元の丸い形に戻る前に次の回転が来てしまい、ゴムが波打つように激しく変形し続けます。",
+      "telop": "空気圧不足×高速回転で\nタイヤのゴムが戻らず波打ち続ける！",
+      "highlight": "原因は「空気圧不足」",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_black_ice_bridge_jp.jpg",
+      "video": "videos/flow_car40_standing_wave.mp4"
+    },
+    {
+      "id": "sw40_03_heat",
+      "badge": "内部温度が一気に急上昇",
+      "narration": "この異常な変形が1びょう間に何十かいも繰り返されると、タイヤ内部が強烈に発熱。ゴムと内部のワイヤーが剥がれ落ち、前触れなく一気にバーストします。",
+      "telop": "激しい変形でタイヤ内部が異常発熱！\n前触れなく一気にバーストする恐怖",
+      "highlight": "異常発熱で一気に破裂！",
+      "visual_type": "cross_section_old",
+      "image": "images/photo_black_ice_bridge_jp.jpg",
+      "video": "videos/flow_car38_hydroplaning.mp4"
+    },
+    {
+      "id": "sw40_04_prevent",
+      "badge": "防ぐ方法はたった1つ",
+      "narration": "特に冬は気温が下がるだけで空気圧が自然に低下します。高速に乗る前、月に1かいガソリンスタンドで空気圧を無料でチェックするだけで防げます。",
+      "telop": "冬は気温低下で空気圧が自然に減る！\n月1回の無料チェックが命を守る",
+      "highlight": "月1回の空気圧チェック",
+      "visual_type": "summer_pros",
+      "image": "images/photo_black_ice_bridge_jp.jpg",
+      "video": "videos/flow_car40_standing_wave.mp4"
+    },
+    {
+      "id": "sw40_05_outro",
+      "badge": "最後に確認！",
+      "narration": "あなたの車、最後に空気圧をチェックしたのはいつですか？もし忘れているなら、",
+      "telop": "最後に空気圧を測ったのはいつ？\n高速に乗る前に必ずチェックしよう！",
+      "visual_type": "outro_cta",
+      "image": "images/photo_black_ice_bridge_jp.jpg",
+      "video": "videos/flow_car40_standing_wave.mp4"
+    }
+  ]
+}

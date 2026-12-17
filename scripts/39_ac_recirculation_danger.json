@@ -1,0 +1,87 @@
+{
+  "video_meta": {
+    "id": "sc39_ac_recirculation_danger",
+    "title": "車のエアコン「内気循環」つけっぱなしの恐怖！眠気とガラス曇りの意外な原因 #車 #安全運転 #雑学",
+    "description": "冬や夏のドライブで、エアコンの「内気循環」をずっとONにしたまま走っていませんか？\n実はたった30分で車内の二酸化炭素濃度が急上昇し、強い眠気やフロントガラスの急な曇りを引き起こす危険な仕組みと正しい使い分けを1分で解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#内気循環 #外気導入 #車エアコン #安全運転 #車雑学 #Meritor #Shorts",
+    "tags": [
+      "内気循環",
+      "外気導入",
+      "車エアコン",
+      "安全運転",
+      "車雑学",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.12,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "ac39_01_hook",
+      "badge": "内気循環つけっぱなしの罠",
+      "narration": "エアコンの「内気循環」を30ぷんつけっぱなしにすると、車内の空気が危険レベルまで悪化するって知っていましたか？",
+      "telop": "エアコン「内気循環」30分で危険！？\n強い眠気とガラス曇りの本当の理由",
+      "highlight": "30分で車内が危険レベル",
+      "visual_type": "hook_ice",
+      "image": "images/photo_ac_defogger_jp.jpg",
+      "video": "videos/flow_car39_recirc_air_fog.mp4",
+      "title_card": {
+        "eyebrow": "🚗 知らなきゃ損する車雑学",
+        "line1": "内気循環ずっとONは",
+        "line2": "実は超キケン！？",
+        "accent": "眠気と曇りの意外な正体"
+      }
+    },
+    {
+      "id": "ac39_02_co2",
+      "badge": "原因① CO2が3倍以上に急増",
+      "narration": "1つめの危険は二酸化炭素。複数人で乗ったまま内気循環を続けると、わずか30ぷんほどで車内の二酸化炭素濃度が通常の3ばい以上に跳ね上がります。",
+      "telop": "① わずか30分でCO2が3倍以上！\n酸素不足で判断力と集中力が低下",
+      "highlight": "CO2が通常の3倍以上！",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_ac_defogger_jp.jpg",
+      "video": "videos/flow_car32_cabin_airflow.mp4"
+    },
+    {
+      "id": "ac39_03_fog",
+      "badge": "原因② ガラスが一気に曇る",
+      "narration": "2つめは湿気。人間の呼吸で出た水分が車内に閉じ込められ、冷たいフロントガラスに触れた瞬間に真っ白く曇って視界を奪います。",
+      "telop": "② 呼吸の湿気が逃げ場を失い\nフロントガラスが一気に真っ白に！",
+      "highlight": "視界を奪う急な曇り",
+      "visual_type": "summer_cons_rain",
+      "image": "images/photo_ac_defogger_jp.jpg",
+      "video": "videos/flow_car31_defrost_clear.mp4"
+    },
+    {
+      "id": "ac39_04_solution",
+      "badge": "正しい使い分けのコツ",
+      "narration": "基本は「外気導入」で走り、トンネル内や排ガスが気になる時、乗り始めの急速冷暖房のときだけ一時的に内気循環にするのがベストです。",
+      "telop": "基本は「外気導入」が正解！\n内気循環はトンネル・急速空調だけ",
+      "highlight": "基本は「外気導入」が正解",
+      "visual_type": "summer_pros",
+      "image": "images/photo_ac_defogger_jp.jpg",
+      "video": "videos/flow_car39_recirc_air_fog.mp4"
+    },
+    {
+      "id": "ac39_05_outro",
+      "badge": "今すぐチェック！",
+      "narration": "長距離ドライブで急に眠くなったら、まずエアコンのボタンを確認してみてください。実は、",
+      "telop": "運転中に眠くなったらまず確認！\nあなたの車は外気導入になってる？👇",
+      "visual_type": "outro_cta",
+      "image": "images/photo_ac_defogger_jp.jpg",
+      "video": "videos/flow_car39_recirc_air_fog.mp4"
+    }
+  ]
+}
