@@ -1181,15 +1181,23 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#060d1a', fontFamily: FONT_FAMILY }}>
-      {/* 著作権完全クリアの解説ドキュメンタリーBGM（声の邪魔をしない控えめ音量＋フェード） */}
+      {/* 著作権完全クリアのチャンネル別オリジナルテーマBGM（声の邪魔をしない控えめ音量＋フェード） */}
       <Audio
-        src={staticFile('audio/bgm_documentary.wav')}
+        src={staticFile(
+          timeline.meta.series_header?.includes('宇宙') ||
+            timeline.meta.series_header?.includes('科学') ||
+            timeline.meta.id.startsWith('sp')
+            ? 'audio/bgm_space.wav'
+            : timeline.meta.series_header?.includes('AI') || timeline.meta.id.startsWith('ai')
+              ? 'audio/bgm_ai_lab.wav'
+              : 'audio/bgm_meritor.wav'
+        )}
         loop
         volume={(f) =>
           interpolate(
             f,
             [0, 15, Math.max(16, totalFrames - 36), totalFrames],
-            [0, 0.13, 0.13, 0],
+            [0, 0.14, 0.14, 0],
             { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }
           )
         }

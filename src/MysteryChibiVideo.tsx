@@ -1095,7 +1095,7 @@ export const MysteryChibiVideo: React.FC<Props> = ({ timeline }) => {
   return (
     <AbsoluteFill style={{ backgroundColor: '#120a07', fontFamily: FONT_FAMILY, overflow: 'hidden' }}>
       {/* BGM */}
-      <Audio src={staticFile('audio/bgm_documentary.wav')} volume={0.14} loop />
+      <Audio src={staticFile('audio/bgm_mystery.wav')} volume={0.14} loop />
 
       {/* 各話専用の事件現場背景（video 指定時は 8秒ループ再生） */}
       {firstScene?.video ? (
