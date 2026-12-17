@@ -1,0 +1,93 @@
+{
+  "video_meta": {
+    "id": "sp30_bootes_void_darkest_place",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "星がほぼゼロ…宇宙で一番不気味な「巨大な暗黒の穴」 #宇宙 #ボイド #雑学",
+    "description": "直径3億3000万光年もの巨大な空間なのに、銀河がほとんど存在しない宇宙最恐の空白地帯「うしかい座ボイド」！\nもし僕らの天の川銀河がこの暗黒の穴の中心にあったら、人類はいつまで他の銀河の存在に気づけなかったのか？45秒で体感します。\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #ボイド #うしかい座ボイド #宇宙の謎 #宇宙雑学 #科学 #宇宙科学ラボ #Shorts",
+    "tags": [
+      "宇宙",
+      "ボイド",
+      "うしかい座ボイド",
+      "宇宙の謎",
+      "宇宙雑学",
+      "科学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp30_01_hook",
+      "badge": "宇宙最恐の空白地帯",
+      "narration": "直径3おく3000まん光年もあるのに、星がほとんど存在しない「宇宙の巨大な暗黒の穴」、知ってるか？",
+      "telop": "直径3億3,000万光年なのに星がほぼゼロ…\n宇宙で一番不気味な「暗黒の穴」",
+      "telop_style": "hook_red",
+      "top_label": "星が消えた巨大な暗黒の穴",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_blackhole.jpg",
+      "video": "videos/flow_sp30_cosmic_void.mp4"
+    },
+    {
+      "id": "sp30_02_bootes",
+      "badge": "うしかい座ボイド",
+      "narration": "その正体は地球から約7おく光年先にある「うしかい座ボイド」。本来ならこの広さの中に約2000個以上の銀河があるはずなのに、見つかったのはわずか60個だけだ。",
+      "telop": "本来なら銀河が2,000個以上ある広さ\nしかし見つかったのはわずか60個だけ！",
+      "highlight": "2,000個のはずが60個だけ！",
+      "telop_style": "impact_yellow",
+      "top_label": "星が消えた巨大な暗黒の穴",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_blackhole.jpg",
+      "video": "videos/flow_sp30_cosmic_void.mp4"
+    },
+    {
+      "id": "sp30_03_lonely",
+      "badge": "1960年代まで気づけなかった",
+      "narration": "もし僕らの天の川銀河がこのボイドの中心にあったら、隣の銀河が遠すぎて、人類は1960ねんだいになるまで「この宇宙に他の銀河があること」すら気づけなかったと言われている。",
+      "telop": "もし天の川銀河がその中心にあったら\n1960年代まで他の銀河に気づけなかった！",
+      "highlight": "孤独すぎる真っ暗な宇宙",
+      "telop_style": "normal",
+      "top_label": "星が消えた巨大な暗黒の穴",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_blackhole.jpg",
+      "video": "videos/flow_sp04_galaxies.mp4"
+    },
+    {
+      "id": "sp30_04_why",
+      "badge": "なぜ巨大な穴ができた？",
+      "narration": "なぜこんな巨大な空洞ができたのか。小さな空洞同士が石けんの泡のように合体した説が有力だが、あまりに異常な広さのため、今も天文学者たちを悩ませているんだ。",
+      "telop": "小さな空洞が泡のように合体した説が有力\nしかし完全な正体は今も謎のまま…",
+      "highlight": "完全な正体は今も謎",
+      "telop_style": "normal",
+      "top_label": "星が消えた巨大な暗黒の穴",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_blackhole.jpg",
+      "video": "videos/flow_sp03_blackhole.mp4"
+    },
+    {
+      "id": "sp30_05_outro",
+      "badge": "あなたはどう思う？",
+      "narration": "何億光年も何もない漆黒の空間、想像するだけでゾッとするよな。だって宇宙には、",
+      "telop": "星が1つもない漆黒の宇宙…\nあなたはどう思う？コメントで教えて👇",
+      "telop_style": "impact_yellow",
+      "top_label": "星が消えた巨大な暗黒の穴",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_blackhole.jpg",
+      "video": "videos/flow_sp30_cosmic_void.mp4"
+    }
+  ]
+}

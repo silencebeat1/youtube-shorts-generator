@@ -1,0 +1,93 @@
+{
+  "video_meta": {
+    "id": "sp29_if_jupiter_became_second_sun",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "もし木星が「第2の太陽」になったら？地球の空に起きる衝撃 #宇宙 #木星 #雑学",
+    "description": "太陽系最大の惑星「木星」は、実は太陽とほぼ同じ水素とヘリウムでできています。\nもし木星がそのまま輝き出して「第2の太陽」になったら、地球の夜や気候はどう変わるのか？そして木星が太陽になれなかった決定的な理由を45秒で解説します！\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #木星 #太陽 #もしもシリーズ #宇宙雑学 #科学 #宇宙科学ラボ #Shorts",
+    "tags": [
+      "宇宙",
+      "木星",
+      "太陽",
+      "もしもシリーズ",
+      "宇宙雑学",
+      "科学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp29_01_hook",
+      "badge": "太陽が2つになる世界",
+      "narration": "もし木星がそのまま「第2の太陽」になっていたら、地球の夜はどうなると思う？",
+      "telop": "もし木星が「第2の太陽」になったら\n地球の夜はどうなると思う？",
+      "telop_style": "hook_red",
+      "top_label": "木星が第2の太陽になったら？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp29_jupiter_second_sun.mp4"
+    },
+    {
+      "id": "sp29_02_failed_star",
+      "badge": "木星は太陽になり損ねた星",
+      "narration": "実は木星の成分は、太陽とほぼ同じ水素とヘリウムだ。ただ1つだけ足りなかったのが「重さ」。木星が核融合を起こして太陽のように輝くには、今の約80ばいの質量が必要なんだ。",
+      "telop": "木星は太陽と同じ成分でできている！\n足りなかったのは「あと80倍の重さ」",
+      "highlight": "あと80倍の重さで太陽に！",
+      "telop_style": "normal",
+      "top_label": "木星が第2の太陽になったら？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp12_jupiter_size.mp4"
+    },
+    {
+      "id": "sp29_03_sky",
+      "badge": "地球の空に2つの太陽",
+      "narration": "もし木星が小さな赤い太陽になっても、地球から約6おくキロ以上離れているため、地球が焼け焦げることはない。その代わり、満月の約100ばい明るい真っ赤な星が夜空に輝き続ける。",
+      "telop": "地球は焼け焦げないが…\n満月の100倍明るい赤い太陽が夜空に！",
+      "highlight": "満月の100倍の明るさ！",
+      "telop_style": "impact_yellow",
+      "top_label": "木星が第2の太陽になったら？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp29_jupiter_second_sun.mp4"
+    },
+    {
+      "id": "sp29_04_night_gone",
+      "badge": "真っ暗な夜が消える！？",
+      "narration": "すると1ねんのうち半分近く、地球から「真っ暗な夜」が消えてしまう。夜行性の動物や植物の体内時計は大きく狂い、星空を見上げる文化すら生まれなかったかもしれない。",
+      "telop": "1年の半分は「真っ暗な夜」が消滅！\n星空が見えない世界になっていたかも",
+      "highlight": "真っ暗な夜が消滅！",
+      "telop_style": "normal",
+      "top_label": "木星が第2の太陽になったら？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp07c_sun_planets.mp4"
+    },
+    {
+      "id": "sp29_05_outro",
+      "badge": "あなたはどっち派？",
+      "narration": "太陽が2つある空、一度は見てみたいよな。きみはどう思うかコメントで教えてくれ。だって、",
+      "telop": "太陽が2つある地球、見てみたい？\nあなたの考えをコメントで教えて👇",
+      "telop_style": "impact_yellow",
+      "top_label": "木星が第2の太陽になったら？",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp29_jupiter_second_sun.mp4"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "video_meta": {
+    "id": "sp31_unreachable_edge_of_universe",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "光の速さでも一生届かない「宇宙の果ての壁」の正体 #宇宙 #光速 #雑学",
+    "description": "宇宙には、たとえ光の速さで飛べる宇宙船を作ったとしても「絶対にたどり着けない見えない壁」が存在します！\n見えている銀河の94%以上がすでに手が届かない絶望の理由と、宇宙の膨張がもたらす遠い未来を45秒で解説します。\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #宇宙の果て #宇宙の膨張 #光速 #宇宙雑学 #科学 #宇宙科学ラボ #Shorts",
+    "tags": [
+      "宇宙",
+      "宇宙の果て",
+      "宇宙の膨張",
+      "光速",
+      "宇宙雑学",
+      "科学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp31_01_hook",
+      "badge": "宇宙の94%は一生届かない",
+      "narration": "今この瞬間、夜空に見えている銀河の「94パーセント以上」には、光の速さで飛んでも一生たどり着けないって知ってるか？",
+      "telop": "見えている銀河の94%以上には\n光の速さでも「一生たどり着けない」！？",
+      "telop_style": "hook_red",
+      "top_label": "一生届かない宇宙の壁",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp31_cosmic_horizon.mp4"
+    },
+    {
+      "id": "sp31_02_expansion",
+      "badge": "空間そのものが膨張している",
+      "narration": "理由は、宇宙の空間そのものが猛スピードで膨張し続けているからだ。遠くにある銀河ほど、まるでゴムを引き伸ばすように僕らから速く遠ざかっていく。",
+      "telop": "宇宙の空間そのものが加速膨張中！\n遠い銀河ほど猛スピードで遠ざかる",
+      "highlight": "空間そのものが加速膨張！",
+      "telop_style": "normal",
+      "top_label": "一生届かない宇宙の壁",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp31_cosmic_horizon.mp4"
+    },
+    {
+      "id": "sp31_03_horizon",
+      "badge": "160億光年の見えない壁",
+      "narration": "そして地球から約160おく光年を超えた先では、空間が広がるスピードがなんと「光の速さ」を超えてしまう。これを越えた銀河には、宇宙最速の光ですら二度と追いつけないんだ。",
+      "telop": "約160億光年先で膨張が「光速」を突破！\n光ですら二度と追いつけない見えない壁",
+      "highlight": "160億光年先で光速を突破！",
+      "telop_style": "impact_yellow",
+      "top_label": "一生届かない宇宙の壁",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp24_light_speed_slow.mp4"
+    },
+    {
+      "id": "sp31_04_future",
+      "badge": "遠い未来の真っ暗な夜空",
+      "narration": "さらに数兆年後には、遠くの銀河がすべてこの壁の向こうへ消え去り、未来の文明からは「この宇宙には自分たちの銀河しか存在しない」と見えるようになる。",
+      "telop": "遠い未来、他の銀河はすべて視界から消滅…\n今の時代は宇宙を見渡せる奇跡の瞬間！",
+      "highlight": "今が宇宙を見渡せる奇跡の時代",
+      "telop_style": "normal",
+      "top_label": "一生届かない宇宙の壁",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp30_cosmic_void.mp4"
+    },
+    {
+      "id": "sp31_05_outro",
+      "badge": "奇跡の時代に生きている",
+      "narration": "僕らが今こうして何兆個もの銀河を観測できること自体が、実は奇跡なんだよな。だって、",
+      "telop": "宇宙の94%はもう二度と届かない…\nどう感じたかコメントで教えて👇",
+      "telop_style": "impact_yellow",
+      "top_label": "一生届かない宇宙の壁",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp31_cosmic_horizon.mp4"
+    }
+  ]
+}
