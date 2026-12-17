@@ -282,8 +282,8 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#060d1a', fontFamily: FONT_FAMILY }}>
-      {/* 背景のぼかし環境レイヤー（video があれば Google Flow 等の MP4 をループ再生） */}
-      {scene.video && !hasRightPanel ? (
+      {/* 背景レイヤー（宇宙長尺 isSpace の場合は常に1920x1080フルスクリーンで迫力表示！） */}
+      {scene.video && (!hasRightPanel || isSpace) ? (
         <Loop
           durationInFrames={Math.max(
             1,
@@ -313,7 +313,7 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
               width: '100%',
               height: '100%',
               objectFit: 'cover',
-              filter: 'brightness(0.62)',
+              filter: isSpace ? 'brightness(0.68)' : 'brightness(0.62)',
               transform: `scale(${mediaZoom})`,
             }}
           />
@@ -325,10 +325,12 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
             width: '100%',
             height: '100%',
             objectFit: 'cover',
-            filter: hasRightPanel
-              ? 'brightness(0.22) blur(22px)'
-              : 'brightness(0.62)',
-            transform: `scale(${hasRightPanel ? 1.12 : zoom})`,
+            filter: isSpace
+              ? 'brightness(0.68)'
+              : hasRightPanel
+                ? 'brightness(0.22) blur(22px)'
+                : 'brightness(0.62)',
+            transform: `scale(${!isSpace && hasRightPanel ? 1.12 : zoom})`,
           }}
         />
       )}
@@ -337,26 +339,29 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
         style={{
           position: 'absolute',
           inset: 0,
-          background:
-            'linear-gradient(180deg, rgba(6,13,26,0.72) 0%, rgba(6,13,26,0.18) 22%, rgba(6,13,26,0.28) 72%, rgba(6,13,26,0.92) 100%)',
+          background: isSpace
+            ? 'linear-gradient(180deg, rgba(6,13,26,0.72) 0%, rgba(6,13,26,0.34) 24%, rgba(6,13,26,0.42) 72%, rgba(6,13,26,0.92) 100%)'
+            : 'linear-gradient(180deg, rgba(6,13,26,0.72) 0%, rgba(6,13,26,0.18) 22%, rgba(6,13,26,0.28) 72%, rgba(6,13,26,0.92) 100%)',
         }}
       />
 
-      {/* 2カラム・ドキュメンタリーステージ（左：写真/動画/3D断面、右：解説パネル） */}
+      {/* ドキュメンタリーステージ（宇宙長尺は全画面背景＋前面大型オーバーレイ、クルマ長尺は2カラム） */}
       {hasRightPanel ? (
         <div
           style={{
             position: 'absolute',
             top: 124,
-            left: 64,
-            right: 64,
-            bottom: 224,
+            left: isSpace ? 180 : 64,
+            right: isSpace ? 180 : 64,
+            bottom: 236,
             display: 'flex',
             gap: 44,
             alignItems: 'center',
+            justifyContent: isSpace ? 'center' : 'flex-start',
           }}
         >
-          {/* 左側ビジュアル枠 */}
+          {/* 左側ビジュアル枠（クルマ長尺など非宇宙チャンネルのみ表示） */}
+          {!isSpace && (
           <div
             style={{
               flex: '0 0 52%',
@@ -439,25 +444,29 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
               </div>
             )}
           </div>
+          )}
 
-          {/* 右側データ・解説パネル */}
+          {/* 右側（宇宙長尺時は全画面前面オーバーレイ）データ・解説パネル */}
           <div
             style={{
               flex: 1,
+              maxWidth: isSpace ? 1480 : undefined,
               height: '100%',
               display: 'flex',
               flexDirection: 'column',
               justifyContent: 'center',
-              gap: 20,
+              gap: isSpace ? 26 : 20,
             }}
           >
             {scene.hud && (
               <div
                 style={{
-                  padding: '32px 34px',
-                  borderRadius: 26,
-                  backgroundColor: 'rgba(15,23,42,0.92)',
+                  padding: isSpace ? '36px 44px' : '32px 34px',
+                  borderRadius: 28,
+                  backgroundColor: isSpace ? 'rgba(6,13,26,0.74)' : 'rgba(15,23,42,0.92)',
+                  backdropFilter: isSpace ? 'blur(10px)' : undefined,
                   border: `2px solid ${accent}`,
+                  boxShadow: isSpace ? '0 20px 60px rgba(0,0,0,0.65)' : undefined,
                 }}
               >
                 <div
@@ -468,10 +477,10 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
                     marginBottom: 18,
                   }}
                 >
-                  <span style={{ color: '#e2e8f0', fontSize: 32, fontWeight: 800 }}>
+                  <span style={{ color: '#f8fafc', fontSize: isSpace ? 42 : 32, fontWeight: 900 }}>
                     {isSpace ? scene.hud.label : `${scene.hud.label}｜ゴム硬度目安`}
                   </span>
-                  <span style={{ color: accent, fontSize: 54, fontWeight: 900 }}>
+                  <span style={{ color: accent, fontSize: isSpace ? 68 : 54, fontWeight: 900 }}>
                     {Math.round(
                       interpolate(enter, [0, 1], [isSpace ? 0 : 30, scene.hud.hardness])
                     )}
@@ -480,8 +489,8 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
                 <div
                   style={{
                     position: 'relative',
-                    height: 26,
-                    borderRadius: 13,
+                    height: isSpace ? 30 : 26,
+                    borderRadius: 15,
                     backgroundColor: 'rgba(255,255,255,0.14)',
                     overflow: 'hidden',
                   }}
@@ -519,8 +528,8 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
                 {isSpace ? (
                   <div
                     style={{
-                      marginTop: 18,
-                      fontSize: 26,
+                      marginTop: 20,
+                      fontSize: 36,
                       color: accent,
                       fontWeight: 900,
                       lineHeight: 1.45,
@@ -690,11 +699,11 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
                   gap: 18,
                 }}
               >
-                <div style={{ color: '#fbbf24', fontSize: 32, fontWeight: 900, textAlign: 'center' }}>
+                <div style={{ color: '#fbbf24', fontSize: isSpace ? 42 : 32, fontWeight: 900, textAlign: 'center' }}>
                   📊 {scene.chart.title}
                 </div>
                 {scene.chart.subtitle && (
-                  <div style={{ color: '#94a3b8', fontSize: 22, fontWeight: 700, textAlign: 'center', marginTop: -8 }}>
+                  <div style={{ color: '#cbd5e1', fontSize: isSpace ? 28 : 22, fontWeight: 700, textAlign: 'center', marginTop: -8 }}>
                     {scene.chart.subtitle}
                   </div>
                 )}
@@ -723,17 +732,17 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
                           gap: 12,
                         }}
                       >
-                        <span style={{ color: '#f8fafc', fontSize: 25, fontWeight: 800 }}>
+                        <span style={{ color: '#f8fafc', fontSize: isSpace ? 34 : 25, fontWeight: 800 }}>
                           {bar.label}
                         </span>
-                        <span style={{ color: barColor, fontSize: 28, fontWeight: 900, whiteSpace: 'nowrap' }}>
+                        <span style={{ color: barColor, fontSize: isSpace ? 38 : 28, fontWeight: 900, whiteSpace: 'nowrap' }}>
                           {bar.display}
                         </span>
                       </div>
                       <div
                         style={{
                           width: '100%',
-                          height: 24,
+                          height: isSpace ? 28 : 24,
                           borderRadius: 999,
                           backgroundColor: 'rgba(30,41,59,0.92)',
                           overflow: 'hidden',
@@ -756,7 +765,7 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
             )}
 
             {!scene.chart && scene.points && scene.points.length > 0 && (
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: isSpace ? 22 : 16 }}>
                 {scene.points.map((pt, i) => {
                   const pop = spring({
                     frame: frame - i * 8,
@@ -769,19 +778,21 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
                       style={{
                         display: 'flex',
                         alignItems: 'center',
-                        gap: 18,
-                        padding: '22px 26px',
-                        borderRadius: 20,
-                        backgroundColor: 'rgba(15,23,42,0.92)',
-                        borderLeft: `8px solid ${accent}`,
+                        gap: isSpace ? 22 : 18,
+                        padding: isSpace ? '28px 36px' : '22px 26px',
+                        borderRadius: 22,
+                        backgroundColor: isSpace ? 'rgba(6,13,26,0.74)' : 'rgba(15,23,42,0.92)',
+                        backdropFilter: isSpace ? 'blur(10px)' : undefined,
+                        borderLeft: `10px solid ${accent}`,
+                        boxShadow: isSpace ? '0 14px 40px rgba(0,0,0,0.55)' : undefined,
                         opacity: interpolate(pop, [0, 1], [0, 1]),
                         transform: `translateX(${interpolate(pop, [0, 1], [24, 0])}px)`,
                       }}
                     >
-                      <span style={{ color: accent, fontSize: 32, fontWeight: 900 }}>
+                      <span style={{ color: accent, fontSize: isSpace ? 42 : 32, fontWeight: 900 }}>
                         {isWarning ? '⚠' : '✔'}
                       </span>
-                      <span style={{ color: '#f8fafc', fontSize: 28, fontWeight: 700, lineHeight: 1.35 }}>
+                      <span style={{ color: '#f8fafc', fontSize: isSpace ? 40 : 28, fontWeight: isSpace ? 800 : 700, lineHeight: 1.35 }}>
                         {pt}
                       </span>
                     </div>

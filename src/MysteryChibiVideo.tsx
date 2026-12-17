@@ -779,8 +779,8 @@ const ForensicClueBoard: React.FC<{ scene: TimelineScene; accent?: string }> = (
           color: accent === '#ef4444' ? '#ffffff' : accent,
           border: `3px solid ${accent}`,
           borderRadius: 14,
-          padding: '8px 22px',
-          fontSize: 34,
+          padding: '10px 24px',
+          fontSize: 40,
           fontWeight: 900,
           letterSpacing: 1,
         }}
@@ -806,7 +806,7 @@ const ForensicClueBoard: React.FC<{ scene: TimelineScene; accent?: string }> = (
       )}
 
       {points.length > 0 && (
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
           {points.map((pt, idx) => {
             const ptPop = spring({
               frame: frame - 5 - idx * 8,
@@ -817,14 +817,14 @@ const ForensicClueBoard: React.FC<{ scene: TimelineScene; accent?: string }> = (
               <div
                 key={idx}
                 style={{
-                  backgroundColor: 'rgba(255, 255, 255, 0.10)',
+                  backgroundColor: 'rgba(15, 23, 42, 0.78)',
                   borderLeft: `8px solid ${accent}`,
-                  borderRadius: 12,
-                  padding: '13px 18px',
-                  fontSize: 36,
+                  borderRadius: 14,
+                  padding: '15px 20px',
+                  fontSize: 44,
                   fontWeight: 900,
                   color: '#f8fafc',
-                  lineHeight: 1.36,
+                  lineHeight: 1.34,
                   textWrap: 'balance',
                   opacity: interpolate(ptPop, [0, 0.4, 1], [0, 1, 1], {
                     extrapolateLeft: 'clamp',
@@ -1016,14 +1016,14 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
       {/* 音声リズム波形バー（シンキングタイム以外の会話中に表示） */}
       {stage !== 'countdown' && <VoiceWaveBar accent="#facc15" bottom={474} />}
 
-      {/* 下部セーフゾーン・枠なし極太フチくっきりテロップ */}
+      {/* 下部セーフゾーン・枠なし極太フチくっきりテロップ（スマホ45〜65歳+でも読みやすい特大サイズ） */}
       <div
         style={{
           position: 'absolute',
-          left: 36,
-          right: 136,
-          bottom: 510,
-          padding: '8px 12px',
+          left: 28,
+          right: 120,
+          bottom: 506,
+          padding: '8px 10px',
           zIndex: 30,
         }}
       >
@@ -1031,8 +1031,8 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
           const vLen = (s: string) =>
             Array.from(s).reduce((acc, ch) => acc + (/[\x20-\x7e]/.test(ch) ? 0.6 : 1), 0);
           const maxLen = Math.max(1, ...lines.map(vLen));
-          const autoSize = Math.min(44, Math.max(30, Math.floor(860 / maxLen)));
-          const keepSingle = maxLen <= 24;
+          const autoSize = Math.min(54, Math.max(38, Math.floor(940 / maxLen)));
+          const keepSingle = maxLen <= 20;
           return lines.map((line, i) => {
             const parts = hl && line.includes(hl) ? line.split(hl) : [line];
             return (
