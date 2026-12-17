@@ -27,6 +27,7 @@
     "ai_scripts/22_chatgpt_gemini_prompt_5step.json",
     "ai_scripts/23_ai_slide_presentation_1min.json",
     "ai_scripts/26_gemini_agent_free_rollout.json",
-    "ai_scripts/27_chatgpt_skydive_chat_work_merge.json"
+    "ai_scripts/27_chatgpt_skydive_chat_work_merge.json",
+    "ai_scripts/28_gpt63_astra_3x_limit.json"
   ]
 }
