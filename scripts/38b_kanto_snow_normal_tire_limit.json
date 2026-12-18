@@ -52,13 +52,13 @@
       "telop": "① 気温7℃以下でゴムがカチコチ！\n積雪で2〜3倍、凍結路で6〜8倍滑る",
       "highlight": "凍結路ではブレーキ距離6〜8倍！",
       "visual_type": "summer_cons_heat",
-      "image": "images/tire_cross_section_compare.jpg",
+      "image": "images/summer_vs_studless_compare.jpg",
       "video": "videos/flow_long04_thin_tire.mp4"
     },
     {
       "id": "sn38b_03_black_ice",
       "badge": "限界② 関東で一番怖い翌朝の凍結",
-      "narration": "特に関東の雪で危険なのが、日中に溶けた雪が夜に凍るブラックアイスバーンです。見た目はただの濡れた道路なのに、橋の上や日陰のわずかな坂道でも簡単にスリップします。",
+      "narration": "特に関東の雪で危険なのが、日中に溶けた雪が夜に凍るブラックアイスバーンです。見た目はただの濡れた道路なのに、橋のうえや日陰のわずかな坂道でも簡単にスリップします。",
       "telop": "② 関東で最悪の罠「翌朝の凍結」\n濡れた黒アスファルトに見えてツルツル！",
       "highlight": "橋の上・日陰・わずかな坂が超危険",
       "visual_type": "summer_cons_rain",
