@@ -1,0 +1,95 @@
+{
+  "video_meta": {
+    "id": "sc39c_japan_4_tire_makers_compare",
+    "title": "国産スタッドレス4大メーカー徹底比較！ブリヂストン・ヨコハマ・ダンロップ・トーヨーの特徴と価格差 #スタッドレス #タイヤ #車雑学",
+    "description": "雪の前にスタッドレスタイヤを選ぶとき「結局どこのメーカーが一番いいの？」と迷っていませんか？\n国内4大メーカー（ブリヂストン・ヨコハマ・ダンロップ・トーヨータイヤ）の決定的な技術の違いと、4本セットの価格帯目安を50秒でわかりやすく比較解説します！\n\n※価格帯は一般的な15インチクラス（195/65R15前後）の4本セット実売目安です。\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#スタッドレス #ブリヂストン #ヨコハマタイヤ #ダンロップ #トーヨータイヤ #雪道 #車雑学 #Meritor #Shorts",
+    "tags": [
+      "スタッドレス",
+      "ブリヂストン",
+      "ヨコハマタイヤ",
+      "ダンロップ",
+      "トーヨータイヤ",
+      "タイヤ比較",
+      "雪道",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.12,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "mk39c_01_hook",
+      "badge": "国産4大スタッドレス徹底比較",
+      "narration": "同じサイズのスタッドレスタイヤなのに、国内メーカーによって4本セットで3まんえん以上も価格が違う理由、知っていますか？",
+      "telop": "同じサイズで価格差3万円以上！？\n国産4大スタッドレスの決定的な違い",
+      "highlight": "価格差3万円以上の本当の理由",
+      "visual_type": "hook_ice",
+      "image": "images/tire_maker_red_bridgestone.jpg",
+      "video": "videos/flow_long06_studless_ice_grip.mp4",
+      "title_card": {
+        "eyebrow": "❄️ 雪の前に知っておくべき比較",
+        "line1": "国産4大スタッドレス",
+        "line2": "特徴と価格差まとめ",
+        "accent": "あなたに合う1本はどれ？"
+      }
+    },
+    {
+      "id": "mk39c_02_bridgestone",
+      "badge": "① ブリヂストン（ブリザック）",
+      "narration": "1社め、ブリヂストンのブリザック。独自の発泡ゴムで氷のうえの水膜を吸い取り、氷上ブレーキ性能は不動のトップクラス。価格は4本6〜8まんえん台と最高値ですが、安心感重視なら筆頭です。",
+      "telop": "🔴 ブリヂストン（ブリザック）\n氷上性能No.1の発泡ゴム！目安：約6〜8万円台",
+      "highlight": "氷上ブレーキ性能・不動のトップ",
+      "visual_type": "summer_cons_heat",
+      "image": "images/tire_maker_red_bridgestone.jpg"
+    },
+    {
+      "id": "mk39c_03_yokohama",
+      "badge": "② ヨコハマ（アイスガード）",
+      "narration": "2社め、ヨコハマのアイスガード。吸水ゴムとオレンジオイル配合でゴムの柔らかさが長持ちするのが強み。氷上性能と寿命のバランスが抜群で、目安は約5〜7まんえん台です。",
+      "telop": "🔵 ヨコハマ（アイスガード）\n氷上性能×柔らかさ長持ち！目安：約5〜7万円台",
+      "highlight": "氷上性能と長持ちの黄金バランス",
+      "visual_type": "summer_cons_rain",
+      "image": "images/tire_maker_blue_yokohama.jpg"
+    },
+    {
+      "id": "mk39c_04_dunlop",
+      "badge": "③ ダンロップ（ウィンターマックス）",
+      "narration": "3社め、ダンロップのウィンターマックス。耐摩耗性とロングライフに優れ、乾いたアスファルトを走る距離が多い関東エリアでも減りにくいのが魅力。目安は約4〜6まんえん台とコスパ優秀です。",
+      "telop": "🟡 ダンロップ（ウィンターマックス）\n長持ち＆乾燥路に強い！目安：約4〜6万円台",
+      "highlight": "関東の乾燥路でも減りにくい高コスパ",
+      "visual_type": "summer_pros",
+      "image": "images/tire_maker_yellow_dunlop.jpg"
+    },
+    {
+      "id": "mk39c_05_toyo",
+      "badge": "④ トーヨー（オブザーブ）",
+      "narration": "4社め、トーヨータイヤのオブザーブ。天然の鬼クルミの殻を砕いてゴムに配合し、氷を引っかく独自技術が特徴。4本3〜5まんえん台と圧倒的な手頃さで、年に数回の雪対策に大人気です。",
+      "telop": "💠 トーヨー（オブザーブ）\n鬼クルミ殻で氷を引っかく！目安：約3〜5万円台",
+      "highlight": "圧倒的コスパ＆年に数回の雪に最適",
+      "visual_type": "summer_pros",
+      "image": "images/tire_maker_cyan_toyo.jpg"
+    },
+    {
+      "id": "mk39c_06_outro",
+      "badge": "あなたはどのメーカー派？",
+      "narration": "雪国の安心感なら上位2社、関東のコスパ重視なら下位2社が鉄板です。というのも、",
+      "telop": "あなたのスタッドレスはどのメーカー？\nコメント欄で推しメーカーを教えて👇",
+      "visual_type": "outro_cta",
+      "image": "images/long/long_tire_shop_showroom_16x9.jpg",
+      "video": "videos/flow_long06_studless_ice_grip.mp4"
+    }
+  ]
+}
