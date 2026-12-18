@@ -1,0 +1,88 @@
+{
+  "video_meta": {
+    "id": "sc39b_studless_tire_life_check",
+    "title": "雪の前に3秒チェック！スタッドレスでも滑る「寿命タイヤ」の見分け方 #スタッドレス #雪道 #車雑学",
+    "description": "「スタッドレスタイヤを履いているから雪でも安心！」と思っていませんか？\n実は溝が残っていても、あるサインが出ているスタッドレスは冬タイヤとしての性能を失い、雪道や凍結路で簡単に滑ってしまいます。\n雪が降る前に3秒で確認できる「プラットフォーム」と「製造年週」の見方を1分で解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#スタッドレス #スタッドレス寿命 #プラットフォーム #雪道 #関東雪 #タイヤ交換 #Meritor #Shorts",
+    "tags": [
+      "スタッドレス",
+      "スタッドレス寿命",
+      "プラットフォーム",
+      "雪道",
+      "関東雪",
+      "タイヤ交換",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.1,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sn39b_01_hook",
+      "badge": "スタッドレスでも滑る罠",
+      "narration": "スタッドレスを履いているのに雪道で滑ってしまう車。その共通点は、たったいっかしょのチェック漏れなんです。",
+      "telop": "スタッドレスなのに雪で滑る！？\n原因は「たった1か所」のチェック漏れ",
+      "highlight": "溝があっても冬タイヤ失格！？",
+      "visual_type": "hook_ice",
+      "image": "images/photo_tire_tread_closeup.jpg",
+      "video": "videos/flow_short_snow_pov_b.mp4",
+      "title_card": {
+        "eyebrow": "❄️ 雪の前に3秒チェック！",
+        "line1": "そのスタッドレス",
+        "line2": "実はもう寿命かも！？",
+        "accent": "滑るタイヤの決定的な見分け方"
+      }
+    },
+    {
+      "id": "sn39b_02_platform",
+      "badge": "チェック① 50%摩耗のプラットフォーム",
+      "narration": "1つめはタイヤ側面の上向き矢印の延長にある「プラットフォーム」。新品から溝が50ぱーせんと減ってここが露出すると、法律上も冬タイヤとして使えなくなります。",
+      "telop": "① 側面の矢印「↑」の先をチェック！\n溝50%のプラットフォーム露出で冬タイヤ終了",
+      "highlight": "溝50%露出＝冬タイヤ失格！",
+      "visual_type": "summer_cons_heat",
+      "image": "images/tire_cross_section_compare.jpg",
+      "video": "videos/flow_short_downsize_intro.mp4"
+    },
+    {
+      "id": "sn39b_03_age",
+      "badge": "チェック② ゴムの硬化と4桁の数字",
+      "narration": "2つめは製造からの年数です。溝がたっぷり残っていても、ゴムは3〜5ねんで硬くなり氷をつかめなくなります。側面の4けたの数字で、下2けたが製造年なので必ず確認しましょう。",
+      "telop": "② ゴムは3〜5年で硬化して滑る！\n側面の「4桁の数字」下2桁＝製造年を確認",
+      "highlight": "3〜5年超えは氷上で激滑り！",
+      "visual_type": "summer_cons_rain",
+      "image": "images/photo_studless_vs_allseason_jp.jpg",
+      "video": "videos/flow_long03_blackice_intro.mp4"
+    },
+    {
+      "id": "sn39b_04_pressure_breakin",
+      "badge": "チェック③ 空気圧と新品の皮むき",
+      "narration": "さらに寒い日は空気圧が下がりやすく、新品タイヤは表面の膜を落とすために100〜200きろの慣らし走行が必要です。雪が降る前にガソリンスタンドで空気圧も整えておくと安心です。",
+      "telop": "③ 冬は空気圧が低下しやすい！\n新品は100〜200kmの慣らし走行が必須",
+      "highlight": "雪の前に空気圧チェックが必須",
+      "visual_type": "summer_pros",
+      "image": "images/photo_tire_pressure_gauge_jp.jpg",
+      "video": "videos/flow_short_snow_pov_b.mp4"
+    },
+    {
+      "id": "sn39b_05_outro",
+      "badge": "出かける前に3秒確認！",
+      "narration": "雪が降ってから慌てないように、今日のうちにタイヤ側面を見ておきましょう。というのも、",
+      "telop": "あなたのスタッドレスは何年目？\n雪対策できてるかコメントで教えて👇",
+      "visual_type": "outro_cta",
+      "image": "images/tire_hook_ice.jpg",
+      "video": "videos/flow_short_snow_pov_b.mp4"
+    }
+  ]
+}

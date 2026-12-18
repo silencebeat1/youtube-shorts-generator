@@ -1,0 +1,88 @@
+{
+  "video_meta": {
+    "id": "sc38b_kanto_snow_normal_tire_limit",
+    "title": "関東の雪予報！ノーマルタイヤは何cm積もると走れない？スタッドレスとの決定的な差 #雪道 #スタッドレス #関東雪",
+    "description": "関東でも雪マークが出る週末。「1〜2cmくらいならノーマルタイヤでも大丈夫」と思っていませんか？\n実は気温7℃以下から夏タイヤのゴムは急激に硬化し、わずかな積雪や翌朝の凍結路面で制動距離が数倍に伸びてしまいます。\n関東の雪で特に危険なポイントと、違反・反則金、安全な対策を1分で解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#関東雪 #雪道 #スタッドレス #ノーマルタイヤ #凍結路面 #安全運転 #Meritor #Shorts",
+    "tags": [
+      "関東雪",
+      "雪道",
+      "スタッドレス",
+      "ノーマルタイヤ",
+      "凍結路面",
+      "安全運転",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.1,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sn38b_01_hook",
+      "badge": "関東の雪予報・要注意！",
+      "narration": "雪がたった1せんち積もっただけで、ノーマルタイヤのブレーキ距離は乾いた路面の何ばいになるか、わかりますか？",
+      "telop": "たった1cmの積雪で危険！？\nノーマルタイヤの制動距離は何倍？",
+      "highlight": "たった1cmでブレーキが効かない",
+      "visual_type": "hook_ice",
+      "image": "images/photo_winter_icy_road.jpg",
+      "video": "videos/flow_short_snow_pov_a.mp4",
+      "title_card": {
+        "eyebrow": "❄️ 関東の雪予報・緊急チェック",
+        "line1": "ノーマルタイヤは何cmで",
+        "line2": "完全にアウト！？",
+        "accent": "1〜2cmでも大事故になる理由"
+      }
+    },
+    {
+      "id": "sn38b_02_temp_limit",
+      "badge": "限界① 気温7℃以下でゴムが硬化",
+      "narration": "実は夏タイヤのゴムは、気温が7どを下回った時点でプラスチックのように硬くなり始めます。わずか1〜2せんちの雪でもブレーキ距離は2〜3ばい、凍った路面では6〜8ばいまで伸びてしまいます。",
+      "telop": "① 気温7℃以下でゴムがカチコチ！\n積雪で2〜3倍、凍結路で6〜8倍滑る",
+      "highlight": "凍結路ではブレーキ距離6〜8倍！",
+      "visual_type": "summer_cons_heat",
+      "image": "images/tire_cross_section_compare.jpg",
+      "video": "videos/flow_long04_thin_tire.mp4"
+    },
+    {
+      "id": "sn38b_03_black_ice",
+      "badge": "限界② 関東で一番怖い翌朝の凍結",
+      "narration": "特に関東の雪で危険なのが、日中に溶けた雪が夜に凍るブラックアイスバーンです。見た目はただの濡れた道路なのに、橋の上や日陰のわずかな坂道でも簡単にスリップします。",
+      "telop": "② 関東で最悪の罠「翌朝の凍結」\n濡れた黒アスファルトに見えてツルツル！",
+      "highlight": "橋の上・日陰・わずかな坂が超危険",
+      "visual_type": "summer_cons_rain",
+      "image": "images/photo_black_ice_bridge_jp.jpg",
+      "video": "videos/flow_long03_blackice_bridge.mp4"
+    },
+    {
+      "id": "sn38b_04_law_and_action",
+      "badge": "違反＆反則金にも要注意",
+      "narration": "さらに積雪や凍結した道路をノーマルタイヤで走ると、滑り止め措置義務違反となり普通車で反則金6,000えん。スタッドレスかチェーンがない場合は、無理に車を出さないのが一番安全です。",
+      "telop": "ノーマル走行は違反（普通車6,000円）\n装備がなければ「車に乗らない」が正解！",
+      "highlight": "滑り止めなし走行は反則金6,000円",
+      "visual_type": "summer_pros",
+      "image": "images/photo_snow_chain_jp.jpg",
+      "video": "videos/flow_short23_chain.mp4"
+    },
+    {
+      "id": "sn38b_05_outro",
+      "badge": "雪の前に必ず備えよう！",
+      "narration": "週末から週明けの雪予報、あなたの車はもう準備できていますか？というのも、",
+      "telop": "関東の雪、あなたはスタッドレス派？\nそれとも乗らない派？コメントで教えて👇",
+      "visual_type": "outro_cta",
+      "image": "images/tire_safe_drive.jpg",
+      "video": "videos/flow_short_snow_pov_a.mp4"
+    }
+  ]
+}
