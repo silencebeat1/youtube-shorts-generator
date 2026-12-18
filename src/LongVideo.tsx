@@ -245,8 +245,9 @@ const LongThumbnail16x9: React.FC<{ timeline: TimelineData }> = ({ timeline }) =
 
 const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
   scene,
-  isSpace = false,
+  isSpace: isSpaceProp = false,
 }) => {
+  const isSpace = isSpaceProp || scene.id.startsWith('lg07_');
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 

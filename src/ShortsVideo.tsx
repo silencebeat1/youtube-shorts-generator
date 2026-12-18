@@ -278,7 +278,7 @@ const ThumbnailCover: React.FC<{
                 borderRadius: 12,
                 backgroundColor: 'rgba(8, 145, 178, 0.95)',
                 color: '#ffffff',
-                fontSize: 30,
+                fontSize: 38,
                 fontWeight: 900,
               }}
             >
@@ -1017,7 +1017,7 @@ const TelopOverlay: React.FC<{
             position: 'absolute',
             top: 135,
             left: 52,
-            padding: '12px 26px',
+            padding: '14px 30px',
             borderRadius: 14,
             backgroundColor: 'rgba(15, 23, 42, 0.88)',
             border: '2px solid rgba(56, 189, 248, 0.75)',
@@ -1066,7 +1066,7 @@ const TelopOverlay: React.FC<{
             const visualLen = (s: string) =>
               Array.from(s).reduce((acc, ch) => acc + (/[\x20-\x7e]/.test(ch) ? 0.6 : 1), 0);
             const maxLen = Math.max(1, ...lines.map(visualLen));
-            const autoFontSize = Math.min(46, Math.max(26, Math.floor(780 / maxLen)));
+            const autoFontSize = Math.min(58, Math.max(32, Math.floor(860 / maxLen)));
             const keepSingleLine = maxLen <= 25;
             return lines.map((line, idx) => {
               const linePop =
