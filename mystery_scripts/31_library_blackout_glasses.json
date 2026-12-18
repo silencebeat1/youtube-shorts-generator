@@ -51,7 +51,8 @@
         "line1": "停電の夜の読者",
         "line2": "暗闇が暴いた嘘",
         "accent": "5秒で矛盾に気づけるか？"
-      }
+      },
+      "video": "videos/flow_my31_dark_study_book.mp4"
     },
     {
       "id": "m31_clue",
@@ -67,7 +68,8 @@
         "① 吹雪の夜で窓からの明かりもゼロ、室内も完全停電",
         "② 机に本はあるが、ろうそく・ランタン・懐中電灯が一切ない",
         "③ スマホのバッテリーも0%でライトすら点かない状態だった"
-      ]
+      ],
+      "video": "videos/flow_my31_dark_study_book.mp4"
     },
     {
       "id": "m31_countdown",
@@ -81,7 +83,8 @@
       "pose": "cool_point",
       "stage": "countdown",
       "burst_text": "嘘を見抜け！",
-      "sub_text": "答えはコメント欄へ！"
+      "sub_text": "答えはコメント欄へ！",
+      "video": "videos/flow_my31_dark_study_book.mp4"
     },
     {
       "id": "m31_reveal",
@@ -99,7 +102,8 @@
         "完全停電＋ろうそく・懐中電灯なし＋スマホ電池切れで光源ゼロ",
         "開かれた本は停電前に置いて偽装工作しただけの小道具",
         "停電の暗闇に紛れて書斎へ向かったのは秘書自身だった！"
-      ]
+      ],
+      "video": "videos/flow_my31_dark_study_book.mp4"
     },
     {
       "id": "m31_solved",
@@ -112,7 +116,8 @@
       "pose": "cool_solved",
       "stage": "solved",
       "burst_text": "事件解決！",
-      "sub_text": "次回も5秒で見抜けるか挑戦してくれ！"
+      "sub_text": "次回も5秒で見抜けるか挑戦してくれ！",
+      "video": "videos/flow_my31_dark_study_book.mp4"
     }
   ]
 }

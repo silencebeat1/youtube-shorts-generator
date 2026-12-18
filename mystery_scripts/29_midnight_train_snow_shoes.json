@@ -39,7 +39,7 @@
       "highlight": "玄関を見た瞬間に1秒で断定",
       "visual_type": "hook_ice",
       "image": "images/mystery/bg_midnight_train.jpg",
-      "video": "videos/flow_my_snow_study.mp4",
+      "video": "videos/flow_my29_wet_shoes_umbrella.mp4",
       "pose": "cool_explain",
       "stage": "clue_board",
       "points": [
@@ -68,7 +68,8 @@
         "① 男の主張通り夜8時に帰宅したなら、外はまだ晴れていたはず",
         "② 玄関の革靴はびっしょり濡れていて泥がついていた",
         "③ さらに傘から今まさに水滴がポタポタ垂れていた"
-      ]
+      ],
+      "video": "videos/flow_my29_wet_shoes_umbrella.mp4"
     },
     {
       "id": "m29_countdown",
@@ -82,7 +83,8 @@
       "pose": "cool_point",
       "stage": "countdown",
       "burst_text": "嘘を見抜け！",
-      "sub_text": "答えはコメント欄へ！"
+      "sub_text": "答えはコメント欄へ！",
+      "video": "videos/flow_my29_wet_shoes_umbrella.mp4"
     },
     {
       "id": "m29_reveal",
@@ -100,7 +102,8 @@
         "夜8時時点では雪も雨も降っておらず傘は不要だった",
         "3時間以上前に帰宅したのに傘から水滴が垂れることはあり得ない",
         "犯行後に急いで帰宅した男の完全な作り話だった！"
-      ]
+      ],
+      "video": "videos/flow_my29_wet_shoes_umbrella.mp4"
     },
     {
       "id": "m29_solved",
@@ -113,7 +116,8 @@
       "pose": "cool_solved",
       "stage": "solved",
       "burst_text": "事件解決！",
-      "sub_text": "次回も5秒で見抜けるか挑戦してくれ！"
+      "sub_text": "次回も5秒で見抜けるか挑戦してくれ！",
+      "video": "videos/flow_my29_wet_shoes_umbrella.mp4"
     }
   ]
 }

@@ -51,7 +51,8 @@
         "line1": "極寒の地下駐車場",
         "line2": "車は嘘をつかない",
         "accent": "2つの異変に5秒で気づけるか？"
-      }
+      },
+      "video": "videos/flow_my30_cold_garage_car.mp4"
     },
     {
       "id": "m30_clue",
@@ -67,7 +68,8 @@
         "① 昨日から停めていたなら外気温と同じ氷点下のはず",
         "② 実際はボンネットが温かく、金属が冷えるカチカチ音もしていた",
         "③ さらにタイヤハウスに今まさに溶けかけた雪が詰まっていた"
-      ]
+      ],
+      "video": "videos/flow_my30_cold_garage_car.mp4"
     },
     {
       "id": "m30_countdown",
@@ -81,7 +83,8 @@
       "pose": "cool_point",
       "stage": "countdown",
       "burst_text": "嘘を見抜け！",
-      "sub_text": "答えはコメント欄へ！"
+      "sub_text": "答えはコメント欄へ！",
+      "video": "videos/flow_my30_cold_garage_car.mp4"
     },
     {
       "id": "m30_reveal",
@@ -99,7 +102,8 @@
         "氷点下の駐車場でエンジンの余熱が残るのは走行直後だけ",
         "屋根のない屋外を走ったからこそタイヤに新しい雪が詰まっていた",
         "現場から逃走したばかりの男の完全な嘘だった！"
-      ]
+      ],
+      "video": "videos/flow_my30_cold_garage_car.mp4"
     },
     {
       "id": "m30_solved",
@@ -112,7 +116,8 @@
       "pose": "cool_solved",
       "stage": "solved",
       "burst_text": "事件解決！",
-      "sub_text": "次回も5秒で見抜けるか挑戦してくれ！"
+      "sub_text": "次回も5秒で見抜けるか挑戦してくれ！",
+      "video": "videos/flow_my30_cold_garage_car.mp4"
     }
   ]
 }
