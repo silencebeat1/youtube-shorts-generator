@@ -1,0 +1,119 @@
+{
+  "video_meta": {
+    "id": "mystery_file29_midnight_train_snow_shoes",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "最終電車と雪の日の矛盾",
+    "title": "【本格推理】「3時間前からずっと家にいた」容疑者の完璧なアリバイを1秒で崩した玄関の異変とは？ #推理 #ミステリー #クイズ",
+    "description": "【1分ミステリー File.29：最終電車と雪の日の矛盾】\n大雪が降り始めた夜11時すぎ、駅前の路地で事件が起きた。\n疑われた男は「夜8時に帰宅してから一歩も外に出ていない！」と主張。\nしかし玄関先を見た探偵は、男の嘘をわずか1秒で暴き出した！\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #本格ミステリー #謎解き #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": [
+      "1分ミステリー",
+      "推理",
+      "本格ミステリー",
+      "謎解き",
+      "クイズ",
+      "1分ミステリー探偵局",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m29_hook",
+      "badge": "File.29 大雪の夜の完全アリバイ",
+      "narration": "本格ミステリー！雪が降り始めた夜11じすぎに事件が発生。男は「夜8じからずっと家にいた」と主張したが、私は玄関を見た瞬間に男が犯人だと1びょうで断定した。",
+      "telop": "「夜8時からずっと家にいた」\n男の完璧なアリバイを1秒で崩した玄関の異変とは！？",
+      "highlight": "玄関を見た瞬間に1秒で断定",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_midnight_train.jpg",
+      "video": "videos/flow_my_snow_study.mp4",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "雪が降り始めたのは「夜10時ごろ」から",
+        "男は「夜8時に帰宅して一歩も出ていない」と証言",
+        "だが探偵は玄関の“あるもの”を見て嘘を即座に見抜いた！"
+      ],
+      "title_card": {
+        "eyebrow": "❄️ 本格推理！ File.29",
+        "line1": "大雪の夜の嘘",
+        "line2": "玄関が暴いた真実",
+        "accent": "5秒で矛盾に気づけるか？"
+      }
+    },
+    {
+      "id": "m29_clue",
+      "badge": "玄関の靴とコートの違和感",
+      "narration": "よく見てくれ。この夜、雪が降り始めたのは夜10じごろだった。男は「8じには帰宅してそのまま部屋で寝ていた」と言う。しかし玄関に置かれた男の革靴の底はびっしょり濡れていて、靴箱のうえの傘からはまだ冷たい水滴がポタポタと垂れていたのである。さあ、5びょうで考えてみてくれ。",
+      "telop": "① 雪が降り始めたのは夜10時ごろ\n② 男の革靴の底がびっしょり濡れ、傘からまだ水滴が垂れていた！",
+      "highlight": "夜10時に降った雪＆濡れた傘と靴",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_mansion_entrance.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 男の主張通り夜8時に帰宅したなら、外はまだ晴れていたはず",
+        "② 玄関の革靴はびっしょり濡れていて泥がついていた",
+        "③ さらに傘から今まさに水滴がポタポタ垂れていた"
+      ]
+    },
+    {
+      "id": "m29_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "夜8時に帰宅したはずの男の玄関に隠された矛盾は？\nわかったらコメント欄へ書いてくれ！",
+      "highlight": "玄関に隠された矛盾",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_mansion_entrance.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "嘘を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m29_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。雪が降り始めたのは夜10じ。もし本当に8じに帰宅していたなら、靴も傘も乾いているはずだ！にもかかわらず靴と傘が今も濡れて水滴が垂れているのは、10じ以降の雪の中を外出し、事件の直前に帰宅した動かぬ証拠なのだ！",
+      "telop": "8時帰宅なら外は晴れだったはず！\n今も靴と傘が濡れている＝雪の10時以降に外出した動かぬ証拠！",
+      "highlight": "10時以降の雪の中を歩いた証拠",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_mansion_entrance.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人確定！",
+      "sub_text": "降り始め時刻×濡れた傘の矛盾で完全論破！",
+      "points": [
+        "夜8時時点では雪も雨も降っておらず傘は不要だった",
+        "3時間以上前に帰宅したのに傘から水滴が垂れることはあり得ない",
+        "犯行後に急いで帰宅した男の完全な作り話だった！"
+      ]
+    },
+    {
+      "id": "m29_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5びょう以内に見抜けただろうか。次回の事件もお見逃しなく。高評価とチャンネル登録で待っていてくれ。",
+      "telop": "事件解決！5秒以内に見抜けたらコメントで教えてくれ！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "事件解決",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_midnight_train.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回も5秒で見抜けるか挑戦してくれ！"
+    }
+  ]
+}

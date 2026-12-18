@@ -1,0 +1,118 @@
+{
+  "video_meta": {
+    "id": "mystery_file31_library_blackout_glasses",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "停電の書斎・暗闇のアリバイ",
+    "title": "【本格推理】「停電中ずっと部屋で本を読んでいた」秘書のアリバイを1秒で崩した矛盾とは？ #推理 #ミステリー #クイズ",
+    "description": "【1分ミステリー File.31：停電の書斎・暗闇のアリバイ】\n大雪で街全体が停電した夜、屋敷の書斎で主人が襲われた。\n容疑者の秘書は「停電していた30分間、自室でずっと小説を読んでいた」と主張。\nしかし秘書の部屋を見た探偵は、わずか1秒で嘘を見抜いた！\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #本格ミステリー #謎解き #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": [
+      "1分ミステリー",
+      "推理",
+      "本格ミステリー",
+      "謎解き",
+      "クイズ",
+      "1分ミステリー探偵局",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m31_hook",
+      "badge": "File.31 停電の屋敷の密室事件",
+      "narration": "本格ミステリー！大雪で停電した夜、屋敷で主人が襲われた。秘書は「停電中の30ぷんかん、自室でずっと紙の本を読んでいた」と証言したが、私は部屋を見て1びょうで秘書が犯人だと断定した。",
+      "telop": "「停電中の30分間、自室でずっと本を読んでいた」\n秘書のアリバイを1秒で崩した部屋の矛盾とは！？",
+      "highlight": "部屋を見た瞬間に1秒で断定",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_library_night.jpg",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "大雪で屋敷全体が30分間、完全な停電になっていた",
+        "秘書は「自室でずっと紙の小説を読んでいた」と証言",
+        "だが探偵は秘書の部屋を見て嘘を即座に見抜いた！"
+      ],
+      "title_card": {
+        "eyebrow": "🕯️ 本格推理！ File.31",
+        "line1": "停電の夜の読者",
+        "line2": "暗闇が暴いた嘘",
+        "accent": "5秒で矛盾に気づけるか？"
+      }
+    },
+    {
+      "id": "m31_clue",
+      "badge": "秘書の机の上の違和感",
+      "narration": "よく見てくれ。窓の外は吹雪で月明かりすらゼロ。秘書の机のうえには確かに分厚い紙の本が開かれていた。しかし部屋にはろうそくも懐中電灯も1つも無く、スマートフォンの電池も完全に切れていたのである。さあ、5びょうで考えてみてくれ。",
+      "telop": "① 外は吹雪で明かりゼロ、部屋は完全な停電\n② 机に本はあるが、ろうそくも懐中電灯も無くスマホも電池切れ！",
+      "highlight": "明かりが1つも無い部屋",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_blackout_apt.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 吹雪の夜で窓からの明かりもゼロ、室内も完全停電",
+        "② 机に本はあるが、ろうそく・ランタン・懐中電灯が一切ない",
+        "③ スマホのバッテリーも0%でライトすら点かない状態だった"
+      ]
+    },
+    {
+      "id": "m31_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "停電中の部屋に隠された決定的な矛盾に気づいたか？\nわかったらコメント欄へ書いてくれ！",
+      "highlight": "決定的な矛盾",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_blackout_apt.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "嘘を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m31_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。停電して明かりが1つも無い真っ暗な部屋の中で、どうやって紙の本を読むことができるだろうか！照明器具もスマホのライトも使えない以上、停電中に本を読んでいたという証言そのものが真っ赤な嘘だったのだ！",
+      "telop": "明かりが1つも無い真っ暗闇で紙の本は読めない！\n停電中に読書していたというアリバイは真っ赤な嘘だった！",
+      "highlight": "真っ暗闇で紙の本は読めない！",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_library_night.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人確定！",
+      "sub_text": "光源ゼロ×紙の本の単純明快な矛盾！",
+      "points": [
+        "完全停電＋ろうそく・懐中電灯なし＋スマホ電池切れで光源ゼロ",
+        "開かれた本は停電前に置いて偽装工作しただけの小道具",
+        "停電の暗闇に紛れて書斎へ向かったのは秘書自身だった！"
+      ]
+    },
+    {
+      "id": "m31_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5びょう以内に見抜けただろうか。次回の事件もお見逃しなく。高評価とチャンネル登録で待っていてくれ。",
+      "telop": "事件解決！5秒以内に見抜けたらコメントで教えてくれ！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "事件解決",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_library_night.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回も5秒で見抜けるか挑戦してくれ！"
+    }
+  ]
+}

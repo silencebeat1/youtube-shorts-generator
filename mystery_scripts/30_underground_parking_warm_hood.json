@@ -1,0 +1,118 @@
+{
+  "video_meta": {
+    "id": "mystery_file30_underground_parking_warm_hood",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "極寒の地下駐車場・エンジン音の罠",
+    "title": "【本格推理】「車は昨日から1回も動かしていない」容疑者の嘘を1秒で暴いたボンネットの秘密とは？ #推理 #ミステリー #クイズ",
+    "description": "【1分ミステリー File.30：極寒の地下駐車場・エンジン音の罠】\n氷点下の深夜、地下駐車場の奥でひき逃げ事件の容疑車両が見つかった。\n持ち主の男は「この車は昨日から一度も乗っていない！」と主張。\nしかし車に近づいた探偵は、わずか1秒で男の嘘を暴き出した！\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット\nVOICEVOX:青山龍星\n\n#1分ミステリー #推理 #本格ミステリー #謎解き #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": [
+      "1分ミステリー",
+      "推理",
+      "本格ミステリー",
+      "謎解き",
+      "クイズ",
+      "1分ミステリー探偵局",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m30_hook",
+      "badge": "File.30 地下駐車場のアリバイ崩し",
+      "narration": "本格ミステリー！雪の降る深夜、ひき逃げ事件の現場近くで怪しい車が見つかった。持ち主は「昨日からいっかいも動かしていない」と主張したが、私は車を見て1びょうで嘘だと見抜いた。",
+      "telop": "「車は昨日から1回も動かしていない」\n持ち主の嘘を1秒で暴いた“車の異変”とは！？",
+      "highlight": "車を見た瞬間に1秒で嘘を暴いた",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_underground_parking.jpg",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "氷点下の深夜、地下駐車場で容疑車両を発見",
+        "持ち主は「昨日から一度もエンジンをかけていない」と証言",
+        "だが探偵はボンネットとタイヤを見て嘘を即座に看破した！"
+      ],
+      "title_card": {
+        "eyebrow": "🚗 本格推理！ File.30",
+        "line1": "極寒の地下駐車場",
+        "line2": "車は嘘をつかない",
+        "accent": "2つの異変に5秒で気づけるか？"
+      }
+    },
+    {
+      "id": "m30_clue",
+      "badge": "ボンネットとマフラーの観察",
+      "narration": "よく見てくれ。駐車場の気温は氷点下で、周りの車はすべて冷え切っていた。しかし男の車のボンネットに手をかざすとほんのり温かく、タイヤの溝には溶けかけた新しい雪がびっしり挟まっていたのだ。さらに、屋根のうえだけは周囲の車と違って雪が1ミリも積もっていなかった。さあ、5びょうで考えてみてくれ。",
+      "telop": "① 氷点下なのにボンネットがほんのり温かい\n② タイヤに新しい雪が挟まり、マフラーから白い湯気がわずかに残っていた！",
+      "highlight": "温かいボンネット＆タイヤの雪",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_underground_parking.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 昨日から停めていたなら外気温と同じ氷点下のはず",
+        "② 実際はボンネットが温かく、金属が冷えるカチカチ音もしていた",
+        "③ さらにタイヤハウスに今まさに溶けかけた雪が詰まっていた"
+      ]
+    },
+    {
+      "id": "m30_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "昨日から動かしていないはずの車に残された証拠とは？\nわかったらコメント欄へ書いてくれ！",
+      "highlight": "車に残された決定的な証拠",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_underground_parking.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "嘘を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m30_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。昨日から停めていたならエンジンは完全に冷え切り、地下駐車場でタイヤに雪が詰まることもない。ボンネットが温かく、タイヤに溶けかけの雪がついていたのは、さっきまで雪道を走ってこの駐車場に逃げ込んだ決定的な証拠なのだ！",
+      "telop": "昨日から停車していたら氷点下で冷え切っているはず！\n温かさ＋タイヤの雪＝直前まで雪道を走って逃げ込んだ証拠！",
+      "highlight": "直前まで雪道を走った動かぬ証拠",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_underground_parking.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人確定！",
+      "sub_text": "エンジンの余熱×タイヤの雪で完全論破！",
+      "points": [
+        "氷点下の駐車場でエンジンの余熱が残るのは走行直後だけ",
+        "屋根のない屋外を走ったからこそタイヤに新しい雪が詰まっていた",
+        "現場から逃走したばかりの男の完全な嘘だった！"
+      ]
+    },
+    {
+      "id": "m30_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5びょう以内に見抜けただろうか。次回の事件もお見逃しなく。高評価とチャンネル登録で待っていてくれ。",
+      "telop": "事件解決！5秒以内に見抜けたらコメントで教えてくれ！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "事件解決",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_underground_parking.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回も5秒で見抜けるか挑戦してくれ！"
+    }
+  ]
+}
