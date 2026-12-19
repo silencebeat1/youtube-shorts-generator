@@ -1,0 +1,95 @@
+{
+  "video_meta": {
+    "id": "ai32_gemini_helium_third_cost",
+    "series_header": "1分AI速報ラボ",
+    "viral_mode": true,
+    "title": "Google新AI「Gemini Helium」爆誕 | 最上位級スコアを3分の1の価格で無料展開！ #Gemini #Google #AI速報",
+    "description": "12月18日、Googleが高速・高効率の新モデル「Gemini Helium」を発表！\n独立ベンチマークでClaude Opus 5.5と並ぶ55点を叩き出しながら、1タスクあたりのコストは3分の1以下。しかもGeminiアプリでは無料ユーザーにも順次提供されます。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#Gemini #GeminiHelium #GoogleAI #AI速報 #生成AI #1分AI速報ラボ #Shorts",
+    "tags": [
+      "Gemini",
+      "GeminiHelium",
+      "GoogleAI",
+      "AI速報",
+      "生成AI",
+      "1分AI速報ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "ai32_01_hook",
+      "badge": "超速報・12/18発表！",
+      "narration": "グーグルが昨日発表した新モデル「ジェミニ ヘリウム」が、業界の常識をひっくり返しました！なんと最上位クラスと同等の頭脳なのに、コストが3ぶんの1以下なんです。",
+      "telop": "Google新AI「Gemini Helium」\n最上位と同性能でコスト3分の1以下！",
+      "highlight": "コスト3分の1以下！",
+      "telop_style": "hook_red",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai32_gemini_helium.mp4",
+      "title_card": {
+        "eyebrow": "⚡ 12/18 超速報！",
+        "line1": "Gemini Helium爆誕",
+        "line2": "最上位級がコスト1/3",
+        "accent": "無料ユーザーにも順次展開！"
+      }
+    },
+    {
+      "id": "ai32_02_score",
+      "badge": "驚異のベンチマーク",
+      "narration": "独立評価機関の知能テストで、クロード オーパス 5.5と完全に並ぶ55てんを獲得。それでいて1タスクあたりの費用は12どる超えに対して、わずか3.8どるという圧倒的コスパです。",
+      "telop": "Claude Opus 5.5と並ぶ55点！\n費用は$12.22 → わずか$3.80",
+      "highlight": "わずか$3.80",
+      "telop_style": "impact_yellow",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai32_gemini_helium.mp4"
+    },
+    {
+      "id": "ai32_03_agents",
+      "badge": "並列エージェント特化",
+      "narration": "設計コンセプトは「大量の並列作業」。難しい計画をジェミニ ネオンが立て、リサーチや実装を何体ものヘリウムが一斉にこなす使い方が想定されています。",
+      "telop": "並列サブエージェントに特化！\n100万トークン対応で大量作業を爆速処理",
+      "highlight": "並列サブエージェントに特化！",
+      "telop_style": "normal",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai32_gemini_helium.mp4"
+    },
+    {
+      "id": "ai32_04_free",
+      "badge": "無料ユーザーにも展開",
+      "narration": "しかもジェミニアプリでは無料プランを含む全員に順次展開され、ギットハブ コパイロットにも即追加済み。今すぐ試せるのが嬉しすぎます。",
+      "telop": "Geminiアプリ無料枠でも順次提供！\nGitHub Copilotにも即日対応",
+      "highlight": "無料枠でも順次提供！",
+      "telop_style": "impact_yellow",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai32_gemini_helium.mp4"
+    },
+    {
+      "id": "ai32_05_outro",
+      "badge": "あなたはどれを使う？",
+      "narration": "来年は「速くて安いAIを何体も同時に動かす時代」になりそうです。というのも、",
+      "telop": "Gemini・ChatGPT・Claude\nいま一番使ってるAIをコメントで教えて👇",
+      "highlight": "一番使ってるAI",
+      "telop_style": "normal",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai32_gemini_helium.mp4"
+    }
+  ]
+}

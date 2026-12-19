@@ -1,0 +1,95 @@
+{
+  "video_meta": {
+    "id": "ai33_claude_sheets_free_rollout",
+    "series_header": "1分AI速報ラボ",
+    "viral_mode": true,
+    "title": "Excel終了！？「Claude Sheets」無料プラン全員に開放！チャットで表計算・数式・試算まで自動生成 #Claude #AI速報 #仕事術",
+    "description": "12月17日、Anthropicが「Claude Sheets」を無料（Free）プラン含む全プランへ順次提供開始！\nチャットで頼むだけで、数式・タブ・ピボットテーブル・条件試算スライダー付きのスプレッドシートを自動作成＆共同編集できます。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#Claude #ClaudeSheets #Excel #仕事術 #AI速報 #1分AI速報ラボ #Shorts",
+    "tags": [
+      "Claude",
+      "ClaudeSheets",
+      "Excel",
+      "仕事術",
+      "AI速報",
+      "1分AI速報ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "ai33_01_hook",
+      "badge": "仕事術革命・12/17発表！",
+      "narration": "エクセル関数を覚える時代がついに終わるかもしれません！アンソロピックが「クロード シーツ」を無料プラン含む全員に開放しました。",
+      "telop": "「Claude Sheets」無料プランに開放！\nチャットだけで数式付き表計算を自動生成",
+      "highlight": "無料プランに開放！",
+      "telop_style": "hook_red",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai33_claude_sheets.mp4",
+      "title_card": {
+        "eyebrow": "📊 12/17 仕事術ニュース",
+        "line1": "Claude Sheets無料開放",
+        "line2": "会話で表計算が完成",
+        "accent": "数式・ピボット・試算まで全自動！"
+      }
+    },
+    {
+      "id": "ai33_02_what",
+      "badge": "何ができるの？",
+      "narration": "チャットで「来年の予算管理表を作って」と頼むだけで、複数タブと複雑な数式が組まれたスプレッドシートをその場で自動生成してくれます。",
+      "telop": "チャットで頼むだけで\nタブ＆数式付き管理表を即生成！",
+      "highlight": "タブ＆数式付き管理表",
+      "telop_style": "normal",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai33_claude_sheets.mp4"
+    },
+    {
+      "id": "ai33_03_slider",
+      "badge": "神機能：スライダー試算",
+      "narration": "さらに今回の一般提供で、ピボットテーブルやフィルター表示、条件を動かして瞬時にシミュレーションできるスライダー機能まで追加されました。",
+      "telop": "ピボットテーブル＆条件試算スライダー搭載！\n外部データもワンクリック更新",
+      "highlight": "条件試算スライダー搭載！",
+      "telop_style": "impact_yellow",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai33_claude_sheets.mp4"
+    },
+    {
+      "id": "ai33_04_share",
+      "badge": "別ファイル不要で共有",
+      "narration": "表計算ソフトを別に立ち上げなくても、会話の流れのままチームと共同編集できるのが革命的。家計簿や副業の収支管理にもそのまま使えます。",
+      "telop": "別ソフト不要でそのまま共同編集！\n家計簿・副業の収支管理にも最強",
+      "highlight": "別ソフト不要",
+      "telop_style": "normal",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai33_claude_sheets.mp4"
+    },
+    {
+      "id": "ai33_05_outro",
+      "badge": "あなたは使ってみる？",
+      "narration": "関数で悩む時間がゼロになるなら、試さない理由はありません。というのも、",
+      "telop": "ExcelとClaude Sheets\n仕事で使ってみたい？コメントで教えて👇",
+      "highlight": "使ってみたい？",
+      "telop_style": "normal",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai33_claude_sheets.mp4"
+    }
+  ]
+}

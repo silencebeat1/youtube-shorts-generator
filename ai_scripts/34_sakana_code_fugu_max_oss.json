@@ -1,0 +1,95 @@
+{
+  "video_meta": {
+    "id": "ai34_sakana_code_fugu_max_oss",
+    "series_header": "1分AI速報ラボ",
+    "viral_mode": true,
+    "title": "日本発Sakana AIが快挙！「Sakana Code」無料公開＆障害時に別AIへ自動切替する新技術 #SakanaAI #AI速報 #生成AI",
+    "description": "12月15日、東京発のAI企業Sakana AIがオープンソースのコーディングエージェント「Sakana Code」と、障害時に応答途中でも別モデルへ自動切替する「Fugu Max v2」を公開！\n2027年1月末まで数量限定で10ドル分のクレジットも配布中です。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#SakanaAI #SakanaCode #FuguMax #日本AI #AI速報 #1分AI速報ラボ #Shorts",
+    "tags": [
+      "SakanaAI",
+      "SakanaCode",
+      "FuguMax",
+      "日本AI",
+      "AI速報",
+      "1分AI速報ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "ai34_01_hook",
+      "badge": "日本発AIの大ニュース！",
+      "narration": "AIが障害で止まった瞬間、応答の途中でも別のAIへ自動切り替えして作業を止めない！日本発のサカナAIがすごい技術を無料公開しました。",
+      "telop": "日本発Sakana AIが快挙！\n障害時も止まらない新AIを無料公開",
+      "highlight": "障害時も止まらない新AI",
+      "telop_style": "hook_red",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai34_sakana_code.mp4",
+      "title_card": {
+        "eyebrow": "🐟 日本発AIの大ニュース",
+        "line1": "Sakana Code公開",
+        "line2": "止まらないAI自動切替",
+        "accent": "オープンソース＆無料枠配布中！"
+      }
+    },
+    {
+      "id": "ai34_02_sakana_code",
+      "badge": "Sakana Codeとは？",
+      "narration": "公開された「サカナ コード」は、プログラム作成だけでなく文書やスプレッドシートを扱い、出典つきのレポートやグラフまで自動で作れるエージェントです。",
+      "telop": "コード＋文書＋グラフ作成に対応！\nApache 2.0でオープンソース公開",
+      "highlight": "オープンソース公開",
+      "telop_style": "normal",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai34_sakana_code.mp4"
+    },
+    {
+      "id": "ai34_03_fugu",
+      "badge": "新技術：Fugu Max v2",
+      "narration": "さらに目玉が「フグ マックス ブイツー」。作業ごとに最適な複数モデルへ自動で振り分け、1社が障害で落ちても別のAIが即座に引き継ぎます。",
+      "telop": "複数AIへ自動で最適振り分け！\n1社が落ちても応答途中で別AIに即切替",
+      "highlight": "応答途中で別AIに即切替",
+      "telop_style": "impact_yellow",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai34_sakana_code.mp4"
+    },
+    {
+      "id": "ai34_04_credit",
+      "badge": "期間限定クレジット配布",
+      "narration": "来年1がつ末までは数量限定で10どる分の無料クレジットも配布中。日本発の企業が世界のAI基盤で存在感を見せつけています。",
+      "telop": "1月末まで数量限定で$10クレジット配布！\n日本発AIが世界標準に挑む",
+      "highlight": "$10クレジット配布！",
+      "telop_style": "impact_yellow",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai34_sakana_code.mp4"
+    },
+    {
+      "id": "ai34_05_outro",
+      "badge": "日本発AIに期待！",
+      "narration": "1つのAIに依存しない時代がいよいよ本格化しそうです。というのも、",
+      "telop": "日本発Sakana AIの挑戦、応援したい？\n感想をコメント欄で教えてね👇",
+      "highlight": "応援したい？",
+      "telop_style": "normal",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai34_sakana_code.mp4"
+    }
+  ]
+}
