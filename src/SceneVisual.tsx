@@ -718,6 +718,7 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader, viralMode = 
 
   const isSquareDiagram =
     !scene.chart &&
+    !scene.video &&
     (scene.visual_type === 'cross_section_new' ||
       scene.visual_type === 'cross_section_old' ||
       scene.visual_type === 'summer_pros' ||
@@ -748,7 +749,12 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader, viralMode = 
       {/* 背景ビジュアル（video が指定されていれば Google Flow 等の MP4 を8秒ループ再生） */}
       {!isSquareDiagram ? (
         scene.video ? (
-          <Loop durationInFrames={Math.max(1, Math.round(fps * 8))}>
+          <Loop
+            durationInFrames={Math.max(
+              1,
+              Math.round(fps * (scene.video.includes('flow_car39b_') ? 9.5 : 8))
+            )}
+          >
             <OffthreadVideo
               src={staticFile(scene.video)}
               muted
@@ -756,8 +762,8 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader, viralMode = 
                 width: '100%',
                 height: '100%',
                 objectFit: 'cover',
-                transform: `scale(${zoom})`,
-                filter: bgFilter,
+                transform: scene.video.includes('flow_car39b_') ? 'none' : `scale(${zoom})`,
+                filter: scene.video.includes('flow_car39b_') ? 'brightness(0.95)' : bgFilter,
               }}
             />
           </Loop>
