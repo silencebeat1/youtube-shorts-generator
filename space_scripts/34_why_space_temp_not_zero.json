@@ -1,0 +1,93 @@
+{
+  "video_meta": {
+    "id": "sp34_why_space_temp_not_zero",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "なぜ宇宙の最低温度を「0℃」にしなかった？マイナス273℃の本当の理由 #宇宙 #科学 #雑学",
+    "description": "「宇宙の最低温度を0℃にして、そこからプラスだけで数えればよかったのに！」――そんな素朴な疑問、実は科学の歴史と宇宙のビッグバンにつながる深い答えがあります。\n絶対零度（0K＝-273.15℃）と私たちが使う「℃」の違い、そして今の宇宙が実は0Kではなく「2.7K」である驚きの理由をわかりやすく解説します。\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #絶対零度 #ケルビン #科学 #ビッグバン #宇宙雑学 #宇宙科学ラボ #Shorts",
+    "tags": [
+      "宇宙",
+      "絶対零度",
+      "ケルビン",
+      "科学",
+      "ビッグバン",
+      "宇宙雑学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp34_01_hook",
+      "badge": "温度の素朴なギモン",
+      "narration": "宇宙の最低温度であるマイナス273どを「0ど」にすれば、マイナスなんて要らなかったと思わないか？",
+      "telop": "最低温度の「-273℃」を0℃にすれば\nマイナスなんて要らなかったのに！？",
+      "telop_style": "hook_red",
+      "top_label": "なぜ宇宙の温度を0℃にしなかった？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp23_hot_cold_space.mp4"
+    },
+    {
+      "id": "sp34_02_celsius",
+      "badge": "① 実は「水」が基準だった",
+      "narration": "普段使っている「ど」は、1742ねんに「水が凍る温度を0ど、沸騰する温度を100ど」と決めたもの。当時はまだ宇宙の最低温度なんて誰も知らなかったんだ。",
+      "telop": "① 「℃」は1742年に水基準で決定！\n当時は温度の下限すら知られていなかった",
+      "highlight": "水が凍る＝0℃、沸騰＝100℃",
+      "telop_style": "normal",
+      "top_label": "なぜ宇宙の温度を0℃にしなかった？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp23_hot_cold_space.mp4"
+    },
+    {
+      "id": "sp34_03_kelvin",
+      "badge": "② 最低温度＝0の単位は実在する！",
+      "narration": "実はその後、原子の動きが止まる限界・マイナス273.15どを「0」にしてプラスだけで数える単位「けるびん」がちゃんと作られた。科学の世界ではこちらが主役だ。",
+      "telop": "② 最低温度＝0の単位「K（ケルビン）」が存在！\n0K＝-273.15℃（すべてプラス表記）",
+      "highlight": "0K＝-273.15℃（絶対零度）",
+      "telop_style": "impact_yellow",
+      "top_label": "なぜ宇宙の温度を0℃にしなかった？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp23_hot_cold_space.mp4"
+    },
+    {
+      "id": "sp34_04_bigbang",
+      "badge": "③ 衝撃：今の宇宙は0Kじゃない！",
+      "narration": "しかも今の宇宙は0けるびんではなく、実は「2.7けるびん」、約マイナス270どある。138おく年前のビッグバンの残り火が、今も宇宙全体をうっすら温めているからなんだ。",
+      "telop": "③ 今の宇宙は0Kではなく「2.7K」！\n138億年前のビッグバンの残り火がある",
+      "highlight": "ビッグバンの残り火で2.7K！",
+      "telop_style": "impact_yellow",
+      "top_label": "なぜ宇宙の温度を0℃にしなかった？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp04_galaxies.mp4"
+    },
+    {
+      "id": "sp34_05_outro",
+      "badge": "もし天気予報がケルビンなら…",
+      "narration": "ちなみに真夏の猛暑日をけるびんで言うと「308けるびん」。分かりにくくて日常では使われないんだ。きみはどっちが便利だと思う？コメントで教えてくれ。実は、",
+      "telop": "真夏の猛暑日は「308K」！？\n℃とK、きみはどっち派？コメントで教えて👇",
+      "telop_style": "impact_yellow",
+      "top_label": "なぜ宇宙の温度を0℃にしなかった？",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp23_hot_cold_space.mp4"
+    }
+  ]
+}
