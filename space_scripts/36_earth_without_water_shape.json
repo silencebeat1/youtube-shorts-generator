@@ -1,0 +1,93 @@
+{
+  "video_meta": {
+    "id": "sp36_earth_without_water_shape",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "地球の海の水を全部抜いたら丸くない？ボコボコのジャガイモじゃない衝撃の真実 #宇宙 #地球 #雑学",
+    "description": "「地球は海の水を全部抜いたら、ボコボコのジャガイモみたいに丸くないんじゃないか？」\n実はエベレストとマリアナ海溝を合わせても、地球をビリヤードの玉に縮めるとコピー用紙1枚分の厚み以下！\n水を抜いた地球の本当の形と、地球を少しだけ潰している意外な犯人を45秒で解説します。\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #地球 #海 #マリアナ海溝 #科学 #宇宙雑学 #宇宙科学ラボ #Shorts",
+    "tags": [
+      "宇宙",
+      "地球",
+      "海",
+      "マリアナ海溝",
+      "科学",
+      "宇宙雑学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp36_01_hook",
+      "badge": "水を抜いた地球の本当の形",
+      "narration": "地球の海の水を全部抜いたら、ボコボコのジャガイモみたいになると思っていないか？実は全く逆なんだ。",
+      "telop": "海の水を全部抜いた地球は\nボコボコのジャガイモじゃない！？",
+      "telop_style": "hook_red",
+      "top_label": "水を抜いた地球は丸くない？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp36_waterless_earth.mp4"
+    },
+    {
+      "id": "sp36_02_20km",
+      "badge": "① エベレスト＋マリアナ海溝＝約20km",
+      "narration": "確かに水を抜くと、高さ約8.8キロのエベレストと深さ約11キロのマリアナ海溝で、最大約20キロもの高低差がむき出しになる。",
+      "telop": "① 水を抜くと最大約20kmの高低差！\nでも地球の直径は「約1万2,742km」",
+      "highlight": "直径1万2,742kmに対して20km",
+      "telop_style": "normal",
+      "top_label": "水を抜いた地球は丸くない？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp36_waterless_earth.mp4"
+    },
+    {
+      "id": "sp36_03_billiard",
+      "badge": "② ビリヤードの玉よりツルツル！",
+      "narration": "地球の直径1まん2742キロに対して20キロはわずか0.15ぱーせんと。地球をビリヤードの玉に縮めると、エベレストも海溝もたった0.09ミリ、コピー用紙1枚より薄いんだ。",
+      "telop": "② ビリヤード玉サイズに縮めると\n凹凸はわずか0.09mm（コピー用紙以下）！",
+      "highlight": "ビリヤードの玉よりツルツル！",
+      "telop_style": "impact_yellow",
+      "top_label": "水を抜いた地球は丸くない？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp36_waterless_earth.mp4"
+    },
+    {
+      "id": "sp36_04_spin",
+      "badge": "③ 地球を潰している本当の犯人",
+      "narration": "実は地球が完全なまん丸じゃない本当の理由は海や山ではなく、時速約1670キロの高速自転。遠心力で赤道が横にふくらみ、みかん型に43キロも長いんだ。",
+      "telop": "③ 地球を少し潰す犯人は「高速自転」！\n遠心力で赤道が約43kmふくらむ「みかん型」",
+      "highlight": "遠心力で赤道が43kmふくらむ！",
+      "telop_style": "impact_yellow",
+      "top_label": "水を抜いた地球は丸くない？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp36_waterless_earth.mp4"
+    },
+    {
+      "id": "sp36_05_outro",
+      "badge": "ジャガイモ地球の正体",
+      "narration": "よく見るボコボコの地球は重力のズレを何千ばいにも誇張した図だったんだ。意外だったか？コメントで教えてくれ。実は、",
+      "telop": "ボコボコ地球は数千倍に誇張した図だった！\n意外だった？コメントで教えて👇",
+      "telop_style": "impact_yellow",
+      "top_label": "水を抜いた地球は丸くない？",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp36_waterless_earth.mp4"
+    }
+  ]
+}

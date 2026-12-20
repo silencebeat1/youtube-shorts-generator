@@ -1,0 +1,94 @@
+{
+  "video_meta": {
+    "id": "sp37_why_earth_has_so_much_water",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "なぜ地球にだけ、あれほど大量の水があるのか？誕生時は水ゼロだった衝撃の理由 #宇宙 #地球 #雑学",
+    "description": "青い海におおわれた地球ですが、46億年前の誕生直後は灼熱のマグマの海で「水はゼロ」でした！\nいったいあの莫大な海の水はどこから来たのか？日本の探査機「はやぶさ2」が見つけた決定的な証拠と、地球の全海洋を1粒の水滴にしたときの衝撃サイズを45秒で解説します。\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #地球 #海 #はやぶさ2 #小惑星 #宇宙雑学 #科学 #宇宙科学ラボ #Shorts",
+    "tags": [
+      "宇宙",
+      "地球",
+      "海",
+      "はやぶさ2",
+      "小惑星",
+      "宇宙雑学",
+      "科学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp37_01_hook",
+      "badge": "地球の海の最大の謎",
+      "narration": "実は46おく年前の地球はドロドロのマグマで「水はゼロ」だった。じゃあ今の莫大な海は、いったいどこから来たのか？",
+      "telop": "誕生時の地球はマグマで「水ゼロ」！\nじゃあ今の広大な海はどこから来た？",
+      "telop_style": "hook_red",
+      "top_label": "なぜ地球にはあれほど水がある？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp37_icy_asteroids_ocean.mp4"
+    },
+    {
+      "id": "sp37_02_asteroids",
+      "badge": "① 宇宙から降り注いだ「氷の隕石」",
+      "narration": "最大の運び屋は、約40おく年前に何おく年も降り注いだ「氷を含む小惑星」だ。日本の探査機はやぶさ2も、小惑星リュウグウから地球の海とそっくりな水の証拠を発見したんだ。",
+      "telop": "① 氷を含む小惑星が何億年も降り注いだ！\n「はやぶさ2」がリュウグウで証拠を発見",
+      "highlight": "宇宙からの小惑星が海を運んだ！",
+      "telop_style": "normal",
+      "top_label": "なぜ地球にはあれほど水がある？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp37_icy_asteroids_ocean.mp4"
+    },
+    {
+      "id": "sp37_03_miracle",
+      "badge": "② 地球だけに水が残った3つの奇跡",
+      "narration": "しかも金星は太陽に近すぎて蒸発、火星は重力が弱く磁場も消えて宇宙へ逃げた。地球だけが「絶妙な距離・重力・磁場のバリア」を持っていたから海が残ったんだ。",
+      "telop": "② 金星は蒸発、火星は宇宙へ流出…\n地球だけの「距離×重力×磁場」の奇跡！",
+      "highlight": "距離×重力×磁場の3重の奇跡！",
+      "telop_style": "impact_yellow",
+      "top_label": "なぜ地球にはあれほど水がある？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp37_icy_asteroids_ocean.mp4"
+    },
+    {
+      "id": "sp37_04_droplet",
+      "badge": "③ 衝撃：実は海の水はたった1粒！？",
+      "narration": "ところが地球の全海洋の水をぜんぶ1つの水滴に集めても、直径はわずか約1385キロ。地球全体と比べると、小さな青いビー玉1個ぶんの薄皮にすぎないんだ。",
+      "telop": "③ 全海洋の水を1つの玉に集めても\n地球と比べたら「小さなビー玉1個分」！",
+      "highlight": "地球全体では小さなビー玉1個分！",
+      "telop_style": "impact_yellow",
+      "top_label": "なぜ地球にはあれほど水がある？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp36_waterless_earth.mp4"
+    },
+    {
+      "id": "sp37_05_outro",
+      "badge": "宇宙の奇跡の星・地球",
+      "narration": "たった薄い水膜のうえに全生命が暮らしていると思うと神秘的だよな。きみはどう感じた？コメントで教えてくれ。実は、",
+      "telop": "宇宙からの氷が作った奇跡の青い星…\nきみはどう感じた？コメントで教えて👇",
+      "telop_style": "impact_yellow",
+      "top_label": "なぜ地球にはあれほど水がある？",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp37_icy_asteroids_ocean.mp4"
+    }
+  ]
+}
