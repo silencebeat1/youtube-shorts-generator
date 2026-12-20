@@ -1,0 +1,94 @@
+{
+  "video_meta": {
+    "id": "sp35_why_universe_faster_than_light",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "光より速いものはないはずなのに…なぜ宇宙は「光速の3倍」で広がる？ #宇宙 #相対性理論 #科学",
+    "description": "「この宇宙で光より速く動けるものはない」――アインシュタインの相対性理論は有名ですが、実は宇宙の端は「光速の3倍以上」のスピードで遠ざかっています！\n一見すると完全な矛盾に見えるこの謎。なぜ物理法則は1ミリも破られていないのか、膨らむレーズンパンの例えでわかりやすく解説します。\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #相対性理論 #光速 #宇宙膨張 #ビッグバン #宇宙雑学 #科学 #宇宙科学ラボ #Shorts",
+    "tags": [
+      "宇宙",
+      "相対性理論",
+      "光速",
+      "宇宙膨張",
+      "ビッグバン",
+      "宇宙雑学",
+      "科学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp35_01_hook",
+      "badge": "相対性理論の大矛盾！？",
+      "narration": "この宇宙で光より速いものはないはずなのに、なぜ宇宙の端は「光速の3ばい以上」で広がっているのか、説明できるか？",
+      "telop": "光より速いものはないはずなのに…\nなぜ宇宙は「光速の3倍」で広がる？",
+      "telop_style": "hook_red",
+      "top_label": "なぜ宇宙は光より速く膨張できる？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp35_spacetime_beam.mp4"
+    },
+    {
+      "id": "sp35_02_rule",
+      "badge": "① 禁止されたのは「空間の中の移動」だけ",
+      "narration": "実はアインシュタインが禁止したのは「空間の中を物体や光が秒速30まんキロを超えて飛ぶこと」だけ。宇宙の膨張は銀河が飛んでいるのではなく、空間そのものがゴムのように伸びているんだ。",
+      "telop": "① 銀河が飛んでいるのではない！\n「空間そのもの」が伸びる速度に制限はない",
+      "highlight": "「空間そのもの」の膨張はOK！",
+      "telop_style": "normal",
+      "top_label": "なぜ宇宙は光より速く膨張できる？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp35_spacetime_beam.mp4"
+    },
+    {
+      "id": "sp35_03_raisin",
+      "badge": "② 膨らむレーズンパンの仕組み",
+      "narration": "膨らむレーズンパンを想像してくれ。レーズン自体は1ミリも動いていないのに、遠くのレーズンほど間のパン生地が多いため、離れるスピードが足し算でどんどん速くなる。",
+      "telop": "② 遠くの銀河ほど間の空間が多く\n離れる速度が足し算で加速する！",
+      "highlight": "遠くほど離れる速度が足し算！",
+      "telop_style": "impact_yellow",
+      "top_label": "なぜ宇宙は光より速く膨張できる？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp35_redshift_horizon.mp4"
+    },
+    {
+      "id": "sp35_04_3times",
+      "badge": "③ 140億光年先でついに光速突破！",
+      "narration": "その結果、地球から約140おく光年先で膨張速度が光速を超え、宇宙の端である465おく光年先は光速の約3.3ばいで遠ざかっている。今放たれた光はもう二度と地球に届かないんだ。",
+      "telop": "③ 465億光年先は「光速の約3.3倍」！\n今放たれた光は二度と地球に届かない",
+      "highlight": "光速の約3.3倍で遠ざかる！",
+      "telop_style": "impact_yellow",
+      "top_label": "なぜ宇宙は光より速く膨張できる？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp35_redshift_horizon.mp4"
+    },
+    {
+      "id": "sp35_05_outro",
+      "badge": "さらに詳しくは長尺完全版で！",
+      "narration": "空間そのものが伸びるなんて不思議だよな。きみは宇宙の果ての向こうに何があると思う？コメントで教えてくれ。実は、",
+      "telop": "宇宙の果ての向こうに何があると思う？\nきみの予想をコメントで教えて👇",
+      "telop_style": "impact_yellow",
+      "top_label": "なぜ宇宙は光より速く膨張できる？",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp35_spacetime_beam.mp4"
+    }
+  ]
+}

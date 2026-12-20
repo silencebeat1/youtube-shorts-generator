@@ -39,7 +39,7 @@
       "highlight": "国産4大メーカーの決定的な違い",
       "visual_type": "hook_ice",
       "image": "images/long/long_tire_shop_showroom_16x9.jpg",
-      "video": "videos/flow_long06_studless_ice_grip.mp4",
+      "video": "videos/flow_long07_4makers_intro.mp4",
       "title_card": {
         "eyebrow": "🚗 国内4大タイヤメーカー完全ガイド",
         "line1": "国産スタッドレス4社",
@@ -84,7 +84,8 @@
             "display": "手頃な価格帯（国産最強コスパ）"
           }
         ]
-      }
+      },
+      "video": "videos/flow_long07_4makers_intro.mp4"
     },
     {
       "id": "lg07_03_bridgestone",
@@ -98,7 +99,8 @@
         "ミクロの気泡を含む「発泡ゴム」が氷上の水膜をスポンジのように吸水",
         "すり減っても新しい気泡が現れ、経年劣化でも効きが落ちにくい",
         "価格帯は4社中もっとも高いが、凍結路での絶対的な安心感はトップ"
-      ]
+      ],
+      "video": "videos/flow_long07_foam_rubber.mp4"
     },
     {
       "id": "lg07_04_yokohama",
@@ -112,7 +114,8 @@
         "高密度の吸水ゴムが水膜を素早く除去し、氷上グリップはトップクラス",
         "オレンジオイル配合でゴムの硬化を抑え、数年後も柔らかさが持続",
         "静粛性・低燃費・価格のトータルバランスが非常に高い優等生"
-      ]
+      ],
+      "video": "videos/flow_long07_ice_grip_cutaway.mp4"
     },
     {
       "id": "lg07_05_dunlop",
@@ -126,7 +129,8 @@
         "ナノ凹凸ゴムが氷に密着しつつ、高い耐摩耗性でとにかく長持ち",
         "乾いた舗装路や高速道路でもふらつきにくく普段使いが快適",
         "中価格帯で手が届きやすく、トータルの維持費が非常に優秀"
-      ]
+      ],
+      "video": "videos/flow_long07_ice_grip_cutaway.mp4"
     },
     {
       "id": "lg07_06_toyo",
@@ -140,7 +144,8 @@
         "天然の「鬼クルミ殻」粒子が氷を引っかくユニークなひっかき効果",
         "国産メーカーの中で最も手頃な価格帯で導入しやすい",
         "ミニバン・SUV向けのふらつき抑制モデルも充実している"
-      ]
+      ],
+      "video": "videos/flow_long07_ice_grip_cutaway.mp4"
     },
     {
       "id": "lg07_07_performance_matrix",
@@ -154,7 +159,8 @@
         "氷上ブレーキ最優先：🔴 ブリヂストン ＞ 🔵 ヨコハマ",
         "乾燥路の安定性・耐摩耗：🟡 ダンロップ・🔵 ヨコハマ",
         "初期費用・コスパ最優先：💠 トーヨー ＞ 🟡 ダンロップ"
-      ]
+      ],
+      "video": "videos/flow_long07_4makers_intro.mp4"
     },
     {
       "id": "lg07_08_who_should_buy",
@@ -193,7 +199,7 @@
       "highlight": "コメント欄で推しメーカーを教えてね！",
       "visual_type": "outro_cta",
       "image": "images/tire_safe_drive.jpg",
-      "video": "videos/flow_long06_studless_ice_grip.mp4"
+      "video": "videos/flow_long07_4makers_intro.mp4"
     }
   ]
 }

@@ -272,7 +272,11 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
 
   const accent = isWarning ? '#f59e0b' : '#22d3ee';
 
-  const mediaZoom = scene.video?.includes('flow_car29_glue_xray') ? zoom * 1.26 : zoom;
+  const mediaZoom = scene.video?.includes('flow_car29_glue_xray')
+    ? zoom * 1.26
+    : scene.video?.includes('flow_long07_')
+      ? zoom * 1.16
+      : zoom;
 
   const commonMediaTransform =
     scene.visual_type === 'cross_section_new'
