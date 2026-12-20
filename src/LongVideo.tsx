@@ -275,7 +275,7 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
   const mediaZoom = scene.video?.includes('flow_car29_glue_xray')
     ? zoom * 1.26
     : scene.video?.includes('flow_long07_')
-      ? zoom * 1.16
+      ? zoom * 1.06
       : zoom;
 
   const commonMediaTransform =
@@ -298,7 +298,15 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
                   ? 5
                   : scene.video.includes('flow_sp24_light_speed_slow')
                     ? 7
-                    : 8)
+                    : scene.video.includes('flow_long07_bridgestone')
+                      ? 5
+                      : scene.video.includes('flow_long07_yokohama')
+                        ? 6.5
+                        : scene.video.includes('flow_long07_dunlop')
+                          ? 8.5
+                          : scene.video.includes('flow_long07_toyo')
+                            ? 6.2
+                            : 8)
             )
           )}
         >
@@ -311,7 +319,13 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
                   ? Math.round(fps * 14)
                   : scene.video.includes('flow_spl04_stephenson_star')
                     ? Math.round(fps * 10.5)
-                    : 0
+                    : scene.video.includes('flow_long07_bridgestone')
+                      ? Math.round(fps * 2.0)
+                      : scene.video.includes('flow_long07_yokohama')
+                        ? Math.round(fps * 0.5)
+                        : scene.video.includes('flow_long07_toyo')
+                          ? Math.round(fps * 1.2)
+                          : 0
             }
             muted
             style={{

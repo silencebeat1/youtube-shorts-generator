@@ -39,7 +39,7 @@
       "highlight": "国産4大メーカーの決定的な違い",
       "visual_type": "hook_ice",
       "image": "images/long/long_tire_shop_showroom_16x9.jpg",
-      "video": "videos/flow_long07_4makers_intro.mp4",
+      "video": "videos/flow_long07_dunlop.mp4",
       "title_card": {
         "eyebrow": "🚗 国内4大タイヤメーカー完全ガイド",
         "line1": "国産スタッドレス4社",
@@ -85,7 +85,7 @@
           }
         ]
       },
-      "video": "videos/flow_long07_4makers_intro.mp4"
+      "video": "videos/flow_long07_yokohama.mp4"
     },
     {
       "id": "lg07_03_bridgestone",
@@ -100,7 +100,7 @@
         "すり減っても新しい気泡が現れ、経年劣化でも効きが落ちにくい",
         "価格帯は4社中もっとも高いが、凍結路での絶対的な安心感はトップ"
       ],
-      "video": "videos/flow_long07_foam_rubber.mp4"
+      "video": "videos/flow_long07_bridgestone.mp4"
     },
     {
       "id": "lg07_04_yokohama",
@@ -115,7 +115,7 @@
         "オレンジオイル配合でゴムの硬化を抑え、数年後も柔らかさが持続",
         "静粛性・低燃費・価格のトータルバランスが非常に高い優等生"
       ],
-      "video": "videos/flow_long07_ice_grip_cutaway.mp4"
+      "video": "videos/flow_long07_yokohama.mp4"
     },
     {
       "id": "lg07_05_dunlop",
@@ -130,7 +130,7 @@
         "乾いた舗装路や高速道路でもふらつきにくく普段使いが快適",
         "中価格帯で手が届きやすく、トータルの維持費が非常に優秀"
       ],
-      "video": "videos/flow_long07_ice_grip_cutaway.mp4"
+      "video": "videos/flow_long07_dunlop.mp4"
     },
     {
       "id": "lg07_06_toyo",
@@ -145,7 +145,7 @@
         "国産メーカーの中で最も手頃な価格帯で導入しやすい",
         "ミニバン・SUV向けのふらつき抑制モデルも充実している"
       ],
-      "video": "videos/flow_long07_ice_grip_cutaway.mp4"
+      "video": "videos/flow_long07_toyo.mp4"
     },
     {
       "id": "lg07_07_performance_matrix",
@@ -160,7 +160,7 @@
         "乾燥路の安定性・耐摩耗：🟡 ダンロップ・🔵 ヨコハマ",
         "初期費用・コスパ最優先：💠 トーヨー ＞ 🟡 ダンロップ"
       ],
-      "video": "videos/flow_long07_4makers_intro.mp4"
+      "video": "videos/flow_long07_bridgestone.mp4"
     },
     {
       "id": "lg07_08_who_should_buy",
@@ -170,7 +170,7 @@
       "highlight": "古い高級タイヤより新しいコスパタイヤが安全",
       "visual_type": "summer_pros",
       "image": "images/long/long_highway_snow_drive_16x9.jpg",
-      "video": "videos/flow_long06_kanto_snow_avenue.mp4",
+      "video": "videos/flow_long07_dunlop.mp4",
       "points": [
         "雪国・急坂・毎週末スキー：🔴 ブリヂストン or 🔵 ヨコハマ一択",
         "関東など非降雪エリアの備え：🟡 ダンロップ or 💠 トーヨーが合理的",
@@ -189,7 +189,8 @@
         "① 1世代前の国産型落ちモデルなら高性能のまま価格を大きく抑えられる",
         "② 純正より1インチ下げる「インチダウン」でタイヤ代を大幅圧縮",
         "③ ネット通販＋取付工場直送を活用（製造年週の確認を忘れずに）"
-      ]
+      ],
+      "video": "videos/flow_long07_toyo.mp4"
     },
     {
       "id": "lg07_10_outro",
@@ -199,7 +200,7 @@
       "highlight": "コメント欄で推しメーカーを教えてね！",
       "visual_type": "outro_cta",
       "image": "images/tire_safe_drive.jpg",
-      "video": "videos/flow_long07_4makers_intro.mp4"
+      "video": "videos/flow_long07_yokohama.mp4"
     }
   ]
 }
