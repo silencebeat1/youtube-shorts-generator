@@ -41,7 +41,7 @@
       "top_label": "地球の大気はいつ出来た？",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_night_sky.jpg",
-      "video": "videos/flow_sp26_earth_46b_meteor.mp4"
+      "video": "videos/flow_sp38_primordial_volcano_wind.mp4"
     },
     {
       "id": "sp38_02_gen1",
@@ -53,7 +53,7 @@
       "top_label": "地球の大気はいつ出来た？",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_night_sky.jpg",
-      "video": "videos/flow_sp26_earth_46b_meteor.mp4"
+      "video": "videos/flow_sp38_primordial_volcano_wind.mp4"
     },
     {
       "id": "sp38_03_gen2",
@@ -65,7 +65,7 @@
       "top_label": "地球の大気はいつ出来た？",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_night_sky.jpg",
-      "video": "videos/flow_sp37_icy_asteroids_ocean.mp4"
+      "video": "videos/flow_sp38_primordial_volcano_wind.mp4"
     },
     {
       "id": "sp38_04_gen3",
@@ -77,7 +77,7 @@
       "top_label": "地球の大気はいつ出来た？",
       "visual_type": "hook_ice",
       "image": "images/space/bg_space_night_sky.jpg",
-      "video": "videos/flow_sp37_icy_asteroids_ocean.mp4"
+      "video": "videos/flow_sp38_oxygen_ozone_birth.mp4"
     },
     {
       "id": "sp38_05_outro",
@@ -88,7 +88,7 @@
       "top_label": "地球の大気はいつ出来た？",
       "visual_type": "outro_cta",
       "image": "images/space/bg_space_night_sky.jpg",
-      "video": "videos/flow_sp37_icy_asteroids_ocean.mp4"
+      "video": "videos/flow_sp38_oxygen_ozone_birth.mp4"
     }
   ]
 }
