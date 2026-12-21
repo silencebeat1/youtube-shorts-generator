@@ -1,0 +1,88 @@
+{
+  "video_meta": {
+    "id": "sp39_ring_of_fire_quakes_science",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "リング・オブ・ファイアで地震が相次ぐ本当の理由…大災害の前兆は本当か？科学データで解説 #地震 #リングオブファイア #科学",
+    "description": "12月18日の北海道東方沖M7.2の地震と気象庁の「北海道・三陸沖後発地震注意情報」をきっかけに、世界中で注目されている「リング・オブ・ファイア（環太平洋火山帯）」。\n本当に今年は異常に地震が増えているのか？海外の地震は日本の地震と連鎖するのか？米国地質調査所（USGS）と気象庁の公式データをもとに、冷静な科学の真実を45秒で解説します。\n\n※日頃から非常用品や避難経路の確認など、冷静な備えを心がけましょう。\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#リングオブファイア #地震 #北海道東方沖地震 #後発地震注意情報 #プレートテクトニクス #地球科学 #宇宙科学ラボ #Shorts",
+    "tags": [
+      "リングオブファイア",
+      "地震",
+      "北海道東方沖地震",
+      "後発地震注意情報",
+      "プレートテクトニクス",
+      "地球科学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp39_01_hook",
+      "badge": "リング・オブ・ファイア緊急解説",
+      "narration": "北海道東方沖のマグニチュード7.2をはじめ、リング・オブ・ファイアで強い地震が相次いでいる。本当に異常事態なのか、公式データを見たか？",
+      "telop": "リング・オブ・ファイアで地震が相次ぐ！\n本当に大災害の前兆なのか？公式データの真実",
+      "telop_style": "hook_red",
+      "top_label": "リング・オブ・ファイア地震の真実",
+      "visual_type": "hook_ice",
+      "image": "images/space/ring_of_fire_earth_9x16_full.jpg"
+    },
+    {
+      "id": "sp39_02_what",
+      "badge": "① 世界の地震の約9割が集中する帯",
+      "narration": "リング・オブ・ファイアとは太平洋をぐるっと囲むプレート境界のこと。実は世界の巨大地震の約9わりがここに集中し、日本も4つのプレートがぶつかる真うえにあるんだ。",
+      "telop": "① 世界の地震の約9割がここに集中！\n日本は4つの巨大プレートがぶつかる真上",
+      "highlight": "世界の地震の約9割が集中！",
+      "telop_style": "normal",
+      "top_label": "リング・オブ・ファイア地震の真実",
+      "visual_type": "hook_ice",
+      "image": "images/space/ring_of_fire_earth_9x16_full.jpg"
+    },
+    {
+      "id": "sp39_03_usgs",
+      "badge": "② 実は「世界全体の回数」は例年通り",
+      "narration": "意外なデータがある。米国地質調査所によると、M7以上の地震は例年およそ16かい。今年も15かいと例年通りで、遠く離れた海外の地震が直接日本へ連鎖するわけではないんだ。",
+      "telop": "② M7以上は年平均16回→今年も15回！\n実は例年通りで遠隔地から直接連鎖はしない",
+      "highlight": "実は世界全体では例年通り！",
+      "telop_style": "impact_yellow",
+      "top_label": "リング・オブ・ファイア地震の真実",
+      "visual_type": "hook_ice",
+      "image": "images/space/ring_of_fire_earth_9x16_full.jpg"
+    },
+    {
+      "id": "sp39_04_advisory",
+      "badge": "③ ただし「隣接海域」は確率10倍に",
+      "narration": "ただし隣接する海域では別だ。12がつ19にち、気象庁は北海道から千葉の7どうけんに後発地震注意情報を発表。1しゅうかん以内のM8以上の確率が通常の0.1ぱーせんとから約1ぱーせんとへ10ばい高まった。",
+      "telop": "③ ただし隣接海域は確率が約10倍に！\n通常0.1% → 約1%（北海道〜千葉に注意情報）",
+      "highlight": "隣接海域の確率が通常の10倍！",
+      "telop_style": "impact_yellow",
+      "top_label": "リング・オブ・ファイア地震の真実",
+      "visual_type": "hook_ice",
+      "image": "images/space/ring_of_fire_earth_9x16_full.jpg"
+    },
+    {
+      "id": "sp39_05_outro",
+      "badge": "デマに惑わされず冷静な備えを",
+      "narration": "日時を当てる予知デマに振り回されず、水や避難経路を冷静に確認するのが一番の守りだ。きみの家の防災備蓄はできているか？コメントで教えてくれ。実は、",
+      "telop": "予知デマに惑わされず冷静な備えを！\n非常用品の確認できてる？コメント欄へ👇",
+      "telop_style": "impact_yellow",
+      "top_label": "リング・オブ・ファイア地震の真実",
+      "visual_type": "outro_cta",
+      "image": "images/space/ring_of_fire_earth_9x16_full.jpg"
+    }
+  ]
+}
