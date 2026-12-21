@@ -1,0 +1,94 @@
+{
+  "video_meta": {
+    "id": "sp38_when_did_earth_atmosphere_form",
+    "series_header": "宇宙・科学ラボ",
+    "viral_mode": true,
+    "title": "地球の大気ははじめからあった？実は今の空気は「3代目」だった衝撃の真実 #宇宙 #地球 #科学",
+    "description": "私たちが今当たり前のように吸っている地球の空気。実は46億年前の地球には酸素はほぼゼロで、今の空気は「3代目」の大気なんです！\n初代・2代目の大気はどう消えたのか？そして今の青い空と酸素を作ってくれた意外すぎるヒーローの正体を45秒で解説します。\n\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #地球 #大気 #酸素 #シアノバクテリア #宇宙雑学 #科学 #宇宙科学ラボ #Shorts",
+    "tags": [
+      "宇宙",
+      "地球",
+      "大気",
+      "酸素",
+      "シアノバクテリア",
+      "宇宙雑学",
+      "科学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.09,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp38_01_hook",
+      "badge": "地球の空気の衝撃ヒストリー",
+      "narration": "46おく年前の地球にタイムスリップしたら、実は1びょうも息ができない。きみが今吸っている空気は「3だいめ」なんだ。",
+      "telop": "46億年前の地球は1秒も息ができない！\n実は今の空気は「3代目」だった",
+      "telop_style": "hook_red",
+      "top_label": "地球の大気はいつ出来た？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp26_earth_46b_meteor.mp4"
+    },
+    {
+      "id": "sp38_02_gen1",
+      "badge": "① 初代大気（46億年前）：一瞬で消滅",
+      "narration": "誕生直後の「初代大気」は宇宙の水素とヘリウム。でも生まれたての太陽の強烈な太陽風と巨大衝突で、一瞬にして宇宙へ吹き飛ばされて消えたんだ。",
+      "telop": "① 初代（46億年前）：水素＆ヘリウム\n強烈な太陽風と巨大衝突で一瞬で消滅！",
+      "highlight": "太陽風で一瞬にして消滅！",
+      "telop_style": "normal",
+      "top_label": "地球の大気はいつ出来た？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp26_earth_46b_meteor.mp4"
+    },
+    {
+      "id": "sp38_03_gen2",
+      "badge": "② 2代目大気（40億年前）：毒ガスの星",
+      "narration": "次の「2だいめ」はマグマから噴き出した水蒸気と二酸化炭素の毒ガス大気。酸素はほぼゼロで、人間なら即窒息する金星そっくりの灼熱世界だった。",
+      "telop": "② 2代目（40億年前）：火山ガスの毒大気\n酸素はほぼゼロの灼熱世界だった！",
+      "highlight": "酸素はほぼゼロの毒ガス大気！",
+      "telop_style": "impact_yellow",
+      "top_label": "地球の大気はいつ出来た？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp37_icy_asteroids_ocean.mp4"
+    },
+    {
+      "id": "sp38_04_gen3",
+      "badge": "③ 3代目大気（24億年前）：酸素の誕生",
+      "narration": "そして約24おく年前、海で生まれた小さな微生物「シアノバクテリア」が光合成で酸素を吐き出し続け、ついに青い空とオゾン層を持つ「今の空気」が完成したんだ。",
+      "telop": "③ 3代目（24億年前）：微生物が酸素を生産！\nシアノバクテリアが青い空とオゾン層を作った",
+      "highlight": "小さな微生物が今の空気を作った！",
+      "telop_style": "impact_yellow",
+      "top_label": "地球の大気はいつ出来た？",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp37_icy_asteroids_ocean.mp4"
+    },
+    {
+      "id": "sp38_05_outro",
+      "badge": "微生物からの24億年越しの贈り物",
+      "narration": "今吸っている酸素が小さな微生物の贈り物だと思うとすごいよな。きみはどう感じた？コメントで教えてくれ。実は、",
+      "telop": "今の空気は24億年前の微生物からの贈り物…\nきみはどう感じた？コメントで教えて👇",
+      "telop_style": "impact_yellow",
+      "top_label": "地球の大気はいつ出来た？",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "video": "videos/flow_sp37_icy_asteroids_ocean.mp4"
+    }
+  ]
+}

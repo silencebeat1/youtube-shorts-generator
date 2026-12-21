@@ -1,0 +1,95 @@
+{
+  "video_meta": {
+    "id": "ai36_google_antigravity_free_remote_agents",
+    "series_header": "1分AI速報ラボ",
+    "viral_mode": true,
+    "title": "Google「Antigravity」リモートエージェントが無料プランに開放！PC不要でクラウドAIが自動作業 #Google #AI速報 #生成AI",
+    "description": "12月20日、Googleの次世代AIエージェント「Antigravity」のリモートエージェント機能が、なんと無料（Free）プランやAI Plusユーザーにも開放されました！\n手元のPCを開きっぱなしにせずクラウド上でAIに作業を任せられる新時代の使い方を45秒で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#Google #Antigravity #AIエージェント #無料AI #AI速報 #1分AI速報ラボ #Shorts",
+    "tags": [
+      "Google",
+      "Antigravity",
+      "AIエージェント",
+      "無料AI",
+      "AI速報",
+      "1分AI速報ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "ai36_01_hook",
+      "badge": "12/20 朗報ニュース！",
+      "narration": "グーグルのクラウドAIエージェント「アンチグラビティ」のリモート機能が、ついに無料プランのユーザーにも開放されました！",
+      "telop": "Google「Antigravity」\nリモートAIが無料プランに開放！",
+      "highlight": "無料プランに開放！",
+      "telop_style": "hook_red",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai32_gemini_helium.mp4",
+      "title_card": {
+        "eyebrow": "🚀 12/20 朗報速報！",
+        "line1": "Antigravity無料開放",
+        "line2": "クラウドAIが自動作業",
+        "accent": "PC不要でスマホから指示OK！"
+      }
+    },
+    {
+      "id": "ai36_02_what",
+      "badge": "何が変わったの？",
+      "narration": "これまで上位プラン向けだったクラウド実行型の「リモートエージェント」が、12がつ20にちから無料枠・AIプラス・プロお試し枠でも使えるようになったんです。",
+      "telop": "12月20日からFree / AI Plusへ拡大！\n専用クラウドVM上でAIが自動で作業を実行",
+      "highlight": "専用クラウドVM上で自動実行",
+      "telop_style": "normal",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai32_gemini_helium.mp4"
+    },
+    {
+      "id": "ai36_03_merit",
+      "badge": "スマホだけで完結する時代",
+      "narration": "手元のパソコンに重い開発環境を入れなくても、ブラウザやスマホから指示を出すだけで、クラウド上のAIがコード作成・調査・ファイル整理まで完結してくれます。",
+      "telop": "重いPC環境はもう不要！\nスマホやブラウザから指示するだけで作業完了",
+      "highlight": "スマホから指示だけで完了！",
+      "telop_style": "impact_yellow",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai_phone_holo.mp4"
+    },
+    {
+      "id": "ai36_04_trend",
+      "badge": "2027年は全員エージェント時代",
+      "narration": "今週のジェミニ ヘリウムに続く無料枠の大幅強化。グーグルが「全員がAIエージェントを使う時代」を一気に取りに来ています。",
+      "telop": "Gemini Heliumに続く無料枠の大盤振る舞い！\nクラウドAIエージェントが当たり前の時代へ",
+      "highlight": "無料枠の大盤振る舞い！",
+      "telop_style": "normal",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai32_gemini_helium.mp4"
+    },
+    {
+      "id": "ai36_05_outro",
+      "badge": "あなたは使ってみたい？",
+      "narration": "スマホからAIに仕事を丸投げできるなら、試さない手はありませんよね。というのも、",
+      "telop": "クラウドで動く無料AIエージェント\nまず何を任せてみたい？コメント欄へ👇",
+      "highlight": "何を任せてみたい？",
+      "telop_style": "normal",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai_phone_holo.mp4"
+    }
+  ]
+}

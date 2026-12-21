@@ -1,0 +1,123 @@
+{
+  "video_meta": {
+    "id": "mystery_file33_elevator_mirror_alibi",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "密室エレベーター・腕時計の嘘",
+    "title": "【本格推理】「エレベーターが停電で止まって閉じ込められた」男の嘘を1秒で崩したスマホの画面とは？ #推理 #ミステリー #クイズ",
+    "description": "【1分ミステリー File.33：密室エレベーター・腕時計の嘘】\nビルの最上階で機密データが盗まれた。容疑者の社員は「ちょうどその時間、エレベーターに閉じ込められて真っ暗闇の中で10分間身動きが取れなかった！」と証言。\nしかし探偵は、男のたった一言から嘘を1秒で見抜いた！\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#1分ミステリー #推理 #本格ミステリー #謎解き #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": [
+      "1分ミステリー",
+      "推理",
+      "本格ミステリー",
+      "謎解き",
+      "クイズ",
+      "1分ミステリー探偵局",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m33_hook",
+      "badge": "File.33 深夜ビルの機密盗難",
+      "narration": "本格ミステリー！深夜のオフィスビルで機密データが盗まれた。男は「犯行時刻にエレベーターへ乗っていた」と主張したが、私はビルの記録を見て1びょうで嘘だと見抜いた。",
+      "telop": "「犯行時刻は1階から10階へエレベーター移動中だった」\n男の完璧な証言を1秒で崩した決定的な矛盾とは！？",
+      "highlight": "ビルの記録を見て1秒で断定",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_elevator_night.jpg",
+      "video": "videos/flow_my26_elevator_doors.mp4",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "深夜11時ちょうど、10階の社長室から機密データが盗まれた",
+        "男は「10時58分に1階からエレベーターに乗り、停電で10分間閉じ込められた」と証言",
+        "だが探偵はエレベーターの『ある仕様』から嘘を即座に暴いた！"
+      ],
+      "title_card": {
+        "eyebrow": "🛗 本格推理！ File.33",
+        "line1": "密室のエレベーター",
+        "line2": "閉じ込めアリバイの罠",
+        "accent": "5秒で矛盾に気づけるか？"
+      }
+    },
+    {
+      "id": "m33_clue",
+      "badge": "エレベーターの運行記録と証言",
+      "narration": "よく見てくれ。男は「10じ58ぷんに停電が起きてエレベーターが止まり、11じ08ぷんに復旧して10かいに着いた。そのあいだ外の階段は1かいも使っていない」と証言した。しかし管理室の記録を見ると、この夜ビルで停電は1びょうも起きておらず、エレベーターは10じ50ぷん以降1かいも1かいから動いていなかったのである。さあ、5びょうで考えてみてくれ。",
+      "telop": "① 男は「10時58分に1階から乗って停電で10分止まった」と主張\n② だがエレベーターの運行ログは10時50分以降ずっと『10階に停止したまま』！",
+      "highlight": "運行ログは10階に停止したまま！",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_elevator_night.jpg",
+      "video": "videos/flow_my26_elevator_doors.mp4",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 男は10時58分に1階から乗ったと主張",
+        "② だが管理室の自動ログには停電記録がゼロ",
+        "③ しかもエレベーターは10時50分からずっと10階に止まったままだった"
+      ]
+    },
+    {
+      "id": "m33_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "10時50分から10階に止まったままのエレベーターが語る真相とは？\nわかったらコメント欄へ書いてくれ！",
+      "highlight": "エレベーターが語る真相",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_elevator_night.jpg",
+      "video": "videos/flow_my26_elevator_doors.mp4",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "嘘を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m33_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。10じ50ぷんに10かいへ上がったきり動いていない以上、10じ58ぷんに1かいから乗ることは絶対に不可能！つまり男は10じ50ぷんの時点でとっくに10かいへ上がって待ち伏せし、犯行を隠すために停電の嘘をついていた真犯人なのだ！",
+      "telop": "10時50分に10階へ上がったきり動いていない！\n10時58分に1階から乗ったという証言は大嘘＝男が真犯人だ！",
+      "highlight": "10時50分から10階で待ち伏せ！",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_elevator_night.jpg",
+      "video": "videos/flow_my26_elevator_doors.mp4",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人確定！",
+      "sub_text": "エレベーターの自動運行ログで完全論破！",
+      "points": [
+        "エレベーターの停止階と時刻は管理室に1秒単位で自動記録される",
+        "停電記録も1階からの移動記録も一切存在しなかった",
+        "10時50分に10階へ上がっていた男自身の完全な偽装証言だった！"
+      ]
+    },
+    {
+      "id": "m33_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5びょう以内に見抜けただろうか。次回の事件もお見逃しなく。高評価とチャンネル登録で待っていてくれ。",
+      "telop": "事件解決！5秒以内に見抜けたらコメントで教えてくれ！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "事件解決",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_elevator_night.jpg",
+      "video": "videos/flow_my26_elevator_doors.mp4",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回も5秒で見抜けるか挑戦してくれ！"
+    }
+  ]
+}

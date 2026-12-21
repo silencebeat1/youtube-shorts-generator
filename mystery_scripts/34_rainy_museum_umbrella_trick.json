@@ -1,0 +1,123 @@
+{
+  "video_meta": {
+    "id": "mystery_file34_rainy_museum_umbrella_trick",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "雨の美術館・名画盗難と傘の矛盾",
+    "title": "【本格推理】「大雨の中、外から飛び込んで来た」警備員のアリバイを1秒で崩した1本の傘とは？ #推理 #ミステリー #クイズ",
+    "description": "【1分ミステリー File.34：雨の美術館・名画盗難と傘の矛盾】\n土砂降りの夜、美術館から高価な名画が盗まれた。警備員は「外の見回り中に悲鳴を聞いて、慌てて館内へ駆け込んだ！」と証言。\nしかし警備員の姿と傘立てを見た探偵は、わずか1秒で嘘を見抜いた！\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#1分ミステリー #推理 #本格ミステリー #謎解き #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": [
+      "1分ミステリー",
+      "推理",
+      "本格ミステリー",
+      "謎解き",
+      "クイズ",
+      "1分ミステリー探偵局",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m34_hook",
+      "badge": "File.34 土砂降りの美術館事件",
+      "narration": "本格ミステリー！土砂降りの夜、美術館で名画が盗まれた。警備員は「外を巡回していて今戻ったばかりだ」と主張したが、私は服と靴を見て1びょうで嘘だと断定した。",
+      "telop": "「土砂降りの中を外から巡回して戻ったばかりだ」\n警備員の証言を1秒で崩した致命的な矛盾とは！？",
+      "highlight": "服と靴を見て1秒で断定",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_rainy_museum.jpg",
+      "video": "videos/flow_my20_rainy_entry.mp4",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "外はバケツをひっくり返したような土砂降りの大雨",
+        "警備員は「30分間ずっと屋外の庭を巡回していた」と証言",
+        "だが探偵は警備員の足元と傘を見て即座に嘘を暴いた！"
+      ],
+      "title_card": {
+        "eyebrow": "🖼️ 本格推理！ File.34",
+        "line1": "雨の美術館の盗難",
+        "line2": "土砂降りが暴いた嘘",
+        "accent": "5秒で矛盾に気づけるか？"
+      }
+    },
+    {
+      "id": "m34_clue",
+      "badge": "警備員のレインコートと足元",
+      "narration": "よく見てくれ。警備員の傘は確かに水滴がついていた。しかしよく見ると濡れているのは傘の表面だけで、革靴の底もズボンの裾もカラカラに乾いていたのだ。さらに傘立ての底にも水たまりが1てきも出来ていなかったのである。さあ、5びょうで考えてみてくれ。",
+      "telop": "① 土砂降りを30分歩いたはずなのに靴底もズボンの裾もカラカラ！\n② 傘は濡れているのに、床にも傘立てにも水たまりが一切ない！",
+      "highlight": "靴も裾もカラカラに乾いていた！",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_rainy_museum.jpg",
+      "video": "videos/flow_my20_rainy_entry.mp4",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 土砂降りの庭を30分歩いて靴や裾が乾いているはずがない",
+        "② 濡れた傘だけ手に持ち、実は一歩も外へ出ていなかった",
+        "③ 犯行時刻、館内の展示室にいたのはこの警備員自身だった！"
+      ]
+    },
+    {
+      "id": "m34_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "土砂降りの中を歩いたはずの警備員に残された矛盾に気づいたか？\nわかったらコメント欄へ書いてくれ！",
+      "highlight": "警備員に残された矛盾",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_rainy_museum.jpg",
+      "video": "videos/flow_my20_rainy_entry.mp4",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "嘘を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m34_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。土砂降りの庭を30ぷんも巡回して、革靴もズボンの裾も1ミリも濡れないことなど絶対にあり得ない！傘だけを軒先で軽く濡らして外から戻ったふりをした、館内にずっと潜んでいた警備員こそが真犯人なのだ！",
+      "telop": "土砂降りを30分歩いて靴も裾も乾いているはずがない！\n軒先で傘だけ濡らして偽装した警備員が真犯人だ！",
+      "highlight": "傘だけ濡らしたアリバイ工作！",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_rainy_museum.jpg",
+      "video": "videos/flow_my20_rainy_entry.mp4",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人確定！",
+      "sub_text": "乾いた靴と裾の矛盾で完全論破！",
+      "points": [
+        "大雨の屋外を歩けば必ず靴底とズボンの裾が濡れる",
+        "傘の表面だけを軒先で濡らして巡回アリバイを偽装していた",
+        "展示室の鍵を持っていた警備員の内通・単独犯だった！"
+      ]
+    },
+    {
+      "id": "m34_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5びょう以内に見抜けただろうか。次回の事件もお見逃しなく。高評価とチャンネル登録で待っていてくれ。",
+      "telop": "事件解決！5秒以内に見抜けたらコメントで教えてくれ！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "事件解決",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_rainy_museum.jpg",
+      "video": "videos/flow_my20_rainy_entry.mp4",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回も5秒で見抜けるか挑戦してくれ！"
+    }
+  ]
+}

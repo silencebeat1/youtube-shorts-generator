@@ -1,0 +1,85 @@
+{
+  "video_meta": {
+    "id": "sc42_car_battery_winter_signs",
+    "title": "冬の朝「エンジンがかからない」直前に出る車の危険サイン3選！手遅れになる前に今すぐ確認 #車 #バッテリー #冬",
+    "description": "寒い冬の朝、急いでいるときに限って起きる「バッテリー上がり」。\n実はバッテリーは突然死するように見えて、数週間前から3つの明確なSOSサインを出しています。\nJAF出動理由ダントツ1位のトラブルを未然に防ぐ見分け方を45秒で解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#バッテリー上がり #車メンテナンス #冬ドライブ #安全運転 #車雑学 #Meritor #Shorts",
+    "tags": [
+      "バッテリー上がり",
+      "車メンテナンス",
+      "冬ドライブ",
+      "安全運転",
+      "車雑学",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.12,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "c42_01_hook",
+      "badge": "冬のトラブル不動の1位",
+      "narration": "気温が0どに近づくと、車のバッテリー性能は真夏の何ぱーせんとまで落ちるか知っていますか？実はたった半分近くにまで激減するんです。",
+      "telop": "気温0℃でバッテリー性能は半分近くに！？\n突然死の前に出る3つの危険サイン",
+      "highlight": "性能が半分近くに激減！",
+      "visual_type": "hook_ice",
+      "image": "images/photo_car_battery_jp.jpg",
+      "video": "videos/flow_short_engine_bay.mp4",
+      "title_card": {
+        "eyebrow": "🔋 冬の朝に詰む前に！",
+        "line1": "バッテリー突然死の",
+        "line2": "直前に出る3つのサイン",
+        "accent": "1つでも当てはまれば要注意"
+      }
+    },
+    {
+      "id": "c42_02_sign1",
+      "badge": "サイン① エンジン始動が重い",
+      "narration": "1つめは始動音の変化。セルモーターが「キュルキュル」ではなく「キュ…キュ…」と少し弱々しく回るときは、すでに電圧が限界寸前です。",
+      "telop": "① エンジンのかかりが少し重い！\n「キュ…キュ…」と弱々しい音は赤信号",
+      "highlight": "始動音が弱々しいのは赤信号",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_car_battery_jp.jpg"
+    },
+    {
+      "id": "c42_03_sign2",
+      "badge": "サイン② アイドリングストップしない",
+      "narration": "2つめは、普段と変わらないのにアイドリングストップが急に作動しなくなること。車がバッテリー劣化を検知して電気を温存しているサインです。",
+      "telop": "② アイドリングストップが急に止まる！\n車が劣化を検知して節電モードに入っている",
+      "highlight": "アイドリングストップ停止はSOS",
+      "visual_type": "summer_cons_rain",
+      "image": "images/photo_dashboard_warning_lights_jp.jpg"
+    },
+    {
+      "id": "c42_04_sign3",
+      "badge": "サイン③ 窓の開閉・ライトが暗い",
+      "narration": "3つめはパワーウィンドウの動きが遅くなったり、アイドリング中にヘッドライトが少し暗くなる症状。交換から3ねん以上経っているなら要注意です。",
+      "telop": "③ パワーウィンドウが遅い＆ライトが暗い\n交換から3年以上なら無料点検へ！",
+      "highlight": "交換から3年以上は即点検！",
+      "visual_type": "summer_pros",
+      "image": "images/long/long_battery_jumpstart_16x9.jpg"
+    },
+    {
+      "id": "c42_05_outro",
+      "badge": "寒い朝の悲劇を防ごう",
+      "narration": "ガソリンスタンドやカー用品店で数ぷんで無料点検できます。あなたのバッテリーは何ねんめですか？というのも、",
+      "telop": "あなたの車のバッテリーは何年目？\n上がった体験があればコメントで教えて👇",
+      "highlight": "バッテリーは何年目？",
+      "visual_type": "outro_cta",
+      "image": "images/photo_car_battery_jp.jpg",
+      "video": "videos/flow_short_engine_bay.mp4"
+    }
+  ]
+}

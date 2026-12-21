@@ -1,0 +1,123 @@
+{
+  "video_meta": {
+    "id": "mystery_file32_hotel_corridor_wet_footprint",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "高級ホテル廊下・乾いた足跡の矛盾",
+    "title": "【本格推理】「シャワーを浴びてすぐ部屋を出た」容疑者の証言を1秒で崩した廊下の違和感とは？ #推理 #ミステリー #クイズ",
+    "description": "【1分ミステリー File.32：高級ホテル廊下・乾いた足跡の矛盾】\n深夜の高級ホテルで宝石が盗まれた。容疑者の男は「部屋でシャワーを浴びたあと、廊下の向こうの自販機まで1分だけ出ただけだ」と主張。\nしかし部屋と廊下を見た探偵は、男の嘘をわずか1秒で見抜いた！\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#1分ミステリー #推理 #本格ミステリー #謎解き #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": [
+      "1分ミステリー",
+      "推理",
+      "本格ミステリー",
+      "謎解き",
+      "クイズ",
+      "1分ミステリー探偵局",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m32_hook",
+      "badge": "File.32 深夜ホテルの宝石盗難",
+      "narration": "本格ミステリー！深夜の高級ホテルで宝石が盗まれた。容疑者は「今までシャワーを浴びていた」と主張したが、私は浴室を見た瞬間に嘘だと1びょうで断定した。",
+      "telop": "「今しがたシャワーを浴びていた」\n男の完璧なアリバイを1秒で崩した浴室の違和感とは！？",
+      "highlight": "浴室を見た瞬間に1秒で断定",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_hotel_corridor.jpg",
+      "video": "videos/flow_my_hotel_corridor.mp4",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "深夜0時すぎ、隣のスイートルームから宝石が消えた",
+        "容疑者は「0時から15分間ずっと熱いシャワーを浴びていた」と証言",
+        "だが探偵は浴室を開けた瞬間に男の嘘を即座に見抜いた！"
+      ],
+      "title_card": {
+        "eyebrow": "🏨 本格推理！ File.32",
+        "line1": "深夜ホテルの盗難",
+        "line2": "浴室が暴いた嘘",
+        "accent": "5秒で矛盾に気づけるか？"
+      }
+    },
+    {
+      "id": "m32_clue",
+      "badge": "浴室の鏡と排水口の観察",
+      "narration": "よく見てくれ。男の髪は確かに少し濡れていて、床には水滴が落ちていた。しかし浴室の大きな鏡は1ミリも曇っておらず、換気扇は止まったまま、そしてバスタオルはすべてホテルが畳んだままの新品状態だったのである。さあ、5びょうで考えてみてくれ。",
+      "telop": "① 熱いシャワー直後のはずなのに鏡が1ミリも曇っていない！\n② 換気扇はOFF、しかもバスタオルが全て綺麗に畳まれたまま！",
+      "highlight": "鏡が曇っておらずタオルも未使用",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_hotel_corridor.jpg",
+      "video": "videos/flow_my_hotel_corridor.mp4",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 15分間も熱いシャワーを浴びたのに鏡に曇りがゼロ",
+        "② 換気扇は切れたままなのに浴室に湯気も温もりもない",
+        "③ 備え付けのバスタオルが1枚も使われていなかった"
+      ]
+    },
+    {
+      "id": "m32_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "熱いシャワーを浴びたはずの浴室に残された決定的な矛盾は？\nわかったらコメント欄へ書いてくれ！",
+      "highlight": "決定的な矛盾",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_hotel_corridor.jpg",
+      "video": "videos/flow_my_hotel_corridor.mp4",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "嘘を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m32_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。換気扇もつけずに15ぷんかん熱いシャワーを浴びれば、鏡は真っ白に曇り、バスタオルも使うはずだ！鏡が乾いていてタオルも未使用なのは、犯行後に慌てて洗面台で髪と床だけを水で濡らした偽装工作の動かぬ証拠なのだ！",
+      "telop": "換気扇OFFで15分熱いシャワーを浴びれば鏡は真っ白なはず！\n髪と床だけ濡らしたアリバイ偽装＝この男が真犯人だ！",
+      "highlight": "髪と床だけ濡らしたアリバイ偽装",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_hotel_corridor.jpg",
+      "video": "videos/flow_my_hotel_corridor.mp4",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人確定！",
+      "sub_text": "曇りのない鏡×未使用タオルで完全論破！",
+      "points": [
+        "熱いシャワーを15分浴びて鏡が曇らないことはあり得ない",
+        "体を拭くバスタオルが1枚も使われていない決定的なミス",
+        "隣室から宝石を盗んだ直後に水で偽装した自作自演だった！"
+      ]
+    },
+    {
+      "id": "m32_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。事件解決だ。あなたは5びょう以内に見抜けただろうか。次回の事件もお見逃しなく。高評価とチャンネル登録で待っていてくれ。",
+      "telop": "事件解決！5秒以内に見抜けたらコメントで教えてくれ！\n高評価＆チャンネル登録もよろしくお願いします！",
+      "highlight": "事件解決",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_hotel_corridor.jpg",
+      "video": "videos/flow_my_hotel_corridor.mp4",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回も5秒で見抜けるか挑戦してくれ！"
+    }
+  ]
+}

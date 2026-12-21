@@ -1,0 +1,87 @@
+{
+  "video_meta": {
+    "id": "sc43_car_heater_not_warm_reason",
+    "title": "車の暖房をつけても全然温まらない！実はA/Cボタンと冷却水に隠れた意外な原因 #車 #暖房 #冬",
+    "description": "真冬の朝、車の暖房を全開にしているのにいつまでも冷たい風しか出ない…そんな経験はありませんか？\n実は車の暖房はエンジン熱を使っているため、発進直後にA/CをONにしたり風量MAXにするのは逆効果！最短で車内をポカポカにする正しい手順を45秒で解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#車暖房 #エアコン #燃費 #冬ドライブ #車雑学 #Meritor #Shorts",
+    "tags": [
+      "車暖房",
+      "エアコン",
+      "燃費",
+      "冬ドライブ",
+      "車雑学",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.12,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "c43_01_hook",
+      "badge": "冬の暖房・よくある勘違い",
+      "narration": "寒い朝、エンジンをかけた瞬間に暖房の風量をMAXにしていませんか？実はそれ、車内が温まるのを逆に遅らせているんです。",
+      "telop": "エンジン始動直後に暖房MAXは逆効果！？\n最短で車内を温める正しい手順とは",
+      "highlight": "始動直後の暖房MAXは逆効果！",
+      "visual_type": "hook_ice",
+      "image": "images/photo_ac_defogger_jp.jpg",
+      "video": "videos/flow_car32_cabin_airflow.mp4",
+      "title_card": {
+        "eyebrow": "🔥 冬の暖房・知らなきゃ損",
+        "line1": "暖房が温まらない",
+        "line2": "意外なNG習慣とは？",
+        "accent": "A/Cボタンの正しい使い方"
+      }
+    },
+    {
+      "id": "c43_02_heat",
+      "badge": "仕組み：暖房はエンジンの余熱",
+      "narration": "車の暖房は電気ではなく、エンジンを冷やした後の温かい冷却水の熱を使っています。そのため水温が上がる前に風量MAXにすると、冷たい風を浴びるだけでエンジンも冷えてしまいます。",
+      "telop": "① 暖房の正体は「エンジンの余熱」！\n水温が上がる前の強風は冷風が出るだけ",
+      "highlight": "暖房はエンジンの余熱を利用！",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_dashboard_warmup_jp.jpg",
+      "video": "videos/flow_car32_cabin_airflow.mp4"
+    },
+    {
+      "id": "c43_03_ac",
+      "badge": "A/Cボタンは基本OFFでOK！",
+      "narration": "さらに重要なのが「A/Cボタン」。A/Cは冷房と除湿のスイッチなので、ガラスが曇っていない晴れた冬日にONのままだと、燃費が1わり以上も悪化してしまいます。",
+      "telop": "② 晴れた冬は「A/C OFF」が正解！\nONのままだと燃費が1割以上悪化する",
+      "highlight": "A/C OFFで燃費1割以上アップ！",
+      "visual_type": "summer_pros",
+      "image": "images/photo_ac_defogger_jp.jpg",
+      "video": "videos/flow_car31_defrost_clear.mp4"
+    },
+    {
+      "id": "c43_04_tip",
+      "badge": "最短で温めるプロの手順",
+      "narration": "走り出して2から3ぷんで水温計が動き出したら、内気循環＋足元吹き出し＋A/Cオフ。もし温まっても冷風しか出ない場合は、冷却水不足やサーモスタット故障のサインです。",
+      "telop": "③ 水温上昇後に「足元＋内気循環＋A/C OFF」\nずっと冷風なら冷却水不足の危険サイン！",
+      "highlight": "ずっと冷風は冷却水不足のサイン",
+      "visual_type": "summer_cons_rain",
+      "image": "images/photo_ac_defogger_jp.jpg"
+    },
+    {
+      "id": "c43_05_outro",
+      "badge": "今すぐ設定をチェック！",
+      "narration": "A/Cボタンを切るだけでガソリン代も節約できます。あなたの車は冬のA/Cオン派ですか？オフ派ですか？というのも、",
+      "telop": "冬の暖房、あなたはA/Cオフにしてる？\nコメント欄で教えてね👇",
+      "highlight": "A/Cオフにしてる？",
+      "visual_type": "outro_cta",
+      "image": "images/photo_ac_defogger_jp.jpg",
+      "video": "videos/flow_car32_cabin_airflow.mp4"
+    }
+  ]
+}

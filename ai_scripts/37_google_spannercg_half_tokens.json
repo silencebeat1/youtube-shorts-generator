@@ -1,0 +1,95 @@
+{
+  "video_meta": {
+    "id": "ai37_google_spannercg_half_tokens",
+    "series_header": "1分AI速報ラボ",
+    "viral_mode": true,
+    "title": "Google「SpannerCG」無料公開！AIエージェントのコストを最大50%削減する神ツール #Google #AI速報 #開発",
+    "description": "12月20日、GoogleがAIエージェント向けのオープンソースツール「SpannerCG（Spanner Code Graph）」を公開！\nプログラム全体をグラフ構造で整理することで、AIのトークン消費を最大50%削減、ツール呼び出し回数を65%も減らせる革命的アプローチを45秒で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#Google #SpannerCG #MCP #AIエージェント #AI速報 #1分AI速報ラボ #Shorts",
+    "tags": [
+      "Google",
+      "SpannerCG",
+      "MCP",
+      "AIエージェント",
+      "AI速報",
+      "1分AI速報ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.18,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.04,
+    "postPhonemeLength": 0.08,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "ai37_01_hook",
+      "badge": "12/20 開発者歓喜ニュース",
+      "narration": "AIエージェントのAPI料金が高すぎる問題を、グーグルが無料ツールで半減させました！オープンソース公開された「スパナーCG」が凄すぎます。",
+      "telop": "Google「SpannerCG」無料公開！\nAIエージェントのトークン消費を最大50%削減",
+      "highlight": "トークン消費を最大50%削減！",
+      "telop_style": "hook_red",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai34_sakana_code.mp4",
+      "title_card": {
+        "eyebrow": "⚡ 12/20 コスト半減ツール",
+        "line1": "SpannerCG無料公開",
+        "line2": "AIコスト最大50%減",
+        "accent": "MCP対応オープンソース！"
+      }
+    },
+    {
+      "id": "ai37_02_problem",
+      "badge": "これまでのムダ",
+      "narration": "今までのコーディングAIは、巨大なプロジェクトの中で毎回ファイルを片っ端から検索して読み込んでいたため、ムダなトークンと時間を大量に消費していました。",
+      "telop": "従来：毎回ファイルを総当たり検索\n→ トークンも待ち時間も大量にムダ遣い！",
+      "highlight": "総当たり検索のムダを解消",
+      "telop_style": "normal",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai18_doc_scan_core.mp4"
+    },
+    {
+      "id": "ai37_03_graph",
+      "badge": "グラフ構造で一発到達",
+      "narration": "スパナーCGはコードのつながりをあらかじめ「地図のようなグラフ」に整理。MCP対応でAIが最短ルートで必要な箇所だけを引けるため、ツール呼び出しが65ぱーせんとも減ります。",
+      "telop": "コードを「グラフ地図」化してMCP連携！\nトークン最大50%減・ツール呼び出し65%減",
+      "highlight": "ツール呼び出し65%削減！",
+      "telop_style": "impact_yellow",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai34_sakana_code.mp4"
+    },
+    {
+      "id": "ai37_04_impact",
+      "badge": "速くて安いAIの決定打",
+      "narration": "モデル自体の値下げだけでなく、こうした「賢い探し方」のオープンソース化で、個人でも大規模なAI自動化がどんどん安く回せる時代になっています。",
+      "telop": "オープンソースだから誰でも無料導入可能！\n個人開発・業務自動化のコストがさらに激減",
+      "highlight": "誰でも無料で導入可能！",
+      "telop_style": "normal",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai34_sakana_code.mp4"
+    },
+    {
+      "id": "ai37_05_outro",
+      "badge": "AIコストはどこまで下がる？",
+      "narration": "来年はAIの利用料金をほとんど気にせず使えるようになりそうですよね。というのも、",
+      "telop": "AIのAPI代、毎月いくらくらい使ってる？\nコメント欄で教えてね👇",
+      "highlight": "毎月いくら使ってる？",
+      "telop_style": "normal",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "video": "videos/flow_ai34_sakana_code.mp4"
+    }
+  ]
+}

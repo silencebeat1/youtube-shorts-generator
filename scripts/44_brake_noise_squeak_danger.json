@@ -1,0 +1,87 @@
+{
+  "video_meta": {
+    "id": "sc44_brake_noise_squeak_danger",
+    "title": "ブレーキから「キーッ」と音がしたら即危険？放置すると修理費が10倍になる境界線 #車 #ブレーキ #安全運転",
+    "description": "ブレーキを踏んだときに聞こえる「キーッ」という高い金属音。\n実はあの音、故障ではなく「もう限界です！」と命を守るためにわざと鳴らしている警告サインかもしれません。\n放置してはいけない音と大丈夫な音の見分け方を45秒で解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#ブレーキ #ブレーキパッド #車メンテナンス #安全運転 #車雑学 #Meritor #Shorts",
+    "tags": [
+      "ブレーキ",
+      "ブレーキパッド",
+      "車メンテナンス",
+      "安全運転",
+      "車雑学",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.12,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "c44_01_hook",
+      "badge": "命に関わる異音サイン",
+      "narration": "ブレーキを踏むたびに「キーッ」と鳴る高い音。実はあれ、故障ではなく「あと少しで止まれなくなる」ことを教える警報装置なんです。",
+      "telop": "ブレーキの「キーッ」音は警報装置！？\n放置すると修理費が何倍にも跳ね上がる罠",
+      "highlight": "「キーッ」音は寿命の警報装置！",
+      "visual_type": "hook_ice",
+      "image": "images/photo_dashboard_warning_lights_jp.jpg",
+      "video": "videos/flow_car34_brake_fade.mp4",
+      "title_card": {
+        "eyebrow": "⚠️ 絶対に放置しないで！",
+        "line1": "ブレーキの「キーッ」音",
+        "line2": "放置すると超危険な理由",
+        "accent": "修理費が跳ね上がる境界線"
+      }
+    },
+    {
+      "id": "c44_02_sensor",
+      "badge": "① パッド残量2mmの警告板",
+      "narration": "ブレーキパッドには金属の「ウェアインジケーター」が仕込まれていて、残量が2ミリ前後まで減るとディスクに擦れて「キーッ」と音を出し、交換時期を教えてくれます。",
+      "telop": "① パッド残量約2mmで金属板が接触！\nわざと「キーッ」と鳴らして交換を促す設計",
+      "highlight": "残量2mmで警報が鳴る仕組み",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_dashboard_warning_lights_jp.jpg",
+      "video": "videos/flow_car30_regen_brake.mp4"
+    },
+    {
+      "id": "c44_03_gogo",
+      "badge": "② 「ゴーッ」に変わったらアウト！",
+      "narration": "もしこれを放置して「ゴーッ」という低い削れる音に変わったら、パッドが完全になくなり鉄と鉄が直接こすれている状態。ローター交換まで必要になり修理費が数ばいに跳ね上がります。",
+      "telop": "② 「ゴーッ」と削れる音は完全アウト！\nローター破損で修理費が数倍＆制動力激減",
+      "highlight": "「ゴーッ」音は鉄同士が削れる末期",
+      "visual_type": "summer_cons_rain",
+      "image": "images/photo_dashboard_warning_lights_jp.jpg",
+      "video": "videos/flow_car34_brake_fade.mp4"
+    },
+    {
+      "id": "c44_04_ok",
+      "badge": "③ 冬の朝だけ鳴る音との違い",
+      "narration": "なお、雨上がりや冬の朝1ばんの数かいだけ鳴ってすぐ消える音は、表面の薄いサビや湿気が原因のことが多いです。走るたび毎日鳴るなら、迷わず工場で点検してください。",
+      "telop": "③ 朝イチの数回だけで消えるならサビ・湿気\n毎回鳴るなら今すぐ整備工場へ！",
+      "highlight": "毎回鳴るなら迷わず即点検！",
+      "visual_type": "summer_pros",
+      "image": "images/tire_safe_drive.jpg"
+    },
+    {
+      "id": "c44_05_outro",
+      "badge": "早めの交換が一番安い！",
+      "narration": "パッド交換だけなら安く済みますが、放置すると命も財布も危険です。あなたの車から変な音はしていませんか？というのも、",
+      "telop": "あなたの車、ブレーキから異音出てない？\n気になった体験があればコメント欄へ👇",
+      "highlight": "ブレーキから異音出てない？",
+      "visual_type": "outro_cta",
+      "image": "images/tire_safe_drive.jpg",
+      "video": "videos/flow_car34_brake_fade.mp4"
+    }
+  ]
+}
