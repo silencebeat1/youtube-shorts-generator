@@ -47,6 +47,7 @@
     "scripts/39c_japan_4_tire_makers_compare.json",
     "scripts/39b_studless_tire_life_check.json",
     "scripts/40_tire_standing_wave_burst.json",
-    "scripts/41_engine_oil_no_change_seize.json"
+    "scripts/41_engine_oil_no_change_seize.json",
+    "scripts/42_car_battery_winter_signs.json"
   ]
 }
