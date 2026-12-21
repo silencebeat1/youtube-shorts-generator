@@ -9,6 +9,9 @@ export interface TitleCardData {
   line1: string;
   line2: string;
   accent: string;
+  thumb_top?: string;
+  thumb_bottom?: string;
+  thumb_arrow?: boolean;
 }
 
 export interface ChartBarItem {
@@ -81,6 +84,7 @@ export interface TimelineScene {
     | null;
   telop_style?: 'hook_red' | 'normal' | 'impact_yellow';
   top_label?: string;
+  source_tag?: string;
 }
 
 export interface TimelineMeta {

@@ -343,6 +343,7 @@ def generate_voice(script_path: str, voicevox_url: str, speaker_override: int | 
             "diagram": scene.get("diagram"),
             "telop_style": scene.get("telop_style", "normal"),
             "top_label": scene.get("top_label", ""),
+            "source_tag": scene.get("source_tag", ""),
         })
         current_frame += duration_frames
         print(f"生成完了: {scene_id} (音声 {audio_sec:.2f}秒 / シーン {total_scene_sec:.2f}秒 / {duration_frames}f)")

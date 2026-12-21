@@ -23,12 +23,217 @@ const FONT_FAMILY =
 
 const THUMB_FRAME_COUNT = 2; // 0〜1フレーム目（0.06秒）をYouTube横動画カスタムサムネイル専用にする
 
+const ImpactThumbToken: React.FC<{
+  text: string;
+  variant: 'white' | 'red' | 'yellow';
+  outerStroke: number;
+  innerStroke: number;
+}> = ({ text, variant, outerStroke, innerStroke }) => {
+  const fillColor =
+    variant === 'red' ? '#ff1e2d' : variant === 'yellow' ? '#ffe600' : '#ffffff';
+  const hasWhiteInner = variant === 'red';
+  return (
+    <span style={{ position: 'relative', display: 'inline-block' }}>
+      {/* 最背面：極太の黒外フチ＋ドロップシャドウ */}
+      <span
+        aria-hidden
+        style={{
+          position: 'absolute',
+          left: 0,
+          top: 0,
+          color: '#020617',
+          WebkitTextStroke: `${outerStroke}px #020617`,
+          paintOrder: 'stroke fill',
+          textShadow: '0 10px 26px rgba(0,0,0,0.98), 6px 6px 0 #020617',
+          userSelect: 'none',
+        }}
+      >
+        {text}
+      </span>
+      {/* 前面：赤文字は白の内フチ付き、白・黄文字は鮮やかな塗り */}
+      <span
+        style={{
+          position: 'relative',
+          color: fillColor,
+          WebkitTextStroke: hasWhiteInner ? `${innerStroke}px #ffffff` : `${Math.round(innerStroke * 0.45)}px #020617`,
+          paintOrder: 'stroke fill',
+        }}
+      >
+        {text}
+      </span>
+    </span>
+  );
+};
+
+const renderImpactThumbLine = (
+  raw: string,
+  outerStroke = 28,
+  innerStroke = 12
+): React.ReactNode => {
+  const regex = /(\[\[[^\]]+\]\]|\{\{[^}]+\}\})/g;
+  const parts = raw.split(regex).filter(Boolean);
+  return parts.map((part, idx) => {
+    if (part.startsWith('[[') && part.endsWith(']]')) {
+      return (
+        <ImpactThumbToken
+          key={idx}
+          text={part.slice(2, -2)}
+          variant="red"
+          outerStroke={outerStroke}
+          innerStroke={innerStroke}
+        />
+      );
+    }
+    if (part.startsWith('{{') && part.endsWith('}}')) {
+      return (
+        <ImpactThumbToken
+          key={idx}
+          text={part.slice(2, -2)}
+          variant="yellow"
+          outerStroke={outerStroke}
+          innerStroke={innerStroke}
+        />
+      );
+    }
+    return (
+      <ImpactThumbToken
+        key={idx}
+        text={part}
+        variant="white"
+        outerStroke={outerStroke}
+        innerStroke={innerStroke}
+      />
+    );
+  });
+};
+
 const LongThumbnail16x9: React.FC<{ timeline: TimelineData }> = ({ timeline }) => {
   const firstScene = timeline.scenes[0];
   const titleCard = firstScene?.title_card;
   const compareScene = timeline.scenes.find(
     (s) => s.visual_type === 'cross_section_new'
   );
+  const isSpace = Boolean(
+    timeline.meta.series_header?.includes('宇宙') ||
+      timeline.meta.series_header?.includes('科学') ||
+      timeline.meta.id.startsWith('sp')
+  );
+  const useImpactSandwich = Boolean(titleCard?.thumb_top || isSpace);
+
+  if (useImpactSandwich) {
+    const topRaw = titleCard?.thumb_top || titleCard?.line1 || timeline.meta.title.slice(0, 14);
+    const bottomRaw = titleCard?.thumb_bottom || titleCard?.line2 || '{{何が}}[[起こる!?]]';
+    const topPlainLen = topRaw.replace(/\[\[|\]\]|\{\{|\}\}/g, '').length;
+    const bottomPlainLen = bottomRaw.replace(/\[\[|\]\]|\{\{|\}\}/g, '').length;
+    const topFontSize = topPlainLen <= 12 ? 128 : topPlainLen <= 15 ? 112 : 96;
+    const bottomFontSize = bottomPlainLen <= 7 ? 176 : bottomPlainLen <= 10 ? 144 : 114;
+
+    return (
+      <AbsoluteFill style={{ backgroundColor: '#02040a', fontFamily: FONT_FAMILY, overflow: 'hidden' }}>
+        {/* 全面フルブリード高精細ビジュアル（中央を100%鮮やかに見せる） */}
+        <Img
+          src={staticFile(firstScene?.image || 'images/space/long_space_blackhole_16x9.jpg')}
+          style={{
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
+            filter: 'brightness(1.04) contrast(1.12) saturate(1.18)',
+          }}
+        />
+        {/* 上下のみ暗めビネット（文字の視認性を極限まで上げつつ中央は完全にクリア） */}
+        <div
+          style={{
+            position: 'absolute',
+            inset: 0,
+            background:
+              'linear-gradient(180deg, rgba(2,6,18,0.82) 0%, rgba(2,6,18,0.18) 24%, rgba(2,6,18,0.0) 50%, rgba(2,6,18,0.22) 74%, rgba(2,6,18,0.88) 100%)',
+          }}
+        />
+
+        {/* 中央比較用の極太赤矢印（白フチ＋黒外フチ） */}
+        {titleCard?.thumb_arrow && (
+          <div
+            style={{
+              position: 'absolute',
+              top: '50%',
+              left: '40%',
+              transform: 'translate(-50%, -50%)',
+              filter: 'drop-shadow(0 10px 22px rgba(0,0,0,0.95))',
+            }}
+          >
+            <svg width="210" height="140" viewBox="0 0 210 140">
+              <polygon
+                points="16,44 120,44 120,16 196,70 120,124 120,96 16,96"
+                fill="#020617"
+                stroke="#020617"
+                strokeWidth="22"
+                strokeLinejoin="round"
+              />
+              <polygon
+                points="16,44 120,44 120,16 196,70 120,124 120,96 16,96"
+                fill="#ff1e2d"
+                stroke="#ffffff"
+                strokeWidth="9"
+                strokeLinejoin="round"
+              />
+            </svg>
+          </div>
+        )}
+
+        {/* 上段：極太ゴシック＋斜体＋白・赤(二重フチ)・黄 3色インパクト見出し */}
+        <div
+          style={{
+            position: 'absolute',
+            top: 26,
+            left: 32,
+            right: 32,
+            display: 'flex',
+            justifyContent: 'center',
+            alignItems: 'center',
+            transform: 'skewX(-7deg)',
+          }}
+        >
+          <div
+            style={{
+              fontSize: topFontSize,
+              lineHeight: 1.05,
+              fontWeight: 900,
+              letterSpacing: -2,
+              whiteSpace: 'nowrap',
+            }}
+          >
+            {renderImpactThumbLine(topRaw, 28, 12)}
+          </div>
+        </div>
+
+        {/* 下段：超特大フック（右下YouTube再生時間バッジを避けてやや左寄せ〜中央配置） */}
+        <div
+          style={{
+            position: 'absolute',
+            bottom: 24,
+            left: 36,
+            right: 110,
+            display: 'flex',
+            justifyContent: 'center',
+            alignItems: 'center',
+            transform: 'skewX(-8deg)',
+          }}
+        >
+          <div
+            style={{
+              fontSize: bottomFontSize,
+              lineHeight: 1.02,
+              fontWeight: 900,
+              letterSpacing: -3,
+              whiteSpace: 'nowrap',
+            }}
+          >
+            {renderImpactThumbLine(bottomRaw, 34, 14)}
+          </div>
+        </div>
+      </AbsoluteFill>
+    );
+  }
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#04070f', fontFamily: FONT_FAMILY, overflow: 'hidden' }}>
@@ -1066,6 +1271,26 @@ export const LongVideo: React.FC<Props> = ({ timeline }) => {
                 ? '宇宙・科学ラボ'
                 : 'Meritor 完全解説')}
           </div>
+
+          {currentScene?.source_tag && (
+            <div
+              style={{
+                position: 'absolute',
+                top: 96,
+                left: 64,
+                padding: '6px 18px',
+                borderRadius: 8,
+                backgroundColor: 'rgba(2,6,23,0.78)',
+                border: '1px solid rgba(148,163,184,0.45)',
+                color: '#cbd5e1',
+                fontSize: 21,
+                fontWeight: 700,
+                letterSpacing: 0.5,
+              }}
+            >
+              {currentScene.source_tag}
+            </div>
+          )}
 
           <div
             style={{
