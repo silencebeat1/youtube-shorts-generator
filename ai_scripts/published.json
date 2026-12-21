@@ -34,6 +34,7 @@
     "ai_scripts/31_youtube_ai_music_monetize_stop.json",
     "ai_scripts/32_gemini_helium_third_cost.json",
     "ai_scripts/33_claude_sheets_free_rollout.json",
-    "ai_scripts/34_sakana_code_fugu_max_oss.json"
+    "ai_scripts/34_sakana_code_fugu_max_oss.json",
+    "ai_scripts/35_openai_eim1_wedding_pause.json"
   ]
 }
