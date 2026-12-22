@@ -1,0 +1,38 @@
+name: Daily Script Stock Monitor
+
+on:
+  schedule:
+    # 毎日 09:00 JST (00:00 UTC) に全4チャンネルの未公開台本残数を点検
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  check-stock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check remaining script counts & sync alert issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          python3 check_script_stock.py --write-status script_stock_status.json --notify-issue
+
+      - name: Commit updated script_stock_status.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add script_stock_status.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update daily script stock status"
+            git pull --rebase --autostash origin main
+            git push
+          fi
