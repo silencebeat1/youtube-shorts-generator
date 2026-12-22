@@ -1,0 +1,75 @@
+{
+  "video_meta": {
+    "id": "ai41_amazon_ergo_open_coding_model",
+    "series_header": "1分AI速報ラボ",
+    "title": "【注目】Amazonが1.1兆パラメータの超巨大オープンAI「Ergo」を公開！コーディング最強クラスで格安 #AIニュース #Amazon",
+    "description": "2026年12月にAmazonが公開したオープンウェイト・コーディングモデル「Ergo」。100万トークン対応と圧倒的なコスパで開発者の注目を集めています。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#AIニュース #Amazon #Ergo #プログラミング #1分AI速報ラボ #Shorts",
+    "tags": [
+      "AIニュース",
+      "Amazon",
+      "Ergo",
+      "プログラミング",
+      "1分AI速報ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.12
+  },
+  "scenes": [
+    {
+      "id": "ai41_01",
+      "badge": "Amazonから超弩級AI登場",
+      "narration": "実は12月、AmazonがとんでもないオープンウェイトAI「Ergo」を公開していたのを知っていましたか？",
+      "telop": "Amazonが1.1兆パラメータの「Ergo」公開！\nコーディング特化＆100万トークン対応",
+      "highlight": "1.1兆パラメータのErgo",
+      "telop_style": "hook_red",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "title_card": {
+        "eyebrow": "💻 開発者注目ニュース",
+        "line1": "Amazon Ergo登場",
+        "line2": "1.1兆オープンAI",
+        "accent": "格安×超長文脈で激震"
+      }
+    },
+    {
+      "id": "ai41_02",
+      "badge": "スペックが桁違い",
+      "narration": "総パラメータ1.1兆のMoE構造で、実行時に動くのは550億だけ。つまり超巨大なのに動きが軽く、Bedrock上でも入力1ドル・出力3ドルと破格です。",
+      "telop": "① MoE構造で総1.1兆／稼働550億の効率設計\n② Bedrockで1Mトークンあたり$1/$3の破格設定",
+      "highlight": "1Mあたり$1/$3の破格",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_pricing_plans.jpg"
+    },
+    {
+      "id": "ai41_03",
+      "badge": "オープンAIがここまで来た",
+      "narration": "7つのコーディング指標で米国オープンウェイト勢トップクラスを主張しており、自社専用の開発エージェントを作るハードルが一気に下がっています。",
+      "telop": "米国オープン勢トップクラスの実装力！\n企業の自社特化エージェントが一気に加速",
+      "highlight": "自社エージェントが加速",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_chrome_ext.jpg"
+    },
+    {
+      "id": "ai41_04",
+      "badge": "オープン勢の逆襲なるか？",
+      "narration": "クローズドAIとオープンAI、これからどっちが主流になると思いますか？というのも、",
+      "telop": "これから主流になるのはどっち？\n有料最強モデル vs オープンモデル👇",
+      "highlight": "主流になるのはどっち？",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg"
+    }
+  ]
+}

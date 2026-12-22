@@ -1,0 +1,118 @@
+{
+  "video_meta": {
+    "id": "mystery_file38_library_night_bookmark",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "深夜の図書館・しおりの矛盾",
+    "title": "【本格推理】「事件の瞬間、分厚い小説を読んで集中していた」男の嘘を1秒で暴いたしおりの位置とは？ #推理 #ミステリー #クイズ",
+    "description": "【1分ミステリー File.38：深夜の図書館・しおりの矛盾】\n閉館間際の図書館で起きた貴重書の盗難。男は「ずっと本を読んでいた」と言うが、たった1つの見落としが嘘を暴く！\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#1分ミステリー #推理 #本格ミステリー #謎解き #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": [
+      "1分ミステリー",
+      "推理",
+      "本格ミステリー",
+      "謎解き",
+      "クイズ",
+      "1分ミステリー探偵局",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m38_hook",
+      "badge": "File.38 閉館前の図書館",
+      "narration": "「20じからずっとこの小説を読んでいて気づかなかった」――そのたった1つの本を見て、なぜ男が嘘をついているとわかった？",
+      "telop": "「ずっと小説を読んでいた」男の嘘を\nたった1秒で見抜いた本の矛盾とは？",
+      "highlight": "1秒で見抜いた本の矛盾",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_library_night.jpg",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "閉館間際、書庫から貴重な初版本が消えた",
+        "男は「1時間ずっと分厚い小説の300ページ付近を読んでいた」と主張",
+        "だが探偵はテーブルの本を見て即座に見抜いた！"
+      ],
+      "title_card": {
+        "eyebrow": "❓ 5秒で見抜けるか？",
+        "line1": "ずっと読んでいたはずが",
+        "line2": "なぜ1秒でバレた？",
+        "accent": "しおりに隠されたミス"
+      }
+    },
+    {
+      "id": "m38_clue",
+      "badge": "テーブルの本とメモ",
+      "narration": "よく見てくれ。男は「20じに151ページから読み始めて、21じまでに300ページまで夢中で読んでいた」と言い張った。しかし探偵がその小説の最後をめくると、なんと本文は「280ページ」で完全に終わっていたのだ！さあ、5びょうで矛盾を見抜いてみろ。",
+      "telop": "① 男は「151ページ〜300ページまで夢中で読んだ」と証言\n② だがその小説は「280ページ」で完全に終わっていた！",
+      "highlight": "280ページで終わる小説",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_library_night.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 男は「300ページまで夢中で読んだ」と主張",
+        "② 急いで棚から取った本をアリバイに使った",
+        "③ だが確認すると本文は280ページで完結していた！"
+      ]
+    },
+    {
+      "id": "m38_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "男が犯行後に適当に取った本の矛盾とは？\nわかったらコメント欄へ！",
+      "highlight": "適当に取った本の矛盾",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_library_night.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "嘘を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m38_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。本文が280ページしかない本を、300ページまで読むことなど絶対に不可能！つまり男は1時間も読んでなどおらず、盗難を終えてから慌てて棚の適当な本を開き、アリバイを偽装した真犯人だったのだ！",
+      "telop": "280ページで終わる本を300ページまで読めるはずがない！\n犯行後に慌てて本を開いた男が真犯人だ！",
+      "highlight": "300ページなど存在しない",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_library_night.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人確定！",
+      "sub_text": "ページ数の矛盾で完全論破！",
+      "points": [
+        "280ページで完結している本を300ページまで読んだと証言",
+        "本当に読んでいれば絶対にあり得ないミス",
+        "犯行後に適当に本を手に取った偽装工作だった！"
+      ]
+    },
+    {
+      "id": "m38_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。きみは5びょう以内に見抜けただろうか？コメントで教えてくれ。ちなみに、",
+      "telop": "事件解決！5秒で見抜けたらコメントへ！\n高評価＆チャンネル登録もよろしく！",
+      "highlight": "事件解決",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_library_night.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回も5秒で見抜けるか挑戦してくれ！"
+    }
+  ]
+}

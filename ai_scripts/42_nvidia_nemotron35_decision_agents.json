@@ -1,0 +1,75 @@
+{
+  "video_meta": {
+    "id": "ai42_nvidia_nemotron35_decision_agents",
+    "series_header": "1分AI速報ラボ",
+    "title": "【速報】NVIDIAが「Nemotron 3.5 Decision」を発表！AIエージェントの判断スピードが別次元に #AIニュース #NVIDIA",
+    "description": "2026年12月15日、NVIDIAがAIエージェントの高速・高精度な意思決定を支える「Nemotron 3.5 Decision」を発表しました。何がすごいのか1分で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#AIニュース #NVIDIA #Nemotron #AIエージェント #1分AI速報ラボ #Shorts",
+    "tags": [
+      "AIニュース",
+      "NVIDIA",
+      "Nemotron",
+      "AIエージェント",
+      "1分AI速報ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.12
+  },
+  "scenes": [
+    {
+      "id": "ai42_01",
+      "badge": "NVIDIA最新エージェント技術",
+      "narration": "AIエージェントが「考えすぎて遅い」弱点を一気に解消する技術が、NVIDIAから発表されました！",
+      "telop": "NVIDIA「Nemotron 3.5 Decision」発表！\nAIエージェントの判断が超高速・高精度に",
+      "highlight": "判断が超高速・高精度に",
+      "telop_style": "hook_red",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_daily_flow.jpg",
+      "title_card": {
+        "eyebrow": "⚡ 12/15 最新AI技術",
+        "line1": "Nemotron 3.5",
+        "line2": "AIの迷いをゼロへ",
+        "accent": "実務エージェントが加速"
+      }
+    },
+    {
+      "id": "ai42_02",
+      "badge": "大事なのは「次の一手」の速さ",
+      "narration": "自律型AIは1つの作業で何十回もツール選びや判断を繰り返します。Nemotron 3.5 Decisionはその判断部分に特化することで、待ち時間とコストを大幅に削ります。",
+      "telop": "① エージェントは「判断の繰り返し」で遅くなる\n② 判断専用モデルで待ち時間とコストを削減",
+      "highlight": "判断専用で待ち時間激減",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg"
+    },
+    {
+      "id": "ai42_03",
+      "badge": "2027年はチームAIの時代",
+      "narration": "今後は「なんでも1つの巨大AIに聞く」のではなく、計画役・判断役・作業役を分担させるチーム運用が当たり前になります。",
+      "telop": "巨大AI1台 → 「役割分担チームAI」へ！\n速くて安い実務自動化が完成へ近づく",
+      "highlight": "役割分担チームAIへ",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_spaces_app.jpg"
+    },
+    {
+      "id": "ai42_04",
+      "badge": "一番自動化したい作業は？",
+      "narration": "あなたが自分の代わりにAIエージェントへ丸投げしたい作業は何ですか？というのも、",
+      "telop": "AIエージェントに丸投げしたい作業は？\nコメント欄で教えてね👇",
+      "highlight": "丸投げしたい作業は？",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_daily_flow.jpg"
+    }
+  ]
+}

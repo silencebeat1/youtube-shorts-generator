@@ -1,0 +1,76 @@
+{
+  "video_meta": {
+    "id": "ai39_anthropic_2_new_claude_models",
+    "series_header": "1分AI速報ラボ",
+    "title": "【速報】Anthropicが2つの新Claudeモデルを発表！Gemini 4 NeonやGPT-6.3と頂上決戦へ #AIニュース #Claude",
+    "description": "2026年12月22日、Anthropicが安全性確認の遅延を経て2つの新Claudeモデルを公開！Gemini 4 NeonやGPT-6.3 Astraとの最新勢力図を1分で整理します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#AIニュース #Anthropic #Claude #Gemini4Neon #GPT63 #1分AI速報ラボ #Shorts",
+    "tags": [
+      "AIニュース",
+      "Anthropic",
+      "Claude",
+      "Gemini4Neon",
+      "GPT63",
+      "1分AI速報ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.12
+  },
+  "scenes": [
+    {
+      "id": "ai39_01",
+      "badge": "12/22 Claude新モデル発表",
+      "narration": "速報です！Anthropicが安全チェックによる延期を経て、2つの新しいClaudeモデルを一気に発表しました！",
+      "telop": "【速報】Anthropicが新Claude2種を発表！\n安全審査の延期を経てついに解禁",
+      "highlight": "新Claude2種を発表！",
+      "telop_style": "hook_red",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_3way_compare.jpg",
+      "title_card": {
+        "eyebrow": "🔥 12/22 最新AI速報",
+        "line1": "新Claude 2種解禁",
+        "line2": "3大AIが激突！",
+        "accent": "Gemini 4・GPT-6.3と比較"
+      }
+    },
+    {
+      "id": "ai39_02",
+      "badge": "3大モデルの頂上決戦",
+      "narration": "公開された比較データでは、OpenAIのGPT-6.3アストラやGoogleのジェミニ4ネオンとしのぎを削るハイレベルな戦いに突入しています。",
+      "telop": "GPT-6.3 Astra vs Gemini 4 Neon vs 新Claude\n三つ巴のフロンティア競争がさらに加速！",
+      "highlight": "三つ巴の頂上決戦",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_3way_compare.jpg"
+    },
+    {
+      "id": "ai39_03",
+      "badge": "安全性がリリース条件に",
+      "narration": "今回の遅延のように、最近は性能だけでなくバイオやサイバーリスクの審査をクリアして初めて世に出る流れが定着しています。",
+      "telop": "高性能＋安全審査クリアが新スタンダード\n開発スピードと安全性の両立がカギに",
+      "highlight": "安全審査クリアが新基準",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg"
+    },
+    {
+      "id": "ai39_04",
+      "badge": "どのAIが推し？",
+      "narration": "今のあなたのメインAIはChatGPT、Gemini、Claudeのどれですか？というのも、",
+      "telop": "あなたのメインAIはどれ？\nChatGPT／Gemini／Claude👇",
+      "highlight": "メインAIはどれ？",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_3way_compare.jpg"
+    }
+  ]
+}

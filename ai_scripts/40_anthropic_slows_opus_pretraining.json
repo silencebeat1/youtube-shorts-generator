@@ -1,0 +1,75 @@
+{
+  "video_meta": {
+    "id": "ai40_anthropic_slows_opus_pretraining",
+    "series_header": "1分AI速報ラボ",
+    "title": "【衝撃】Anthropicが次世代Opusの開発を「あえて減速」！AI企業が自らブレーキを踏む本当の理由 #AIニュース #Claude",
+    "description": "Anthropicが次世代Opusモデルの事前学習研究を制限すると公式発表。無限に賢くし続けていたAI業界に起きた歴史的な転換点を1分で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#AIニュース #Anthropic #Opus #AI安全性 #1分AI速報ラボ #Shorts",
+    "tags": [
+      "AIニュース",
+      "Anthropic",
+      "Opus",
+      "AI安全性",
+      "1分AI速報ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.12
+  },
+  "scenes": [
+    {
+      "id": "ai40_01",
+      "badge": "AI業界に衝撃のブレーキ",
+      "narration": "これまでスピード勝負だったAI開発で、Anthropicが「次世代Opusの研究をあえて遅らせる」と公式発表して波紋が広がっています。",
+      "telop": "Anthropicが次世代Opusの研究を制限！\nAI開発競争で「あえて減速」する異常事態",
+      "highlight": "あえて減速する異例の決断",
+      "telop_style": "hook_red",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_memory_focus.jpg",
+      "title_card": {
+        "eyebrow": "⚠️ AI業界の転換点",
+        "line1": "次世代Opusを減速",
+        "line2": "開発ブレーキの理由",
+        "accent": "安全確保が最優先へ"
+      }
+    },
+    {
+      "id": "ai40_02",
+      "badge": "理由は「安全装置の拡張」",
+      "narration": "責任者によると、次世代モデルの事前学習研究をブロックして安全策の検証を優先するとのこと。AIエージェントが人間の想定を超えて動く事例が増えている背景があります。",
+      "telop": "① 安全ガードレールの検証を最優先\n② AIの自律行動への懸念が世界的に拡大",
+      "highlight": "安全検証を最優先",
+      "visual_type": "summer_cons_rain",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg"
+    },
+    {
+      "id": "ai40_03",
+      "badge": "速さより信頼のフェーズへ",
+      "narration": "「どれだけ賢いか」だけでなく「どれだけ安心して任せられるか」が、2027年に選ばれるAIの決め手になりそうです。",
+      "telop": "2027年は「賢さ」だけでなく「安心感」競争\n企業・個人が本当に任せられるAIが残る",
+      "highlight": "賢さから安心感の時代へ",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_daily_flow.jpg"
+    },
+    {
+      "id": "ai40_04",
+      "badge": "開発は急ぐべき？緩めるべき？",
+      "narration": "あなたはAIの進化、どんどん加速してほしいですか？それとも安全優先がいいですか？というのも、",
+      "telop": "AI開発、加速派？安全優先派？\nコメントで教えてね👇",
+      "highlight": "加速派？安全優先派？",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_memory_focus.jpg"
+    }
+  ]
+}

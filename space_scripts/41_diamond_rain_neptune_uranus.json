@@ -1,0 +1,75 @@
+{
+  "video_meta": {
+    "id": "sp41_diamond_rain_neptune_uranus",
+    "series_header": "宇宙・科学ラボ",
+    "title": "海王星と天王星では本当に「ダイヤモンドの雨」が降っているのか？実験で証明された衝撃の環境 #宇宙 #海王星 #科学",
+    "description": "太陽系の最果てにある氷の巨大惑星、海王星と天王星。その地下深くでは超高圧によって炭素が結晶化し、ダイヤモンドの雨が降り注いでいるという研究結果を分かりやすく解説します。\n\n▼ チャンネル：宇宙・科学ラボ\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #海王星 #天王星 #ダイヤモンドの雨 #NASA #宇宙科学ラボ #Shorts",
+    "tags": [
+      "宇宙",
+      "海王星",
+      "天王星",
+      "ダイヤモンドの雨",
+      "NASA",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp41_01",
+      "badge": "宇宙のありえない天気",
+      "narration": "もし空から本物のダイヤモンドの雨が降ってくる星があるとしたら、信じられますか？",
+      "telop": "海王星と天王星の地下では\n「ダイヤモンドの雨」が降っている！？",
+      "highlight": "ダイヤモンドの雨",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_diamond_rain.jpg",
+      "title_card": {
+        "eyebrow": "💎 太陽系の極限世界",
+        "line1": "宝石が降る惑星",
+        "line2": "海王星・天王星の謎",
+        "accent": "実験室で再現された真実"
+      }
+    },
+    {
+      "id": "sp41_02",
+      "badge": "超高圧が炭素をダイヤへ変える",
+      "narration": "海王星と天王星の大気にはメタンがたっぷり含まれています。地下数千キロの超高圧・超高温の世界では、メタンが炭素に分解され、押しつぶされてダイヤモンドに変わるのです。",
+      "telop": "① 大気に豊富な「メタン（炭素）」が存在\n② 数百万気圧×数千℃でダイヤが結晶化！",
+      "highlight": "数百万気圧でダイヤ化",
+      "visual_type": "summer_pros",
+      "image": "images/space/bg_space_diamond_rain.jpg"
+    },
+    {
+      "id": "sp41_03",
+      "badge": "地上のレーザー実験でも再現",
+      "narration": "これはただのSFではなく、2017年以降のレーザー圧縮実験で、海王星内部と同じ条件から実際にナノダイヤモンドが生成されることが確認されています。",
+      "telop": "地上の高出力レーザー実験でも確認済み！\n形成されたダイヤはマントルの奥へ沈み続ける",
+      "highlight": "実験室で実際に確認済み",
+      "visual_type": "summer_pros",
+      "image": "images/space/bg_space_saturn_nebula.jpg"
+    },
+    {
+      "id": "sp41_04",
+      "badge": "行ってみたい太陽系の星は？",
+      "narration": "ただし時速2000キロの暴風が吹き荒れるため回収は不可能です。あなたは太陽系で一番好きな惑星はどれですか？",
+      "telop": "ただし時速2,000kmの暴風で回収は不可能！\nあなたが一番好きな惑星はどれ？👇",
+      "highlight": "一番好きな惑星はどれ？",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_diamond_rain.jpg"
+    }
+  ]
+}

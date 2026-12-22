@@ -1,0 +1,75 @@
+{
+  "video_meta": {
+    "id": "sp40_why_moon_only_shows_one_face",
+    "series_header": "宇宙・科学ラボ",
+    "title": "なぜ月は地球に「同じ面」しか見せないのか？実は月が自転していないわけではない驚きの理由 #宇宙 #月 #科学",
+    "description": "夜空を見上げると、いつ見ても同じウサギの模様が見える月。実は月はしっかり自転しているのに、なぜ裏側が地球から絶対に見えないのか？重力が生んだ潮汐ロックの仕組みを解説します。\n\n▼ チャンネル：宇宙・科学ラボ\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #月 #潮汐ロック #科学 #天文学 #宇宙科学ラボ #Shorts",
+    "tags": [
+      "宇宙",
+      "月",
+      "潮汐ロック",
+      "科学",
+      "天文学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp40_01",
+      "badge": "月の最大の不思議",
+      "narration": "なぜ私たちは生まれてから一度も、地球から「月の裏側」を見ることができないのでしょうか？",
+      "telop": "なぜ月は地球に「同じ面」しか見せない？\n実は月が止まっているわけではない！",
+      "highlight": "同じ面しか見せない理由",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "title_card": {
+        "eyebrow": "🌙 宇宙の不思議",
+        "line1": "月の裏側が見えない",
+        "line2": "本当の物理的理由",
+        "accent": "地球が止めた月の回転"
+      }
+    },
+    {
+      "id": "sp40_02",
+      "badge": "自転と公転が完全一致",
+      "narration": "実は月はしっかり自転しています。ただし、地球の周りを1周する「公転」の27.3日と、自分が1回転する「自転」の27.3日が完璧に一致しているのです。",
+      "telop": "① 月の公転周期＝約27.3日\n② 月の自転周期＝約27.3日（完全一致！）",
+      "highlight": "公転と自転が完全一致",
+      "visual_type": "summer_pros",
+      "image": "images/space/bg_space_night_sky.jpg"
+    },
+    {
+      "id": "sp40_03",
+      "badge": "正体は「潮汐ロック」",
+      "narration": "理由は、地球の強い重力が月の形をわずかに引き伸ばし、何十億年もかけて回転にブレーキをかけ続けた「潮汐ロック」。太陽系の他の衛星でも同じ現象が起きています。",
+      "telop": "地球の重力がブレーキをかけ続けた結果\nこの現象を「潮汐ロック」と呼ぶ！",
+      "highlight": "潮汐ロック",
+      "visual_type": "summer_pros",
+      "image": "images/space/long_space_earth_voyager_16x9.jpg"
+    },
+    {
+      "id": "sp40_04",
+      "badge": "実は少しずつ遠ざかっている",
+      "narration": "しかも月は毎年3.8センチずつ地球から遠ざかっています。宇宙のスケールの不思議、もっと知りたいですか？",
+      "telop": "さらに月は毎年約3.8cmずつ遠ざかり中！\n気になった宇宙の謎をコメントで教えてね👇",
+      "highlight": "毎年3.8cm遠ざかり中",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg"
+    }
+  ]
+}

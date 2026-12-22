@@ -1,0 +1,74 @@
+{
+  "video_meta": {
+    "id": "sc50_winter_salt_underbody_wash_timing",
+    "title": "雪道を走ったあと「放置」すると車がサビだらけに？下回り洗車のベストタイミング #洗車 #融雪剤 #車",
+    "description": "雪道や高速道路に撒かれる融雪剤（塩化カルシウム）は、放置すると車の下回りをサビさせます。プロが勧める洗車のベストタイミングを解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#下回り洗車 #融雪剤 #塩カル #サビ防止 #冬ドライブ #Meritor #Shorts",
+    "tags": [
+      "下回り洗車",
+      "融雪剤",
+      "塩カル",
+      "サビ防止",
+      "冬ドライブ",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.12,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "c50_01",
+      "badge": "車の床下を襲う白い粉",
+      "narration": "冬の高速道路を走ったあと、ボディの白い汚れを「寒いから春まで洗わない」は愛車にとって致命傷になります。",
+      "telop": "白い汚れ（融雪剤＝塩）を春まで放置すると\nマフラーや足回りがサビだらけに！",
+      "highlight": "春まで放置は致命傷",
+      "visual_type": "hook_ice",
+      "image": "images/photo_winter_car_wash_clean_jp.jpg",
+      "title_card": {
+        "eyebrow": "⚠️ 愛車サビ防衛",
+        "line1": "冬の白い汚れ放置NG",
+        "line2": "下回り洗車の鉄則",
+        "accent": "いつ・どう洗うべき？"
+      }
+    },
+    {
+      "id": "c50_02",
+      "badge": "塩化カルシウムは強力なサビ原因",
+      "narration": "融雪剤の正体は塩化カルシウムなどの塩分。金属に付いたまま湿気と混ざると、ブレーキ部品やフレームの腐食が一気に進みます。",
+      "telop": "① 融雪剤は強い腐食性のある塩分\n② ブレーキやマフラー裏からサビが進行",
+      "highlight": "強い腐食性のある塩分",
+      "visual_type": "summer_cons_heat",
+      "image": "images/long/long_rust_underbody_wash_16x9.jpg"
+    },
+    {
+      "id": "c50_03",
+      "badge": "気温が上がる昼間に下部洗浄",
+      "narration": "目安は雪道走行から1週間以内。気温がプラスになる昼間に、洗車機の下部洗浄オプションで床下の塩を洗い流し、ドア枠の水分は拭き取って凍結を防ぎましょう。",
+      "telop": "② 走行後1週間以内に「下部洗浄」を実施！\n③ プラス気温の昼間に洗って水分を拭く",
+      "highlight": "1週間以内に下部洗浄",
+      "visual_type": "summer_pros",
+      "image": "images/photo_winter_car_wash_clean_jp.jpg"
+    },
+    {
+      "id": "c50_04",
+      "badge": "長く乗る人ほど冬に洗う",
+      "narration": "あなたは冬でも洗車する派ですか？それとも春まで待つ派ですか？",
+      "telop": "冬の下回り洗車、やってる？\nコメントで教えてね👇",
+      "highlight": "下回り洗車やってる？",
+      "visual_type": "outro_cta",
+      "image": "images/photo_winter_car_wash_clean_jp.jpg"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "video_meta": {
+    "id": "sp42_why_space_is_dark_olbers_paradox",
+    "series_header": "宇宙・科学ラボ",
+    "title": "宇宙に星は無限にあるのに、なぜ「夜空は真っ暗」なのか？200年間人類を悩ませた宇宙最大のパラドックス #宇宙 #科学 #雑学",
+    "description": "宇宙に数千億の銀河と数兆以上の星があるなら、夜空は太陽のように昼間みたいにまぶしいはず！オルバースのパラドックスとその驚きの答えを解説します。\n\n▼ チャンネル：宇宙・科学ラボ\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#宇宙 #オルバースのパラドックス #ビッグバン #宇宙膨張 #科学 #宇宙科学ラボ #Shorts",
+    "tags": [
+      "宇宙",
+      "オルバースのパラドックス",
+      "ビッグバン",
+      "宇宙膨張",
+      "科学",
+      "宇宙科学ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "sp42_01",
+      "badge": "当たり前すぎて気づかない謎",
+      "narration": "宇宙には数兆個を超える星があるのに、なぜ夜の空は太陽みたいに真っ白く輝かず、真っ暗なのでしょうか？",
+      "telop": "星は数兆個もあるのに…\nなぜ宇宙の夜空は「真っ暗」なのか？",
+      "highlight": "なぜ夜空は真っ暗なのか",
+      "visual_type": "hook_ice",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "title_card": {
+        "eyebrow": "🌌 200年越しの宇宙の謎",
+        "line1": "夜空が暗い理由",
+        "line2": "オルバースのパラドックス",
+        "accent": "宇宙誕生の決定的証拠"
+      }
+    },
+    {
+      "id": "sp42_02",
+      "badge": "答え① 宇宙に「年齢」がある",
+      "narration": "これが有名なオルバースのパラドックス。最大の答えの1つは、宇宙に「始まり」があることです。宇宙誕生から138億年しか経っていないため、それより遠い星の光はまだ地球に届いていません。",
+      "telop": "① 宇宙の年齢は約138億年\nもっと遠くの星の光はまだ地球に届いていない！",
+      "highlight": "138億年分の光しか届かない",
+      "visual_type": "summer_pros",
+      "image": "images/space/long_space_cosmic_web_16x9.jpg"
+    },
+    {
+      "id": "sp42_03",
+      "badge": "答え② 宇宙膨張で光が伸びる",
+      "narration": "さらに、宇宙空間そのものが膨張しているため、遠くの銀河の光は引き伸ばされて「見えない赤外線やマイクロ波」に変わってしまいます。だから夜空は黒いのです。",
+      "telop": "② 宇宙の膨張で遠くの光が引き伸ばされ\n人間の目に見えない電波（赤外線等）に変化！",
+      "highlight": "光が伸びて見えなくなる",
+      "visual_type": "summer_pros",
+      "image": "images/space/long_space_cosmic_web_16x9.jpg"
+    },
+    {
+      "id": "sp42_04",
+      "badge": "暗い夜空がビッグバンの証拠",
+      "narration": "実は「夜が暗いこと」そのものが、宇宙に始まりがあった決定的な証拠なんです。すごいですよね。",
+      "telop": "夜空が暗い＝宇宙に始まりがあった証拠！\n宇宙の謎が面白かったらコメントしてね👇",
+      "highlight": "宇宙に始まりがあった証拠",
+      "visual_type": "outro_cta",
+      "image": "images/space/bg_space_night_sky.jpg"
+    }
+  ]
+}

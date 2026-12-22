@@ -1,0 +1,74 @@
+{
+  "video_meta": {
+    "id": "sc49_rear_window_defogger_trick",
+    "title": "冬の朝「リアガラスの曇り」が消えない人が知らないスイッチの本当の使い方 #車 #冬 #便利機能",
+    "description": "フロントガラスの曇りばかり気にしていませんか？後ろの視界を一瞬でクリアにする熱線スイッチとサイドミラーヒーターの連動を解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#車便利機能 #デフォッガー #曇り止め #冬ドライブ #車雑学 #Meritor #Shorts",
+    "tags": [
+      "車便利機能",
+      "デフォッガー",
+      "曇り止め",
+      "冬ドライブ",
+      "車雑学",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.12,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "c49_01",
+      "badge": "知らないと損するボタン",
+      "narration": "車のエアコンにある四角い波線マーク、実はフロントだけでなくサイドミラーまで温まる車が多いって知っていましたか？",
+      "telop": "四角い波線ボタン（リアデフォッガー）\n実は「サイドミラー」も連動する車が多い！",
+      "highlight": "サイドミラーも連動",
+      "visual_type": "hook_ice",
+      "image": "images/photo_ac_defogger_jp.jpg",
+      "title_card": {
+        "eyebrow": "💡 車の隠れ便利機能",
+        "line1": "この波線ボタン",
+        "line2": "押すだけで後ろスッキリ",
+        "accent": "知っておきたい注意点"
+      }
+    },
+    {
+      "id": "c49_02",
+      "badge": "熱線の仕組みと消費電力",
+      "narration": "このボタンを押すとガラスの細い電熱線に電気が流れ、霜や曇りを一気に飛ばします。ただし消費電力が大きいため、視界が晴れたらOFFにするのがバッテリー節約のコツです。",
+      "telop": "① 電熱線でリアガラスの霜と曇りを解消\n② 消費電力が大きいので晴れたらOFFへ",
+      "highlight": "晴れたらOFFで節約",
+      "visual_type": "summer_pros",
+      "image": "images/photo_ac_defogger_jp.jpg"
+    },
+    {
+      "id": "c49_03",
+      "badge": "フロントは扇形マーク",
+      "narration": "前のガラスの曇りは、四角ではなく「扇形」のデフロスターボタン＋A/Cオン＋外気導入の組み合わせが最速です。",
+      "telop": "前ガラス＝「扇形マーク」＋A/C ON＋外気導入\n後ろガラス＝「四角マーク」で使い分け！",
+      "highlight": "扇形と四角を使い分け",
+      "visual_type": "summer_cons_rain",
+      "image": "images/photo_dashboard_warmup_jp.jpg"
+    },
+    {
+      "id": "c49_04",
+      "badge": "視界確保が事故防止の第一歩",
+      "narration": "冬の朝、あなたの車で一番見づらいガラスはどこですか？コメントで教えてください。",
+      "telop": "冬の朝に曇りやすい窓はどこ？\nコメント欄で教えてね👇",
+      "highlight": "曇りやすい窓はどこ？",
+      "visual_type": "outro_cta",
+      "image": "images/photo_ac_defogger_jp.jpg"
+    }
+  ]
+}

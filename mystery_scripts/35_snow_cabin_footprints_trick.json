@@ -1,0 +1,118 @@
+{
+  "video_meta": {
+    "id": "mystery_file35_snow_cabin_footprints",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "雪山の山荘・消えた足跡",
+    "title": "【本格推理】「朝起きたら雪の上に足跡が1つもなかった」山荘の管理人の嘘を1秒で崩した矛盾とは？ #推理 #ミステリー #クイズ",
+    "description": "【1分ミステリー File.35：雪山の山荘・消えた足跡】\n猛吹雪の翌朝、山荘で宝石が盗まれた。管理人は「夜通し誰の足跡もなかったから外部犯じゃない」と言うが、たった1つの見落としが嘘を暴く！\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#1分ミステリー #推理 #本格ミステリー #謎解き #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": [
+      "1分ミステリー",
+      "推理",
+      "本格ミステリー",
+      "謎解き",
+      "クイズ",
+      "1分ミステリー探偵局",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m35_hook",
+      "badge": "File.35 雪山の密室盗難",
+      "narration": "「朝起きたら雪の上に足跡が1つもなかった」――その一言だけで、なぜ管理人が犯人とバレたかわかるか？雪山の宝石盗難事件だ。",
+      "telop": "「雪の上に足跡が1つもなかった」\nその一言だけでなぜ嘘がバレた！？",
+      "highlight": "なぜ嘘がバレた",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_snow_cabin.jpg",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "一晩中、激しい吹雪が続いた雪山の山荘",
+        "朝になると展示ケースの宝石が消えていた",
+        "管理人は「足跡がない＝外部犯じゃない」と主張した"
+      ],
+      "title_card": {
+        "eyebrow": "❓ 5秒で見抜けるか？",
+        "line1": "足跡がなかったのに",
+        "line2": "なぜ犯人とバレた？",
+        "accent": "雪山の密室・決定的な盲点"
+      }
+    },
+    {
+      "id": "m35_clue",
+      "badge": "事件現場の状況",
+      "narration": "よく聞いてくれ。昨夜は11じから朝6じまで、ひと晩中すごい吹雪だった。管理人は「6じに外を見たが雪の上に足跡は1つもなかった。だから2じに盗んだのは山荘の中にいる宿泊客だけだ」と決めつけた。さあ、5びょうで矛盾を見抜いてみろ。",
+      "telop": "① 昨夜11時〜朝6時まで猛吹雪だった\n② 犯行時刻は深夜2時なのに「足跡がない」と断言",
+      "highlight": "猛吹雪と足跡ゼロ",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_snow_cabin.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 昨夜11時から朝6時まで猛吹雪が続いていた",
+        "② 宝石が盗まれたのは深夜2時ごろ",
+        "③ 朝6時に足跡がないことを根拠に内部犯と断定"
+      ]
+    },
+    {
+      "id": "m35_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "猛吹雪の夜に「足跡がない」のはなぜ不自然？\nわかったらコメント欄へ！",
+      "highlight": "足跡がないのはなぜ？",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_snow_cabin.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "嘘を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m35_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。朝6じまでずっと吹雪だったなら、たとえ深夜2じに外部の犯人が侵入しても、朝までには新雪で足跡が完全に消えてしまう！つまり「足跡がないから外部犯じゃない」という理屈は成り立たない。管理人は宿泊客に罪をなすりつけるためにわざとミスリードした真犯人なのだ！",
+      "telop": "吹雪が続いたなら深夜の足跡は朝までに消える！\nわざと宿泊客へ疑いを向けた管理人が真犯人だ！",
+      "highlight": "深夜の足跡は雪で消える",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_snow_cabin.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人確定！",
+      "sub_text": "猛吹雪が足跡を消す盲点を突いた！",
+      "points": [
+        "深夜2時の足跡は朝6時までに降り積もる雪で消える",
+        "外部犯の可能性はまったく否定できない",
+        "焦って決めつけた管理人の偽装工作だった！"
+      ]
+    },
+    {
+      "id": "m35_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。きみは5びょう以内に見抜けただろうか？コメントで教えてくれ。ちなみに、",
+      "telop": "事件解決！5秒以内に見抜けたらコメントへ！\n高評価＆チャンネル登録もよろしく！",
+      "highlight": "事件解決",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_snow_cabin.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回も5秒で見抜けるか挑戦してくれ！"
+    }
+  ]
+}

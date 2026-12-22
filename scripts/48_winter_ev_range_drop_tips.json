@@ -1,0 +1,74 @@
+{
+  "video_meta": {
+    "id": "sc48_winter_ev_range_drop_tips",
+    "title": "冬にEVの航続距離が3割減る本当の理由！電費を劇的に伸ばす3つの設定 #EV #電気自動車 #冬",
+    "description": "寒い冬に電気自動車の航続距離がグッと落ちる科学的な理由と、暖房を我慢せずに電費を改善するシートヒーター活用術を解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#EV #電気自動車 #冬ドライブ #電費 #車雑学 #Meritor #Shorts",
+    "tags": [
+      "EV",
+      "電気自動車",
+      "冬ドライブ",
+      "電費",
+      "車雑学",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.12,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "c48_01",
+      "badge": "冬のEVの意外な弱点",
+      "narration": "冬になると電気自動車の走れる距離が急に3割も減ってしまう理由、実はバッテリーだけじゃないんです。",
+      "telop": "冬のEVは航続距離が約3割減！？\n原因はバッテリーと「暖房の仕組み」",
+      "highlight": "航続距離が約3割減",
+      "visual_type": "hook_ice",
+      "image": "images/photo_ev_charging_jp.jpg",
+      "title_card": {
+        "eyebrow": "🔋 EVオーナー必見",
+        "line1": "冬のEV電費ダウン",
+        "line2": "我慢せず距離を伸ばす",
+        "accent": "プロが使う3つの裏ワザ"
+      }
+    },
+    {
+      "id": "c48_02",
+      "badge": "ガソリン車と違い廃熱がない",
+      "narration": "ガソリン車はエンジンの余熱で温めますが、EVはバッテリーの電気を直接使って空気を温めるため、電力を大量に消費します。",
+      "telop": "① EVはエンジンの余熱がない\n暖房の電気だけで航続距離が大きく削られる",
+      "highlight": "暖房の電気を直接消費",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ev_tire_wear_cutaway.jpg"
+    },
+    {
+      "id": "c48_03",
+      "badge": "シートヒーター＆予熱を活用",
+      "narration": "対策はシンプル。充電ケーブルを繋いだまま出発前に車内を予熱し、走行中はエアコンを控えめにしてシートヒーターとハンドルヒーターをメインに使うと電費が激変します。",
+      "telop": "② 充電中の「出発前予熱」が最強！\n③ 走行中はシート＆ハンドルヒーター優先",
+      "highlight": "出発前予熱が最強",
+      "visual_type": "summer_pros",
+      "image": "images/photo_ev_charging_jp.jpg"
+    },
+    {
+      "id": "c48_04",
+      "badge": "冬のEV乗りの工夫",
+      "narration": "次に買うならガソリン車、ハイブリッド、EVのどれがいいですか？コメントで教えてください。",
+      "telop": "次買うならどれ？\nガソリン／ハイブリッド／EV👇",
+      "highlight": "次買うならどれ？",
+      "visual_type": "outro_cta",
+      "image": "images/photo_ev_charging_jp.jpg"
+    }
+  ]
+}

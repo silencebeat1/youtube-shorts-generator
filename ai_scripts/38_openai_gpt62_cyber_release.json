@@ -1,0 +1,75 @@
+{
+  "video_meta": {
+    "id": "ai38_openai_gpt62_cyber_release",
+    "series_header": "1分AI速報ラボ",
+    "title": "【速報】OpenAIがサイバー特化AI「GPT-6.2 Cyber」を発表！脆弱性を自動解析する衝撃の時代へ #AIニュース #OpenAI",
+    "description": "2026年12月21日、OpenAIが脆弱性調査やリバースエンジニアリングに特化した新モデル「GPT-6.2 Cyber」を発表しました。何が変わり、私たちのセキュリティにどう影響するかを1分で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#AIニュース #OpenAI #GPT62Cyber #サイバーセキュリティ #1分AI速報ラボ #Shorts",
+    "tags": [
+      "AIニュース",
+      "OpenAI",
+      "GPT62Cyber",
+      "サイバーセキュリティ",
+      "1分AI速報ラボ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0.0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.12
+  },
+  "scenes": [
+    {
+      "id": "ai38_01",
+      "badge": "12/21 OpenAI最新速報",
+      "narration": "OpenAIがついにサイバーセキュリティ特化AI「GPT-6.2サイバー」を発表しました！",
+      "telop": "【速報】OpenAI「GPT-6.2 Cyber」発表！\n脆弱性を自動で暴く特化モデルが登場",
+      "highlight": "GPT-6.2 Cyber発表！",
+      "telop_style": "hook_red",
+      "visual_type": "hook_ice",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "title_card": {
+        "eyebrow": "🚨 12/21 最新AI速報",
+        "line1": "GPT-6.2 Cyber",
+        "line2": "サイバー特化AI登場",
+        "accent": "防御側が先に動く新時代"
+      }
+    },
+    {
+      "id": "ai38_02",
+      "badge": "何ができるのか？",
+      "narration": "このモデルは、ソフトの脆弱性調査やバイナリの逆解析に特化しており、Daybreakプログラムを通じて限定公開されます。",
+      "telop": "① 脆弱性リサーチ＆逆解析に特化\n② 悪用防止のためDaybreak経由で段階提供",
+      "highlight": "Daybreak経由で限定公開",
+      "visual_type": "summer_pros",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg"
+    },
+    {
+      "id": "ai38_03",
+      "badge": "2027年はAI防御戦争へ",
+      "narration": "AIが攻撃の穴も防御の穴も見つける時代。これからは個人や企業の更新スピードが命になります。",
+      "telop": "AIが穴を探し、AIが塞ぐ時代へ！\nソフトの自動更新と権限管理が必須に",
+      "highlight": "AIで守り抜く時代",
+      "visual_type": "summer_cons_heat",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg"
+    },
+    {
+      "id": "ai38_04",
+      "badge": "あなたの考えは？",
+      "narration": "セキュリティ特化AIの登場、頼もしいと感じますか？それとも怖いですか？というのも、",
+      "telop": "サイバー特化AI、頼もしい？怖い？\nコメントで教えてね👇",
+      "highlight": "頼もしい？怖い？",
+      "visual_type": "outro_cta",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg"
+    }
+  ]
+}

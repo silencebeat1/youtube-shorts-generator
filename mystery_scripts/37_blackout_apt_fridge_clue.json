@@ -1,0 +1,118 @@
+{
+  "video_meta": {
+    "id": "mystery_file37_blackout_apt_fridge_clue",
+    "template": "mystery_chibi",
+    "series_header": "【1分ミステリー】",
+    "episode_subtitle": "停電アパート・氷の謎",
+    "title": "【本格推理】「3時間ずっと停電していた」男の嘘を、冷凍庫の中のたった1つの物が1秒で暴いた理由 #推理 #ミステリー #クイズ",
+    "description": "【1分ミステリー File.37：停電アパート・氷の謎】\nアパートの一室で起きた事件。男は「夜8時から3時間ずっと停電で真っ暗だった」と言うが、冷凍庫を開けた瞬間、嘘がバレた！\n\n💬 見抜けた方はコメント欄に答えを書いて教えてください！\n▼ チャンネル：1分ミステリー探偵局\n▼ 音声クレジット：VOICEVOX:青山龍星\n\n#1分ミステリー #推理 #本格ミステリー #謎解き #クイズ #1分ミステリー探偵局 #Shorts",
+    "tags": [
+      "1分ミステリー",
+      "推理",
+      "本格ミステリー",
+      "謎解き",
+      "クイズ",
+      "1分ミステリー探偵局",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "m37_hook",
+      "badge": "File.37 停電アパートの矛盾",
+      "narration": "冷凍庫を開けたたった1びょうで、「3時間ずっと停電していた」という男の嘘がバレた理由、わかるか？",
+      "telop": "冷凍庫を開けたたった1秒で\n「3時間停電していた」嘘がバレた理由とは？",
+      "highlight": "1秒で嘘がバレた理由",
+      "visual_type": "hook_ice",
+      "image": "images/mystery/bg_blackout_apt.jpg",
+      "pose": "cool_explain",
+      "stage": "clue_board",
+      "points": [
+        "真夏の夜、アパートで高額な時計が盗まれた",
+        "男は「20時〜23時は停電で真っ暗だった」と主張",
+        "だが探偵が冷凍庫を開けた瞬間、事件は解決した！"
+      ],
+      "title_card": {
+        "eyebrow": "❓ 5秒で見抜けるか？",
+        "line1": "停電していたはずの",
+        "line2": "冷凍庫が暴いた嘘",
+        "accent": "誰でも知ってる氷の秘密"
+      }
+    },
+    {
+      "id": "m37_clue",
+      "badge": "冷凍庫の中の異変",
+      "narration": "よく聞いてくれ。男は「20じに停電し、23じに電気が戻った。真っ暗で犯人の顔は見えていない」と証言した。だが探偵が23じ15ぷんに冷凍庫を開けると、製氷皿の水ができたての四角い氷としてカチカチに固まっていたのだ！さあ、5びょうで矛盾を見抜いてみろ。",
+      "telop": "① 男は「20時〜23時はずっと停電で電気なし」と主張\n② だが23時15分の時点で『新しい氷』がカチカチに完成！",
+      "highlight": "『新しい氷』が完成していた",
+      "visual_type": "summer_cons_heat",
+      "image": "images/mystery/bg_dark_kitchen.jpg",
+      "pose": "cool_think",
+      "stage": "clue_board",
+      "points": [
+        "① 男は20時〜23時まで停電で電気なしと証言",
+        "② 電気は23時に復旧したばかりだと主張",
+        "③ なのに23時15分に製氷皿の水が完全に凍っていた"
+      ]
+    },
+    {
+      "id": "m37_countdown",
+      "badge": "シンキングタイム",
+      "narration": "",
+      "silent_sec": 5.0,
+      "telop": "復旧からたった15分後に氷が完全完成…なぜ不可能？\nわかったらコメント欄へ！",
+      "highlight": "たった15分で氷が完成",
+      "visual_type": "summer_cons_rain",
+      "image": "images/mystery/bg_dark_kitchen.jpg",
+      "pose": "cool_point",
+      "stage": "countdown",
+      "burst_text": "嘘を見抜け！",
+      "sub_text": "答えはコメント欄へ！"
+    },
+    {
+      "id": "m37_reveal",
+      "badge": "真相解明",
+      "narration": "時間切れだ。停電が復旧して15分で水がカチカチの氷になることなどあり得ない！つまりこの部屋のブレーカーは1びょうも落ちておらず、男は「暗くて見えなかった」と嘘をついて、犯人をかばうか自分が盗んだ時間を隠していたのだ！",
+      "telop": "15分で水がカチカチの氷になるのは絶対に不可能！\nそもそも停電なんて起きていなかった＝男の嘘だ！",
+      "highlight": "そもそも停電は起きていない",
+      "visual_type": "summer_pros",
+      "image": "images/mystery/bg_blackout_apt.jpg",
+      "pose": "cool_point",
+      "stage": "reveal_board",
+      "burst_text": "犯人確定！",
+      "sub_text": "冷凍庫の製氷時間で完全論破！",
+      "points": [
+        "水が氷になるには通常2〜3時間以上かかる",
+        "復旧15分後に新しい氷ができているはずがない",
+        "停電証言そのものが偽造だった！"
+      ]
+    },
+    {
+      "id": "m37_solved",
+      "badge": "事件解決",
+      "narration": "これですべての謎は解けた。きみは5びょう以内に見抜けただろうか？コメントで教えてくれ。ちなみに、",
+      "telop": "事件解決！5秒で見抜けたらコメントへ！\n高評価＆チャンネル登録もよろしく！",
+      "highlight": "事件解決",
+      "visual_type": "outro_cta",
+      "image": "images/mystery/bg_blackout_apt.jpg",
+      "pose": "cool_solved",
+      "stage": "solved",
+      "burst_text": "事件解決！",
+      "sub_text": "次回も5秒で見抜けるか挑戦してくれ！"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "video_meta": {
+    "id": "sc46_winter_fuel_tank_condensation",
+    "title": "冬のガソリン「半分以下」で放置はNG？タンク結露とサビを防ぐ給油の鉄則 #車 #ガソリン #冬",
+    "description": "真冬にガソリンを空っぽ近くまで減らしたまま駐車すると、タンク内で起きやすいトラブルと、災害・立ち往生時にも命を守る給油の鉄則を45秒で解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#ガソリン #冬ドライブ #結露 #車メンテナンス #車雑学 #Meritor #Shorts",
+    "tags": [
+      "ガソリン",
+      "冬ドライブ",
+      "結露",
+      "車メンテナンス",
+      "車雑学",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.12,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "c46_01",
+      "badge": "冬の給油の盲点",
+      "narration": "冬にガソリンをランプ点灯ギリギリまで減らす人、実はタンクと命の両方にリスクがあります。",
+      "telop": "冬の「ガソリン少なめ放置」は要注意！\nタンク内部のトラブルと立ち往生リスク",
+      "highlight": "ガソリン少なめ放置は要注意",
+      "visual_type": "hook_ice",
+      "image": "images/photo_winter_fuel_gauge_jp.jpg",
+      "title_card": {
+        "eyebrow": "⚠️ 冬の給油ルール",
+        "line1": "ガソリン半分以下",
+        "line2": "放置すると危ない理由",
+        "accent": "満タンが正解な2つの根拠"
+      }
+    },
+    {
+      "id": "c46_02",
+      "badge": "理由① 昼夜の寒暖差で結露",
+      "narration": "タンクに空気が多いと、昼夜の温度差で内壁に水滴が発生しやすくなります。古い車や長期放置車では燃料系トラブルやサビの原因になります。",
+      "telop": "① 空洞が多いと寒暖差で「結露」が発生\n長期放置や古い車ほど水分トラブルに注意",
+      "highlight": "寒暖差で結露が発生",
+      "visual_type": "summer_cons_rain",
+      "image": "images/photo_winter_fuel_gauge_jp.jpg"
+    },
+    {
+      "id": "c46_03",
+      "badge": "理由② 雪の立ち往生で暖房が切れる",
+      "narration": "さらに深刻なのが大雪の立ち往生。ガソリン残量が少ないと、救助を待つあいだに暖房が止まり低体温症の危険が一気に高まります。",
+      "telop": "② 大雪で立ち往生したとき\n燃料が少ないと暖房が途中で止まる！",
+      "highlight": "暖房が途中で止まる！",
+      "visual_type": "summer_cons_heat",
+      "image": "images/photo_winter_icy_road.jpg"
+    },
+    {
+      "id": "c46_04",
+      "badge": "結論：冬は半分で給油",
+      "narration": "冬場は「半分を切ったら満タン」を合言葉に。あなたの車は早め給油派ですか？それともギリギリ派ですか？",
+      "telop": "冬は「半分を切ったら満タン」が鉄則！\nあなたは早め派？ギリギリ派？",
+      "highlight": "半分を切ったら満タン",
+      "visual_type": "outro_cta",
+      "image": "images/photo_winter_fuel_gauge_jp.jpg"
+    }
+  ]
+}
