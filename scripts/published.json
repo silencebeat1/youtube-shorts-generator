@@ -50,6 +50,7 @@
     "scripts/41_engine_oil_no_change_seize.json",
     "scripts/42_car_battery_winter_signs.json",
     "scripts/43_car_heater_not_warm_reason.json",
-    "scripts/44_brake_noise_squeak_danger.json"
+    "scripts/44_brake_noise_squeak_danger.json",
+    "scripts/45_car_wash_winter_frozen_door.json"
   ]
 }
