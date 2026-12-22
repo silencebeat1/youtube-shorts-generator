@@ -1,0 +1,75 @@
+{
+  "video_meta": {
+    "id": "sc51_auto_tax_13year_abolish_2042",
+    "title": "自動車税の「13年重課」廃止へ。でも、いま乗っている愛車の税金はどうなる？ #自動車税 #車 #ニュース",
+    "description": "2027年度税制改正大綱に盛り込まれた自動車税の「13年重課」廃止。\nところが実は、対象は「2028年10月1日以降」に新車登録される車だけ！\nガソリン車が本当に恩恵を受け始めるのは2042年度から（約16年先）で、さらに重量税の13年・18年重課も残ります。\n\nいま乗っている愛車に何が起こるのか、わかりやすく解説します！\n\n▼ チャンネル：Meritor\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#自動車税 #13年重課 #車ニュース #税制改正 #維持費 #Meritor #Shorts",
+    "tags": [
+      "自動車税",
+      "13年重課",
+      "車ニュース",
+      "税制改正",
+      "維持費",
+      "重量税",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.12,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "c51_01_hook",
+      "badge": "自動車税制・衝撃の盲点",
+      "narration": "自動車税の13年重課、今の車は安くなりません。",
+      "telop": "自動車税の13年重課、\n今の車は安くなりません",
+      "highlight": "今の車は安くなりません",
+      "visual_type": "hook_ice",
+      "image": "images/long/meritor_tax13_garage_16x9.jpg",
+      "title_card": {
+        "eyebrow": "⚠️ 意外な事実",
+        "line1": "自動車税の13年重課、",
+        "line2": "今の車は安くなりません",
+        "accent": "理由は3秒後…"
+      }
+    },
+    {
+      "id": "c51_02_reason",
+      "badge": "対象は「2028年10月以降の新車」だけ",
+      "narration": "対象は2028ねん10がつ以降に新しく登録される車だけだからです。",
+      "telop": "① 廃止の対象は「2028年10月1日以降」の\n新車登録車だけ！",
+      "highlight": "2028年10月1日以降の新車だけ",
+      "visual_type": "summer_cons_heat",
+      "image": "images/long/meritor_tax13_garage_16x9.jpg"
+    },
+    {
+      "id": "c51_03_2042",
+      "badge": "恩恵は2042年度から＋重量税は残る",
+      "narration": "つまり恩恵が始まるのは、13年後の2042ねんどから。約16年も先です。しかも車検で払う自動車重量税の13年・18年重課はそのまま残るため、同じ車に乗り続けるだけで税金は最大24パーセント近く跳ね上がります。",
+      "telop": "② 恩恵を受け始めるのは「2042年度」から（約16年先）\n③ 重量税の13年・18年重課も残存（最大＋24%！）",
+      "highlight": "2042年度から＋重量税は残存",
+      "visual_type": "summer_cons_rain",
+      "image": "images/long/meritor_tax13_garage_16x9.jpg"
+    },
+    {
+      "id": "c51_04_outro",
+      "badge": "大切に長く乗る人が報われるべき？",
+      "narration": "いまの愛車を大切に長く乗る人にこそ適用してほしいですよね。あなたの愛車は何年乗っていますか？コメントで教えてください。",
+      "telop": "あなたの愛車、今年で何年目？\nコメント欄で教えてね👇",
+      "highlight": "今年で何年目？",
+      "visual_type": "outro_cta",
+      "image": "images/long/meritor_tax13_garage_16x9.jpg"
+    }
+  ]
+}
