@@ -35,6 +35,7 @@
     "ai_scripts/32_gemini_helium_third_cost.json",
     "ai_scripts/33_claude_sheets_free_rollout.json",
     "ai_scripts/34_sakana_code_fugu_max_oss.json",
-    "ai_scripts/35_openai_eim1_wedding_pause.json"
+    "ai_scripts/35_openai_eim1_wedding_pause.json",
+    "ai_scripts/36_google_antigravity_free_remote_agents.json"
   ]
 }
