@@ -41,7 +41,8 @@
         "line1": "冬の視界トラブル",
         "line2": "完全対策テクニック7選",
         "accent": "凍結・曇り・着雪を一瞬で解決"
-      }
+      },
+      "video": "videos/flow_car47_snow_downhill.mp4"
     },
     {
       "id": "lg10_02",
@@ -125,7 +126,8 @@
         "屋根の雪は後続車にも危険が及ぶ重大リスク",
         "雪面の紫外線・照り返しは夏以上にくっきり疲労を招く",
         "ダッシュボードに常備しておくと冬ドライブが快適"
-      ]
+      ],
+      "video": "videos/flow_car47_snow_downhill.mp4"
     },
     {
       "id": "lg10_08",
@@ -134,7 +136,8 @@
       "telop": "冬の運転で一番困る視界トラブルは何？\nコメント欄で教えてね！",
       "highlight": "コメント欄で教えてね！",
       "visual_type": "outro_cta",
-      "image": "images/long/long_wiper_ice_scrape_16x9.jpg"
+      "image": "images/long/long_wiper_ice_scrape_16x9.jpg",
+      "video": "videos/flow_car47_snow_downhill.mp4"
     }
   ]
 }

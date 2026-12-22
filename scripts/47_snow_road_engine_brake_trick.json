@@ -41,7 +41,8 @@
         "line1": "下り坂のブレーキ",
         "line2": "滑らない減速テクニック",
         "accent": "シフトダウンの使い方"
-      }
+      },
+      "video": "videos/flow_car47_snow_downhill.mp4"
     },
     {
       "id": "c47_02",
@@ -50,7 +51,8 @@
       "telop": "① 急なフットブレーキはタイヤがロック\nABSが作動しても氷の上では制動距離が激増",
       "highlight": "タイヤがロック",
       "visual_type": "summer_cons_heat",
-      "image": "images/photo_black_ice_bridge_jp.jpg"
+      "image": "images/photo_black_ice_bridge_jp.jpg",
+      "video": "videos/flow_car47_snow_downhill.mp4"
     },
     {
       "id": "c47_03",
@@ -59,7 +61,8 @@
       "telop": "② 坂の手前でシフトダウン！\nBレンジ・2速・パドルでじんわり減速",
       "highlight": "坂の手前でシフトダウン",
       "visual_type": "summer_pros",
-      "image": "images/photo_snow_downhill_shift_jp.jpg"
+      "image": "images/photo_snow_downhill_shift_jp.jpg",
+      "video": "videos/flow_car47_snow_downhill.mp4"
     },
     {
       "id": "c47_04",
@@ -68,7 +71,8 @@
       "telop": "車間距離は乾いた道の3倍以上！\n下り坂でシフトダウン使ってる？",
       "highlight": "車間距離は3倍以上",
       "visual_type": "outro_cta",
-      "image": "images/photo_snow_downhill_shift_jp.jpg"
+      "image": "images/photo_snow_downhill_shift_jp.jpg",
+      "video": "videos/flow_car47_snow_downhill.mp4"
     }
   ]
 }

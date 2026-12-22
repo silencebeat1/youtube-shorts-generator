@@ -46,7 +46,8 @@
         "thumb_top": "地球の[[海の水]]{{を消したら}}",
         "thumb_bottom": "{{何が}}[[起こる!?]]",
         "thumb_arrow": false
-      }
+      },
+      "video": "videos/flow_spl07_earth_no_water.mp4"
     },
     {
       "id": "sp07_02",
@@ -61,7 +62,8 @@
         "赤道直径 約12,756km ／ 極直径 約12,714km（差は約43km）",
         "重力のわずかなムラでデコボコに見えるのが「ジオイド」",
         "ただし地球サイズと比べれば最高峰〜最深部でも約0.15%の凹凸"
-      ]
+      ],
+      "video": "videos/flow_spl07_earth_no_water.mp4"
     },
     {
       "id": "sp07_03",
@@ -76,7 +78,8 @@
         "地球上の水のうち約97%が海水",
         "水蒸気が途絶えて雲と降水サイクルが崩壊",
         "大気中の二酸化炭素を吸収する仕組みも失われる"
-      ]
+      ],
+      "video": "videos/flow_spl07_earth_no_water.mp4"
     },
     {
       "id": "sp07_04",
@@ -146,7 +149,8 @@
             "display": "約273 km（超貴重！）"
           }
         ]
-      }
+      },
+      "video": "videos/flow_spl07_earth_no_water.mp4"
     },
     {
       "id": "sp07_07",

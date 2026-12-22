@@ -45,7 +45,8 @@
         "thumb_top": "太陽系の[[本当の端]]{{はどこ？}}",
         "thumb_bottom": "{{光速で}}[[1年超!?]]",
         "thumb_arrow": false
-      }
+      },
+      "video": "videos/flow_spl08_oort_cloud_flow.mp4"
     },
     {
       "id": "sp08_02",
@@ -105,7 +106,8 @@
         "太陽〜冥王星：平均約59億km（約39天文単位）",
         "2006年に惑星の定義が見直され準惑星に分類",
         "太陽系誕生時の記憶を凍りつかせたタイムカプセル"
-      ]
+      ],
+      "video": "videos/flow_spl08_oort_cloud_flow.mp4"
     },
     {
       "id": "sp08_06",
@@ -120,7 +122,8 @@
         "1977年打ち上げ、時速約6万km超で飛行を継続",
         "2012年にヘリオポーズ（約121天文単位）を突破",
         "今なお微弱な電波で地球へデータを送り続ける奇跡"
-      ]
+      ],
+      "video": "videos/flow_spl08_oort_cloud_flow.mp4"
     },
     {
       "id": "sp08_07",
@@ -160,7 +163,8 @@
             "display": "約1〜1.5光年（1年超！）"
           }
         ]
-      }
+      },
+      "video": "videos/flow_spl08_oort_cloud_gemini.mp4"
     },
     {
       "id": "sp08_08",
@@ -170,7 +174,8 @@
       "telop": "隣の星まで4.2光年——私たちが暮らす地球はまさに奇跡のオアシス！\n人類はいつか太陽系の外へ行ける？コメントで教えてね！",
       "highlight": "人類はいつか太陽系の外へ行ける？",
       "visual_type": "outro_cta",
-      "image": "images/space/long_space_spaceship_16x9.jpg"
+      "image": "images/space/long_space_spaceship_16x9.jpg",
+      "video": "videos/flow_spl08_oort_cloud_gemini.mp4"
     }
   ]
 }
