@@ -1,0 +1,99 @@
+{
+  "checked_at": "2026-12-22 11:35 JST",
+  "has_low_stock": true,
+  "low_count": 6,
+  "channels": [
+    {
+      "dir": "scripts",
+      "label": "Meritor（クルマ系ショート）",
+      "total": 51,
+      "published": 50,
+      "remaining": 2,
+      "threshold": 4,
+      "target_restock": 6,
+      "days_left": 1.0,
+      "is_low": true,
+      "next_script": "44_brake_noise_squeak_danger.json",
+      "remaining_files": [
+        "44_brake_noise_squeak_danger.json",
+        "45_car_wash_winter_frozen_door.json"
+      ]
+    },
+    {
+      "dir": "long_scripts",
+      "label": "Meritor（クルマ系ロング 16:9）",
+      "total": 8,
+      "published": 8,
+      "remaining": 0,
+      "threshold": 1,
+      "target_restock": 2,
+      "days_left": 0.0,
+      "is_low": true,
+      "next_script": null,
+      "remaining_files": []
+    },
+    {
+      "dir": "ai_scripts",
+      "label": "1分AI速報ラボ（ショート）",
+      "total": 38,
+      "published": 36,
+      "remaining": 2,
+      "threshold": 4,
+      "target_restock": 6,
+      "days_left": 1.0,
+      "is_low": true,
+      "next_script": "36_google_antigravity_free_remote_agents.json",
+      "remaining_files": [
+        "36_google_antigravity_free_remote_agents.json",
+        "37_google_spannercg_half_tokens.json"
+      ]
+    },
+    {
+      "dir": "space_scripts",
+      "label": "宇宙・科学ラボ（ショート）",
+      "total": 41,
+      "published": 37,
+      "remaining": 4,
+      "threshold": 4,
+      "target_restock": 6,
+      "days_left": 2.0,
+      "is_low": true,
+      "next_script": "34_why_space_temp_not_zero.json",
+      "remaining_files": [
+        "34_why_space_temp_not_zero.json",
+        "36_earth_without_water_shape.json",
+        "37_why_earth_has_so_much_water.json",
+        "38_when_did_earth_atmosphere_form.json"
+      ]
+    },
+    {
+      "dir": "space_long_scripts",
+      "label": "宇宙・科学ラボ（ロング 16:9）",
+      "total": 6,
+      "published": 6,
+      "remaining": 0,
+      "threshold": 1,
+      "target_restock": 2,
+      "days_left": 0.0,
+      "is_low": true,
+      "next_script": null,
+      "remaining_files": []
+    },
+    {
+      "dir": "mystery_scripts",
+      "label": "1分ミステリー探偵局（ショート）",
+      "total": 34,
+      "published": 32,
+      "remaining": 2,
+      "threshold": 4,
+      "target_restock": 5,
+      "days_left": 2.0,
+      "is_low": true,
+      "next_script": "33_elevator_mirror_alibi.json",
+      "remaining_files": [
+        "33_elevator_mirror_alibi.json",
+        "34_rainy_museum_umbrella_trick.json"
+      ]
+    }
+  ]
+}
