@@ -2,7 +2,7 @@
   "video_meta": {
     "id": "ai40_anthropic_slows_opus_pretraining",
     "series_header": "1分AI速報ラボ",
-    "title": "【衝撃】Anthropicが次世代Opusの開発を「あえて減速」！AI企業が自らブレーキを踏む本当の理由 #AIニュース #Claude",
+    "title": "来年出るはずの最強AI、あえて発売が遅れる理由とは？ #AIニュース #AI安全性",
     "description": "Anthropicが次世代Opusモデルの事前学習研究を制限すると公式発表。無限に賢くし続けていたAI業界に起きた歴史的な転換点を1分で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#AIニュース #Anthropic #Opus #AI安全性 #1分AI速報ラボ #Shorts",
     "tags": [
       "AIニュース",
@@ -31,17 +31,17 @@
     {
       "id": "ai40_01",
       "badge": "AI業界に衝撃のブレーキ",
-      "narration": "これまでスピード勝負だったAI開発で、Anthropicが「次世代Opusの研究をあえて遅らせる」と公式発表して波紋が広がっています。",
-      "telop": "Anthropicが次世代Opusの研究を制限！\nAI開発競争で「あえて減速」する異常事態",
-      "highlight": "あえて減速する異例の決断",
+      "narration": "次の最強AI、あえて進化を止めました。",
+      "telop": "次の最強AI、あえて\n進化を止めました",
+      "highlight": "進化を止めました",
       "telop_style": "hook_red",
       "visual_type": "hook_ice",
       "image": "images/ai_lab/bg_ai_memory_focus.jpg",
       "title_card": {
-        "eyebrow": "⚠️ AI業界の転換点",
-        "line1": "次世代Opusを減速",
-        "line2": "開発ブレーキの理由",
-        "accent": "安全確保が最優先へ"
+        "eyebrow": "⚠️ 生活が変わるAI速報",
+        "line1": "次の最強AI、あえて",
+        "line2": "進化を止めました",
+        "accent": "止めた理由とは？"
       }
     },
     {

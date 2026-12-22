@@ -2,7 +2,7 @@
   "video_meta": {
     "id": "ai38_openai_gpt62_cyber_release",
     "series_header": "1分AI速報ラボ",
-    "title": "【速報】OpenAIがサイバー特化AI「GPT-6.2 Cyber」を発表！脆弱性を自動解析する衝撃の時代へ #AIニュース #OpenAI",
+    "title": "ネットの弱点、もう人間より先にAIが見つける時代です #AIニュース #セキュリティ",
     "description": "2026年12月21日、OpenAIが脆弱性調査やリバースエンジニアリングに特化した新モデル「GPT-6.2 Cyber」を発表しました。何が変わり、私たちのセキュリティにどう影響するかを1分で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#AIニュース #OpenAI #GPT62Cyber #サイバーセキュリティ #1分AI速報ラボ #Shorts",
     "tags": [
       "AIニュース",
@@ -31,17 +31,17 @@
     {
       "id": "ai38_01",
       "badge": "12/21 OpenAI最新速報",
-      "narration": "OpenAIがついにサイバーセキュリティ特化AI「GPT-6.2サイバー」を発表しました！",
-      "telop": "【速報】OpenAI「GPT-6.2 Cyber」発表！\n脆弱性を自動で暴く特化モデルが登場",
-      "highlight": "GPT-6.2 Cyber発表！",
+      "narration": "パスワードや弱点、AIが先に見つけます。",
+      "telop": "パスワードや弱点、\nAIが先に見つけます",
+      "highlight": "AIが先に見つけます",
       "telop_style": "hook_red",
       "visual_type": "hook_ice",
       "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
       "title_card": {
-        "eyebrow": "🚨 12/21 最新AI速報",
-        "line1": "GPT-6.2 Cyber",
-        "line2": "サイバー特化AI登場",
-        "accent": "防御側が先に動く新時代"
+        "eyebrow": "🚨 生活が変わるAI速報",
+        "line1": "パスワードや弱点、",
+        "line2": "AIが先に見つけます",
+        "accent": "何が変わる？"
       }
     },
     {

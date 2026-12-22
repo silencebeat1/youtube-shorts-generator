@@ -2,7 +2,7 @@
   "video_meta": {
     "id": "ai42_nvidia_nemotron35_decision_agents",
     "series_header": "1分AI速報ラボ",
-    "title": "【速報】NVIDIAが「Nemotron 3.5 Decision」を発表！AIエージェントの判断スピードが別次元に #AIニュース #NVIDIA",
+    "title": "AIの待ち時間、もうイライラしなくてよくなります #AIニュース #AIエージェント",
     "description": "2026年12月15日、NVIDIAがAIエージェントの高速・高精度な意思決定を支える「Nemotron 3.5 Decision」を発表しました。何がすごいのか1分で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#AIニュース #NVIDIA #Nemotron #AIエージェント #1分AI速報ラボ #Shorts",
     "tags": [
       "AIニュース",
@@ -31,17 +31,17 @@
     {
       "id": "ai42_01",
       "badge": "NVIDIA最新エージェント技術",
-      "narration": "AIエージェントが「考えすぎて遅い」弱点を一気に解消する技術が、NVIDIAから発表されました！",
-      "telop": "NVIDIA「Nemotron 3.5 Decision」発表！\nAIエージェントの判断が超高速・高精度に",
-      "highlight": "判断が超高速・高精度に",
+      "narration": "AIの長い待ち時間、もうなくなります。",
+      "telop": "AIの長い待ち時間、\nもうなくなります",
+      "highlight": "もうなくなります",
       "telop_style": "hook_red",
       "visual_type": "hook_ice",
       "image": "images/ai_lab/bg_ai_daily_flow.jpg",
       "title_card": {
-        "eyebrow": "⚡ 12/15 最新AI技術",
-        "line1": "Nemotron 3.5",
-        "line2": "AIの迷いをゼロへ",
-        "accent": "実務エージェントが加速"
+        "eyebrow": "⚡ 生活が変わるAI速報",
+        "line1": "AIの長い待ち時間、",
+        "line2": "もうなくなります",
+        "accent": "どうやって速くする？"
       }
     },
     {

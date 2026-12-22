@@ -3,7 +3,7 @@
     "id": "ai37_google_spannercg_half_tokens",
     "series_header": "1分AI速報ラボ",
     "viral_mode": true,
-    "title": "Google「SpannerCG」無料公開！AIエージェントのコストを最大50%削減する神ツール #Google #AI速報 #開発",
+    "title": "AIの利用料金、今日から半分になる人が続出します #AI速報 #自動化 #開発",
     "description": "12月20日、GoogleがAIエージェント向けのオープンソースツール「SpannerCG（Spanner Code Graph）」を公開！\nプログラム全体をグラフ構造で整理することで、AIのトークン消費を最大50%削減、ツール呼び出し回数を65%も減らせる革命的アプローチを45秒で解説します。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#Google #SpannerCG #MCP #AIエージェント #AI速報 #1分AI速報ラボ #Shorts",
     "tags": [
       "Google",
@@ -33,18 +33,18 @@
     {
       "id": "ai37_01_hook",
       "badge": "12/20 開発者歓喜ニュース",
-      "narration": "AIエージェントのAPI料金が高すぎる問題を、グーグルが無料ツールで半減させました！オープンソース公開された「スパナーCG」が凄すぎます。",
-      "telop": "Google「SpannerCG」無料公開！\nAIエージェントのトークン消費を最大50%削減",
-      "highlight": "トークン消費を最大50%削減！",
+      "narration": "AIの利用料金、今日から半分で済みます。",
+      "telop": "AIの利用料金、\n今日から半分で済みます",
+      "highlight": "今日から半分で済みます",
       "telop_style": "hook_red",
       "visual_type": "hook_ice",
       "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
       "video": "videos/flow_ai34_sakana_code.mp4",
       "title_card": {
-        "eyebrow": "⚡ 12/20 コスト半減ツール",
-        "line1": "SpannerCG無料公開",
-        "line2": "AIコスト最大50%減",
-        "accent": "MCP対応オープンソース！"
+        "eyebrow": "⚡ 生活が変わるAI速報",
+        "line1": "AIの利用料金、",
+        "line2": "今日から半分で済みます",
+        "accent": "どう変わる？"
       }
     },
     {

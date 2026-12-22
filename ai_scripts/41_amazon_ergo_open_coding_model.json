@@ -2,7 +2,7 @@
   "video_meta": {
     "id": "ai41_amazon_ergo_open_coding_model",
     "series_header": "1分AI速報ラボ",
-    "title": "【注目】Amazonが1.1兆パラメータの超巨大オープンAI「Ergo」を公開！コーディング最強クラスで格安 #AIニュース #Amazon",
+    "title": "アプリやサイト作り、かかる費用が桁違いに下がります #AIニュース #プログラミング",
     "description": "2026年12月にAmazonが公開したオープンウェイト・コーディングモデル「Ergo」。100万トークン対応と圧倒的なコスパで開発者の注目を集めています。\n\n▼ チャンネル：1分AI速報ラボ\n▼ 音声クレジット：VOICEVOX:波音リツ\n\n#AIニュース #Amazon #Ergo #プログラミング #1分AI速報ラボ #Shorts",
     "tags": [
       "AIニュース",
@@ -31,17 +31,17 @@
     {
       "id": "ai41_01",
       "badge": "Amazonから超弩級AI登場",
-      "narration": "実は12月、AmazonがとんでもないオープンウェイトAI「Ergo」を公開していたのを知っていましたか？",
-      "telop": "Amazonが1.1兆パラメータの「Ergo」公開！\nコーディング特化＆100万トークン対応",
-      "highlight": "1.1兆パラメータのErgo",
+      "narration": "アプリ開発の費用、これから桁違いに下がります。",
+      "telop": "アプリ開発の費用、\n桁違いに下がります",
+      "highlight": "桁違いに下がります",
       "telop_style": "hook_red",
       "visual_type": "hook_ice",
       "image": "images/ai_lab/bg_ai_agent_hub.jpg",
       "title_card": {
-        "eyebrow": "💻 開発者注目ニュース",
-        "line1": "Amazon Ergo登場",
-        "line2": "1.1兆オープンAI",
-        "accent": "格安×超長文脈で激震"
+        "eyebrow": "💻 生活が変わるAI速報",
+        "line1": "アプリ開発の費用、",
+        "line2": "桁違いに下がります",
+        "accent": "なぜ安くなる？"
       }
     },
     {

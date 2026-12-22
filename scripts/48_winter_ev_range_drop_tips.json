@@ -1,7 +1,7 @@
 {
   "video_meta": {
     "id": "sc48_winter_ev_range_drop_tips",
-    "title": "冬にEVの航続距離が3割減る本当の理由！電費を劇的に伸ばす3つの設定 #EV #電気自動車 #冬",
+    "title": "冬の電気自動車、満充電でも走れる距離が一気に減ります #EV #電気自動車 #冬",
     "description": "寒い冬に電気自動車の航続距離がグッと落ちる科学的な理由と、暖房を我慢せずに電費を改善するシートヒーター活用術を解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#EV #電気自動車 #冬ドライブ #電費 #車雑学 #Meritor #Shorts",
     "tags": [
       "EV",
@@ -31,16 +31,16 @@
     {
       "id": "c48_01",
       "badge": "冬のEVの意外な弱点",
-      "narration": "冬になると電気自動車の走れる距離が急に3割も減ってしまう理由、実はバッテリーだけじゃないんです。",
-      "telop": "冬のEVは航続距離が約3割減！？\n原因はバッテリーと「暖房の仕組み」",
-      "highlight": "航続距離が約3割減",
+      "narration": "冬のEV、電池以外でも距離が3割減ります。",
+      "telop": "冬のEV、電池以外で\n距離が3割減ります",
+      "highlight": "距離が3割減ります",
       "visual_type": "hook_ice",
       "image": "images/photo_ev_charging_jp.jpg",
       "title_card": {
-        "eyebrow": "🔋 EVオーナー必見",
-        "line1": "冬のEV電費ダウン",
-        "line2": "我慢せず距離を伸ばす",
-        "accent": "プロが使う3つの裏ワザ"
+        "eyebrow": "🔋 意外な事実",
+        "line1": "冬のEV、電池以外で",
+        "line2": "距離が3割減ります",
+        "accent": "理由は3秒後…"
       }
     },
     {

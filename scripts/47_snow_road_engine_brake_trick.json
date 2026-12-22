@@ -1,7 +1,7 @@
 {
   "video_meta": {
     "id": "sc47_snow_road_engine_brake_trick",
-    "title": "雪道の下り坂でフットブレーキはNG？スリップせずに止まる「シフトダウン」の基本 #雪道 #安全運転 #車",
+    "title": "雪道の下り坂、ブレーキを踏むほど止まらないことがあります #雪道 #安全運転 #車",
     "description": "凍結した下り坂でフットブレーキだけを踏むとタイヤがロックして滑る危険があります。雪道で安全に減速するエンジンブレーキの使い方を解説します。\n\n▼ 音声クレジット：VOICEVOX:雀松朱司\n\n#雪道 #エンジンブレーキ #下り坂 #安全運転 #車雑学 #Meritor #Shorts",
     "tags": [
       "雪道",
@@ -31,16 +31,16 @@
     {
       "id": "c47_01",
       "badge": "雪道の下り坂の罠",
-      "narration": "雪道の下り坂で、ブレーキを強く踏むほど車が滑って加速する恐怖、知っていますか？",
-      "telop": "雪道の下り坂でブレーキだけ踏むと\nロックして逆に止まれなくなる！？",
-      "highlight": "逆に止まれなくなる",
+      "narration": "雪道の下り坂、踏むほど止まらないんです。",
+      "telop": "雪道の下り坂、\n踏むほど止まらないんです",
+      "highlight": "踏むほど止まらない",
       "visual_type": "hook_ice",
       "image": "images/photo_snow_downhill_shift_jp.jpg",
       "title_card": {
-        "eyebrow": "⚠️ 雪道運転の基本",
-        "line1": "下り坂のブレーキ",
-        "line2": "滑らない減速テクニック",
-        "accent": "シフトダウンの使い方"
+        "eyebrow": "⚠️ 意外な事実",
+        "line1": "雪道の下り坂、",
+        "line2": "踏むほど止まらないんです",
+        "accent": "理由は3秒後…"
       },
       "video": "videos/flow_car47_snow_downhill.mp4"
     },
