@@ -1,0 +1,74 @@
+{
+  "video_meta": {
+    "id": "ai_claude_56_visual_3d_2026",
+    "title": "図表読み取りと3D作成が一気に進化した新AI #AI #最新ニュース #Shorts",
+    "description": "2026年12月21日（米国時間）に発表された最新モデルの進化ポイントを解説します。視覚・空間認識の向上で、日々の作業がどう変わるのか整理しました。\n\n出典：Anthropic / 窓の杜\nhttps://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\nhttps://forest.watch.impress.co.jp/docs/news/2166715.html",
+    "tags": [
+      "AI",
+      "最新ニュース",
+      "Anthropic",
+      "Claude",
+      "生成AI",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "series_header": "1分AI速報ラボ"
+  },
+  "voicevox_config": {
+    "speaker_id": 9,
+    "speaker_name": "波音リツ",
+    "style_name": "ノーマル",
+    "speedScale": 1.16,
+    "pitchScale": 0,
+    "intonationScale": 1.12,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.12
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🚀 最新AIニュース",
+      "narration": "手描きの図から、3D画面が一発で作れます。2026年12月21日、Anthropicが新モデル「Claude Opus 5.6」と「Sonnet 5.6」を発表しました。",
+      "telop": "手描きの図から、\n3D画面が一発で作れます。",
+      "highlight": "3D画面が一発",
+      "visual_type": "hook_ai",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "title_card": {
+        "eyebrow": "🚀 生活が変わるAI",
+        "line1": "手描きの図から、",
+        "line2": "3D画面が一発で作れます。",
+        "accent": "新モデルが発表"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "👀 何が進化した？",
+      "narration": "今回の目玉は、視覚と空間認識の大きな向上です。上位のOpus 5.6は、細かい図表の読み取りやシミュレーション、Webの画面開発、さらには3Dモデル作成まで得意になりました。",
+      "telop": "視覚・空間認識が大幅向上\n図表読取・Web開発・3D作成",
+      "highlight": "視覚・空間認識",
+      "visual_type": "feature_list",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "💰 無料でも使える？",
+      "narration": "もう1つのSonnet 5.6は、大量の作業を安定してこなせる低コスト版。しかも無料プランでも、標準モデルとして使えるようになりました。",
+      "telop": "Sonnet 5.6は低コスト版\n無料プランの標準モデルに",
+      "highlight": "無料プラン",
+      "visual_type": "compare_cards",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "📌 年末年始の特典",
+      "narration": "さらに年末年始の期間中は、有料プランの利用上限が最大2倍に拡大されます。図表の整理や画面づくり、まずはどれを試してみたいですか？",
+      "telop": "年末年始は有料プラン\n利用上限が最大2倍",
+      "highlight": "最大2倍",
+      "visual_type": "cta_summary",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg"
+    }
+  ]
+}
