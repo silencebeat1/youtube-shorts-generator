@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-23",
   "channels": {
     "space": {
       "watch_hours": 355.0,
-      "views_28d": 45000,
+      "views_28d": 55000,
       "avg_view_duration": "0:54",
-      "stay_rate": 55.3,
+      "stay_rate": 56.2,
       "ctr": "2.8%"
     },
     "meritor": {
       "watch_hours": 178.1,
-      "views_28d": 49000,
+      "views_28d": 53000,
       "avg_view_duration": "0:39",
-      "stay_rate": 40.3,
+      "stay_rate": 41.6,
       "ctr": "3.0%"
     },
     "mystery": {
       "watch_hours": 24.2,
-      "views_28d": 6416,
+      "views_28d": 6585,
       "avg_view_duration": "0:47",
-      "stay_rate": 24.2,
+      "stay_rate": 24.3,
       "ctr": "2.8%"
     },
     "ai_lab": {
       "watch_hours": 9.5,
-      "views_28d": 10000,
+      "views_28d": 12000,
       "avg_view_duration": "0:31",
-      "stay_rate": 33.9,
+      "stay_rate": 36.5,
       "ctr": "2.8%"
     }
   }
