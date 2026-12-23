@@ -1,0 +1,74 @@
+{
+  "video_meta": {
+    "id": "sc_winter_battery_jaf_2026",
+    "title": "年末年始に一番多い車のトラブル、意外な共通点 #車 #冬 #Meritor",
+    "description": "昨年末年始のJAF出動データをもとに、冬に急増する車のトラブルと出発前の確認ポイントを解説します。\n\n出典：ベストカーWeb / JAF\nhttps://bestcarweb.jp/feature/column/1693435\nhttps://jafmate.jp/safety/trouble_jaf_20260130.html",
+    "tags": [
+      "車",
+      "冬",
+      "バッテリー上がり",
+      "JAF",
+      "メンテナンス",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.12,
+    "pitchScale": 0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.14
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "⚠️ 意外な事実",
+      "narration": "毎日乗る車でも、冬は急に止まります。実は昨年末年始のJAF出動で、約4割を占めたトラブルがあります。",
+      "telop": "毎日乗る車でも、\n冬は急に止まります。",
+      "highlight": "急に止まります",
+      "visual_type": "hook_ice",
+      "image": "images/photo_winter_icy_road.jpg",
+      "title_card": {
+        "eyebrow": "⚠️ 意外な事実",
+        "line1": "毎日乗る車でも、",
+        "line2": "冬は急に止まります。",
+        "accent": "理由は3秒後…"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "📊 出動データ",
+      "narration": "一番多かったのは、バッテリー上がりにあたる過放電バッテリー。その件数は、年末年始だけで3万5653件でした。",
+      "telop": "1位は「過放電バッテリー」\n3万5653件（全体の約4割）",
+      "highlight": "3万5653件",
+      "visual_type": "stat_bar",
+      "image": "images/photo_winter_icy_road.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "❄️ 本当の理由",
+      "narration": "冬は気温の低下でバッテリーの性能が落ちやすく、劣化が進んでいた車ほど、ある朝突然エンジンがかからなくなります。さらに見落としがちなのが、スマートキーの電池切れ。バッテリー上がりと勘違いされることも多いんです。",
+      "telop": "低温で性能が一気に低下\nスマートキーの電池切れも注意",
+      "highlight": "スマートキー",
+      "visual_type": "cause_diagram",
+      "image": "images/photo_winter_icy_road.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "✅ 出発前チェック",
+      "narration": "帰省や旅行の前に、バッテリーの交換時期とキーの電池残量を確認しておきましょう。あなたの車は、この冬すでに点検しましたか？",
+      "telop": "出発前に2つ確認\n・バッテリー交換時期\n・スマートキーの電池",
+      "highlight": "出発前に2つ確認",
+      "visual_type": "checklist",
+      "image": "images/photo_winter_icy_road.jpg"
+    }
+  ]
+}
