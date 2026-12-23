@@ -328,7 +328,7 @@ function testGeminiStockDryRun() {
 function runImport_(dryRun) {
   const token = getImporterGithubToken_();
   const query =
-    "mimeType = 'application/vnd.google-apps.document' and trashed = false and name contains '" +
+    "mimeType = 'application/vnd.google-apps.document' and trashed = false and title contains '" +
     DOC_PREFIX +
     "'";
   const files = DriveApp.searchFiles(query);
