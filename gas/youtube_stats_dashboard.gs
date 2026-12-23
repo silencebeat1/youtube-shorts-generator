@@ -339,8 +339,83 @@ function getDashboardData() {
 const FAVICON_URL =
   'https://raw.githubusercontent.com/silencebeat1/youtube-shorts-generator/main/public/images/dashboard_favicon.png';
 
+const GH_REPO = 'silencebeat1/youtube-shorts-generator';
+const GH_WORKFLOW_FILE = 'daily_stats_sync.yml';
+const GH_REF = 'main';
+const SYNC_COOLDOWN_SEC = 60;
+
+/**
+ * GitHub Actions (daily_stats_sync.yml) を workflow_dispatch で即時起動する。
+ * Apps Script の「プロジェクトの設定」→「スクリプト プロパティ」に
+ * キー: GH_TOKEN（Actions: Read and write 権限の Fine-grained PAT）を設定しておく。
+ */
+function triggerGithubStatsSync_() {
+  const token = PropertiesService.getScriptProperties().getProperty('GH_TOKEN');
+  if (!token) {
+    return {
+      ok: false,
+      error: 'GAS のスクリプト プロパティに GH_TOKEN が未設定です。',
+    };
+  }
+
+  const cache = CacheService.getScriptCache();
+  if (cache.get('stats_sync_cooldown')) {
+    return {
+      ok: true,
+      triggered: false,
+      cooldown: true,
+      message: '直前に同期を開始済みです。反映まで少しお待ちください。',
+    };
+  }
+
+  const url =
+    'https://api.github.com/repos/' +
+    GH_REPO +
+    '/actions/workflows/' +
+    GH_WORKFLOW_FILE +
+    '/dispatches';
+
+  const res = UrlFetchApp.fetch(url, {
+    method: 'post',
+    contentType: 'application/json',
+    headers: {
+      Authorization: 'Bearer ' + token,
+      Accept: 'application/vnd.github+json',
+      'X-GitHub-Api-Version': '2022-11-28',
+      'User-Agent': 'yt-dashboard-gas',
+    },
+    payload: JSON.stringify({ ref: GH_REF }),
+    muteHttpExceptions: true,
+  });
+
+  const code = res.getResponseCode();
+  if (code === 204) {
+    cache.put('stats_sync_cooldown', '1', SYNC_COOLDOWN_SEC);
+    return {
+      ok: true,
+      triggered: true,
+      message: 'YouTube最新データの取得を開始しました（約1分で反映）',
+    };
+  }
+
+  return {
+    ok: false,
+    status: code,
+    error: 'GitHub API エラー (' + code + '): ' + res.getContentText().slice(0, 200),
+  };
+}
+
+function triggerSyncNow() {
+  return triggerGithubStatsSync_();
+}
+
 function doGet(e) {
   ensureSheets_();
+  if (e && e.parameter && e.parameter.action === 'sync') {
+    return ContentService.createTextOutput(JSON.stringify(triggerGithubStatsSync_())).setMimeType(
+      ContentService.MimeType.JSON
+    );
+  }
   if (e && e.parameter && e.parameter.format === 'json') {
     return ContentService.createTextOutput(JSON.stringify(getDashboardData())).setMimeType(
       ContentService.MimeType.JSON
