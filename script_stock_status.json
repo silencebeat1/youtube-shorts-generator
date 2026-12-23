@@ -1,121 +1,112 @@
 {
-  "checked_at": "2026-12-22 11:47 JST",
-  "has_low_stock": false,
-  "low_count": 0,
+  "checked_at": "2026-12-23 14:41 JST",
+  "has_low_stock": true,
+  "low_count": 2,
   "channels": [
     {
       "dir": "scripts",
       "label": "Meritor（クルマ系ショート）",
-      "total": 56,
-      "published": 50,
-      "remaining": 7,
+      "total": 58,
+      "published": 55,
+      "remaining": 4,
       "threshold": 4,
       "target_restock": 6,
-      "days_left": 3.5,
-      "is_low": false,
-      "next_script": "44_brake_noise_squeak_danger.json",
+      "days_left": 2.0,
+      "is_low": true,
+      "next_script": "49_rear_window_defogger_trick.json",
       "remaining_files": [
-        "44_brake_noise_squeak_danger.json",
-        "45_car_wash_winter_frozen_door.json",
-        "46_winter_fuel_tank_condensation.json",
-        "47_snow_road_engine_brake_trick.json",
-        "48_winter_ev_range_drop_tips.json",
         "49_rear_window_defogger_trick.json",
-        "50_winter_salt_underbody_wash_timing.json"
+        "50_winter_salt_underbody_wash_timing.json",
+        "51_auto_tax_13year_abolish_2042.json",
+        "52_sc_winter_battery_jaf_2026.json"
       ]
     },
     {
       "dir": "long_scripts",
       "label": "Meritor（クルマ系ロング 16:9）",
-      "total": 10,
+      "total": 11,
       "published": 8,
-      "remaining": 2,
+      "remaining": 3,
       "threshold": 1,
       "target_restock": 2,
-      "days_left": 4.7,
+      "days_left": 7.0,
       "is_low": false,
       "next_script": "09_winter_tire_and_wheel_buying_guide_12min.json",
       "remaining_files": [
         "09_winter_tire_and_wheel_buying_guide_12min.json",
-        "10_winter_visibility_and_wiper_complete_11min.json"
+        "10_winter_visibility_and_wiper_complete_11min.json",
+        "11_auto_tax_13year_reform_guide_11min.json"
       ]
     },
     {
       "dir": "ai_scripts",
       "label": "1分AI速報ラボ（ショート）",
-      "total": 43,
-      "published": 36,
-      "remaining": 7,
+      "total": 44,
+      "published": 39,
+      "remaining": 5,
       "threshold": 4,
       "target_restock": 6,
-      "days_left": 3.5,
+      "days_left": 2.5,
       "is_low": false,
-      "next_script": "36_google_antigravity_free_remote_agents.json",
+      "next_script": "39_anthropic_2_new_claude_models.json",
       "remaining_files": [
-        "36_google_antigravity_free_remote_agents.json",
-        "37_google_spannercg_half_tokens.json",
-        "38_openai_gpt62_cyber_release.json",
         "39_anthropic_2_new_claude_models.json",
         "40_anthropic_slows_opus_pretraining.json",
         "41_amazon_ergo_open_coding_model.json",
-        "42_nvidia_nemotron35_decision_agents.json"
+        "42_nvidia_nemotron35_decision_agents.json",
+        "43_ai_claude_56_visual_3d_2026.json"
       ]
     },
     {
       "dir": "space_scripts",
       "label": "宇宙・科学ラボ（ショート）",
-      "total": 44,
-      "published": 37,
-      "remaining": 7,
+      "total": 45,
+      "published": 40,
+      "remaining": 5,
       "threshold": 4,
       "target_restock": 6,
-      "days_left": 3.5,
+      "days_left": 2.5,
       "is_low": false,
-      "next_script": "34_why_space_temp_not_zero.json",
+      "next_script": "38_when_did_earth_atmosphere_form.json",
       "remaining_files": [
-        "34_why_space_temp_not_zero.json",
-        "36_earth_without_water_shape.json",
-        "37_why_earth_has_so_much_water.json",
         "38_when_did_earth_atmosphere_form.json",
         "40_why_moon_only_shows_one_face.json",
         "41_diamond_rain_neptune_uranus.json",
-        "42_why_space_is_dark_olbers_paradox.json"
+        "42_why_space_is_dark_olbers_paradox.json",
+        "43_space_supermoon_dec2026.json"
       ]
     },
     {
       "dir": "space_long_scripts",
       "label": "宇宙・科学ラボ（ロング 16:9）",
       "total": 8,
-      "published": 6,
-      "remaining": 2,
+      "published": 8,
+      "remaining": 0,
       "threshold": 1,
       "target_restock": 2,
-      "days_left": 7.0,
-      "is_low": false,
-      "next_script": "07_earth_without_water_and_atmosphere_13min.json",
-      "remaining_files": [
-        "07_earth_without_water_and_atmosphere_13min.json",
-        "08_journey_to_edge_of_solar_system_13min.json"
-      ]
+      "days_left": 0.0,
+      "is_low": true,
+      "next_script": null,
+      "remaining_files": []
     },
     {
       "dir": "mystery_scripts",
       "label": "1分ミステリー探偵局（ショート）",
-      "total": 38,
-      "published": 32,
+      "total": 39,
+      "published": 33,
       "remaining": 6,
       "threshold": 4,
       "target_restock": 5,
       "days_left": 6.0,
       "is_low": false,
-      "next_script": "33_elevator_mirror_alibi.json",
+      "next_script": "34_rainy_museum_umbrella_trick.json",
       "remaining_files": [
-        "33_elevator_mirror_alibi.json",
         "34_rainy_museum_umbrella_trick.json",
         "35_snow_cabin_footprints_trick.json",
         "36_midnight_train_receipt_lie.json",
         "37_blackout_apt_fridge_clue.json",
-        "38_library_night_bookmark_trick.json"
+        "38_library_night_bookmark_trick.json",
+        "39_mystery_elevator_puddle_2026.json"
       ]
     }
   ]
