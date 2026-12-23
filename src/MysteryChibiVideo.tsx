@@ -645,11 +645,11 @@ const MysteryThumbnailCover: React.FC<{ scene: TimelineScene; seriesHeader: stri
 
         <div
           style={{
-            fontSize: 92,
+            fontSize: 98,
             lineHeight: 1.08,
             fontWeight: 900,
             color: '#ffffff',
-            WebkitTextStroke: '16px #020617',
+            WebkitTextStroke: '17px #020617',
             paintOrder: 'stroke fill',
             textShadow: '0 12px 28px rgba(0,0,0,0.95)',
             marginBottom: 6,
@@ -660,11 +660,11 @@ const MysteryThumbnailCover: React.FC<{ scene: TimelineScene; seriesHeader: stri
 
         <div
           style={{
-            fontSize: 108,
+            fontSize: 114,
             lineHeight: 1.06,
             fontWeight: 900,
             color: line2Color,
-            WebkitTextStroke: '18px #020617',
+            WebkitTextStroke: '19px #020617',
             paintOrder: 'stroke fill',
             textShadow: `0 0 36px ${line2Color}, 0 14px 32px rgba(0,0,0,0.98)`,
             marginBottom: 16,
@@ -756,13 +756,13 @@ const ForensicClueBoard: React.FC<{ scene: TimelineScene; accent?: string }> = (
     <div
       style={{
         position: 'absolute',
-        left: 36,
-        right: 36,
-        top: 295,
+        left: 28,
+        right: 28,
+        top: 285,
         backgroundColor: 'rgba(15, 23, 42, 0.94)',
         border: `5px solid ${accent}`,
         borderRadius: 26,
-        padding: '22px 26px 26px',
+        padding: '22px 24px 24px',
         boxShadow: '0 22px 50px rgba(0,0,0,0.85)',
         transform: `scale(${pop})`,
         fontFamily: FONT_FAMILY,
@@ -780,7 +780,7 @@ const ForensicClueBoard: React.FC<{ scene: TimelineScene; accent?: string }> = (
           border: `3px solid ${accent}`,
           borderRadius: 14,
           padding: '10px 24px',
-          fontSize: 40,
+          fontSize: 44,
           fontWeight: 900,
           letterSpacing: 1,
         }}
@@ -820,11 +820,11 @@ const ForensicClueBoard: React.FC<{ scene: TimelineScene; accent?: string }> = (
                   backgroundColor: 'rgba(15, 23, 42, 0.78)',
                   borderLeft: `8px solid ${accent}`,
                   borderRadius: 14,
-                  padding: '15px 20px',
-                  fontSize: 44,
+                  padding: '14px 20px',
+                  fontSize: 50,
                   fontWeight: 900,
                   color: '#f8fafc',
-                  lineHeight: 1.34,
+                  lineHeight: 1.32,
                   textWrap: 'balance',
                   opacity: interpolate(ptPop, [0, 0.4, 1], [0, 1, 1], {
                     extrapolateLeft: 'clamp',
@@ -895,9 +895,9 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
             style={{
               backgroundColor: '#dc2626',
               color: '#ffffff',
-              fontSize: 34,
+              fontSize: 40,
               fontWeight: 900,
-              padding: '8px 28px',
+              padding: '10px 32px',
               borderRadius: 999,
               border: '3px solid #fef08a',
               boxShadow: '0 10px 26px rgba(0,0,0,0.8)',
@@ -907,10 +907,10 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
           </div>
           <div
             style={{
-              fontSize: 78,
+              fontSize: 88,
               fontWeight: 900,
               color: '#ffffff',
-              WebkitTextStroke: '16px #020617',
+              WebkitTextStroke: '17px #020617',
               paintOrder: 'stroke fill',
               textShadow: '0 10px 28px rgba(0,0,0,0.95)',
               textAlign: 'center',
@@ -921,13 +921,13 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
           </div>
           <div
             style={{
-              fontSize: 84,
+              fontSize: 96,
               fontWeight: 900,
               color: '#ff2d20',
-              WebkitTextStroke: '18px #020617',
+              WebkitTextStroke: '19px #020617',
               paintOrder: 'stroke fill',
               textShadow: '0 10px 28px rgba(0,0,0,0.95)',
-              borderBottom: '7px solid #ff2d20',
+              borderBottom: '8px solid #ff2d20',
               paddingBottom: 6,
               textAlign: 'center',
               lineHeight: 1.15,
@@ -1016,12 +1016,12 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
       {/* 音声リズム波形バー（シンキングタイム以外の会話中に表示） */}
       {stage !== 'countdown' && <VoiceWaveBar accent="#facc15" bottom={474} />}
 
-      {/* 下部セーフゾーン・枠なし極太フチくっきりテロップ（スマホ45〜65歳+でも読みやすい特大サイズ） */}
+      {/* 下部セーフゾーン・枠なし極太フチくっきりテロップ（スマホ65歳+でも一目で読める特大サイズ） */}
       <div
         style={{
           position: 'absolute',
-          left: 28,
-          right: 120,
+          left: 24,
+          right: 96,
           bottom: 506,
           padding: '8px 10px',
           zIndex: 30,
@@ -1031,8 +1031,8 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
           const vLen = (s: string) =>
             Array.from(s).reduce((acc, ch) => acc + (/[\x20-\x7e]/.test(ch) ? 0.6 : 1), 0);
           const maxLen = Math.max(1, ...lines.map(vLen));
-          const autoSize = Math.min(54, Math.max(38, Math.floor(940 / maxLen)));
-          const keepSingle = maxLen <= 20;
+          const autoSize = Math.min(64, Math.max(46, Math.floor(960 / maxLen)));
+          const keepSingle = maxLen <= 18;
           return lines.map((line, i) => {
             const parts = hl && line.includes(hl) ? line.split(hl) : [line];
             return (
@@ -1046,7 +1046,7 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
                   textAlign: 'center',
                   whiteSpace: keepSingle ? 'nowrap' : 'normal',
                   textWrap: 'balance',
-                  WebkitTextStroke: '11px #020617',
+                  WebkitTextStroke: '13px #020617',
                   paintOrder: 'stroke fill',
                   textShadow: '0 6px 18px rgba(0,0,0,0.95)',
                 }}
@@ -1059,8 +1059,8 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
                     <span
                       style={{
                         color: '#fde047',
-                        fontSize: autoSize + 4,
-                        borderBottom: '5px solid #ff2d20',
+                        fontSize: autoSize + 5,
+                        borderBottom: '6px solid #ff2d20',
                         paddingBottom: 2,
                       }}
                     >
@@ -1141,8 +1141,8 @@ export const MysteryChibiVideo: React.FC<Props> = ({ timeline }) => {
         <div
           style={{
             position: 'absolute',
-            top: 120,
-            left: 36,
+            top: 114,
+            left: 34,
             zIndex: 28,
             display: 'flex',
             flexDirection: 'column',
@@ -1151,10 +1151,10 @@ export const MysteryChibiVideo: React.FC<Props> = ({ timeline }) => {
         >
           <div
             style={{
-              fontSize: 40,
+              fontSize: 46,
               fontWeight: 900,
               color: '#facc15',
-              WebkitTextStroke: '8px #020617',
+              WebkitTextStroke: '9px #020617',
               paintOrder: 'stroke fill',
               textShadow: '0 4px 14px rgba(0,0,0,0.9)',
             }}
@@ -1163,10 +1163,10 @@ export const MysteryChibiVideo: React.FC<Props> = ({ timeline }) => {
           </div>
           <div
             style={{
-              fontSize: 44,
+              fontSize: 50,
               fontWeight: 900,
               color: '#ffffff',
-              WebkitTextStroke: '8px #020617',
+              WebkitTextStroke: '9px #020617',
               paintOrder: 'stroke fill',
               textShadow: '0 4px 14px rgba(0,0,0,0.9)',
             }}
