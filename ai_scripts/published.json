@@ -38,6 +38,7 @@
     "ai_scripts/35_openai_eim1_wedding_pause.json",
     "ai_scripts/36_google_antigravity_free_remote_agents.json",
     "ai_scripts/37_google_spannercg_half_tokens.json",
-    "ai_scripts/38_openai_gpt62_cyber_release.json"
+    "ai_scripts/38_openai_gpt62_cyber_release.json",
+    "ai_scripts/39_anthropic_2_new_claude_models.json"
   ]
 }
