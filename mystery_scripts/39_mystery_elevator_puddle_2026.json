@@ -1,0 +1,85 @@
+{
+  "video_meta": {
+    "id": "mystery_elevator_puddle_2026",
+    "title": "外は土砂降り。乾いた傘とびしょ濡れの床の矛盾【推理】 #ミステリー #謎解き #Shorts",
+    "description": "深夜のエレベーターで見つかった不思議な水たまり。靴も傘も乾いた男の証言に隠された「たった1つの矛盾」を見抜けますか？",
+    "tags": [
+      "ミステリー",
+      "推理",
+      "謎解き",
+      "1分ミステリー",
+      "クイズ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "series_header": "【1分ミステリー】",
+    "template": "mystery_chibi"
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.08,
+    "pitchScale": 0,
+    "intonationScale": 1.1,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🚨 矛盾を発見",
+      "narration": "濡れた傘がないのに、床だけびしょ濡れだ。深夜のマンション、外は土砂降り。1階でエレベーターを降りた男は、靴も傘も乾いていました。",
+      "telop": "濡れた傘がないのに、\n床だけびしょ濡れだ。",
+      "highlight": "床だけびしょ濡れ",
+      "visual_type": "hook_mystery",
+      "image": "images/mystery/bg_elevator_night.jpg",
+      "title_card": {
+        "eyebrow": "🚨 一番おかしい一点",
+        "line1": "濡れた傘がないのに、",
+        "line2": "床だけびしょ濡れだ。",
+        "accent": "矛盾を見抜け"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "🔍 手がかり",
+      "narration": "男は「ずっと地下駐車場にいて、雨には濡れていない」と証言しました。ただ1つだけ妙な点があります。床の水たまりは透明なのに、「2階」のボタンの下にだけ、細かな水滴が集中していたのです。",
+      "telop": "証言「ずっと地下にいた」\n2階ボタンの下だけ水滴が集中",
+      "highlight": "2階ボタンの下",
+      "visual_type": "clue_board",
+      "image": "images/mystery/bg_elevator_night.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "⏱ シンキングタイム",
+      "narration": "なぜ「ずっと地下にいた」はずなのに、2階ボタンの下だけ濡れていたのか？",
+      "telop": "5秒で推理！\n2階ボタンの下だけ\n濡れていた理由は？",
+      "highlight": "5秒で推理",
+      "visual_type": "countdown",
+      "silent_sec": 5,
+      "image": "images/mystery/bg_elevator_night.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "💡 真相解明",
+      "narration": "答えは、男の部屋が2階で、非常階段から雨の中へ出て戻ったから。靴は履き替え、濡れた傘は2階の廊下に隠していましたが、慌てて濡れた手のままボタンを押したため、2階の下にだけ水滴が残っていたのです。",
+      "telop": "濡れた傘は2階に隠し\n靴だけ履き替えていた！\n残ったのは濡れた手の水滴",
+      "highlight": "濡れた手の水滴",
+      "visual_type": "reveal_diagram",
+      "image": "images/mystery/bg_elevator_night.jpg"
+    },
+    {
+      "id": "s5",
+      "badge": "🕵️ 事件解決",
+      "narration": "小さな水滴の位置が、アリバイの嘘を暴きました。あなたは何秒で気づきましたか？コメントで教えてください。",
+      "telop": "何秒で気づきましたか？\nコメントで教えてください！",
+      "highlight": "何秒で気づきましたか？",
+      "visual_type": "solved_cta",
+      "image": "images/mystery/bg_elevator_night.jpg"
+    }
+  ]
+}
