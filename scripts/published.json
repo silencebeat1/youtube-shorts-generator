@@ -52,6 +52,7 @@
     "scripts/43_car_heater_not_warm_reason.json",
     "scripts/44_brake_noise_squeak_danger.json",
     "scripts/45_car_wash_winter_frozen_door.json",
-    "scripts/46_winter_fuel_tank_condensation.json"
+    "scripts/46_winter_fuel_tank_condensation.json",
+    "scripts/47_snow_road_engine_brake_trick.json"
   ]
 }
