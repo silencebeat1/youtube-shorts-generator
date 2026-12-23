@@ -294,22 +294,40 @@ function getDashboardData() {
   const todayStr = Utilities.formatDate(new Date(), 'Asia/Tokyo', 'yyyy-MM-dd');
   const cards = Object.keys(settings).map((key) => {
     const cfg = settings[key];
-    const lat = latestByKey[key] || {
-      recorded_at: '-',
-      elapsed_days: calcElapsedDays_(cfg.start_date, todayStr),
-      subscribers: 0,
-      sub_delta: 0,
-      views: 0,
-      view_delta: 0,
-      videos: 0,
-      stay_rate: null,
-      swipe_rate: null,
-      watch_hours: null,
-      memo: '',
-      views_28d: null,
-      avg_view_duration: '',
-    };
-    const hist = (historyByKey[key] || []).slice(-14);
+    const allHist = historyByKey[key] || [];
+    const lat = latestByKey[key]
+      ? Object.assign({}, latestByKey[key])
+      : {
+          recorded_at: '-',
+          date: todayStr,
+          elapsed_days: calcElapsedDays_(cfg.start_date, todayStr),
+          subscribers: 0,
+          sub_delta: 0,
+          views: 0,
+          view_delta: 0,
+          videos: 0,
+          stay_rate: null,
+          swipe_rate: null,
+          watch_hours: null,
+          memo: '',
+          views_28d: null,
+          avg_view_duration: '',
+        };
+
+    // 前日比（最新行の日付より前の最新日＝前日の最終記録との差分）
+    let prevDay = null;
+    for (let i = allHist.length - 1; i >= 0; i--) {
+      if (allHist[i].date && lat.date && allHist[i].date < lat.date) {
+        prevDay = allHist[i];
+        break;
+      }
+    }
+    if (prevDay) {
+      lat.sub_delta = Number(lat.subscribers || 0) - Number(prevDay.subscribers || 0);
+      lat.view_delta = Number(lat.views || 0) - Number(prevDay.views || 0);
+    }
+
+    const hist = allHist.slice(-14);
     return {
       key: cfg.key,
       name: cfg.name,
