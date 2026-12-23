@@ -152,6 +152,8 @@ function ghApiJson_(path, method, payload, token) {
 
 function extractJsonBlocks_(docText) {
   const blocks = [];
+
+  // 1) Markdown ```json ... ``` フェンス形式
   const fenced = /```json\s*([\s\S]*?)```/gi;
   let m;
   while ((m = fenced.exec(docText)) !== null) {
@@ -160,12 +162,46 @@ function extractJsonBlocks_(docText) {
   }
   if (blocks.length > 0) return blocks;
 
-  // バッククォート無しで出力された場合のフォールバック（トップレベルJSON配列 or オブジェクト）
-  const trimmed = docText.trim();
-  if (trimmed.startsWith('[')) {
-    const arr = JSON.parse(trimmed);
-    if (Array.isArray(arr)) {
-      return arr.map((x) => JSON.stringify(x));
+  // 2) Googleドキュメントのネイティブコードブロック（\uec03 ... \uec02）
+  const gdocCode = /\uec03([\s\S]*?)\uec02/g;
+  while ((m = gdocCode.exec(docText)) !== null) {
+    const raw = m[1].replace(/^\s*json\s*/i, '').trim();
+    if (raw.startsWith('{') || raw.startsWith('[')) blocks.push(raw);
+  }
+  if (blocks.length > 0) return blocks;
+
+  // 3) フォールバック：トップレベルの { ... } をバランス走査してJSON抽出
+  const cleaned = docText.replace(/[\uec02\uec03\ufeff]/g, '');
+  let depth = 0;
+  let start = -1;
+  let inStr = false;
+  let esc = false;
+  for (let i = 0; i < cleaned.length; i++) {
+    const ch = cleaned[i];
+    if (inStr) {
+      if (esc) {
+        esc = false;
+      } else if (ch === '\\') {
+        esc = true;
+      } else if (ch === '"') {
+        inStr = false;
+      }
+      continue;
+    }
+    if (ch === '"') {
+      inStr = true;
+    } else if (ch === '{') {
+      if (depth === 0) start = i;
+      depth++;
+    } else if (ch === '}') {
+      depth--;
+      if (depth === 0 && start !== -1) {
+        const candidate = cleaned.slice(start, i + 1).trim();
+        if (candidate.includes('"video_meta"') && candidate.includes('"scenes"')) {
+          blocks.push(candidate);
+        }
+        start = -1;
+      }
     }
   }
   return blocks;
