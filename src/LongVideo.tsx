@@ -1192,7 +1192,12 @@ export const LongVideo: React.FC<Props> = ({ timeline }) => {
       (s) => frame >= s.start_frame && frame < s.start_frame + s.duration_frames
     ) || timeline.scenes[0];
 
+  const isSleepDoc = timeline.meta.template === 'sleep_doc';
+
   const pickSceneSe = (scene: TimelineScene, idx: number): { file: string; vol: number } => {
+    if (isSleepDoc) {
+      return { file: 'audio/se_chime.wav', vol: idx === 0 ? 0.06 : 0.0 };
+    }
     if (idx === 0) return { file: 'audio/se_impact.wav', vol: 0.28 };
     if (
       scene.visual_type === 'summer_cons_rain' ||
