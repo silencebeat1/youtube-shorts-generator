@@ -1242,6 +1242,48 @@ export const MysteryChibiVideo: React.FC<Props> = ({ timeline }) => {
             durationInFrames={scene.duration_frames}
           >
             <MysterySceneView scene={scene} />
+            {scene.source_tag && (() => {
+              const label = scene.top_label || scene.badge || '再現';
+              const isReal = label.includes('実写') || label.includes('本物');
+              return (
+                <div
+                  style={{
+                    position: 'absolute',
+                    top: 244,
+                    left: 34,
+                    zIndex: 35,
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: 8,
+                    padding: '6px 14px',
+                    borderRadius: 999,
+                    backgroundColor: 'rgba(4, 9, 20, 0.76)',
+                    border: isReal
+                      ? '1.5px solid rgba(52, 211, 153, 0.7)'
+                      : '1.5px solid rgba(250, 204, 21, 0.6)',
+                  }}
+                >
+                  <span
+                    style={{
+                      color: isReal ? '#6ee7b7' : '#fde047',
+                      fontSize: 20,
+                      fontWeight: 900,
+                    }}
+                  >
+                    [{label}]
+                  </span>
+                  <span
+                    style={{
+                      color: 'rgba(226, 232, 240, 0.92)',
+                      fontSize: 18,
+                      fontWeight: 600,
+                    }}
+                  >
+                    {scene.source_tag}
+                  </span>
+                </div>
+              );
+            })()}
             <Audio src={staticFile(scene.audio_file)} volume={1.0} />
             <Audio src={staticFile(seFile)} volume={seVol} />
           </Sequence>

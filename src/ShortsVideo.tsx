@@ -1235,6 +1235,49 @@ export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
                     viralMode={Boolean(timeline.meta.viral_mode)}
                     hideTopBadge={hasAiTopBanner}
                   />
+                  {scene.source_tag && (() => {
+                    const label = scene.top_label || scene.badge || '解説';
+                    const isReal = label.includes('実写') || label.includes('本物');
+                    return (
+                      <div
+                        style={{
+                          position: 'absolute',
+                          top: hasAiTopBanner ? 245 : 120,
+                          left: 32,
+                          zIndex: 35,
+                          display: 'inline-flex',
+                          alignItems: 'center',
+                          gap: 8,
+                          padding: '6px 14px',
+                          borderRadius: 999,
+                          backgroundColor: 'rgba(4, 9, 20, 0.74)',
+                          border: isReal
+                            ? '1.5px solid rgba(52, 211, 153, 0.7)'
+                            : '1.5px solid rgba(56, 189, 248, 0.55)',
+                          fontFamily: FONT_FAMILY,
+                        }}
+                      >
+                        <span
+                          style={{
+                            color: isReal ? '#6ee7b7' : '#7dd3fc',
+                            fontSize: 20,
+                            fontWeight: 900,
+                          }}
+                        >
+                          [{label}]
+                        </span>
+                        <span
+                          style={{
+                            color: 'rgba(226, 232, 240, 0.92)',
+                            fontSize: 18,
+                            fontWeight: 600,
+                          }}
+                        >
+                          {scene.source_tag}
+                        </span>
+                      </div>
+                    );
+                  })()}
                   <Audio src={staticFile(scene.audio_file)} volume={1.0} />
                   <Audio src={staticFile(se.file)} volume={se.vol} />
                 </Sequence>
