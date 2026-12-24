@@ -314,6 +314,11 @@ def main() -> None:
             }
 
             rt = os.environ.get(ch["analytics_token_env"], "").strip()
+            token_src = "analytics"
+            if not rt:
+                fallback_env = ch["analytics_token_env"].replace("ANALYTICS_TOKEN", "REFRESH_TOKEN")
+                rt = os.environ.get(fallback_env, "").strip()
+                token_src = "upload-fallback"
             if client_id and client_secret and rt:
                 try:
                     an = fetch_analytics_stats(client_id, client_secret, rt, ch["start_date"], date_str)
@@ -321,13 +326,16 @@ def main() -> None:
                     sr_txt = f", stay={an['stay_rate']}%" if "stay_rate" in an else ""
                     eng_txt = f", eng28d={an['engaged_views_28d']:,}" if an.get("engaged_views_28d") is not None else ""
                     print(
-                        f"[OK+AN] {ch['emoji']} {ch['name']}: "
+                        f"[OK+AN:{token_src}] {ch['emoji']} {ch['name']}: "
                         f"subs={st['subscribers']:,}, views={st['views']:,}, "
                         f"28d={an['views_28d']:,}{eng_txt}{sr_txt}, "
                         f"hours={an['watch_hours']}h, avg={an['avg_view_duration']}"
                     )
+                except urllib.error.HTTPError as ae:
+                    body = ae.read().decode("utf-8", errors="replace")[:300]
+                    print(f"[WARN-AN:{token_src}] Analytics failed for {ch['name']} ({ae.code}): {body}", file=sys.stderr)
                 except Exception as ae:
-                    print(f"[WARN-AN] Analytics failed for {ch['name']}: {ae}", file=sys.stderr)
+                    print(f"[WARN-AN:{token_src}] Analytics failed for {ch['name']}: {ae}", file=sys.stderr)
             else:
                 print(
                     f"[OK] {ch['emoji']} {ch['name']}: "
