@@ -370,6 +370,47 @@ def generate_voice(script_path: str, voicevox_url: str, speaker_override: int | 
         current_frame += duration_frames
         print(f"生成完了: {scene_id} (音声 {audio_sec:.2f}秒 / シーン {total_scene_sec:.2f}秒 / {duration_frames}f)")
 
+    # AIラボショートで全シーン同じ背景や動画なしの場合、シーンごとに異なる背景画像＋動く背景動画を自動ローテーション
+    is_ai_short = (int(meta.get("width", 1080)) == 1080) and (
+        "AI" in str(meta.get("series_header", ""))
+        or str(meta.get("id", "")).startswith("ai")
+        or "ai_scripts" in script_path
+    )
+    if is_ai_short and scenes_out:
+        ai_bg_pool = [
+            "images/ai_lab/bg_ai_3d_spatial_9x16.jpg",
+            "images/ai_lab/bg_ai_quantum_chip_9x16.jpg",
+            "images/ai_lab/bg_ai_agent_hub.jpg",
+            "images/ai_lab/bg_ai_3way_compare.jpg",
+            "images/ai_lab/bg_ai_daily_flow.jpg",
+            "images/ai_lab/bg_ai_privacy_shield.jpg",
+            "images/ai_lab/bg_ai_chrome_ext.jpg",
+            "images/ai_lab/bg_ai_memory_focus.jpg",
+            "images/ai_lab/bg_ai_pricing_plans.jpg",
+            "images/ai_lab/bg_ai_spaces_app.jpg",
+            "images/ai_lab/bg_ai_voice_mode.jpg",
+            "images/ai_lab/bg_ai_travel_plan.jpg",
+        ]
+        ai_video_pool = [
+            "videos/flow_ai16_holo_layers.mp4",
+            "videos/flow_ai34_sakana_code.mp4",
+            "videos/flow_ai10_memory_brain.mp4",
+            "videos/flow_ai_phone_holo.mp4",
+            "videos/flow_ai18_doc_scan_core.mp4",
+            "videos/flow_ai_tasks.mp4",
+            "videos/flow_ai07_voice_intro.mp4",
+            "videos/flow_ai01_muse_intro.mp4",
+        ]
+        seed = sum(ord(c) for c in str(meta.get("id", "ai")))
+        unique_imgs = {s.get("image", "") for s in scenes_out if s.get("image")}
+        has_any_vid = any(s.get("video") for s in scenes_out)
+        if len(unique_imgs) <= 1:
+            for i, sc in enumerate(scenes_out):
+                sc["image"] = ai_bg_pool[(seed + i) % len(ai_bg_pool)]
+        if not has_any_vid:
+            for i, sc in enumerate(scenes_out):
+                sc["video"] = ai_video_pool[(seed + i) % len(ai_video_pool)]
+
     total_sec = round(current_frame / fps, 2)
     timeline_payload = {
         "meta": {

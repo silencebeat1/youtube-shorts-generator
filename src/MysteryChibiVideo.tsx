@@ -1010,10 +1010,10 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
         src={staticFile(poseImg)}
         style={{
           position: 'absolute',
-          bottom: stage === 'solved' ? 680 : 430,
-          right: isCenteredChar ? 230 : 12,
-          width: isCenteredChar ? (stage === 'solved' ? 520 : 640) : 500,
-          height: isCenteredChar ? (stage === 'solved' ? 620 : 880) : 780,
+          bottom: stage === 'solved' ? 660 : 430,
+          right: isCenteredChar ? 240 : 12,
+          width: isCenteredChar ? (stage === 'solved' ? 490 : 640) : 500,
+          height: isCenteredChar ? (stage === 'solved' ? 580 : 880) : 780,
           objectFit: 'contain',
           transform: `translateY(${breathe}px) scale(${0.92 + 0.08 * charPop})`,
           filter: 'drop-shadow(0 18px 28px rgba(0,0,0,0.75))',
@@ -1021,14 +1021,14 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
         }}
       />
 
-      {/* 高評価・チャンネル登録 CTA ボタン（解決・エンディング専用の上部独立スペースで字幕と被らない） */}
+      {/* 高評価・チャンネル登録 CTA ボタン（解決・エンディング専用の上部独立スペースで上バッジ・下字幕のどちらとも被らない） */}
       {(stage === 'solved' || scene.visual_type === 'outro_cta') && (
         <div
           style={{
             position: 'absolute',
             left: 36,
             right: 36,
-            top: 470,
+            top: 532,
             display: 'flex',
             flexDirection: 'column',
             alignItems: 'center',
