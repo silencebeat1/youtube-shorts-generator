@@ -6,8 +6,15 @@
   "series_header": "宇宙・科学ラボ",
   "episode_subtitle": "宇宙で最も高密度な天体へ",
   "viral_mode": true,
-  "speedScale": 0.96,
-  "pauseLengthScale": 1.25,
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 0.96,
+    "pitchScale": 0.0,
+    "intonationScale": 1.05,
+    "volumeScale": 1.0,
+    "pauseLengthScale": 1.25
+  },
   "scenes": [
     {
       "id": "scene_01_hook",
