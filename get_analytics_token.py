@@ -196,6 +196,11 @@ def main() -> None:
         help="特定の1チャンネルだけ発行する場合に指定",
     )
     parser.add_argument("--port", type=int, default=8080, help="ローカルコールバック用ポート (デフォルト: 8080)")
+    parser.add_argument(
+        "--upload-secrets",
+        action="store_true",
+        help="発行したトークンを gh CLI で GitHub Secrets へ自動登録する（コピペ不要）",
+    )
     args = parser.parse_args()
 
     client_id = os.environ.get("YOUTUBE_CLIENT_ID", "").strip()
@@ -225,6 +230,26 @@ def main() -> None:
         print("\n発行できたトークンはありませんでした。", file=sys.stderr)
         sys.exit(1)
 
+    if args.upload_secrets:
+        import subprocess
+
+        print("\n" + "=" * 64)
+        print("GitHub Secrets へ自動登録しています...")
+        print("=" * 64)
+        for label, ch_title, secret_name, rt in results:
+            proc = subprocess.run(
+                ["gh", "secret", "set", secret_name, "-R", "silencebeat1/youtube-shorts-generator"],
+                input=rt,
+                text=True,
+                capture_output=True,
+            )
+            if proc.returncode == 0:
+                print(f"[OK] {secret_name} を登録しました（{ch_title}）")
+            else:
+                print(f"[ERROR] {secret_name} の登録に失敗: {proc.stderr.strip()}", file=sys.stderr)
+        print("\n完了です！ダッシュボードの「⚡ 最新取得」を押せば自動反映されます。")
+        return
+
     print("\n" + "#" * 64)
     print("発行結果まとめ（GitHub Secrets に登録してください）")
     print("#" * 64)
@@ -232,9 +257,8 @@ def main() -> None:
         print(f"\n# {label} (認証チャンネル: {ch_title})")
         print(f"{secret_name}={rt}")
 
-    print("\n※ gh CLI を使う場合の例:")
-    for _, _, secret_name, _ in results:
-        print(f"  gh secret set {secret_name} -R silencebeat1/youtube-shorts-generator")
+    print("\n※ gh CLI を使う場合、次回は --upload-secrets を付けると自動登録できます:")
+    print("  python3 get_analytics_token.py --upload-secrets")
 
     print("\n※ トークンは秘密情報です。Git にコミットしたりチャットに貼ったりしないでください。")
 
