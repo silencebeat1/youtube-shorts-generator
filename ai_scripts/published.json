@@ -40,6 +40,7 @@
     "ai_scripts/37_google_spannercg_half_tokens.json",
     "ai_scripts/38_openai_gpt62_cyber_release.json",
     "ai_scripts/39_anthropic_2_new_claude_models.json",
-    "ai_scripts/40_anthropic_slows_opus_pretraining.json"
+    "ai_scripts/40_anthropic_slows_opus_pretraining.json",
+    "ai_scripts/41_amazon_ergo_open_coding_model.json"
   ]
 }
