@@ -118,7 +118,11 @@ const LongThumbnail16x9: React.FC<{ timeline: TimelineData }> = ({ timeline }) =
       timeline.meta.series_header?.includes('科学') ||
       timeline.meta.id.startsWith('sp')
   );
-  const useImpactSandwich = Boolean(titleCard?.thumb_top || isSpace);
+  const isAiLab = Boolean(
+    timeline.meta.series_header?.includes('AI') ||
+      timeline.meta.id.startsWith('ai')
+  );
+  const useImpactSandwich = Boolean(titleCard?.thumb_top || isSpace || isAiLab);
 
   if (useImpactSandwich) {
     const topRaw = titleCard?.thumb_top || titleCard?.line1 || timeline.meta.title.slice(0, 14);
@@ -1220,11 +1224,17 @@ export const LongVideo: React.FC<Props> = ({ timeline }) => {
   const isSpace = Boolean(
     timeline.meta.series_header?.includes('宇宙') || timeline.meta.id.startsWith('sp')
   );
+  const isAiLab = Boolean(
+    timeline.meta.series_header?.includes('AI') || timeline.meta.id.startsWith('ai')
+  );
+  const isFullStage = isSpace || isAiLab;
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#060d1a', fontFamily: FONT_FAMILY }}>
       <Audio
-        src={staticFile(isSpace ? 'audio/bgm_space.mp3' : 'audio/bgm_meritor.mp3')}
+        src={staticFile(
+          isAiLab ? 'audio/bgm_ai_lab.mp3' : isSpace ? 'audio/bgm_space.mp3' : 'audio/bgm_meritor.mp3'
+        )}
         loop
         volume={(f) =>
           interpolate(
@@ -1244,7 +1254,7 @@ export const LongVideo: React.FC<Props> = ({ timeline }) => {
             from={scene.start_frame}
             durationInFrames={scene.duration_frames}
           >
-            <LongSceneStage scene={scene} isSpace={isSpace} />
+            <LongSceneStage scene={scene} isSpace={isFullStage} />
             <Audio src={staticFile(scene.audio_file)} volume={1.0} />
             <Audio src={staticFile(se.file)} volume={se.vol} />
           </Sequence>
@@ -1254,7 +1264,7 @@ export const LongVideo: React.FC<Props> = ({ timeline }) => {
       {/* 0〜1フレーム目：16:9カスタムサムネイル専用 */}
       {isThumbFrame && <LongThumbnail16x9 timeline={timeline} />}
 
-      {/* 上部チャプターヘッダー＆Meritorブランドバッジ */}
+      {/* 上部チャプターヘッダー＆ブランドバッジ */}
       {!isThumbFrame && (
         <>
           <div
@@ -1272,9 +1282,7 @@ export const LongVideo: React.FC<Props> = ({ timeline }) => {
             }}
           >
             {currentScene?.badge ||
-              (timeline.meta.series_header?.includes('宇宙') || timeline.meta.id.startsWith('sp')
-                ? '宇宙・科学ラボ'
-                : 'Meritor 完全解説')}
+              (isAiLab ? '1分AI速報ラボ' : isSpace ? '宇宙・科学ラボ' : 'Meritor 完全解説')}
           </div>
 
           {currentScene?.source_tag && (
@@ -1308,17 +1316,20 @@ export const LongVideo: React.FC<Props> = ({ timeline }) => {
               padding: '8px 20px 8px 10px',
               borderRadius: 999,
               backgroundColor: 'rgba(15,23,42,0.9)',
-              border:
-                timeline.meta.series_header?.includes('宇宙') || timeline.meta.id.startsWith('sp')
+              border: isAiLab
+                ? '2px solid rgba(56,189,248,0.8)'
+                : isSpace
                   ? '2px solid rgba(168,85,247,0.78)'
                   : '2px solid rgba(251,191,36,0.7)',
             }}
           >
             <Img
               src={staticFile(
-                timeline.meta.series_header?.includes('宇宙') || timeline.meta.id.startsWith('sp')
-                  ? 'images/space/space_lab_icon.jpg'
-                  : 'images/meritor_dog_icon.jpg'
+                isAiLab
+                  ? 'images/ai_lab_icon.jpg'
+                  : isSpace
+                    ? 'images/space/space_lab_icon.jpg'
+                    : 'images/meritor_dog_icon.jpg'
               )}
               style={{ width: 44, height: 44, borderRadius: '50%', objectFit: 'cover' }}
             />

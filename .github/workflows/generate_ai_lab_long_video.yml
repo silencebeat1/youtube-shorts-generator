@@ -1,0 +1,137 @@
+name: Generate AI Lab Long Video (16:9 Horizontal)
+
+on:
+  workflow_dispatch:
+    inputs:
+      script_file:
+        description: "AIラボ長尺・横動画用台本JSONパス（空欄なら ai_long_scripts/ から自動選択）"
+        required: false
+        default: ""
+      speaker_id:
+        description: "VOICEVOX 話者ID（デフォルト 9: 波音リツ・ノーマル）"
+        required: false
+        default: "9"
+
+permissions:
+  contents: write
+
+jobs:
+  build-ai-lab-long-video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Select AI Lab long script file
+        id: pick
+        run: |
+          if [ -n "${{ github.event.inputs.script_file }}" ]; then
+            SCRIPT="${{ github.event.inputs.script_file }}"
+          else
+            SCRIPT=$(python3 select_next_script.py --dir ai_long_scripts)
+          fi
+          if [ -z "$SCRIPT" ]; then
+            echo "未公開のAIラボ長尺台本がありません。終了します。"
+            echo "script_file=" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "Selected AI Lab long script: $SCRIPT"
+          echo "script_file=$SCRIPT" >> "$GITHUB_OUTPUT"
+
+      - name: Install Japanese fonts (Noto Sans CJK) & ffmpeg
+        if: steps.pick.outputs.script_file != ''
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk ffmpeg
+          fc-cache -fv
+
+      - name: Start VOICEVOX Engine (CPU Docker)
+        if: steps.pick.outputs.script_file != ''
+        run: |
+          docker run -d --name voicevox -p 50021:50021 voicevox/voicevox_engine:cpu-latest
+          for i in $(seq 1 90); do
+            if curl -sf http://localhost:50021/version > /dev/null; then
+              echo "VOICEVOX Engine is ready!"
+              break
+            fi
+            sleep 3
+          done
+          curl -sf http://localhost:50021/version
+
+      - name: Setup Node.js
+        if: steps.pick.outputs.script_file != ''
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Cache node_modules
+        if: steps.pick.outputs.script_file != ''
+        id: npm-cache
+        uses: actions/cache@v4
+        with:
+          path: node_modules
+          key: ${{ runner.os }}-node-modules-${{ hashFiles('package.json') }}
+
+      - name: Install Remotion dependencies
+        if: steps.pick.outputs.script_file != '' && steps.npm-cache.outputs.cache-hit != 'true'
+        run: npm install
+
+      - name: Generate VOICEVOX narration, BGM/SE & timeline
+        if: steps.pick.outputs.script_file != ''
+        env:
+          SCRIPT_FILE: ${{ steps.pick.outputs.script_file }}
+        run: |
+          python3 generate_voice.py --script "$SCRIPT_FILE" --speaker "${{ github.event.inputs.speaker_id || '9' }}"
+          python3 generate_sfx_bgm.py
+
+      - name: Render 16:9 Horizontal MP4 & Thumbnail with Remotion
+        if: steps.pick.outputs.script_file != ''
+        run: |
+          mkdir -p out
+          npm run render:long
+          npm run thumb:long
+          ls -lh out/long_video.mp4 out/thumbnail_16x9.png
+
+      - name: Upload AI Lab Long Video directly to YouTube (Data API v3)
+        id: yt_upload
+        if: steps.pick.outputs.script_file != ''
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN_AI_LAB }}
+          SCRIPT_FILE: ${{ steps.pick.outputs.script_file }}
+        run: |
+          if [ -z "$YOUTUBE_CLIENT_ID" ] || [ -z "$YOUTUBE_CLIENT_SECRET" ] || [ -z "$YOUTUBE_REFRESH_TOKEN" ]; then
+            echo "YouTube AI Lab secrets not configured; skipping upload."
+            echo "uploaded=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          python3 upload_to_youtube.py \
+            --video out/long_video.mp4 \
+            --script "$SCRIPT_FILE" \
+            --timeline public/timeline.json \
+            --thumbnail out/thumbnail_16x9.png \
+            --category 28 \
+            --privacy public \
+            --save-latest-json ai_long_scripts/latest_video.json
+          echo "uploaded=true" >> "$GITHUB_OUTPUT"
+
+      - name: Mark AI Lab long script as published
+        if: steps.pick.outputs.script_file != '' && steps.yt_upload.outputs.uploaded == 'true'
+        env:
+          SCRIPT_FILE: ${{ steps.pick.outputs.script_file }}
+        run: |
+          python3 select_next_script.py --dir ai_long_scripts --mark "$SCRIPT_FILE"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ai_long_scripts/published.json
+          if [ -f ai_long_scripts/latest_video.json ]; then
+            git add ai_long_scripts/latest_video.json
+          fi
+          if ! git diff --cached --quiet; then
+            git commit -m "Mark AI Lab long ${SCRIPT_FILE} as published"
+            git pull --rebase --autostash origin main
+            git push
+          fi
