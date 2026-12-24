@@ -11,6 +11,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from 'remotion';
+import { ImmersiveSpaceShorts } from './ImmersiveSpaceShorts';
 import { MysteryChibiVideo } from './MysteryChibiVideo';
 import { SceneVisual } from './SceneVisual';
 import type { TimelineData, TimelineScene } from './types';
@@ -1119,6 +1120,9 @@ const TelopOverlay: React.FC<{
 
 export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
   const frame = useCurrentFrame();
+  if (timeline.meta.template === 'immersive_space') {
+    return <ImmersiveSpaceShorts timeline={timeline} />;
+  }
   if (timeline.meta.template === 'mystery_chibi') {
     return <MysteryChibiVideo timeline={timeline} />;
   }

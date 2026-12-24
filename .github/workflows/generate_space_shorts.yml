@@ -94,6 +94,7 @@ jobs:
           curl -fsSL --retry 2 "https://svs.gsfc.nasa.gov/vis/a030000/a030600/a030613/blue_marble_apollo_17_19721207_print.jpg" -o public/images/space/nasa_earth.jpg || curl -fsSL --retry 2 "https://images-assets.nasa.gov/image/as17-148-22727/as17-148-22727~medium.jpg" -o public/images/space/nasa_earth.jpg
           curl -fsSL --retry 2 "https://svs.gsfc.nasa.gov/vis/a030000/a030300/a030319/jupiter-cassini_print.jpg" -o public/images/space/nasa_jupiter.jpg || curl -fsSL --retry 2 "https://solarviews.com/raw/jup/PIA02873.jpg" -o public/images/space/nasa_jupiter.jpg
           curl -fsSL --retry 2 "https://sdo.gsfc.nasa.gov/assets/img/latest/latest_1024_0304.jpg" -o public/images/space/nasa_sun.jpg || curl -fsSL --retry 2 "https://sdo.gsfc.nasa.gov/assets/img/latest/latest_512_0171.jpg" -o public/images/space/nasa_sun.jpg
+          curl -fsSL --retry 2 "https://images-assets.nasa.gov/image/PIA21474/PIA21474~medium.jpg" -o public/images/space/nasa_crab_pulsar.jpg || curl -fsSL --retry 2 "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001427/GSFC_20171208_Archive_e001427~medium.jpg" -o public/images/space/nasa_crab_pulsar.jpg || cp public/images/space/sp_ns_crab_nebula_9x16.jpg public/images/space/nasa_crab_pulsar.jpg
           file public/images/space/nasa_*.jpg
           ls -lh public/images/space/nasa_*.jpg
 
