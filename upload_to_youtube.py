@@ -46,8 +46,15 @@ def upload_video(
     tags: list,
     category_id: str = "22",
     privacy_status: str = "unlisted",
+    publish_at: str = "",
 ) -> str:
     file_size = os.path.getsize(mp4_path)
+    status_obj = {
+        "privacyStatus": "private" if publish_at else privacy_status,
+        "selfDeclaredMadeForKids": False,
+    }
+    if publish_at:
+        status_obj["publishAt"] = publish_at
     metadata = {
         "snippet": {
             "title": title[:100],
@@ -56,10 +63,7 @@ def upload_video(
             "categoryId": category_id,
             "defaultLanguage": "ja",
         },
-        "status": {
-            "privacyStatus": privacy_status,
-            "selfDeclaredMadeForKids": False,
-        },
+        "status": status_obj,
     }
 
     init_url = (
@@ -153,6 +157,7 @@ def main():
     parser.add_argument("--thumbnail", default="", help="Optional 16:9 thumbnail PNG/JPG")
     parser.add_argument("--category", default="22", help="YouTube categoryId (2=Autos, 24=Ent, 28=SciTech)")
     parser.add_argument("--privacy", default="unlisted", help="unlisted | private | public")
+    parser.add_argument("--publish-at", default="", help="Optional ISO-8601 scheduled publishAt (e.g. 2026-12-24T16:00:00+09:00)")
     parser.add_argument(
         "--save-latest-json",
         default="",
@@ -241,6 +246,7 @@ def main():
         tags=tags,
         category_id=args.category,
         privacy_status=args.privacy,
+        publish_at=args.publish_at.strip(),
     )
     if args.thumbnail:
         set_thumbnail(token, video_id, args.thumbnail)

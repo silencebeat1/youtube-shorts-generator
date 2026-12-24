@@ -11,6 +11,10 @@ on:
         description: "VOICEVOX 話者ID（デフォルト 9: 波音リツ・ノーマル）"
         required: false
         default: "9"
+      publish_at:
+        description: "予約公開日時 ISO-8601（空欄なら即公開。例: 2026-12-24T16:00:00+09:00）"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -115,6 +119,7 @@ jobs:
             --thumbnail out/thumbnail_16x9.png \
             --category 28 \
             --privacy public \
+            --publish-at "${{ github.event.inputs.publish_at || '' }}" \
             --save-latest-json ai_long_scripts/latest_video.json
           echo "uploaded=true" >> "$GITHUB_OUTPUT"
 
