@@ -174,31 +174,51 @@ def get_access_token(client_id: str, client_secret: str, refresh_token: str) -> 
 
 
 def query_yt_analytics(access_token: str, start_date: str, end_date: str) -> dict:
-    params = urllib.parse.urlencode(
-        {
-            "ids": "channel==MINE",
-            "startDate": start_date,
-            "endDate": end_date,
-            "metrics": "views,estimatedMinutesWatched,averageViewDuration",
-        }
-    )
-    url = f"https://youtubeanalytics.googleapis.com/v2/reports?{params}"
-    req = urllib.request.Request(
-        url,
-        headers={"Authorization": f"Bearer {access_token}"},
-        method="GET",
-    )
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
+    def _fetch(metrics: str) -> dict:
+        params = urllib.parse.urlencode(
+            {
+                "ids": "channel==MINE",
+                "startDate": start_date,
+                "endDate": end_date,
+                "metrics": metrics,
+            }
+        )
+        url = f"https://youtubeanalytics.googleapis.com/v2/reports?{params}"
+        req = urllib.request.Request(
+            url,
+            headers={"Authorization": f"Bearer {access_token}"},
+            method="GET",
+        )
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+
+    has_engaged = True
+    try:
+        data = _fetch("views,engagedViews,estimatedMinutesWatched,averageViewDuration")
+    except urllib.error.HTTPError as e:
+        if e.code == 400:
+            has_engaged = False
+            data = _fetch("views,estimatedMinutesWatched,averageViewDuration")
+        else:
+            raise
+
     rows = data.get("rows", [])
     if not rows:
-        return {"views": 0, "watch_hours": 0.0, "avg_view_sec": 0}
+        return {"views": 0, "engaged_views": None, "watch_hours": 0.0, "avg_view_sec": 0}
     row = rows[0]
-    views = int(row[0] or 0)
-    minutes = float(row[1] or 0.0)
-    avg_sec = int(round(float(row[2] or 0.0)))
+    if has_engaged and len(row) >= 4:
+        views = int(row[0] or 0)
+        engaged_views = int(row[1] or 0)
+        minutes = float(row[2] or 0.0)
+        avg_sec = int(round(float(row[3] or 0.0)))
+    else:
+        views = int(row[0] or 0)
+        engaged_views = None
+        minutes = float(row[1] or 0.0)
+        avg_sec = int(round(float(row[2] or 0.0)))
     return {
         "views": views,
+        "engaged_views": engaged_views,
         "watch_hours": round(minutes / 60.0, 1),
         "avg_view_sec": avg_sec,
     }
@@ -211,6 +231,13 @@ def format_mmss(sec: int) -> str:
     return f"{m}:{s:02d}"
 
 
+def calc_stay_rate(views: int, engaged_views: int | None) -> float | None:
+    if engaged_views is None or views <= 0:
+        return None
+    rate = (engaged_views / views) * 100.0
+    return round(min(100.0, max(0.0, rate)), 1)
+
+
 def fetch_analytics_stats(client_id: str, client_secret: str, refresh_token: str, start_date: str, today_str: str) -> dict:
     token = get_access_token(client_id, client_secret, refresh_token)
     today_dt = datetime.date.fromisoformat(today_str)
@@ -218,11 +245,21 @@ def fetch_analytics_stats(client_id: str, client_secret: str, refresh_token: str
 
     total = query_yt_analytics(token, start_date, today_str)
     last28 = query_yt_analytics(token, d28_str, today_str)
-    return {
+
+    result = {
         "watch_hours": total["watch_hours"],
         "views_28d": last28["views"],
         "avg_view_duration": format_mmss(last28["avg_view_sec"] or total["avg_view_sec"]),
     }
+
+    stay_rate = calc_stay_rate(last28["views"], last28["engaged_views"])
+    if stay_rate is None:
+        stay_rate = calc_stay_rate(total["views"], total["engaged_views"])
+    if stay_rate is not None:
+        result["stay_rate"] = stay_rate
+        result["engaged_views_28d"] = last28["engaged_views"]
+
+    return result
 
 
 def post_to_gas(webapp_url: str, payload: dict) -> str:
@@ -281,10 +318,13 @@ def main() -> None:
                 try:
                     an = fetch_analytics_stats(client_id, client_secret, rt, ch["start_date"], date_str)
                     rec.update(an)
+                    sr_txt = f", stay={an['stay_rate']}%" if "stay_rate" in an else ""
+                    eng_txt = f", eng28d={an['engaged_views_28d']:,}" if an.get("engaged_views_28d") is not None else ""
                     print(
                         f"[OK+AN] {ch['emoji']} {ch['name']}: "
                         f"subs={st['subscribers']:,}, views={st['views']:,}, "
-                        f"28d={an['views_28d']:,}, hours={an['watch_hours']}h, avg={an['avg_view_duration']}"
+                        f"28d={an['views_28d']:,}{eng_txt}{sr_txt}, "
+                        f"hours={an['watch_hours']}h, avg={an['avg_view_duration']}"
                     )
                 except Exception as ae:
                     print(f"[WARN-AN] Analytics failed for {ch['name']}: {ae}", file=sys.stderr)
