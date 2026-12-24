@@ -437,13 +437,52 @@ const ComicBurstBanner: React.FC<{
   const pop = spring({ frame, fps, config: { damping: 12, stiffness: 180 } });
   const glowAlpha = 0.65 + (Math.sin(frame * 0.22) + 1) * 0.175;
 
+  if (besideDetective) {
+    return (
+      <div
+        style={{
+          position: 'absolute',
+          right: 28,
+          top: 112,
+          maxWidth: 430,
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'flex-end',
+          transform: `scale(${pop}) rotate(4deg)`,
+          fontFamily: FONT_FAMILY,
+          zIndex: 32,
+        }}
+      >
+        <div
+          style={{
+            padding: '8px 24px',
+            borderRadius: 16,
+            backgroundColor: 'rgba(185, 28, 28, 0.96)',
+            border: '5px solid #fef08a',
+            boxShadow: `0 10px 26px rgba(0,0,0,0.88), 0 0 28px rgba(250, 204, 21, ${glowAlpha})`,
+            fontSize: 52,
+            fontWeight: 900,
+            color,
+            WebkitTextStroke: '6px #020617',
+            paintOrder: 'stroke fill',
+            textAlign: 'center',
+            lineHeight: 1.08,
+            whiteSpace: 'nowrap',
+          }}
+        >
+          {text}
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div
       style={{
         position: 'absolute',
         left: 24,
-        right: besideDetective ? 410 : 24,
-        top: besideDetective ? 855 : 275,
+        right: 24,
+        top: 260,
         display: 'flex',
         flexDirection: 'column',
         alignItems: 'center',
@@ -454,10 +493,10 @@ const ComicBurstBanner: React.FC<{
     >
       <div
         style={{
-          fontSize: besideDetective ? 104 : 124,
+          fontSize: 120,
           fontWeight: 900,
           color,
-          WebkitTextStroke: besideDetective ? '18px #020617' : '22px #020617',
+          WebkitTextStroke: '22px #020617',
           paintOrder: 'stroke fill',
           textShadow: `0 12px 30px rgba(0,0,0,0.95), 0 0 42px rgba(250, 204, 21, ${glowAlpha})`,
           textAlign: 'center',
@@ -473,9 +512,9 @@ const ComicBurstBanner: React.FC<{
             marginTop: 12,
             backgroundColor: '#dc2626',
             color: '#ffffff',
-            fontSize: besideDetective ? 30 : 38,
+            fontSize: 38,
             fontWeight: 900,
-            padding: besideDetective ? '10px 24px' : '10px 34px',
+            padding: '10px 34px',
             borderRadius: 999,
             border: '4px solid #fef08a',
             boxShadow: '0 10px 26px rgba(0,0,0,0.85), 0 0 20px rgba(220,38,38,0.65)',
@@ -860,6 +899,11 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
 
   const lines = scene.telop.split('\n');
   const hl = scene.highlight || '';
+  const hasBoardWithPoints = Boolean(
+    !scene.title_card &&
+      (stage === 'clue_board' || stage === 'evidence_photo' || stage === 'reveal_board') &&
+      (scene.points?.length || 0) > 0
+  );
 
   return (
     <AbsoluteFill style={{ fontFamily: FONT_FAMILY }}>
@@ -875,7 +919,7 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
       )}
       {stage === 'solved' && <SparklesOverlay />}
 
-      {/* ステージ別ビジュアル（冒頭フックシーンは文字だらけのボードを避け、特大フック見出しで即引き込む） */}
+      {/* ステージ別ビジュアル（冒頭フックシーンは特大フック見出しで即引き込む） */}
       {scene.title_card ? (
         <div
           style={{
@@ -949,7 +993,7 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
         </>
       )}
 
-      {/* マンガ風バースト見出し */}
+      {/* マンガ風バースト見出し（ボード表示時は右上ハンコ配置で重なりゼロ） */}
       {scene.burst_text && (
         <ComicBurstBanner
           text={scene.burst_text}
@@ -966,10 +1010,10 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
         src={staticFile(poseImg)}
         style={{
           position: 'absolute',
-          bottom: stage === 'solved' ? 530 : 430,
-          right: isCenteredChar ? 210 : 12,
-          width: isCenteredChar ? (stage === 'solved' ? 580 : 640) : 500,
-          height: isCenteredChar ? (stage === 'solved' ? 780 : 880) : 780,
+          bottom: stage === 'solved' ? 680 : 430,
+          right: isCenteredChar ? 230 : 12,
+          width: isCenteredChar ? (stage === 'solved' ? 520 : 640) : 500,
+          height: isCenteredChar ? (stage === 'solved' ? 620 : 880) : 780,
           objectFit: 'contain',
           transform: `translateY(${breathe}px) scale(${0.92 + 0.08 * charPop})`,
           filter: 'drop-shadow(0 18px 28px rgba(0,0,0,0.75))',
@@ -977,14 +1021,14 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
         }}
       />
 
-      {/* 高評価・チャンネル登録 CTA ボタン（解決・エンディングシーン） */}
+      {/* 高評価・チャンネル登録 CTA ボタン（解決・エンディング専用の上部独立スペースで字幕と被らない） */}
       {(stage === 'solved' || scene.visual_type === 'outro_cta') && (
         <div
           style={{
             position: 'absolute',
             left: 36,
-            right: 136,
-            bottom: 685,
+            right: 36,
+            top: 470,
             display: 'flex',
             flexDirection: 'column',
             alignItems: 'center',
@@ -995,12 +1039,12 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
         >
           <div
             style={{
-              padding: '18px 36px',
+              padding: '18px 38px',
               borderRadius: 999,
               background: 'linear-gradient(90deg, #dc2626 0%, #ef4444 55%, #f59e0b 100%)',
               border: '4px solid #fef08a',
               color: '#ffffff',
-              fontSize: 36,
+              fontSize: 38,
               fontWeight: 900,
               letterSpacing: 1,
               boxShadow: '0 14px 34px rgba(220, 38, 38, 0.55), 0 4px 14px rgba(0,0,0,0.85)',
@@ -1013,67 +1057,71 @@ const MysterySceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
         </div>
       )}
 
-      {/* 音声リズム波形バー（シンキングタイム以外の会話中に表示） */}
-      {stage !== 'countdown' && <VoiceWaveBar accent="#facc15" bottom={474} />}
+      {/* 音声リズム波形バー（証拠ボード非表示＆シンキングタイム以外のみ表示） */}
+      {stage !== 'countdown' && !hasBoardWithPoints && (
+        <VoiceWaveBar accent="#facc15" bottom={474} />
+      )}
 
-      {/* 下部セーフゾーン・枠なし極太フチくっきりテロップ（スマホ65歳+でも一目で読める特大サイズ） */}
-      <div
-        style={{
-          position: 'absolute',
-          left: 24,
-          right: 96,
-          bottom: 506,
-          padding: '8px 10px',
-          zIndex: 30,
-        }}
-      >
-        {(() => {
-          const vLen = (s: string) =>
-            Array.from(s).reduce((acc, ch) => acc + (/[\x20-\x7e]/.test(ch) ? 0.6 : 1), 0);
-          const maxLen = Math.max(1, ...lines.map(vLen));
-          const autoSize = Math.min(64, Math.max(46, Math.floor(960 / maxLen)));
-          const keepSingle = maxLen <= 18;
-          return lines.map((line, i) => {
-            const parts = hl && line.includes(hl) ? line.split(hl) : [line];
-            return (
-              <div
-                key={i}
-                style={{
-                  fontSize: autoSize,
-                  fontWeight: 900,
-                  color: '#ffffff',
-                  lineHeight: 1.32,
-                  textAlign: 'center',
-                  whiteSpace: keepSingle ? 'nowrap' : 'normal',
-                  textWrap: 'balance',
-                  WebkitTextStroke: '13px #020617',
-                  paintOrder: 'stroke fill',
-                  textShadow: '0 6px 18px rgba(0,0,0,0.95)',
-                }}
-              >
-                {parts.length === 1 ? (
-                  line
-                ) : (
-                  <>
-                    {parts[0]}
-                    <span
-                      style={{
-                        color: '#fde047',
-                        fontSize: autoSize + 5,
-                        borderBottom: '6px solid #ff2d20',
-                        paddingBottom: 2,
-                      }}
-                    >
-                      {hl}
-                    </span>
-                    {parts.slice(1).join(hl)}
-                  </>
-                )}
-              </div>
-            );
-          });
-        })()}
-      </div>
+      {/* 下部セーフゾーン・極太フチくっきりテロップ（証拠リスト枠と同時に出さない） */}
+      {!hasBoardWithPoints && (
+        <div
+          style={{
+            position: 'absolute',
+            left: 24,
+            right: 96,
+            bottom: 506,
+            padding: '8px 10px',
+            zIndex: 30,
+          }}
+        >
+          {(() => {
+            const vLen = (s: string) =>
+              Array.from(s).reduce((acc, ch) => acc + (/[\x20-\x7e]/.test(ch) ? 0.6 : 1), 0);
+            const maxLen = Math.max(1, ...lines.map(vLen));
+            const autoSize = Math.min(64, Math.max(46, Math.floor(960 / maxLen)));
+            const keepSingle = maxLen <= 18;
+            return lines.map((line, i) => {
+              const parts = hl && line.includes(hl) ? line.split(hl) : [line];
+              return (
+                <div
+                  key={i}
+                  style={{
+                    fontSize: autoSize,
+                    fontWeight: 900,
+                    color: '#ffffff',
+                    lineHeight: 1.32,
+                    textAlign: 'center',
+                    whiteSpace: keepSingle ? 'nowrap' : 'normal',
+                    textWrap: 'balance',
+                    WebkitTextStroke: '13px #020617',
+                    paintOrder: 'stroke fill',
+                    textShadow: '0 6px 18px rgba(0,0,0,0.95)',
+                  }}
+                >
+                  {parts.length === 1 ? (
+                    line
+                  ) : (
+                    <>
+                      {parts[0]}
+                      <span
+                        style={{
+                          color: '#fde047',
+                          fontSize: autoSize + 5,
+                          borderBottom: '6px solid #ff2d20',
+                          paddingBottom: 2,
+                        }}
+                      >
+                        {hl}
+                      </span>
+                      {parts.slice(1).join(hl)}
+                    </>
+                  )}
+                </div>
+              );
+            });
+          })()}
+        </div>
+      )}
     </AbsoluteFill>
   );
 };

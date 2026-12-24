@@ -298,10 +298,12 @@ def generate_voice(script_path: str, voicevox_url: str, speaker_override: int | 
     scenes_out = []
     current_frame = 0
 
-    for scene in data["scenes"]:
+    total_scenes = len(data["scenes"])
+    for idx, scene in enumerate(data["scenes"]):
         scene_id = scene["id"]
         text = scene["narration"]
         wav_path = os.path.join(OUTPUT_AUDIO_DIR, f"{scene_id}.wav")
+        is_last_scene = idx == total_scenes - 1
 
         silent_sec = scene.get("silent_sec")
         if silent_sec is not None:
@@ -330,7 +332,8 @@ def generate_voice(script_path: str, voicevox_url: str, speaker_override: int | 
                 )
                 sys.exit(1)
 
-            total_scene_sec = round(audio_sec + padding_sec, 3)
+            scene_pad = max(padding_sec, 0.85) if is_last_scene else padding_sec
+            total_scene_sec = round(audio_sec + scene_pad, 3)
             duration_frames = max(1, math.ceil(total_scene_sec * fps))
 
         scenes_out.append({
