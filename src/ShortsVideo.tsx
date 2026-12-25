@@ -11,6 +11,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from 'remotion';
+import { AhaQuizShorts } from './AhaQuizShorts';
 import { ImmersiveSpaceShorts } from './ImmersiveSpaceShorts';
 import { MysteryChibiVideo } from './MysteryChibiVideo';
 import { SceneVisual } from './SceneVisual';
@@ -1120,6 +1121,9 @@ const TelopOverlay: React.FC<{
 
 export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
   const frame = useCurrentFrame();
+  if (timeline.meta.template === 'aha_quiz') {
+    return <AhaQuizShorts timeline={timeline} />;
+  }
   if (timeline.meta.template === 'immersive_space') {
     return <ImmersiveSpaceShorts timeline={timeline} />;
   }

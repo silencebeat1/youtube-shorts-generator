@@ -1,0 +1,90 @@
+{
+  "video_meta": {
+    "id": "my40_aha_quiz_night_cafe",
+    "series_header": "【脳トレ】アハ体験",
+    "title": "【1分脳トレ】この絵、1箇所だけ少しずつ変化しています！何秒で気づける？ #脳トレ #アハ体験 #クイズ",
+    "description": "見ているだけで脳が活性化する「1分アハ体験クイズ」！\n画面の中の1箇所だけが、少しずつ別の姿に変化していきます。\nあなたは時間内に見抜くことができますか？\n何秒で気づいたか、ぜひコメント欄で教えてくださいね！\n\n#脳トレ #アハ体験 #間違い探し #クイズ #シニア脳トレ",
+    "template": "aha_quiz",
+    "viral_mode": true,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 0.98,
+    "pitchScale": 0.0,
+    "intonationScale": 1.05,
+    "volumeScale": 1.0,
+    "padding_sec": 0.55,
+    "pauseLengthScale": 1.2
+  },
+  "scenes": [
+    {
+      "id": "aha40_01_hook",
+      "badge": "第1問",
+      "visual_type": "hook_ice",
+      "stage": "aha_morph",
+      "image": "images/mystery/bg_night_cafe.jpg",
+      "foreground_image": "images/mystery/bg_night_cafe_aha_after.jpg",
+      "burst_text": "どこが変わる？",
+      "telop": "この絵、1箇所だけ少しずつ変化しています。気づけますか？",
+      "highlight": "1箇所だけ少しずつ変化",
+      "narration": "この絵、1箇所だけ少しずつ変化しています。気づけますか？",
+      "padding_sec": 0.5
+    },
+    {
+      "id": "aha40_02_think1",
+      "badge": "観察中",
+      "visual_type": "conclusion",
+      "stage": "aha_morph",
+      "image": "images/mystery/bg_night_cafe.jpg",
+      "foreground_image": "images/mystery/bg_night_cafe_aha_after.jpg",
+      "burst_text": "目を離さずに注目！",
+      "telop": "まばたきすると見逃すかもしれません。画面全体をよく見てくださいね。",
+      "highlight": "画面全体をよく見て",
+      "narration": "まばたきすると見逃すかもしれません。画面全体をよく見てくださいね。",
+      "padding_sec": 4.5
+    },
+    {
+      "id": "aha40_03_hint",
+      "badge": "ヒント",
+      "visual_type": "conclusion",
+      "stage": "aha_morph",
+      "image": "images/mystery/bg_night_cafe.jpg",
+      "foreground_image": "images/mystery/bg_night_cafe_aha_after.jpg",
+      "burst_text": "ヒント：右の窓の外！",
+      "telop": "そろそろ変化が大きくなってきました。ヒントは、右の窓の外です。",
+      "highlight": "右の窓の外",
+      "narration": "そろそろ変化が大きくなってきました。ヒントは、右の窓の外です。",
+      "padding_sec": 4.0
+    },
+    {
+      "id": "aha40_04_countdown",
+      "badge": "まもなく正解",
+      "visual_type": "conclusion",
+      "stage": "aha_morph",
+      "image": "images/mystery/bg_night_cafe.jpg",
+      "foreground_image": "images/mystery/bg_night_cafe_aha_after.jpg",
+      "burst_text": "もうわかりましたか？",
+      "telop": "3、2、1……変化したのは、どこだったでしょうか？",
+      "highlight": "どこだったでしょうか",
+      "narration": "3、2、1。変化したのは、どこだったでしょうか。",
+      "padding_sec": 0.6
+    },
+    {
+      "id": "aha40_05_reveal",
+      "badge": "正解発表",
+      "visual_type": "outro_cta",
+      "stage": "aha_reveal",
+      "image": "images/mystery/bg_night_cafe.jpg",
+      "foreground_image": "images/mystery/bg_night_cafe_aha_after.jpg",
+      "burst_text": "赤い看板が青に変化！",
+      "telop": "正解は、窓の外の赤い看板が青に変わっていました！何秒で気づけたかコメントで教えてくださいね。",
+      "highlight": "赤い看板が青に",
+      "narration": "正解は、窓の外の赤い看板が青に変わっていました。何秒で気づけたか、コメントで教えてくださいね。",
+      "padding_sec": 0.95
+    }
+  ]
+}
