@@ -41,6 +41,7 @@
     "ai_scripts/38_openai_gpt62_cyber_release.json",
     "ai_scripts/39_anthropic_2_new_claude_models.json",
     "ai_scripts/40_anthropic_slows_opus_pretraining.json",
-    "ai_scripts/41_amazon_ergo_open_coding_model.json"
+    "ai_scripts/41_amazon_ergo_open_coding_model.json",
+    "ai_scripts/42_nvidia_nemotron35_decision_agents.json"
   ]
 }
