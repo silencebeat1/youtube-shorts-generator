@@ -1,0 +1,84 @@
+{
+  "video_meta": {
+    "id": "my43_nazotore_number_lookandsay",
+    "series_header": "ミステリー探偵局 ナゾトレ",
+    "title": "この数字の並び、次は何？【ナゾトレ】 #脳トレ #数字クイズ #ナゾトレ",
+    "description": "1、11、21、1211… 次に来る数字は何でしょう？\n計算ではなく「読み方」に秘密があります！\n答えを見る前に①②③から選んでみてください。\n\n#ナゾトレ #脳トレ #数字クイズ #ひらめき #ミステリー探偵局",
+    "template": "nazotore",
+    "viral_mode": true,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.06,
+    "volumeScale": 1.0,
+    "padding_sec": 0.25,
+    "pauseLengthScale": 1.0
+  },
+  "scenes": [
+    {
+      "id": "nz43_01_hook",
+      "badge": "第3問",
+      "visual_type": "hook_ice",
+      "stage": "nz_question",
+      "burst_text": "1, 11, 21, 1211, ？",
+      "sub_text": "次に来る数字は？",
+      "telop": "1、11、21、1211。次に来る数字は何でしょう？",
+      "highlight": "次に来る数字は？",
+      "narration": "いち、いちいち、にいち、いちにいちいち。次に来る数字は？",
+      "padding_sec": 0.2
+    },
+    {
+      "id": "nz43_02_choices",
+      "badge": "選択肢",
+      "visual_type": "conclusion",
+      "stage": "nz_question",
+      "burst_text": "読み方に秘密！",
+      "points": [
+        "① 111221",
+        "② 1231",
+        "③ 111211"
+      ],
+      "telop": "計算ではなく、読み方に秘密があります。",
+      "highlight": "読み方に秘密",
+      "narration": "計算ではなく、読み方に秘密があります。いちばん、いちいちいちににいち。にばん、いちにさんいち。さんばん、いちいちいちにいちいち。",
+      "padding_sec": 0.25
+    },
+    {
+      "id": "nz43_03_countdown",
+      "badge": "シンキング",
+      "visual_type": "conclusion",
+      "stage": "nz_countdown",
+      "burst_text": "声に出して読んでみて！",
+      "points": [
+        "① 111221",
+        "② 1231",
+        "③ 111211"
+      ],
+      "telop": "声に出して読むと見えてきます！①②③どれでしょう？",
+      "highlight": "声に出して読む",
+      "narration": "声に出して読むと見えてきます。",
+      "padding_sec": 2.6
+    },
+    {
+      "id": "nz43_04_answer",
+      "badge": "正解",
+      "visual_type": "outro_cta",
+      "stage": "nz_answer",
+      "burst_text": "正解：① 111221！",
+      "points": [
+        "正解は ① 111221",
+        "1211 ＝「1が1つ、2が1つ、1が2つ」"
+      ],
+      "telop": "答えは①「111221」。「1が1つ、2が1つ、1が2つ」です！では、その次は言えますか？",
+      "highlight": "① 111221",
+      "narration": "答えはいちばん、いちいちいちににいち。いちにいちいちは、いちがひとつ、にがひとつ、いちがふたつなので、いちいちいちににいちになります。では、その次は言えますか？",
+      "padding_sec": 0.55
+    }
+  ]
+}

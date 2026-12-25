@@ -1,0 +1,84 @@
+{
+  "video_meta": {
+    "id": "my42_nazotore_kanji_hi_x3",
+    "series_header": "ミステリー探偵局 ナゾトレ",
+    "title": "木が3つで森。では日が3つは？【ナゾトレ】 #脳トレ #漢字クイズ #ナゾトレ",
+    "description": "「木」を3つ集めると「森」。では「日」を3つ集めると、どの漢字になるでしょう？\n答えを見る前に、①②③のどれだと思ったかコメントで教えてくださいね！\n\n#ナゾトレ #漢字 #脳トレ #クイズ #ミステリー探偵局",
+    "template": "nazotore",
+    "viral_mode": true,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.06,
+    "volumeScale": 1.0,
+    "padding_sec": 0.25,
+    "pauseLengthScale": 1.0
+  },
+  "scenes": [
+    {
+      "id": "nz42_01_hook",
+      "badge": "第2問",
+      "visual_type": "hook_ice",
+      "stage": "nz_question",
+      "burst_text": "木×3＝森　日×3＝？",
+      "sub_text": "どの漢字になる？",
+      "telop": "木を3つ集めると「森」。では、日を3つ集めると？",
+      "highlight": "日を3つ集めると？",
+      "narration": "きをみっつ集めると「もり」。では、にちをみっつ集めると？",
+      "padding_sec": 0.2
+    },
+    {
+      "id": "nz42_02_choices",
+      "badge": "選択肢",
+      "visual_type": "conclusion",
+      "stage": "nz_question",
+      "burst_text": "①②③ どれ？",
+      "points": [
+        "① 晶",
+        "② 昱",
+        "③ 昌"
+      ],
+      "telop": "①「晶」、②「昱」、③「昌」。どれが正解でしょう？",
+      "highlight": "①「晶」 ②「昱」 ③「昌」",
+      "narration": "いちばん「しょう」、にばん「いく」、さんばん「しょう」。",
+      "padding_sec": 0.35
+    },
+    {
+      "id": "nz42_03_countdown",
+      "badge": "シンキング",
+      "visual_type": "conclusion",
+      "stage": "nz_countdown",
+      "burst_text": "よく見る漢字です！",
+      "points": [
+        "① 晶",
+        "② 昱",
+        "③ 昌"
+      ],
+      "telop": "よく見る漢字です。①②③どれだと思いましたか？",
+      "highlight": "よく見る漢字",
+      "narration": "よく見る漢字です。",
+      "padding_sec": 2.6
+    },
+    {
+      "id": "nz42_04_answer",
+      "badge": "正解",
+      "visual_type": "outro_cta",
+      "stage": "nz_answer",
+      "burst_text": "正解：① 晶！",
+      "points": [
+        "正解は ①「晶（しょう）」",
+        "キラキラ光るという意味の漢字"
+      ],
+      "telop": "答えは①「晶」。キラキラ光るという意味です。口を3つ集めると何になるでしょう？",
+      "highlight": "①「晶」",
+      "narration": "答えはいちばん「しょう」。キラキラ光るという意味の漢字です。くちをみっつ集めると何になるでしょう？",
+      "padding_sec": 0.55
+    }
+  ]
+}

@@ -14,6 +14,7 @@ import {
 import { AhaQuizShorts } from './AhaQuizShorts';
 import { ImmersiveSpaceShorts } from './ImmersiveSpaceShorts';
 import { MysteryChibiVideo } from './MysteryChibiVideo';
+import { NazotoreShorts } from './NazotoreShorts';
 import { SceneVisual } from './SceneVisual';
 import type { TimelineData, TimelineScene } from './types';
 
@@ -1121,6 +1122,9 @@ const TelopOverlay: React.FC<{
 
 export const ShortsVideo: React.FC<Props> = ({ timeline }) => {
   const frame = useCurrentFrame();
+  if (timeline.meta.template === 'nazotore') {
+    return <NazotoreShorts timeline={timeline} />;
+  }
   if (timeline.meta.template === 'aha_quiz') {
     return <AhaQuizShorts timeline={timeline} />;
   }

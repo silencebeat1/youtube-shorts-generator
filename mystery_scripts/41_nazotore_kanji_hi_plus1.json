@@ -1,0 +1,84 @@
+{
+  "video_meta": {
+    "id": "my41_nazotore_kanji_hi_plus1",
+    "series_header": "ミステリー探偵局 ナゾトレ",
+    "title": "日に1画足すだけ。3つ言えたらすごい【ナゾトレ】 #脳トレ #漢字クイズ #ナゾトレ",
+    "description": "「日」に1画だけ足して別の漢字にしてみてください！\nあなたは制限時間内に3つ言えますか？\n固定コメントの予想もぜひ参加してくださいね。\n\n#ナゾトレ #漢字 #脳トレ #クイズ #ミステリー探偵局",
+    "template": "nazotore",
+    "viral_mode": true,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.06,
+    "volumeScale": 1.0,
+    "padding_sec": 0.25,
+    "pauseLengthScale": 1.0
+  },
+  "scenes": [
+    {
+      "id": "nz41_01_hook",
+      "badge": "第1問",
+      "visual_type": "hook_ice",
+      "stage": "nz_question",
+      "burst_text": "「日」＋ 1画 ＝ ？",
+      "sub_text": "別の漢字にできますか？",
+      "telop": "「日」に1画足して、別の漢字にできますか？",
+      "highlight": "1画足して",
+      "narration": "「にち」にいっかく足して、別の漢字にできますか？",
+      "padding_sec": 0.2
+    },
+    {
+      "id": "nz41_02_body",
+      "badge": "問題",
+      "visual_type": "conclusion",
+      "stage": "nz_question",
+      "burst_text": "3つ言えたらすごい！",
+      "points": [
+        "ヒント① 真ん中に足す",
+        "ヒント② 上に足す",
+        "ヒント③ 下に足す"
+      ],
+      "telop": "3つ言えたら、かなりの漢字力です。ヒントは真ん中・上・下！",
+      "highlight": "真ん中・上・下",
+      "narration": "みっつ言えたら、かなりの漢字力です。",
+      "padding_sec": 0.4
+    },
+    {
+      "id": "nz41_03_countdown",
+      "badge": "シンキング",
+      "visual_type": "conclusion",
+      "stage": "nz_countdown",
+      "burst_text": "コメントで予想！",
+      "points": [
+        "① 真ん中 ＋ 1画",
+        "② 上 ＋ 1画",
+        "③ 下 ＋ 1画"
+      ],
+      "telop": "ヒントは、真ん中・上・下。5秒でいくつ浮かびますか？",
+      "highlight": "5秒でいくつ",
+      "narration": "ヒントは、真ん中、上、下。",
+      "padding_sec": 2.4
+    },
+    {
+      "id": "nz41_04_answer",
+      "badge": "正解",
+      "visual_type": "outro_cta",
+      "stage": "nz_answer",
+      "burst_text": "正解：田・由・甲！",
+      "points": [
+        "正解は「田」「由」「甲（こう）」",
+        "ほかにも「申（しん）」「目」など"
+      ],
+      "telop": "答えは「田」「由」「甲」、ほかにも「申」「目」など！あなたは何個言えましたか？",
+      "highlight": "「田」「由」「甲」",
+      "narration": "答えは、真ん中に足して「た」、上に足して「ゆ」、下に足して「こう」。ほかにも「しん」「め」などがあります。あなたは何個言えましたか？",
+      "padding_sec": 0.55
+    }
+  ]
+}

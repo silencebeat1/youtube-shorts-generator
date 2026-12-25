@@ -1,0 +1,84 @@
+{
+  "video_meta": {
+    "id": "my44_nazotore_clock_hands",
+    "series_header": "ミステリー探偵局 ナゾトレ",
+    "title": "時計の針、1日で何回重なる？【ナゾトレ】 #脳トレ #算数クイズ #ナゾトレ",
+    "description": "アナログ時計の長針と短針は、1日（24時間）で何回重なるでしょう？\n直感で答えると引っかかる定番問題！①②③どれだと思いましたか？\n\n#ナゾトレ #脳トレ #時計クイズ #雑学 #ミステリー探偵局",
+    "template": "nazotore",
+    "viral_mode": true,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.06,
+    "volumeScale": 1.0,
+    "padding_sec": 0.25,
+    "pauseLengthScale": 1.0
+  },
+  "scenes": [
+    {
+      "id": "nz44_01_hook",
+      "badge": "第4問",
+      "visual_type": "hook_ice",
+      "stage": "nz_question",
+      "burst_text": "時計の針、1日で何回重なる？",
+      "sub_text": "24時間での回数",
+      "telop": "アナログ時計の長針と短針、1日で何回重なるでしょう？",
+      "highlight": "1日で何回重なる",
+      "narration": "アナログ時計のちょうしんとたんしん、いちにちで何回重なるでしょう？",
+      "padding_sec": 0.2
+    },
+    {
+      "id": "nz44_02_choices",
+      "badge": "選択肢",
+      "visual_type": "conclusion",
+      "stage": "nz_question",
+      "burst_text": "①②③ どれ？",
+      "points": [
+        "① 24回",
+        "② 22回",
+        "③ 12回"
+      ],
+      "telop": "① 24回、② 22回、③ 12回。どれでしょう？",
+      "highlight": "① 24回 ② 22回 ③ 12回",
+      "narration": "いちばん24回、にばん22回、さんばん12回。",
+      "padding_sec": 0.3
+    },
+    {
+      "id": "nz44_03_countdown",
+      "badge": "シンキング",
+      "visual_type": "conclusion",
+      "stage": "nz_countdown",
+      "burst_text": "12時ちょうどは数に入れる！",
+      "points": [
+        "① 24回",
+        "② 22回",
+        "③ 12回"
+      ],
+      "telop": "12時ちょうどは数に入れます。直感で選んでみてください！",
+      "highlight": "12時ちょうどは数に入れる",
+      "narration": "12時ちょうどは数に入れます。",
+      "padding_sec": 2.6
+    },
+    {
+      "id": "nz44_04_answer",
+      "badge": "正解",
+      "visual_type": "outro_cta",
+      "stage": "nz_answer",
+      "burst_text": "正解：② 22回！",
+      "points": [
+        "正解は ② 22回",
+        "12時間で11回しか重ならないため"
+      ],
+      "telop": "答えは②「22回」。12時間で11回しか重なりません。24回だと思った人、正直にコメントを！",
+      "highlight": "② 22回",
+      "narration": "答えはにばん、22回。12時間で11回しか重ならないので、いちにちでは22回です。24回だと思った人、正直にコメントを。",
+      "padding_sec": 0.55
+    }
+  ]
+}
