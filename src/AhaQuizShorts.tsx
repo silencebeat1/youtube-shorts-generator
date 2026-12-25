@@ -204,6 +204,77 @@ export const AhaQuizShorts: React.FC<Props> = ({ timeline }) => {
           <AhaSceneOverlay scene={scene} />
         </Sequence>
       ))}
+
+      {/* 冒頭0.1秒（3フレーム）専用サムネイルカバー */}
+      {frame < 3 && (
+        <AbsoluteFill style={{ zIndex: 60 }}>
+          <Img
+            src={staticFile(beforeImg)}
+            style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }}
+          />
+          <AbsoluteFill
+            style={{
+              background:
+                'linear-gradient(180deg, rgba(4,8,20,0.82) 0%, rgba(4,8,20,0.08) 38%, rgba(4,8,20,0.08) 65%, rgba(4,8,20,0.86) 100%)',
+            }}
+          />
+          <div
+            style={{
+              position: 'absolute',
+              top: 150,
+              left: 0,
+              right: 0,
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              gap: 24,
+            }}
+          >
+            <div
+              style={{
+                padding: '12px 34px',
+                borderRadius: 999,
+                backgroundColor: '#dc2626',
+                border: '4px solid #fde047',
+                color: '#ffffff',
+                fontSize: 42,
+                fontWeight: 900,
+              }}
+            >
+              【1分脳トレ】アハ体験
+            </div>
+            <div
+              style={{
+                color: '#ffffff',
+                fontSize: 78,
+                fontWeight: 900,
+                textAlign: 'center',
+                lineHeight: 1.25,
+                textShadow: '0 6px 0 #020617, 0 -4px 0 #020617, 4px 0 0 #020617, -4px 0 0 #020617',
+              }}
+            >
+              この絵、1箇所だけ
+              <br />
+              <span style={{ color: '#fde047' }}>少しずつ変化！</span>
+            </div>
+          </div>
+          <div
+            style={{
+              position: 'absolute',
+              bottom: 240,
+              left: 0,
+              right: 0,
+              textAlign: 'center',
+              color: '#ffffff',
+              fontSize: 74,
+              fontWeight: 900,
+              textShadow: '0 6px 0 #020617, 0 -4px 0 #020617, 4px 0 0 #020617, -4px 0 0 #020617',
+            }}
+          >
+            何秒で気づける？
+          </div>
+        </AbsoluteFill>
+      )}
     </AbsoluteFill>
   );
 };

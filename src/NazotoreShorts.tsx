@@ -179,6 +179,66 @@ export const NazotoreShorts: React.FC<Props> = ({ timeline }) => {
           <NazotoreSceneBody scene={scene} fps={fps} />
         </Sequence>
       ))}
+
+      {/* 冒頭0.1秒（3フレーム）専用サムネイルカバー（スマホのYouTubeアプリで左端を選択可能） */}
+      {frame < 3 && timeline.scenes[0] && (
+        <AbsoluteFill
+          style={{
+            background: 'linear-gradient(180deg, #061026 0%, #0b1c3f 55%, #040a18 100%)',
+            justifyContent: 'center',
+            alignItems: 'center',
+            padding: '0 64px',
+            zIndex: 60,
+          }}
+        >
+          <div
+            style={{
+              position: 'absolute',
+              inset: 24,
+              borderRadius: 28,
+              border: '4px solid #facc15',
+            }}
+          />
+          <div
+            style={{
+              padding: '14px 36px',
+              borderRadius: 999,
+              backgroundColor: '#dc2626',
+              border: '3px solid #fde047',
+              color: '#ffffff',
+              fontSize: 40,
+              fontWeight: 900,
+              marginBottom: 42,
+            }}
+          >
+            🔎 ミステリー探偵局 ナゾトレ
+          </div>
+          <div
+            style={{
+              color: '#ffffff',
+              fontSize: 82,
+              fontWeight: 900,
+              textAlign: 'center',
+              lineHeight: 1.28,
+              textShadow: '0 6px 24px rgba(0,0,0,0.95)',
+              marginBottom: 34,
+            }}
+          >
+            {timeline.scenes[0].burst_text || 'この謎、解けますか？'}
+          </div>
+          <div
+            style={{
+              color: '#fde047',
+              fontSize: 48,
+              fontWeight: 900,
+              textAlign: 'center',
+              lineHeight: 1.35,
+            }}
+          >
+            {timeline.scenes[0].sub_text || '答えは動画の最後！'}
+          </div>
+        </AbsoluteFill>
+      )}
     </AbsoluteFill>
   );
 };
