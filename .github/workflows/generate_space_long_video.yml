@@ -96,6 +96,7 @@ jobs:
           curl -fsSL --retry 2 "https://images-assets.nasa.gov/image/PIA00377/PIA00377~medium.jpg" -o public/images/space/nasa_voyager_io.jpg || cp public/images/space/sp10_heliopause_wall_16x9.jpg public/images/space/nasa_voyager_io.jpg
           curl -fsSL --retry 2 "https://images-assets.nasa.gov/image/PIA01364/PIA01364~medium.jpg" -o public/images/space/nasa_voyager_saturn.jpg || cp public/images/space/sp10_gliese445_future_16x9.jpg public/images/space/nasa_voyager_saturn.jpg
           curl -fsSL --retry 2 "https://images-assets.nasa.gov/image/PIA01492/PIA01492~medium.jpg" -o public/images/space/nasa_voyager_neptune.jpg || cp public/images/space/sp10_gliese445_future_16x9.jpg public/images/space/nasa_voyager_neptune.jpg
+          curl -fsSL --retry 2 "https://svs.gsfc.nasa.gov/vis/a030000/a030600/a030613/blue_marble_apollo_17_19721207_print.jpg" -o public/images/space/nasa_earth_blue_marble.jpg || curl -fsSL --retry 2 "https://images-assets.nasa.gov/image/as17-148-22727/as17-148-22727~medium.jpg" -o public/images/space/nasa_earth_blue_marble.jpg || cp public/images/space/sp11_modern_continents_16x9.jpg public/images/space/nasa_earth_blue_marble.jpg
           file public/images/space/nasa_*.jpg
           ls -lh public/images/space/nasa_*.jpg
 
