@@ -104,7 +104,22 @@ jobs:
           mkdir -p out
           npm run render
           npm run thumb
-          ls -lh out/studless_tire_shorts.mp4 out/thumbnail.png
+          ffmpeg -y -ss 1 -i out/studless_tire_shorts.mp4 -vframes 1 out/preview_01.jpg || true
+          ffmpeg -y -ss 10 -i out/studless_tire_shorts.mp4 -vframes 1 out/preview_02.jpg || true
+          ffmpeg -y -ss 30 -i out/studless_tire_shorts.mp4 -vframes 1 out/preview_03.jpg || true
+          ffmpeg -y -ss 50 -i out/studless_tire_shorts.mp4 -vframes 1 out/preview_04.jpg || true
+          ffmpeg -y -ss 70 -i out/studless_tire_shorts.mp4 -vframes 1 out/preview_05.jpg || true
+          ls -lh out/studless_tire_shorts.mp4 out/thumbnail.png out/preview_*.jpg || true
+
+      - name: Upload preview frames artifact
+        if: steps.pick.outputs.script_file != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: space-shorts-previews
+          path: |
+            out/thumbnail.png
+            out/preview_*.jpg
+          retention-days: 3
 
       - name: Upload Space & Science Shorts directly to YouTube (Data API v3)
         id: yt_upload

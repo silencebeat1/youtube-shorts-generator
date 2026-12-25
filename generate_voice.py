@@ -284,11 +284,33 @@ def generate_voice(script_path: str, voicevox_url: str, speaker_override: int | 
     with open(script_path, "r", encoding="utf-8") as f:
         data = json.load(f)
 
-    meta = data.get("video_meta", {})
+    meta = data.get("video_meta") or {
+        k: data[k]
+        for k in (
+            "id",
+            "title",
+            "description",
+            "template",
+            "series_header",
+            "episode_subtitle",
+            "viral_mode",
+            "fps",
+            "width",
+            "height",
+        )
+        if k in data
+    }
     fps = int(meta.get("fps", 30))
     config = data["voicevox_config"]
     speaker_id = speaker_override if speaker_override is not None else int(config["speaker_id"])
     padding_sec = float(config.get("padding_sec", 0.25))
+
+    is_space = "space_" in script_path or "宇宙" in str(meta.get("series_header", ""))
+    car_only_visuals = {"cross_section_new", "cross_section_old", "groove_gauge", "downsize_diagram", "wiper_comparison", "law_fines_table"}
+    if is_space and meta.get("template", "default") == "default":
+        bad = [s.get("id") for s in data.get("scenes", []) if s.get("visual_type") in car_only_visuals and not s.get("diagram") and not s.get("stage")]
+        if bad:
+            raise ValueError(f"宇宙スクリプトに車・タイヤ専用visual_typeが混入しています: {bad}")
 
     print(
         f"モード: {'MOCK(仮音声)' if mock else 'VOICEVOX'} | "
