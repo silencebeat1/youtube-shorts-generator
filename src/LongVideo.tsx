@@ -23,6 +23,241 @@ const FONT_FAMILY =
 
 const THUMB_FRAME_COUNT = 2; // 0〜1フレーム目（0.06秒）をYouTube横動画カスタムサムネイル専用にする
 
+const LONG_STARS = Array.from({ length: 48 }, (_, i) => ({
+  x: (i * 211 + 37) % 100,
+  y: (i * 331 + 19) % 100,
+  r: (i % 3) * 0.9 + 0.9,
+  speed: (i % 5) * 0.03 + 0.025,
+  phase: i * 0.8,
+  driftX: ((i % 7) - 3) * 0.14,
+}));
+
+const SpaceStarfieldOverlay: React.FC<{ frame: number }> = ({ frame }) => (
+  <AbsoluteFill style={{ pointerEvents: 'none', overflow: 'hidden' }}>
+    <svg width="1920" height="1080" viewBox="0 0 1920 1080">
+      {LONG_STARS.map((s, idx) => {
+        const twinkle = 0.2 + 0.55 * (0.5 + 0.5 * Math.sin(frame * s.speed + s.phase));
+        const cx = (((s.x / 100) * 1920 + frame * s.driftX) % 1920 + 1920) % 1920;
+        const cy = (s.y / 100) * 1080;
+        return (
+          <circle key={idx} cx={cx} cy={cy} r={s.r} fill="#e2e8f0" opacity={twinkle} />
+        );
+      })}
+    </svg>
+  </AbsoluteFill>
+);
+
+const SpaceSimulationOverlay: React.FC<{
+  sceneId: string;
+  frame: number;
+  durationFrames: number;
+}> = ({ sceneId, frame, durationFrames }) => {
+  const progress = Math.min(1, Math.max(0, frame / Math.max(1, durationFrames)));
+
+  // 1. Voyager Swingby / Interstellar Trajectory Simulation
+  if (sceneId === 'sp10_01_intro' || sceneId === 'sp10_02_grand_tour') {
+    const t = (frame % 180) / 180;
+    const vx = 70 + t * 280;
+    const vy = 155 - Math.sin(t * Math.PI * 0.85) * 85 - t * 30;
+    return (
+      <div
+        style={{
+          position: 'absolute',
+          right: 54,
+          bottom: 240,
+          width: 410,
+          padding: '16px 20px',
+          borderRadius: 20,
+          backgroundColor: 'rgba(6, 13, 26, 0.72)',
+          border: '1.5px solid rgba(56, 189, 248, 0.55)',
+          pointerEvents: 'none',
+        }}
+      >
+        <div style={{ color: '#7dd3fc', fontSize: 18, fontWeight: 900, marginBottom: 6 }}>
+          🛰️ 軌道シミュレーション：スイングバイ加速
+        </div>
+        <svg width="370" height="175" viewBox="0 0 370 175">
+          {/* Orbits */}
+          <circle cx="55" cy="120" r="34" fill="none" stroke="rgba(148,163,184,0.3)" strokeDasharray="4 4" />
+          <circle cx="55" cy="120" r="68" fill="none" stroke="rgba(251,191,36,0.35)" strokeDasharray="4 4" />
+          <circle cx="55" cy="120" r="108" fill="none" stroke="rgba(56,189,248,0.35)" strokeDasharray="4 4" />
+          {/* Sun, Jupiter, Saturn */}
+          <circle cx="55" cy="120" r="12" fill="#fbbf24" />
+          <circle cx="122" cy="108" r="9" fill="#f97316" />
+          <text x="122" y="132" textAnchor="middle" fill="#fdba74" fontSize="12" fontWeight="800">木星</text>
+          <circle cx="163" cy="86" r="8" fill="#eab308" />
+          <text x="163" y="110" textAnchor="middle" fill="#fde047" fontSize="12" fontWeight="800">土星</text>
+          {/* Trajectory path */}
+          <path d="M 70 155 Q 145 95 350 40" fill="none" stroke="#22d3ee" strokeWidth="2.5" strokeDasharray="6 4" />
+          {/* Animated Voyager probe */}
+          <circle cx={vx} cy={vy} r="7" fill="#38bdf8" />
+          <circle cx={vx} cy={vy} r="13" fill="none" stroke="#67e8f9" strokeWidth="1.5" opacity="0.8" />
+          <text x={vx} y={vy - 15} textAnchor="middle" fill="#ffffff" fontSize="13" fontWeight="900">
+            Voyager 1
+          </text>
+        </svg>
+      </div>
+    );
+  }
+
+  // 2. Pale Blue Dot target ring
+  if (sceneId === 'sp10_07_pale_blue_dot') {
+    const pulse = 1 + 0.16 * Math.sin(frame * 0.15);
+    return (
+      <div
+        style={{
+          position: 'absolute',
+          right: 54,
+          bottom: 240,
+          padding: '14px 22px',
+          borderRadius: 18,
+          backgroundColor: 'rgba(6, 13, 26, 0.72)',
+          border: '1.5px solid rgba(56, 189, 248, 0.6)',
+          display: 'flex',
+          alignItems: 'center',
+          gap: 14,
+          pointerEvents: 'none',
+        }}
+      >
+        <svg width="56" height="56" viewBox="0 0 56 56">
+          <circle cx="28" cy="28" r={18 * pulse} fill="none" stroke="#38bdf8" strokeWidth="2.5" />
+          <circle cx="28" cy="28" r="4" fill="#60a5fa" />
+        </svg>
+        <div>
+          <div style={{ color: '#7dd3fc', fontSize: 18, fontWeight: 900 }}>地球のサイズ：わずか 0.12 ピクセル</div>
+          <div style={{ color: '#e2e8f0', fontSize: 16, fontWeight: 700 }}>60億km彼方からの実写記録</div>
+        </div>
+      </div>
+    );
+  }
+
+  // 3. Heliopause Particle Collision Simulation
+  if (sceneId === 'sp10_09_heliopause') {
+    return (
+      <div
+        style={{
+          position: 'absolute',
+          right: 54,
+          bottom: 240,
+          width: 410,
+          padding: '16px 20px',
+          borderRadius: 20,
+          backgroundColor: 'rgba(6, 13, 26, 0.74)',
+          border: '1.5px solid rgba(251, 191, 36, 0.55)',
+          pointerEvents: 'none',
+        }}
+      >
+        <div style={{ color: '#fde047', fontSize: 18, fontWeight: 900, marginBottom: 6 }}>
+          ⚡ 太陽風 vs 星間宇宙線 シミュレーション
+        </div>
+        <svg width="370" height="140" viewBox="0 0 370 140">
+          {/* Boundary curve */}
+          <path d="M 210 10 Q 250 70 210 130" fill="none" stroke="#38bdf8" strokeWidth="3" />
+          <text x="225" y="25" fill="#7dd3fc" fontSize="12" fontWeight="900">ヘリオポーズ</text>
+          {/* Solar wind particles moving right */}
+          {[0, 1, 2, 3, 4].map((i) => {
+            const p = ((frame * 2.5 + i * 38) % 190);
+            return <circle key={i} cx={20 + p} cy={25 + i * 22} r="3.5" fill="#fbbf24" opacity="0.9" />;
+          })}
+          {/* Cosmic rays deflecting outside */}
+          {[0, 1, 2, 3].map((i) => {
+            const p = ((frame * 2.2 + i * 44) % 120);
+            return <circle key={i} cx={360 - p} cy={30 + i * 25} r="3.5" fill="#67e8f9" opacity="0.9" />;
+          })}
+        </svg>
+      </div>
+    );
+  }
+
+  // 4. RTG Power Decay Gauge
+  if (sceneId === 'sp10_11_miracle_recovery') {
+    const watt = Math.round(interpolate(progress, [0, 1], [470, 220]));
+    return (
+      <div
+        style={{
+          position: 'absolute',
+          right: 54,
+          bottom: 240,
+          width: 390,
+          padding: '16px 22px',
+          borderRadius: 20,
+          backgroundColor: 'rgba(6, 13, 26, 0.76)',
+          border: '1.5px solid rgba(248, 113, 113, 0.6)',
+          pointerEvents: 'none',
+        }}
+      >
+        <div style={{ display: 'flex', justifyContent: 'space-between', color: '#fca5a5', fontSize: 18, fontWeight: 900 }}>
+          <span>🔋 原子力電池（RTG）出力推移</span>
+          <span>{watt} W</span>
+        </div>
+        <div style={{ marginTop: 10, height: 14, borderRadius: 999, backgroundColor: 'rgba(255,255,255,0.14)', overflow: 'hidden' }}>
+          <div
+            style={{
+              width: `${(watt / 470) * 100}%`,
+              height: '100%',
+              background: 'linear-gradient(90deg, #ef4444, #fbbf24)',
+            }}
+          />
+        </div>
+        <div style={{ marginTop: 6, color: '#cbd5e1', fontSize: 14, fontWeight: 700 }}>
+          1977年(470W) → 現在(約220W) → 2030年代(途絶)
+        </div>
+      </div>
+    );
+  }
+
+  // 5. Continental Drift 4Ba Reverse Timeline (for sp11_*)
+  if (sceneId.startsWith('sp11_')) {
+    const eras = [
+      { id: 'sp11_01', label: '現在' },
+      { id: 'sp11_03', label: '5000万年前' },
+      { id: 'sp11_04', label: '6600万年前' },
+      { id: 'sp11_05', label: '2.5億年前' },
+      { id: 'sp11_07', label: '7億年前' },
+      { id: 'sp11_09', label: '40億年前' },
+    ];
+    return (
+      <div
+        style={{
+          position: 'absolute',
+          right: 54,
+          bottom: 240,
+          padding: '12px 20px',
+          borderRadius: 18,
+          backgroundColor: 'rgba(6, 13, 26, 0.72)',
+          border: '1.5px solid rgba(56, 189, 248, 0.5)',
+          display: 'flex',
+          alignItems: 'center',
+          gap: 12,
+          pointerEvents: 'none',
+        }}
+      >
+        <span style={{ color: '#7dd3fc', fontSize: 16, fontWeight: 900 }}>⏪ 地球史</span>
+        {eras.map((e, idx) => {
+          const active = sceneId.startsWith(e.id);
+          return (
+            <span
+              key={idx}
+              style={{
+                padding: '4px 10px',
+                borderRadius: 999,
+                fontSize: 15,
+                fontWeight: 900,
+                backgroundColor: active ? '#38bdf8' : 'rgba(255,255,255,0.08)',
+                color: active ? '#040a18' : '#94a3b8',
+              }}
+            >
+              {e.label}
+            </span>
+          );
+        })}
+      </div>
+    );
+  }
+
+  return null;
+};
+
 const ImpactThumbToken: React.FC<{
   text: string;
   variant: 'white' | 'red' | 'yellow';
@@ -460,9 +695,24 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
-  const zoom = interpolate(frame, [0, scene.duration_frames], [1.0, 1.06], {
-    extrapolateRight: 'clamp',
-  });
+  const isOddScene = (scene.id.split('').reduce((a, c) => a + c.charCodeAt(0), 0) % 2) === 1;
+  const zoom = isSpace
+    ? interpolate(frame, [0, scene.duration_frames], isOddScene ? [1.14, 1.02] : [1.02, 1.14], {
+        extrapolateRight: 'clamp',
+      })
+    : interpolate(frame, [0, scene.duration_frames], [1.0, 1.06], {
+        extrapolateRight: 'clamp',
+      });
+  const panX = isSpace
+    ? interpolate(frame, [0, scene.duration_frames], isOddScene ? [22, -22] : [-22, 22], {
+        extrapolateRight: 'clamp',
+      })
+    : 0;
+  const panY = isSpace
+    ? interpolate(frame, [0, scene.duration_frames], isOddScene ? [-14, 14] : [14, -14], {
+        extrapolateRight: 'clamp',
+      })
+    : 0;
   const enter = spring({ frame, fps, config: { damping: 16, stiffness: 130 } });
 
   const hasRightPanel =
@@ -496,7 +746,7 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#060d1a', fontFamily: FONT_FAMILY }}>
-      {/* 背景レイヤー（宇宙長尺 isSpace の場合は常に1920x1080フルスクリーンで迫力表示！） */}
+      {/* 背景レイヤー（宇宙長尺 isSpace の場合は常に1920x1080フルスクリーン＋ダイナミックカメラワーク） */}
       {scene.video && (!hasRightPanel || isSpace) ? (
         <Loop
           durationInFrames={Math.max(
@@ -541,8 +791,8 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
               width: '100%',
               height: '100%',
               objectFit: 'cover',
-              filter: isSpace ? 'brightness(0.68)' : 'brightness(0.62)',
-              transform: `scale(${mediaZoom})`,
+              filter: isSpace ? 'brightness(0.86)' : 'brightness(0.62)',
+              transform: isSpace ? `scale(${mediaZoom}) translate(${panX}px, ${panY}px)` : `scale(${mediaZoom})`,
             }}
           />
         </Loop>
@@ -554,12 +804,24 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
             height: '100%',
             objectFit: 'cover',
             filter: isSpace
-              ? 'brightness(0.68)'
+              ? 'brightness(0.86)'
               : hasRightPanel
                 ? 'brightness(0.22) blur(22px)'
                 : 'brightness(0.62)',
-            transform: `scale(${!isSpace && hasRightPanel ? 1.12 : zoom})`,
+            transform: isSpace
+              ? `scale(${zoom}) translate(${panX}px, ${panY}px)`
+              : `scale(${!isSpace && hasRightPanel ? 1.12 : zoom})`,
           }}
+        />
+      )}
+
+      {/* 宇宙空間の星屑パーティクル＆リアルタイム・シミュレーション映像 */}
+      {isSpace && <SpaceStarfieldOverlay frame={frame} />}
+      {isSpace && (
+        <SpaceSimulationOverlay
+          sceneId={scene.id}
+          frame={frame}
+          durationFrames={scene.duration_frames}
         />
       )}
 
@@ -568,24 +830,24 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
           position: 'absolute',
           inset: 0,
           background: isSpace
-            ? 'linear-gradient(180deg, rgba(6,13,26,0.72) 0%, rgba(6,13,26,0.34) 24%, rgba(6,13,26,0.42) 72%, rgba(6,13,26,0.92) 100%)'
+            ? 'linear-gradient(180deg, rgba(6,13,26,0.52) 0%, rgba(6,13,26,0.04) 24%, rgba(6,13,26,0.06) 70%, rgba(6,13,26,0.88) 100%)'
             : 'linear-gradient(180deg, rgba(6,13,26,0.72) 0%, rgba(6,13,26,0.18) 22%, rgba(6,13,26,0.28) 72%, rgba(6,13,26,0.92) 100%)',
         }}
       />
 
-      {/* ドキュメンタリーステージ（宇宙長尺は全画面背景＋前面大型オーバーレイ、クルマ長尺は2カラム） */}
+      {/* ドキュメンタリーステージ（宇宙長尺はセンターを空けて映像主役、クルマ長尺は2カラム） */}
       {hasRightPanel ? (
         <div
           style={{
             position: 'absolute',
-            top: 124,
-            left: isSpace ? 180 : 64,
-            right: isSpace ? 180 : 64,
+            top: isSpace ? 114 : 124,
+            left: isSpace ? 54 : 64,
+            right: isSpace ? 54 : 64,
             bottom: 236,
             display: 'flex',
             gap: 44,
-            alignItems: 'center',
-            justifyContent: isSpace ? 'center' : 'flex-start',
+            alignItems: isSpace ? 'flex-start' : 'center',
+            justifyContent: 'flex-start',
           }}
         >
           {/* 左側ビジュアル枠（クルマ長尺など非宇宙チャンネルのみ表示） */}
@@ -992,91 +1254,130 @@ const LongSceneStage: React.FC<{ scene: TimelineScene; isSpace?: boolean }> = ({
               </div>
             )}
 
-            {!scene.chart && scene.points && scene.points.length > 0 && (
-              <div style={{ display: 'flex', flexDirection: 'column', gap: isSpace ? 22 : 16 }}>
-                {scene.points.map((pt, i) => {
-                  const pop = spring({
-                    frame: frame - i * 8,
-                    fps,
-                    config: { damping: 16, stiffness: 140 },
-                  });
-                  return (
-                    <div
-                      key={i}
-                      style={{
-                        display: 'flex',
-                        alignItems: 'center',
-                        gap: isSpace ? 22 : 18,
-                        padding: isSpace ? '28px 36px' : '22px 26px',
-                        borderRadius: 22,
-                        backgroundColor: isSpace ? 'rgba(6,13,26,0.74)' : 'rgba(15,23,42,0.92)',
-                        backdropFilter: isSpace ? 'blur(10px)' : undefined,
-                        borderLeft: `10px solid ${accent}`,
-                        boxShadow: isSpace ? '0 14px 40px rgba(0,0,0,0.55)' : undefined,
-                        opacity: interpolate(pop, [0, 1], [0, 1]),
-                        transform: `translateX(${interpolate(pop, [0, 1], [24, 0])}px)`,
-                      }}
-                    >
-                      <span style={{ color: accent, fontSize: isSpace ? 42 : 32, fontWeight: 900 }}>
-                        {isWarning ? '⚠' : '✔'}
-                      </span>
-                      <span style={{ color: '#f8fafc', fontSize: isSpace ? 40 : 28, fontWeight: isSpace ? 800 : 700, lineHeight: 1.35 }}>
-                        {pt}
-                      </span>
-                    </div>
-                  );
-                })}
-              </div>
-            )}
-
-            {scene.visual_type === 'outro_cta' && (
-              <div
-                style={{
-                  padding: '36px 34px',
-                  borderRadius: 28,
-                  backgroundColor: 'rgba(15,23,42,0.92)',
-                  border: scene.id.startsWith('sp') || scene.image?.includes('/space/')
-                    ? '3px solid #a855f7'
-                    : '3px solid #22d3ee',
-                  textAlign: 'center',
-                  display: 'flex',
-                  flexDirection: 'column',
-                  alignItems: 'center',
-                  gap: 22,
-                }}
-              >
-                <div style={{ color: '#22d3ee', fontSize: 34, fontWeight: 900 }}>
-                  ご視聴ありがとうございました！
-                </div>
-                <div style={{ color: '#ffffff', fontSize: 44, fontWeight: 900, lineHeight: 1.3 }}>
-                  {scene.id.startsWith('sp') || scene.image?.includes('/space/')
-                    ? '宇宙と科学の「なぜ？」を'
-                    : '安全で快適なカーライフを'}
-                  <br />
-                  <span style={{ color: '#fbbf24' }}>
-                    {scene.id.startsWith('sp') || scene.image?.includes('/space/')
-                      ? 'これからもお届けします！'
-                      : '楽しんでいきましょう！'}
-                  </span>
-                </div>
+            {!scene.chart && scene.points && scene.points.length > 0 && (() => {
+              const spaceFadeOut = isSpace
+                ? interpolate(frame, [fps * 12, fps * 14], [1, 0], {
+                    extrapolateLeft: 'clamp',
+                    extrapolateRight: 'clamp',
+                  })
+                : 1;
+              if (isSpace && spaceFadeOut <= 0.01) return null;
+              return (
                 <div
                   style={{
-                    padding: '18px 36px',
-                    borderRadius: 999,
-                    background: 'linear-gradient(90deg, #06b6d4, #22d3ee, #fbbf24)',
-                    color: '#060d1a',
-                    fontSize: 32,
-                    fontWeight: 900,
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: isSpace ? 10 : 16,
+                    maxWidth: isSpace ? 470 : undefined,
+                    opacity: spaceFadeOut,
                   }}
                 >
-                  👍 高評価・チャンネル登録もよろしく！
+                  {scene.points.map((pt, i) => {
+                    const pop = spring({
+                      frame: frame - i * 8,
+                      fps,
+                      config: { damping: 16, stiffness: 140 },
+                    });
+                    return (
+                      <div
+                        key={i}
+                        style={{
+                          display: 'flex',
+                          alignItems: 'center',
+                          gap: isSpace ? 12 : 18,
+                          padding: isSpace ? '10px 16px' : '22px 26px',
+                          borderRadius: isSpace ? 14 : 22,
+                          backgroundColor: isSpace ? 'rgba(6,13,26,0.62)' : 'rgba(15,23,42,0.92)',
+                          borderLeft: isSpace ? `5px solid ${accent}` : `10px solid ${accent}`,
+                          opacity: interpolate(pop, [0, 1], [0, 1]),
+                          transform: `translateX(${interpolate(pop, [0, 1], [24, 0])}px)`,
+                        }}
+                      >
+                        <span style={{ color: accent, fontSize: isSpace ? 20 : 32, fontWeight: 900 }}>
+                          {isWarning ? '⚠' : '✔'}
+                        </span>
+                        <span style={{ color: '#f8fafc', fontSize: isSpace ? 20 : 28, fontWeight: 700, lineHeight: 1.35 }}>
+                          {pt}
+                        </span>
+                      </div>
+                    );
+                  })}
                 </div>
-                <div style={{ color: '#fde68a', fontSize: 26, fontWeight: 800 }}>
-                  {scene.id.startsWith('sp') || scene.image?.includes('/space/')
-                    ? '💬 取り上げてほしい宇宙の謎もコメントで教えてね！'
-                    : '💬 体験談や疑問はコメント欄で教えてください！'}
+              );
+            })()}
+
+            {scene.visual_type === 'outro_cta' && (
+              isSpace ? (
+                <div
+                  style={{
+                    position: 'absolute',
+                    right: 0,
+                    bottom: 0,
+                    padding: '18px 26px',
+                    borderRadius: 20,
+                    backgroundColor: 'rgba(15,23,42,0.82)',
+                    border: '2px solid rgba(56,189,248,0.65)',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    alignItems: 'flex-end',
+                    gap: 10,
+                  }}
+                >
+                  <div style={{ color: '#22d3ee', fontSize: 22, fontWeight: 900 }}>
+                    ご視聴ありがとうございました！
+                  </div>
+                  <div
+                    style={{
+                      padding: '10px 24px',
+                      borderRadius: 999,
+                      background: 'linear-gradient(90deg, #06b6d4, #22d3ee, #fbbf24)',
+                      color: '#060d1a',
+                      fontSize: 22,
+                      fontWeight: 900,
+                    }}
+                  >
+                    👍 高評価・チャンネル登録もよろしく！
+                  </div>
                 </div>
-              </div>
+              ) : (
+                <div
+                  style={{
+                    padding: '36px 34px',
+                    borderRadius: 28,
+                    backgroundColor: 'rgba(15,23,42,0.92)',
+                    border: '3px solid #22d3ee',
+                    textAlign: 'center',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    alignItems: 'center',
+                    gap: 22,
+                  }}
+                >
+                  <div style={{ color: '#22d3ee', fontSize: 34, fontWeight: 900 }}>
+                    ご視聴ありがとうございました！
+                  </div>
+                  <div style={{ color: '#ffffff', fontSize: 44, fontWeight: 900, lineHeight: 1.3 }}>
+                    安全で快適なカーライフを
+                    <br />
+                    <span style={{ color: '#fbbf24' }}>楽しんでいきましょう！</span>
+                  </div>
+                  <div
+                    style={{
+                      padding: '18px 36px',
+                      borderRadius: 999,
+                      background: 'linear-gradient(90deg, #06b6d4, #22d3ee, #fbbf24)',
+                      color: '#060d1a',
+                      fontSize: 32,
+                      fontWeight: 900,
+                    }}
+                  >
+                    👍 高評価・チャンネル登録もよろしく！
+                  </div>
+                  <div style={{ color: '#fde68a', fontSize: 26, fontWeight: 800 }}>
+                    💬 体験談や疑問はコメント欄で教えてください！
+                  </div>
+                </div>
+              )
             )}
           </div>
         </div>
