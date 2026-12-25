@@ -29,7 +29,7 @@
       "image": "images/mystery/bg_night_cafe.jpg",
       "foreground_image": "images/mystery/bg_night_cafe_aha_after.jpg",
       "burst_text": "どこが変わる？",
-      "telop": "この絵、1箇所だけ少しずつ変化しています。気づけますか？",
+      "telop": "この絵、1箇所だけ少しずつ変化しています。\n気づけますか？",
       "highlight": "1箇所だけ少しずつ変化",
       "narration": "この絵、1箇所だけ少しずつ変化しています。気づけますか？",
       "padding_sec": 0.5
@@ -42,7 +42,7 @@
       "image": "images/mystery/bg_night_cafe.jpg",
       "foreground_image": "images/mystery/bg_night_cafe_aha_after.jpg",
       "burst_text": "目を離さずに注目！",
-      "telop": "まばたきすると見逃すかもしれません。画面全体をよく見てくださいね。",
+      "telop": "まばたきすると見逃すかもしれません。\n画面全体をよく見てくださいね。",
       "highlight": "画面全体をよく見て",
       "narration": "まばたきすると見逃すかもしれません。画面全体をよく見てくださいね。",
       "padding_sec": 4.5
@@ -55,7 +55,7 @@
       "image": "images/mystery/bg_night_cafe.jpg",
       "foreground_image": "images/mystery/bg_night_cafe_aha_after.jpg",
       "burst_text": "ヒント：右の窓の外！",
-      "telop": "そろそろ変化が大きくなってきました。ヒントは、右の窓の外です。",
+      "telop": "そろそろ変化が大きくなってきました。\nヒントは「右の窓の外」です。",
       "highlight": "右の窓の外",
       "narration": "そろそろ変化が大きくなってきました。ヒントは、右の窓の外です。",
       "padding_sec": 4.0
@@ -68,7 +68,7 @@
       "image": "images/mystery/bg_night_cafe.jpg",
       "foreground_image": "images/mystery/bg_night_cafe_aha_after.jpg",
       "burst_text": "もうわかりましたか？",
-      "telop": "3、2、1……変化したのは、どこだったでしょうか？",
+      "telop": "3、2、1……\n変化したのは、どこだったでしょうか？",
       "highlight": "どこだったでしょうか",
       "narration": "3、2、1。変化したのは、どこだったでしょうか。",
       "padding_sec": 0.6
@@ -81,7 +81,7 @@
       "image": "images/mystery/bg_night_cafe.jpg",
       "foreground_image": "images/mystery/bg_night_cafe_aha_after.jpg",
       "burst_text": "赤い看板が青に変化！",
-      "telop": "正解は、窓の外の赤い看板が青に変わっていました！何秒で気づけたかコメントで教えてくださいね。",
+      "telop": "窓の外の赤い看板が青に変わっていました！\n何秒で気づけたかコメントで教えてくださいね。",
       "highlight": "赤い看板が青に",
       "narration": "正解は、窓の外の赤い看板が青に変わっていました。何秒で気づけたか、コメントで教えてくださいね。",
       "padding_sec": 0.95

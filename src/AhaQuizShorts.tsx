@@ -305,9 +305,9 @@ const AhaSceneOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
         <div
           style={{
             position: 'absolute',
-            bottom: 585,
-            left: 0,
-            right: 0,
+            bottom: 625,
+            left: 56,
+            right: 176,
             display: 'flex',
             justifyContent: 'center',
             zIndex: 32,
@@ -317,9 +317,9 @@ const AhaSceneOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
             style={{
               backgroundColor: '#f59e0b',
               color: '#0f172a',
-              fontSize: 32,
+              fontSize: 30,
               fontWeight: 900,
-              padding: '12px 32px',
+              padding: '12px 28px',
               borderRadius: 999,
               border: '3px solid #ffffff',
               boxShadow: '0 8px 24px rgba(0,0,0,0.55)',
@@ -333,9 +333,9 @@ const AhaSceneOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
       <div
         style={{
           position: 'absolute',
-          bottom: 430,
-          left: 48,
-          right: 115,
+          bottom: 455,
+          left: 56,
+          right: 176,
           pointerEvents: 'none',
           zIndex: 30,
         }}
@@ -343,11 +343,16 @@ const AhaSceneOverlay: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
         <div
           style={{
             color: '#ffffff',
-            fontSize: 46,
+            fontSize: 38,
             fontWeight: 900,
-            lineHeight: 1.4,
-            textShadow:
-              '0 4px 0 #000000, 0 -4px 0 #000000, 4px 0 0 #000000, -4px 0 0 #000000, 0 8px 24px rgba(0,0,0,0.95)',
+            lineHeight: 1.45,
+            textAlign: 'center',
+            whiteSpace: 'pre-line',
+            wordBreak: 'keep-all',
+            overflowWrap: 'anywhere',
+            WebkitTextStroke: '8px #020617',
+            paintOrder: 'stroke fill',
+            textShadow: '0 6px 20px rgba(0,0,0,0.95)',
           }}
         >
           {renderHighlightedTelop(scene.telop, scene.highlight)}

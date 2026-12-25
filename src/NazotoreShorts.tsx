@@ -338,19 +338,24 @@ const NazotoreSceneBody: React.FC<{ scene: TimelineScene; fps: number }> = ({ sc
       <div
         style={{
           position: 'absolute',
-          bottom: 430,
-          left: 52,
-          right: 110,
+          bottom: 455,
+          left: 56,
+          right: 176,
         }}
       >
         <div
           style={{
             color: '#ffffff',
-            fontSize: 42,
+            fontSize: 38,
             fontWeight: 900,
-            lineHeight: 1.42,
-            textShadow:
-              '0 3px 0 #020617, 0 -3px 0 #020617, 3px 0 0 #020617, -3px 0 0 #020617, 0 8px 22px rgba(0,0,0,0.95)',
+            lineHeight: 1.45,
+            textAlign: 'center',
+            whiteSpace: 'pre-line',
+            wordBreak: 'keep-all',
+            overflowWrap: 'anywhere',
+            WebkitTextStroke: '8px #020617',
+            paintOrder: 'stroke fill',
+            textShadow: '0 6px 20px rgba(0,0,0,0.95)',
           }}
         >
           {renderHighlightedTelop(scene.telop, scene.highlight)}
