@@ -348,7 +348,7 @@ export const ImmersiveSpaceShorts: React.FC<Props> = ({ timeline }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const totalFrames = Math.max(1, timeline.meta.total_frames);
-  const bgmFile = (timeline as TimelineData & { bgm_file?: string }).bgm_file || 'audio/bgm.mp3';
+  const bgmFile = (timeline as TimelineData & { bgm_file?: string }).bgm_file || 'audio/bgm_space.mp3';
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#02040a', fontFamily: FONT_FAMILY, overflow: 'hidden' }}>
