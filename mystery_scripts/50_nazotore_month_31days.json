@@ -1,0 +1,84 @@
+{
+  "video_meta": {
+    "id": "my50_nazotore_month_28days",
+    "series_header": "ミステリー探偵局 ナゾトレ",
+    "title": "1年の中で「28日」がある月はいくつ？【ナゾトレ】 #脳トレ #ひっかけクイズ #ナゾトレ",
+    "description": "1年の中で「28日」がある月はいくつあるでしょう？\n思わず「2月だけ！」と答えていませんか？\n答えを見る前に①②③どれだと思ったかコメントで教えてくださいね！\n\n#ナゾトレ #ひっかけクイズ #脳トレ #クイズ #ミステリー探偵局",
+    "template": "nazotore",
+    "viral_mode": true,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.06,
+    "volumeScale": 1.0,
+    "padding_sec": 0.25,
+    "pauseLengthScale": 1.0
+  },
+  "scenes": [
+    {
+      "id": "nz50_01_hook",
+      "badge": "ひっかけ",
+      "visual_type": "hook_ice",
+      "stage": "nz_question",
+      "burst_text": "「28日」がある月はいくつ？",
+      "sub_text": "1年の中で何ヶ月？",
+      "telop": "1年の中で「28日」がある月は、\nいくつあるでしょう？",
+      "highlight": "「28日」がある月",
+      "narration": "いちねんの中で「28にち」がある月は、いくつあるでしょう？",
+      "padding_sec": 0.2
+    },
+    {
+      "id": "nz50_02_choices",
+      "badge": "選択肢",
+      "visual_type": "conclusion",
+      "stage": "nz_question",
+      "burst_text": "①②③ どれ？",
+      "points": [
+        "① 1ヶ月（2月だけ）",
+        "② 6ヶ月",
+        "③ 12ヶ月（全部）"
+      ],
+      "telop": "① 1ヶ月、② 6ヶ月、③ 12ヶ月。\nどれが正解でしょう？",
+      "highlight": "① 1ヶ月 ② 6ヶ月 ③ 12ヶ月",
+      "narration": "いちばんいっかげつ、にばんろっかげつ、さんばんじゅうにかげつ。",
+      "padding_sec": 0.35
+    },
+    {
+      "id": "nz50_03_countdown",
+      "badge": "シンキング",
+      "visual_type": "conclusion",
+      "stage": "nz_countdown",
+      "burst_text": "言葉をよく聞いて！",
+      "points": [
+        "① 1ヶ月",
+        "② 6ヶ月",
+        "③ 12ヶ月"
+      ],
+      "telop": "「28日しかない月」ではありませんよ！\n①②③どれでしょう？",
+      "highlight": "「28日しかない月」ではない",
+      "narration": "「28にちしかない月」ではありませんよ。",
+      "padding_sec": 2.4
+    },
+    {
+      "id": "nz50_04_answer",
+      "badge": "正解",
+      "visual_type": "outro_cta",
+      "stage": "nz_answer",
+      "burst_text": "正解：③ 12ヶ月！",
+      "points": [
+        "正解は ③ 12ヶ月（全部の月！）",
+        "1月〜12月まで、どの月にも28日はある"
+      ],
+      "telop": "答えは③「12ヶ月」！どの月にも28日はあります。\n2月だけだと思った人、正直にコメントを！",
+      "highlight": "③ 12ヶ月",
+      "narration": "答えはさんばん、じゅうにかげつ。どの月にも28にちはあります。2月だけだと思った人、正直にコメントを。",
+      "padding_sec": 0.6
+    }
+  ]
+}

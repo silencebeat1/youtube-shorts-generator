@@ -158,21 +158,30 @@ export const AhaQuizShorts: React.FC<Props> = ({ timeline }) => {
         )}
       </div>
 
-      {/* Reveal highlight box over the changed red->blue neon sign */}
-      {isRevealPhase && (
-        <div
-          style={{
-            position: 'absolute',
-            left: '58%',
-            top: '21%',
-            width: '15%',
-            height: '24%',
-            border: '7px solid #ef4444',
-            borderRadius: 20,
-            boxShadow: '0 0 28px rgba(239, 68, 68, 0.85)',
-            zIndex: 25,
-          }}
-        >
+      {/* Reveal highlight box over the changed region */}
+      {isRevealPhase && (() => {
+        let box = [58, 21, 15, 24];
+        const raw = revealScene?.sub_text || '';
+        if (raw.startsWith('box:')) {
+          const parsed = raw.slice(4).split(',').map((n) => Number(n.trim()));
+          if (parsed.length === 4 && parsed.every((n) => !Number.isNaN(n))) {
+            box = parsed;
+          }
+        }
+        return (
+          <div
+            style={{
+              position: 'absolute',
+              left: `${box[0]}%`,
+              top: `${box[1]}%`,
+              width: `${box[2]}%`,
+              height: `${box[3]}%`,
+              border: '7px solid #ef4444',
+              borderRadius: 20,
+              boxShadow: '0 0 28px rgba(239, 68, 68, 0.85)',
+              zIndex: 25,
+            }}
+          >
           <div
             style={{
               position: 'absolute',
@@ -191,7 +200,8 @@ export const AhaQuizShorts: React.FC<Props> = ({ timeline }) => {
             ここが変化！
           </div>
         </div>
-      )}
+        );
+      })()}
 
       {/* Scene audio & subtitles */}
       {timeline.scenes.map((scene) => (

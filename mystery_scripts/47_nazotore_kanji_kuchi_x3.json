@@ -1,0 +1,84 @@
+{
+  "video_meta": {
+    "id": "my47_nazotore_kanji_kuchi_x3",
+    "series_header": "ミステリー探偵局 ナゾトレ",
+    "title": "「口」を3つ集めると？漢字脳トレ【ナゾトレ】 #脳トレ #漢字クイズ #ナゾトレ",
+    "description": "木を3つ集めると「森」、日を3つ集めると「晶」。\nでは「口」を3つ集めると、どの漢字になるでしょうか？\n答えを見る前に、①②③どれだと思ったかコメントで教えてくださいね！\n\n#ナゾトレ #漢字 #脳トレ #クイズ #ミステリー探偵局",
+    "template": "nazotore",
+    "viral_mode": true,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.06,
+    "volumeScale": 1.0,
+    "padding_sec": 0.25,
+    "pauseLengthScale": 1.0
+  },
+  "scenes": [
+    {
+      "id": "nz47_01_hook",
+      "badge": "問題",
+      "visual_type": "hook_ice",
+      "stage": "nz_question",
+      "burst_text": "「口」× 3 ＝ ？",
+      "sub_text": "どんな漢字になる？",
+      "telop": "「口」を3つ集めると、\nどんな漢字になるでしょうか？",
+      "highlight": "「口」を3つ集める",
+      "narration": "「くち」をみっつ集めると、どんな漢字になるでしょうか？",
+      "padding_sec": 0.2
+    },
+    {
+      "id": "nz47_02_choices",
+      "badge": "選択肢",
+      "visual_type": "conclusion",
+      "stage": "nz_question",
+      "burst_text": "①②③ どれ？",
+      "points": [
+        "① 品",
+        "② 呂",
+        "③ 器"
+      ],
+      "telop": "①「品」、②「呂」、③「器」。\nどれが正解でしょう？",
+      "highlight": "①「品」 ②「呂」 ③「器」",
+      "narration": "いちばん「ひん」、にばん「ろ」、さんばん「うつわ」。",
+      "padding_sec": 0.35
+    },
+    {
+      "id": "nz47_03_countdown",
+      "badge": "シンキング",
+      "visual_type": "conclusion",
+      "stage": "nz_countdown",
+      "burst_text": "毎日使う超身近な漢字！",
+      "points": [
+        "① 品",
+        "② 呂",
+        "③ 器"
+      ],
+      "telop": "毎日使う身近な漢字です。\n①②③どれだと思いましたか？",
+      "highlight": "毎日使う身近な漢字",
+      "narration": "毎日使う身近な漢字です。",
+      "padding_sec": 2.6
+    },
+    {
+      "id": "nz47_04_answer",
+      "badge": "正解",
+      "visual_type": "outro_cta",
+      "stage": "nz_answer",
+      "burst_text": "正解：① 品！",
+      "points": [
+        "正解は ①「品（しな・ひん）」",
+        "品物や上品などの「品」"
+      ],
+      "telop": "答えは①「品」でした！\nでは「女」を3つ集めると何になるでしょう？",
+      "highlight": "①「品」",
+      "narration": "答えはいちばん「しな」の「ひん」でした。では、「おんな」をみっつ集めると何になるでしょう？",
+      "padding_sec": 0.6
+    }
+  ]
+}

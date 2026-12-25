@@ -1,0 +1,83 @@
+{
+  "video_meta": {
+    "id": "my48_nazotore_matchstick_6plus4",
+    "series_header": "ミステリー探偵局 ナゾトレ",
+    "title": "「6＋4＝4」1本だけ動かして正しくできる？【ナゾトレ】 #脳トレ #マッチ棒クイズ #ナゾトレ",
+    "description": "マッチ棒で作られた間違いの式「6 ＋ 4 ＝ 4」。\nたった1本だけ動かして、正しい式にしてみてください！\n答えを見る前に、①②③どれだと思ったかコメントで教えてくださいね。\n\n#ナゾトレ #マッチ棒クイズ #脳トレ #クイズ #ミステリー探偵局",
+    "template": "nazotore",
+    "viral_mode": true,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.06,
+    "volumeScale": 1.0,
+    "padding_sec": 0.25,
+    "pauseLengthScale": 1.0
+  },
+  "scenes": [
+    {
+      "id": "nz48_01_hook",
+      "badge": "マッチ棒",
+      "visual_type": "hook_ice",
+      "stage": "nz_question",
+      "burst_text": "6 ＋ 4 ＝ 4",
+      "sub_text": "1本だけ動かして正しくして！",
+      "telop": "マッチ棒「6 ＋ 4 ＝ 4」。\n1本だけ動かして正しい式にできますか？",
+      "highlight": "1本だけ動かして",
+      "narration": "マッチ棒、ろくたすよんはよん。いっぽんだけ動かして、正しい式にできますか？",
+      "padding_sec": 0.2
+    },
+    {
+      "id": "nz48_02_choices",
+      "badge": "ヒント",
+      "visual_type": "conclusion",
+      "stage": "nz_question",
+      "burst_text": "どこを動かす？",
+      "points": [
+        "① 「＋」から1本取る",
+        "② 「4」を別の数字にする",
+        "③ 「＝」を動かす"
+      ],
+      "telop": "ヒントは、記号から1本動かすこと。\n①②③どれでしょう？",
+      "highlight": "記号から1本動かす",
+      "narration": "ヒントは、記号からいっぽん動かすことです。",
+      "padding_sec": 0.35
+    },
+    {
+      "id": "nz48_03_countdown",
+      "badge": "シンキング",
+      "visual_type": "conclusion",
+      "stage": "nz_countdown",
+      "burst_text": "「＋」を「−」に変えると…？",
+      "points": [
+        "6 ＋ 4 ＝ 4",
+        "どこに置けば成り立つ？"
+      ],
+      "telop": "「たす」を「ひく」に変えて、\nその1本をどこに置けばいいでしょう？",
+      "highlight": "「たす」を「ひく」に",
+      "narration": "「たす」を「ひく」に変えて、そのいっぽんをどこに置けばいいでしょう？",
+      "padding_sec": 2.4
+    },
+    {
+      "id": "nz48_04_answer",
+      "badge": "正解",
+      "visual_type": "outro_cta",
+      "stage": "nz_answer",
+      "burst_text": "正解：8 − 4 ＝ 4！",
+      "points": [
+        "「＋」の縦棒を「6」の右上へ",
+        "「6」が「8」になり 8 − 4 ＝ 4！"
+      ],
+      "telop": "答えは「＋」の1本を「6」に移して「8 − 4 ＝ 4」！\nほかにも別解がありますか？コメントで教えてね。",
+      "highlight": "8 − 4 ＝ 4",
+      "narration": "答えは「たす」のたてぼうを「ろく」にうつして、「はちひくよんはよん」でした。別解に気づいた人はコメントで教えてくださいね。",
+      "padding_sec": 0.6
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "video_meta": {
+    "id": "my49_nazotore_kanji_ki_plus1",
+    "series_header": "ミステリー探偵局 ナゾトレ",
+    "title": "「木」に1画足すだけ。3つ言えたらすごい【ナゾトレ】 #脳トレ #漢字クイズ #ナゾトレ",
+    "description": "「木」にたった1画だけ足して別の漢字にしてみてください！\nあなたは3つ言えますか？\n固定コメントの予想もぜひ参加してくださいね。\n\n#ナゾトレ #漢字 #脳トレ #クイズ #ミステリー探偵局",
+    "template": "nazotore",
+    "viral_mode": true,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 1.08,
+    "pitchScale": 0.0,
+    "intonationScale": 1.06,
+    "volumeScale": 1.0,
+    "padding_sec": 0.25,
+    "pauseLengthScale": 1.0
+  },
+  "scenes": [
+    {
+      "id": "nz49_01_hook",
+      "badge": "漢字",
+      "visual_type": "hook_ice",
+      "stage": "nz_question",
+      "burst_text": "「木」＋ 1画 ＝ ？",
+      "sub_text": "別の漢字にできますか？",
+      "telop": "「木」に1画足して、\n別の漢字にできますか？",
+      "highlight": "1画足して",
+      "narration": "「き」にいっかく足して、別の漢字にできますか？",
+      "padding_sec": 0.2
+    },
+    {
+      "id": "nz49_02_choices",
+      "badge": "問題",
+      "visual_type": "conclusion",
+      "stage": "nz_question",
+      "burst_text": "3つ言えたらすごい！",
+      "points": [
+        "ヒント① 下に横棒",
+        "ヒント② 上に横棒（短く）",
+        "ヒント③ 上に横棒（長く）"
+      ],
+      "telop": "3つ言えたらかなりの漢字力！\n横棒をどこに足すかがカギです。",
+      "highlight": "横棒をどこに足すか",
+      "narration": "みっつ言えたら、かなりの漢字力です。",
+      "padding_sec": 0.35
+    },
+    {
+      "id": "nz49_03_countdown",
+      "badge": "シンキング",
+      "visual_type": "conclusion",
+      "stage": "nz_countdown",
+      "burst_text": "あと少し！いくつ浮かぶ？",
+      "points": [
+        "① 下に横棒",
+        "② 上に短い横棒",
+        "③ 上に長い横棒"
+      ],
+      "telop": "ヒントは「下・上の短い線・上の長い線」。\nいくつ言えましたか？",
+      "highlight": "いくつ言えましたか",
+      "narration": "ヒントは、下、上の短い線、上の長い線。",
+      "padding_sec": 2.4
+    },
+    {
+      "id": "nz49_04_answer",
+      "badge": "正解",
+      "visual_type": "outro_cta",
+      "stage": "nz_answer",
+      "burst_text": "正解：本・未・末！",
+      "points": [
+        "正解は「本」「未」「末」",
+        "ほかにも「札」「术」など"
+      ],
+      "telop": "答えは「本」「未」「末」、ほかにも「札」など！\nあなたは何個言えましたか？",
+      "highlight": "「本」「未」「末」",
+      "narration": "答えは、下に足して「ほん」、上に短く「み」、長くして「まつ」。ほかにも「さつ」などがあります。あなたは何個言えましたか？",
+      "padding_sec": 0.6
+    }
+  ]
+}

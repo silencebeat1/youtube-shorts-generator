@@ -1,10 +1,10 @@
 name: Generate 1-Minute Mystery Shorts (VOICEVOX + Remotion)
 
 on:
-  # 定時実行は Google Apps Script (GAS) の正確タイマー（12:15 / 20:15 JST）へ移行済み
-  # schedule:
-  #   - cron: "15 3 * * *"
-  #   - cron: "15 11 * * *"
+  # GitHub Actions 自動定時実行（毎日 12:15 JST / 18:15 JST の1日2本）
+  schedule:
+    - cron: "15 3 * * *"
+    - cron: "15 9 * * *"
 
   workflow_dispatch:
     inputs:

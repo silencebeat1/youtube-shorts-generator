@@ -1,0 +1,91 @@
+{
+  "video_meta": {
+    "id": "my46_aha_quiz_park_bench_02",
+    "series_header": "【脳トレ】アハ体験",
+    "title": "【1分脳トレ】夕暮れの公園、1箇所だけ少しずつ変わります！気づける？ #脳トレ #アハ体験 #クイズ",
+    "description": "見ているだけで脳が活性化する「1分アハ体験クイズ」第2弾！\n夕暮れの美しい公園の絵の中で、1箇所だけ少しずつ変化していきます。\n何秒で気づけたか、コメントで教えてくださいね！\n\n#脳トレ #アハ体験 #間違い探し #クイズ #ミステリー探偵局",
+    "template": "aha_quiz",
+    "viral_mode": true,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 0.98,
+    "pitchScale": 0.0,
+    "intonationScale": 1.05,
+    "volumeScale": 1.0,
+    "padding_sec": 0.55,
+    "pauseLengthScale": 1.2
+  },
+  "scenes": [
+    {
+      "id": "aha46_01_hook",
+      "badge": "第1問",
+      "visual_type": "hook_ice",
+      "stage": "aha_morph",
+      "image": "images/mystery/bg_sunny_park_bench.jpg",
+      "foreground_image": "images/mystery/bg_sunny_park_bench_aha_after.jpg",
+      "burst_text": "どこが変わる？",
+      "telop": "この絵、1箇所だけ少しずつ変化しています。\n気づけますか？",
+      "highlight": "1箇所だけ少しずつ変化",
+      "narration": "この絵、1箇所だけ少しずつ変化しています。気づけますか？",
+      "padding_sec": 0.5
+    },
+    {
+      "id": "aha46_02_think1",
+      "badge": "観察中",
+      "visual_type": "conclusion",
+      "stage": "aha_morph",
+      "image": "images/mystery/bg_sunny_park_bench.jpg",
+      "foreground_image": "images/mystery/bg_sunny_park_bench_aha_after.jpg",
+      "burst_text": "目を離さずに注目！",
+      "telop": "夕暮れの公園です。\n画面の隅々までよく見てみてくださいね。",
+      "highlight": "画面の隅々まで",
+      "narration": "夕暮れの公園です。画面の隅々までよく見てみてくださいね。",
+      "padding_sec": 4.5
+    },
+    {
+      "id": "aha46_03_hint",
+      "badge": "ヒント",
+      "visual_type": "conclusion",
+      "stage": "aha_morph",
+      "image": "images/mystery/bg_sunny_park_bench.jpg",
+      "foreground_image": "images/mystery/bg_sunny_park_bench_aha_after.jpg",
+      "burst_text": "ヒント：右奥の家！",
+      "telop": "ヒントは、右奥に見えるお家のあたりです。\n何かが消えかけていますよ。",
+      "highlight": "右奥に見えるお家",
+      "narration": "ヒントは、右奥に見えるお家のあたりです。何かが消えかけていますよ。",
+      "padding_sec": 4.0
+    },
+    {
+      "id": "aha46_04_countdown",
+      "badge": "まもなく正解",
+      "visual_type": "conclusion",
+      "stage": "aha_morph",
+      "image": "images/mystery/bg_sunny_park_bench.jpg",
+      "foreground_image": "images/mystery/bg_sunny_park_bench_aha_after.jpg",
+      "burst_text": "もうわかりましたか？",
+      "telop": "3、2、1……\n変化したのは、どこだったでしょうか？",
+      "highlight": "どこだったでしょうか",
+      "narration": "3、2、1。変化したのは、どこだったでしょうか。",
+      "padding_sec": 0.6
+    },
+    {
+      "id": "aha46_05_reveal",
+      "badge": "正解発表",
+      "visual_type": "outro_cta",
+      "stage": "aha_reveal",
+      "image": "images/mystery/bg_sunny_park_bench.jpg",
+      "foreground_image": "images/mystery/bg_sunny_park_bench_aha_after.jpg",
+      "burst_text": "2階の窓の明かりが消えた！",
+      "sub_text": "box:78,37,15,6",
+      "telop": "右奥の家の、窓の明かりが消えていました！\n何秒で気づけたかコメントで教えてくださいね。",
+      "highlight": "窓の明かりが消えて",
+      "narration": "正解は、右奥の家の窓の明かりが消えていました。何秒で気づけたか、コメントで教えてくださいね。",
+      "padding_sec": 0.95
+    }
+  ]
+}
