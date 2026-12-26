@@ -1,0 +1,129 @@
+{
+  "video_meta": {
+    "id": "sc_winter_wiper_frost_damage",
+    "title": "凍った朝にワイパーを動かすと壊れる本当の理由 #車 #冬 #Meritor",
+    "description": "冬の朝、フロントガラスの霜や氷をワイパーで落とそうとしていませんか？\n凍りついた状態でスイッチを入れると、ゴムだけでなくワイパーモーターやリンク機構まで破損する恐れがあります。\n\n正しい解氷手順（デフロスター・解氷スプレー）と修理費用の目安を1分で解説します。",
+    "tags": [
+      "車",
+      "冬",
+      "ワイパー",
+      "凍結",
+      "フロントガラス",
+      "メンテナンス",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.12,
+    "pitchScale": 0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "⚠️ 意外な事実",
+      "top_label": "映像",
+      "source_tag": "凍結したフロントガラスのワイパー",
+      "narration": "フロントガラスが凍った朝、ワイパーを動かすと一発で壊れます。",
+      "telop": "フロントガラスが凍った朝、\nワイパーを動かすと一発で壊れます。",
+      "highlight": "一発で壊れます",
+      "visual_type": "hook_ice",
+      "image": "images/photo_snow_windshield_jp.jpg",
+      "video": "videos/flow_short_wiper_intro.mp4",
+      "title_card": {
+        "eyebrow": "⚠️ 冬の朝のNG行動",
+        "line1": "凍った朝のワイパー、",
+        "line2": "動かすと一発で壊れます。",
+        "accent": "理由は3秒後…"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "🔍 構造メカニズム",
+      "top_label": "図解",
+      "source_tag": "氷へのゴム固着とモーター過負荷",
+      "narration": "理由は、ゴムが氷にガッチリ張り付いたまま、モーターが無理やり回ろうとするからです。ゴムが千切れるだけでなく、モーターの焼き付きやリンク破損に繋がります。",
+      "telop": "氷にゴムが張り付いたまま、\nモーターが無理やり回って破損！",
+      "highlight": "モーターが無理やり回って破損",
+      "visual_type": "wiper_comparison",
+      "image": "images/wiper_cross_section_compare.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "💰 修理費の差",
+      "top_label": "データ",
+      "source_tag": "整備工場での修理費用目安",
+      "narration": "ゴム交換だけなら数千円で済みますが、モーターやリンクごと壊すと修理費は3万円から5万円ほどかかります。",
+      "telop": "ゴム交換だけなら数千円、\nモーター破損なら修理費3〜5万円！",
+      "highlight": "修理費3〜5万円",
+      "visual_type": "cost_comparison",
+      "image": "images/photo_wiper_lifted_snow_jp.jpg",
+      "chart": {
+        "title": "冬の無理なワイパー操作・修理費目安",
+        "subtitle": "たった1回の操作で出費が10倍以上に",
+        "bars": [
+          {
+            "label": "解氷スプレー（予防）",
+            "value": 500,
+            "max": 50000,
+            "display": "約 500円",
+            "color": "#34d399"
+          },
+          {
+            "label": "ワイパーゴム交換",
+            "value": 2500,
+            "max": 50000,
+            "display": "約 2,500円",
+            "color": "#38bdf8"
+          },
+          {
+            "label": "モーター・リンク修理",
+            "value": 45000,
+            "max": 50000,
+            "display": "約 3〜5万円",
+            "color": "#ef4444"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "badge": "✅ 正しい解氷法",
+      "top_label": "対策",
+      "source_tag": "デフロスター＋解氷スプレー",
+      "narration": "正しい対策は、まずエアコンのデフロスターを最大にして内側から温め、解氷スプレーや専用スクレーパーで氷を落としてから動かすことです。",
+      "telop": "デフロスターで温めて、\n解氷スプレーで溶かしてから動かす！",
+      "highlight": "溶かしてから動かす",
+      "visual_type": "conclusion",
+      "image": "images/photo_ac_defogger_jp.jpg",
+      "video": "videos/flow_car31_defrost_clear.mp4",
+      "points": [
+        "1. デフロスター（フロントガラス風）をON",
+        "2. 解氷スプレーでワイパー周りの氷を溶かす",
+        "3. 熱湯はガラス割れの原因なので絶対NG"
+      ]
+    },
+    {
+      "id": "s5",
+      "badge": "📌 まとめ",
+      "top_label": "まとめ",
+      "source_tag": "Meritor 冬の安全運転ガイド",
+      "narration": "大雪の予報の夜は、ワイパーを立てておくだけでも固着を防げます。明日の朝から試してみてくださいね。",
+      "telop": "大雪の夜はワイパーを立てて予防！\nコメントで体験談も教えてくださいね。",
+      "highlight": "ワイパーを立てて予防",
+      "visual_type": "outro_cta",
+      "image": "images/photo_wiper_lifted_snow_jp.jpg"
+    }
+  ]
+}

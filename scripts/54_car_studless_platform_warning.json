@@ -1,0 +1,120 @@
+{
+  "video_meta": {
+    "id": "sc_studless_platform_warning",
+    "title": "スタッドレス、溝が残ってても雪道で止まらない理由 #車 #タイヤ #Meritor",
+    "description": "「まだ溝がたくさんあるから大丈夫」と思っていませんか？\nスタッドレスタイヤは夏タイヤのスリップサイン（1.6mm）より手前の「50%摩耗（プラットフォーム）」で冬タイヤとしての寿命を迎えます。\n\nJAF・タイヤテストの目安をもとに1分で解説します。",
+    "tags": [
+      "車",
+      "スタッドレス",
+      "タイヤ",
+      "雪道",
+      "プラットフォーム",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.12,
+    "pitchScale": 0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "⚠️ 意外な事実",
+      "top_label": "実写",
+      "source_tag": "雪道・アイスバーンでの制動シーン",
+      "narration": "スタッドレス、溝が残っていても雪道で止まらないことがあります。",
+      "telop": "スタッドレス、\n溝が残ってても止まらないことがあります。",
+      "highlight": "止まらないことがあります",
+      "visual_type": "hook_ice",
+      "image": "images/photo_4wd_snow_braking_jp.jpg",
+      "title_card": {
+        "eyebrow": "⚠️ 冬タイヤの落とし穴",
+        "line1": "溝が残っていても、",
+        "line2": "雪道で止まらない理由",
+        "accent": "理由は3秒後…"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "🔍 50%の壁",
+      "top_label": "図解",
+      "source_tag": "プラットフォーム（冬タイヤ使用限界）",
+      "narration": "理由は、スタッドレスの寿命が「残り溝50%」だからです。タイヤ側面の矢印の先にあるプラットフォームが露出したら、法律上の溝が残っていても雪道性能は大きく落ちます。",
+      "telop": "寿命は「残り溝50%」のプラットフォーム！\n露出すると雪道で効かなくなる。",
+      "highlight": "残り溝50%のプラットフォーム",
+      "visual_type": "groove_gauge",
+      "image": "images/photo_tire_tread_closeup.jpg",
+      "video": "videos/flow_car39b_platform_arrow.mp4"
+    },
+    {
+      "id": "s3",
+      "badge": "📊 制動距離の差",
+      "top_label": "データ",
+      "source_tag": "氷上制動距離テスト目安（時速40km）",
+      "narration": "実際に氷の上では、新品に比べて5分山まで減ったスタッドレスは、止まるまでの距離が1.4倍以上に伸びるテスト結果もあります。",
+      "telop": "氷の上では、5分山になると\n止まる距離が約1.4倍以上に伸びる！",
+      "highlight": "約1.4倍以上に伸びる",
+      "visual_type": "cost_comparison",
+      "image": "images/photo_black_ice_bridge_jp.jpg",
+      "chart": {
+        "title": "氷上ブレーキ制動距離の目安（時速40km）",
+        "subtitle": "50%摩耗で雪の排雪力とサイプの効きが激減",
+        "bars": [
+          {
+            "label": "新品スタッドレス",
+            "value": 55,
+            "max": 100,
+            "display": "基準（1.0倍）",
+            "color": "#38bdf8"
+          },
+          {
+            "label": "5分山（プラットフォーム露出）",
+            "value": 82,
+            "max": 100,
+            "display": "約 1.4倍以上",
+            "color": "#ef4444"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "badge": "✅ 今すぐ点検",
+      "top_label": "実写",
+      "source_tag": "タイヤ溝・製造年のチェック",
+      "narration": "出発前に、タイヤ側面の矢印マークの先にある凸が表面とツライチになっていないか、10秒だけ確認しておきましょう。",
+      "telop": "側面の「矢印」の先の凸をチェック！\nツライチなら冬タイヤ交換の合図。",
+      "highlight": "側面の「矢印」の先の凸",
+      "visual_type": "conclusion",
+      "image": "images/photo_tire_tread_closeup.jpg",
+      "points": [
+        "1. 側面の矢印（↑）の延長線上の溝を見る",
+        "2. ギザギザの凸が表面と同じ高さなら寿命",
+        "3. 夏タイヤとしては1.6mmまで使用可能"
+      ]
+    },
+    {
+      "id": "s5",
+      "badge": "📌 まとめ",
+      "top_label": "まとめ",
+      "source_tag": "Meritor 冬の安全運転ガイド",
+      "narration": "スタッドレスは溝があっても50%で冬用卒業です。ぜひ愛車のタイヤも一度見てみてくださいね。",
+      "telop": "スタッドレスは50%で冬用卒業！\nチャンネル登録で冬トラブル対策をお届け。",
+      "highlight": "50%で冬用卒業",
+      "visual_type": "outro_cta",
+      "image": "images/tire_safe_drive.jpg"
+    }
+  ]
+}
