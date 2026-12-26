@@ -54,45 +54,96 @@ const SpaceSimulationOverlay: React.FC<{
 }> = ({ sceneId, frame, durationFrames }) => {
   const progress = Math.min(1, Math.max(0, frame / Math.max(1, durationFrames)));
 
-  // 1. Voyager Swingby / Interstellar Trajectory Simulation
+  // 1. Voyager Swingby / Interstellar Trajectory Simulation (accurate gravity-assist curves around Jupiter & Saturn)
   if (sceneId === 'sp10_01_intro' || sceneId === 'sp10_02_grand_tour') {
-    const t = (frame % 180) / 180;
-    const vx = 70 + t * 280;
-    const vy = 155 - Math.sin(t * Math.PI * 0.85) * 85 - t * 30;
+    const tRaw = (frame % 180) / 180;
+    const bezier = (p0: [number, number], c: [number, number], p1: [number, number], u: number): [number, number] => {
+      const m = 1 - u;
+      return [
+        m * m * p0[0] + 2 * m * u * c[0] + u * u * p1[0],
+        m * m * p0[1] + 2 * m * u * c[1] + u * u * p1[1],
+      ];
+    };
+    const P0: [number, number] = [68, 136];
+    const C1: [number, number] = [115, 152];
+    const P1: [number, number] = [156, 120];
+    const C2: [number, number] = [178, 52];
+    const P2: [number, number] = [238, 56];
+    const C3: [number, number] = [292, 48];
+    const P3: [number, number] = [355, 22];
+
+    let vx = P0[0];
+    let vy = P0[1];
+    let phaseLabel = '地球出発';
+    let jupGlow = 0.25;
+    let satGlow = 0.25;
+
+    if (tRaw < 0.4) {
+      [vx, vy] = bezier(P0, C1, P1, tRaw / 0.4);
+      phaseLabel = '木星へ接近中';
+      if (tRaw > 0.28) jupGlow = 0.9;
+    } else if (tRaw < 0.72) {
+      [vx, vy] = bezier(P1, C2, P2, (tRaw - 0.4) / 0.32);
+      phaseLabel = '⚡ 木星スイングバイ加速！';
+      jupGlow = tRaw < 0.52 ? 0.95 : 0.3;
+      if (tRaw > 0.6) satGlow = 0.9;
+    } else {
+      [vx, vy] = bezier(P2, C3, P3, (tRaw - 0.72) / 0.28);
+      phaseLabel = '⚡ 土星スイングバイ → 太陽系外へ';
+      satGlow = tRaw < 0.84 ? 0.95 : 0.3;
+    }
+
     return (
       <div
         style={{
           position: 'absolute',
           right: 54,
           bottom: 240,
-          width: 410,
+          width: 420,
           padding: '16px 20px',
           borderRadius: 20,
-          backgroundColor: 'rgba(6, 13, 26, 0.72)',
+          backgroundColor: 'rgba(6, 13, 26, 0.78)',
           border: '1.5px solid rgba(56, 189, 248, 0.55)',
           pointerEvents: 'none',
         }}
       >
-        <div style={{ color: '#7dd3fc', fontSize: 18, fontWeight: 900, marginBottom: 6 }}>
-          🛰️ 軌道シミュレーション：スイングバイ加速
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 6 }}>
+          <span style={{ color: '#7dd3fc', fontSize: 17, fontWeight: 900 }}>
+            🛰️ スイングバイ軌道
+          </span>
+          <span style={{ color: '#fde047', fontSize: 15, fontWeight: 900 }}>
+            {phaseLabel}
+          </span>
         </div>
-        <svg width="370" height="175" viewBox="0 0 370 175">
-          {/* Orbits */}
-          <circle cx="55" cy="120" r="34" fill="none" stroke="rgba(148,163,184,0.3)" strokeDasharray="4 4" />
-          <circle cx="55" cy="120" r="68" fill="none" stroke="rgba(251,191,36,0.35)" strokeDasharray="4 4" />
-          <circle cx="55" cy="120" r="108" fill="none" stroke="rgba(56,189,248,0.35)" strokeDasharray="4 4" />
-          {/* Sun, Jupiter, Saturn */}
-          <circle cx="55" cy="120" r="12" fill="#fbbf24" />
-          <circle cx="122" cy="108" r="9" fill="#f97316" />
-          <text x="122" y="132" textAnchor="middle" fill="#fdba74" fontSize="12" fontWeight="800">木星</text>
-          <circle cx="163" cy="86" r="8" fill="#eab308" />
-          <text x="163" y="110" textAnchor="middle" fill="#fde047" fontSize="12" fontWeight="800">土星</text>
-          {/* Trajectory path */}
-          <path d="M 70 155 Q 145 95 350 40" fill="none" stroke="#22d3ee" strokeWidth="2.5" strokeDasharray="6 4" />
+        <svg width="380" height="175" viewBox="0 0 380 175">
+          {/* Orbits centered on Sun (42, 118) */}
+          <circle cx="42" cy="118" r="32" fill="none" stroke="rgba(148,163,184,0.28)" strokeDasharray="4 4" />
+          <circle cx="42" cy="118" r="98" fill="none" stroke="rgba(249,115,22,0.3)" strokeDasharray="4 4" />
+          <circle cx="42" cy="118" r="188" fill="none" stroke="rgba(234,179,8,0.28)" strokeDasharray="4 4" />
+          {/* Sun */}
+          <circle cx="42" cy="118" r="11" fill="#fbbf24" />
+          <text x="42" y="142" textAnchor="middle" fill="#fde68a" fontSize="11" fontWeight="800">太陽</text>
+          {/* Jupiter + gravity ring */}
+          <circle cx="136" cy="108" r="24" fill="none" stroke="#f97316" strokeWidth="1.5" strokeDasharray="3 3" opacity={jupGlow} />
+          <circle cx="136" cy="108" r="11" fill="#f97316" />
+          <text x="136" y="92" textAnchor="middle" fill="#fdba74" fontSize="12" fontWeight="900">木星</text>
+          {/* Saturn + ring + gravity ring */}
+          <circle cx="224" cy="76" r="22" fill="none" stroke="#eab308" strokeWidth="1.5" strokeDasharray="3 3" opacity={satGlow} />
+          <ellipse cx="224" cy="76" rx="16" ry="5" fill="none" stroke="#fde047" strokeWidth="2" transform="rotate(-18 224 76)" />
+          <circle cx="224" cy="76" r="8" fill="#eab308" />
+          <text x="224" y="102" textAnchor="middle" fill="#fde047" fontSize="12" fontWeight="900">土星</text>
+          {/* Exact 3-segment gravity-assist trajectory */}
+          <path
+            d="M 68 136 Q 115 152 156 120 Q 178 52 238 56 Q 292 48 355 22"
+            fill="none"
+            stroke="#22d3ee"
+            strokeWidth="2.5"
+            strokeDasharray="6 4"
+          />
           {/* Animated Voyager probe */}
-          <circle cx={vx} cy={vy} r="7" fill="#38bdf8" />
-          <circle cx={vx} cy={vy} r="13" fill="none" stroke="#67e8f9" strokeWidth="1.5" opacity="0.8" />
-          <text x={vx} y={vy - 15} textAnchor="middle" fill="#ffffff" fontSize="13" fontWeight="900">
+          <circle cx={vx} cy={vy} r="6.5" fill="#38bdf8" />
+          <circle cx={vx} cy={vy} r="12" fill="none" stroke="#67e8f9" strokeWidth="1.8" opacity="0.85" />
+          <text x={vx} y={vy - 15} textAnchor="middle" fill="#ffffff" fontSize="12" fontWeight="900">
             Voyager 1
           </text>
         </svg>
