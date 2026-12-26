@@ -1,0 +1,75 @@
+{
+  "video_meta": {
+    "id": "sc_auto_tax_weight_2026",
+    "title": "自動車税のルールが大きく変わる？新方式のポイント #車 #自動車税 #Meritor",
+    "description": "2026年12月18日に決定した令和9年度税制改正大綱から、自動車税の新しい課税方式のポイントを事実ベースで解説します。\n\n出典：Car Watch / 日本自動車販売協会連合会\nhttps://car.watch.impress.co.jp/docs/news/2166489.html\nhttps://www.jada.or.jp/files/libs/7990/202612181655392128.pdf",
+    "tags": [
+      "車",
+      "自動車税",
+      "税制改正",
+      "EV",
+      "電動車",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "⚠️ 意外な事実",
+      "narration": "車の税金が、排気量ではなくなります。2026年12月にまとまった令和9年度税制改正大綱で、自動車税のルールが見直されました。",
+      "telop": "車の税金が、\n排気量ではなくなります。",
+      "highlight": "排気量ではなくなります",
+      "visual_type": "hook_ice",
+      "image": "images/photo_winter_icy_road.jpg",
+      "title_card": {
+        "eyebrow": "⚠️ 意外な事実",
+        "line1": "車の税金が、",
+        "line2": "排気量ではなくなります。",
+        "accent": "理由は3秒後…"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "📋 今回の変更点",
+      "narration": "今回決まったのは、電気自動車などの電動車について、自動車税の課税方式を「車両重量に応じた課税方式」に変えることです。",
+      "telop": "電動車の自動車税が\n「車両重量」に応じた課税へ",
+      "highlight": "車両重量",
+      "visual_type": "stat_bar",
+      "image": "images/photo_winter_icy_road.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "🔮 エンジン車は？",
+      "narration": "気になるのはガソリン車など電動車以外の車ですよね。こちらも重量に応じた課税方式を導入する方向で検討し、令和12年度の税制改正で結論を出す方針が示されています。",
+      "telop": "電動車以外の登録車も\n重量課税の方向で検討中\n結論は令和12年度改正へ",
+      "highlight": "令和12年度改正",
+      "visual_type": "cause_diagram",
+      "image": "images/photo_winter_icy_road.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "✅ 今後のチェック",
+      "narration": "次の買い替え時期には、排気量だけでなく車体の重さも税金の目安になってきます。次に買うなら、軽いコンパクトカーとSUVのどちらが気になりますか？",
+      "telop": "買い替え時は「重さ」も要確認\nあなたは次の車、どっち派？",
+      "highlight": "重さ",
+      "visual_type": "checklist",
+      "image": "images/photo_winter_icy_road.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.12,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  }
+}

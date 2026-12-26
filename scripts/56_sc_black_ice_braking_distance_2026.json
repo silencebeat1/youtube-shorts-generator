@@ -1,0 +1,75 @@
+{
+  "video_meta": {
+    "id": "sc_black_ice_braking_distance_2026",
+    "title": "ただの濡れた道と思ったら大危険。冬の夜の止まりにくさ #車 #冬 #Meritor",
+    "description": "JAFのユーザーテストをもとに、見た目が雨上がりの道路にそっくりな「ブラックアイスバーン」の制動距離を解説します。\n\n出典：JAF ユーザーテスト\nhttps://jaf.or.jp/common/safety-drive/car-learning/user-test/snow/black-ice-burn\nhttps://www.shinsei-hanno.co.jp/blog/2026/12/22/black-ice-road-freeze-morning-after-snow-2026-hanno/",
+    "tags": [
+      "車",
+      "冬",
+      "ブラックアイスバーン",
+      "JAF",
+      "安全運転",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "⚠️ 意外な事実",
+      "narration": "見た目は同じ道でも、制動距離が6倍超。冬の夜、黒く濡れて見えるアスファルトに油断すると大変なことになります。",
+      "telop": "見た目は同じ道でも、\n制動距離が6倍超。",
+      "highlight": "6倍超",
+      "visual_type": "hook_ice",
+      "image": "images/photo_winter_icy_road.jpg",
+      "title_card": {
+        "eyebrow": "⚠️ 意外な事実",
+        "line1": "見た目は同じ道でも、",
+        "line2": "制動距離が6倍超。",
+        "accent": "理由は3秒後…"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "📊 JAF実験データ",
+      "narration": "JAFのテストで時速40kmから急ブレーキを踏むと、雨で濡れた路面は11.0mで停止。しかし同じ黒色に見える凍結路「ブラックアイスバーン」は、なんと69.5mも進みました。",
+      "telop": "時速40kmの急ブレーキ\n濡れた路面：11.0m\nブラックアイスバーン：69.5m",
+      "highlight": "69.5m",
+      "visual_type": "stat_bar",
+      "image": "images/photo_winter_icy_road.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "❄️ 差は58.5m",
+      "narration": "その差は58.5m、実に約6.3倍です。圧雪路の20.2mと比べても3倍以上止まりにくく、雪が溶けた翌朝や橋の上・トンネル出入口は特に注意が必要です。",
+      "telop": "濡れた路面との差は58.5m\n圧雪路（20.2m）の3倍以上\n橋の上・トンネル出口は要注意",
+      "highlight": "橋の上",
+      "visual_type": "cause_diagram",
+      "image": "images/photo_winter_icy_road.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "✅ 冬の走り方",
+      "narration": "冬の路面は「見た目で判断しない」のが鉄則です。急ブレーキや急ハンドルを避け、車間距離をたっぷり取って走りましょう。あなたの地域はもう朝晩の凍結が始まっていますか？",
+      "telop": "鉄則：見た目で判断しない\n急操作を避け車間距離を確保",
+      "highlight": "見た目で判断しない",
+      "visual_type": "checklist",
+      "image": "images/photo_winter_icy_road.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.12,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  }
+}

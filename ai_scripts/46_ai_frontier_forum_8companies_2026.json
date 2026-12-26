@@ -1,0 +1,77 @@
+{
+  "video_meta": {
+    "id": "ai_frontier_forum_8companies_2026",
+    "title": "ライバル8社が手を組んだ？12月25日に動いたAI安全ルール #AI #最新ニュース #Shorts",
+    "description": "2026年12月25日に報じられた、NVIDIAとSpaceX AI部門の「Frontier Model Forum」加盟と、主要8社によるAI安全ルール作りの動きを解説します。\n\n出典：The Next Web\nhttps://thenextweb.com/news/frontier-model-forum-nvidia-spacex-ai-safety-rules",
+    "tags": [
+      "AI",
+      "最新ニュース",
+      "NVIDIA",
+      "SpaceX",
+      "OpenAI",
+      "Google",
+      "AI安全",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true,
+    "series_header": "1分AI速報ラボ"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🚀 最新AIニュース",
+      "narration": "AIの暴走を止めるルールが、動き出します。2026年12月25日、NVIDIAとSpaceXのAI部門が、大手AI企業の安全性団体「Frontier Model Forum」に加わったと報じられました。",
+      "telop": "AIの暴走を止める\nルールが、動き出します。",
+      "highlight": "ルールが、動き出します",
+      "visual_type": "hook_ai",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "title_card": {
+        "eyebrow": "🚀 社会のルールが変わる",
+        "line1": "AIの暴走を止める",
+        "line2": "ルールが、動き出します。",
+        "accent": "大手8社が合流"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "🤝 集まった8社",
+      "narration": "これでOpenAI、Anthropic、Google、Microsoft、Meta、Amazonと合わせ、主要8社がそろったことになります。普段は激しく競争するライバル同士が、安全対策では同じテーブルについた形です。",
+      "telop": "主要8社がついに勢ぞろい\nOpenAI / Google / Anthropic\nNVIDIA / SpaceX ほか",
+      "highlight": "主要8社",
+      "visual_type": "feature_list",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "📜 何を決めるのか",
+      "narration": "同じ8社は、9月にホワイトハウスが立ち上げた自主的なAI安全協定にも署名済み。今後は、これまで大枠だけだった協定の「具体的な中身」を、この団体が書いていく役割を担います。",
+      "telop": "ホワイトハウスの安全協定に署名\n「具体的なルール」を策定へ",
+      "highlight": "具体的なルール",
+      "visual_type": "compare_cards",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "💬 コメント質問",
+      "narration": "AIが仕事や暮らしに広がる中、私たちが安心して使える基準づくりがいよいよ本番です。あなたはAIにどんな安全ルールが一番必要だと思いますか？",
+      "telop": "安心して使える基準づくり\n一番必要なルールをコメント！",
+      "highlight": "一番必要なルール",
+      "visual_type": "cta_summary",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 14,
+    "speaker_name": "冥鳴ひまり",
+    "style_name": "ノーマル",
+    "speedScale": 1.12,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  }
+}

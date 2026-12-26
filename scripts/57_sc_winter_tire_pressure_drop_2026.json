@@ -1,0 +1,76 @@
+{
+  "video_meta": {
+    "id": "sc_winter_tire_pressure_drop_2026",
+    "title": "冬にタイヤの空気圧がいつの間にか下がる理由 #車 #冬 #Meritor",
+    "description": "パンクしていないのに、冬になるとタイヤの空気圧が下がる現象とそのリスクを、JAFの情報をもとに解説します。\n\n出典：JAF Mate\nhttps://jafmate.jp/safety/sp_20260225.html\nhttps://jafmate.jp/safety/sp_20261123_1199987.html",
+    "tags": [
+      "車",
+      "冬",
+      "タイヤ",
+      "空気圧",
+      "メンテナンス",
+      "JAF",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "⚠️ 意外な事実",
+      "narration": "パンクしなくても、冬は空気が抜けます。夏にしっかり入れておいたタイヤでも、冬になると空気圧がいつの間にか下がってしまうんです。",
+      "telop": "パンクしなくても、\n冬は空気が抜けます。",
+      "highlight": "冬は空気が抜けます",
+      "visual_type": "hook_ice",
+      "image": "images/photo_winter_icy_road.jpg",
+      "title_card": {
+        "eyebrow": "⚠️ 意外な事実",
+        "line1": "パンクしなくても、",
+        "line2": "冬は空気が抜けます。",
+        "accent": "理由は3秒後…"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "📉 低下の目安",
+      "narration": "空気は冷えると収縮する性質があります。JAFによると、気温が10℃下がるだけで、タイヤの空気圧は約7〜10kPa低下すると言われています。",
+      "telop": "空気は冷えると収縮する\n気温10℃低下で\n約7〜10kPaダウン",
+      "highlight": "約7〜10kPa",
+      "visual_type": "stat_bar",
+      "image": "images/photo_winter_icy_road.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "⚠️ 放置のリスク",
+      "narration": "夏が30℃、冬が0℃なら気温差は30℃。自然減少も重なると、空気圧がかなり下がってしまいます。低いまま走ると、燃費の悪化やタイヤの偏摩耗につながりやすくなります。",
+      "telop": "夏→冬で気温差が大きい\n空気圧不足は燃費悪化＆\nタイヤの偏摩耗の原因に",
+      "highlight": "偏摩耗",
+      "visual_type": "cause_diagram",
+      "image": "images/photo_winter_icy_road.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "✅ 冬前の対策",
+      "narration": "帰省や寒冷地へ出かける前は、車両指定の空気圧に合わせるのが鉄則です。あなたは最近、タイヤの空気圧をチェックしましたか？",
+      "telop": "遠出前に「車両指定空気圧」へ\n最後に点検したのはいつ？",
+      "highlight": "車両指定空気圧",
+      "visual_type": "checklist",
+      "image": "images/photo_winter_icy_road.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "style_name": "ノーマル",
+    "speedScale": 1.12,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "video_meta": {
+    "id": "ai_openai_finance_safety_dec23_2026",
+    "title": "決算分析が一瞬に？12月23日に進んだAIの新機能 #AI #最新ニュース #Shorts",
+    "description": "2026年12月23日に話題となったOpenAIの金融向け機能強化と、フロンティアモデルの安全性に関する初公開の取り組みをわかりやすく整理します。\n\n出典：Tech Noisy（2026年12月23日AIニュースまとめ）\nhttps://tech-noisy.com/2026/12/24/ai-daily-news-2026-12-23/",
+    "tags": [
+      "AI",
+      "最新ニュース",
+      "OpenAI",
+      "ChatGPT",
+      "金融AI",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true,
+    "series_header": "1分AI速報ラボ"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🚀 最新AIニュース",
+      "narration": "決算説明会の聞き直しが、一瞬で終わります。2026年12月23日、OpenAIが銀行や運用会社向けChatGPT専用版の機能強化を発表しました。",
+      "telop": "決算説明会の聞き直しが、\n一瞬で終わります。",
+      "highlight": "一瞬で終わります",
+      "visual_type": "hook_ai",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "title_card": {
+        "eyebrow": "🚀 生活が変わるAI",
+        "line1": "決算説明会の聞き直しが、",
+        "line2": "一瞬で終わります。",
+        "accent": "新機能が話題"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "📊 何ができる？",
+      "narration": "「ROEが高くて財務健全な製造業を教えて」と話しかけるだけで、企業一覧を絞り込み。さらに決算説明会の音声から、気になった発言へワンクリックで飛べるようになりました。",
+      "telop": "話すだけで企業一覧を絞り込み\n音声の該当箇所へワンクリック",
+      "highlight": "ワンクリック",
+      "visual_type": "feature_list",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "🛡 安全面も前進",
+      "narration": "同じ日には、大型モデルの学習前にリスクや監視体制を書面で提出・承認必須にする「セーフティケース」も初公開。作りながら考える開発から、計画して作る開発への転換を示しています。",
+      "telop": "学習前に承認必須のルール\n「セーフティケース」を初公開",
+      "highlight": "セーフティケース",
+      "visual_type": "compare_cards",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "💬 コメント質問",
+      "narration": "企業分析や長い会議の音声確認が、どんどん自動化されていきますね。あなたがAIに一瞬で探してほしい音声・動画は何ですか？",
+      "telop": "長い音声の聞き直しが不要に？\nAIで時短したい作業をコメント！",
+      "highlight": "AIで時短したい作業",
+      "visual_type": "cta_summary",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 14,
+    "speaker_name": "冥鳴ひまり",
+    "style_name": "ノーマル",
+    "speedScale": 1.12,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "video_meta": {
+    "id": "ai_chatgpt_sound_generation_2026",
+    "title": "動画やゲームの効果音探しが不要に？12月24日発表の新機能 #AI #最新ニュース #Shorts",
+    "description": "2026年12月24日に発表されたChatGPT・Codexの音生成モデル追加について、できることと注意点を1分でわかりやすく整理します。\n\n出典：note（2026年12月25日 注目AIニュース）\nhttps://note.com/eshimi/n/n85acf90ae94a",
+    "tags": [
+      "AI",
+      "最新ニュース",
+      "OpenAI",
+      "ChatGPT",
+      "効果音",
+      "BGM",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true,
+    "series_header": "1分AI速報ラボ"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🚀 最新AIニュース",
+      "narration": "効果音もBGMも、文字だけで作れます。2026年12月24日、OpenAIがChatGPTとCodexに「音を生成する専用モデル」を追加しました。",
+      "telop": "効果音もBGMも、\n文字だけで作れます。",
+      "highlight": "文字だけで作れます",
+      "visual_type": "hook_ai",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "title_card": {
+        "eyebrow": "🚀 生活が変わるAI",
+        "line1": "効果音もBGMも、",
+        "line2": "文字だけで作れます。",
+        "accent": "新機能が順次提供"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "🎧 何が作れる？",
+      "narration": "「観客の歓声とエンジン音が近づく音」と伝えるだけで、効果音や環境音、インスト音楽、さらにセリフまでステレオで重ねて生成。後から「歓声を小さくして」と調整もできます。",
+      "telop": "効果音・環境音・BGM・セリフ\nステレオで重ねて生成＆微調整",
+      "highlight": "微調整",
+      "visual_type": "feature_list",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "⚠️ 条件と注意点",
+      "narration": "対象はWebとデスクトップの有料プランで順次提供されます。ただし、歌や歌詞、特定アーティスト風の曲、本人の声をまねる声のクローン、既存録音の編集は対象外です。",
+      "telop": "全有料プランで順次提供\n※歌詞・声クローン等は対象外",
+      "highlight": "声クローン等は対象外",
+      "visual_type": "compare_cards",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "💬 コメント質問",
+      "narration": "動画づくりやゲーム制作で、素材サイトを探す手間が一気に減りそうですね。あなたがAIで作ってみたい音や効果音は何ですか？",
+      "telop": "素材探しの手間が激減？\n作ってみたい音をコメント！",
+      "highlight": "作ってみたい音",
+      "visual_type": "cta_summary",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 14,
+    "speaker_name": "冥鳴ひまり",
+    "style_name": "ノーマル",
+    "speedScale": 1.12,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.16
+  }
+}

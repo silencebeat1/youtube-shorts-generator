@@ -1,0 +1,76 @@
+{
+  "video_meta": {
+    "id": "space_mars_odyssey_final_2026",
+    "title": "マーズ・オデッセイ最後の画像。25年ミッション終了後の行方 #宇宙 #火星 #NASA",
+    "description": "NASAの火星周回探査機「2001マーズ・オデッセイ」が25年間の運用を終え、最後の画像を公開しました。火星史上最長ミッションの記録とその後を解説します。\n\n出典：NASA / CBS News\nhttps://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/\nhttps://www.cbsnews.com/news/odyssey-mars-final-images-mission-gale-crater-mount-sharp/",
+    "tags": [
+      "宇宙",
+      "火星",
+      "NASA",
+      "探査機",
+      "マーズオデッセイ",
+      "科学",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true,
+    "series_header": "宇宙・科学ラボ"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🔴 火星探査ニュース",
+      "narration": "火星で25年働いた探査機は、どうなる？2026年12月22日、NASAは探査機「マーズ・オデッセイ」が最後に撮影した火星の画像を公開しました。",
+      "telop": "火星で25年働いた\n探査機は、どうなる？",
+      "highlight": "火星で25年",
+      "visual_type": "hook_space",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "title_card": {
+        "eyebrow": "🔴 25年の歴史",
+        "line1": "火星で25年働いた",
+        "line2": "探査機は、どうなる？",
+        "accent": "最後の画像が公開"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "📸 最後の3枚",
+      "narration": "公開された3枚の画像には、火星のクレーターだらけの地形や、ゲール・クレーターの縁、中央にそびえるシャープ山がしっかり写っていました。",
+      "telop": "最後に送られた3枚の画像\nゲール・クレーターとシャープ山",
+      "highlight": "最後の3枚",
+      "visual_type": "orbit_diagram",
+      "image": "images/space/bg_space_night_sky.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "⛽ 終了の理由",
+      "narration": "25年という期間は、火星で行われた史上最長のミッションです。11月6日にセーフモードに入り、12月6日には燃料タンクがほぼ空になったため、翌日に終了コマンドが送られました。",
+      "telop": "火星史上最長の「25年間」\n燃料枯渇で12月に運用終了",
+      "highlight": "史上最長",
+      "visual_type": "size_compare",
+      "image": "images/space/bg_space_night_sky.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "🛰 その後の行方",
+      "narration": "任務を終えた探査機は、地球に回収されるわけではなく、そのまま火星の軌道を静かに回り続けます。火星の周りには、今も7機の探査機が残り、うち6機が稼働中です。",
+      "telop": "回収せず火星の軌道を周回へ\n今も稼働中の探査機は6機",
+      "highlight": "軌道を周回",
+      "visual_type": "sky_guide",
+      "image": "images/space/bg_space_night_sky.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.05,
+    "pitchScale": 0.0,
+    "intonationScale": 1.06,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.22
+  }
+}

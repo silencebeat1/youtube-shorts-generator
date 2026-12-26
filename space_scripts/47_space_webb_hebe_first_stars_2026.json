@@ -1,0 +1,76 @@
+{
+  "video_meta": {
+    "id": "space_webb_hebe_first_stars_2026",
+    "title": "ウェッブ望遠鏡が見つけた「Hebe」。ビッグバン4.4億年後の星 #宇宙 #科学 #NASA",
+    "description": "NASAのジェイムズ・ウェッブ宇宙望遠鏡が、ビッグバンから4億4000万年後に存在した「Hebe」を観測。宇宙で最初に生まれた星の手がかりを事実ベースで解説します。\n\n出典：NASA Science\nhttps://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+    "tags": [
+      "宇宙",
+      "科学",
+      "ジェイムズウェッブ",
+      "NASA",
+      "ビッグバン",
+      "天文学",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true,
+    "series_header": "宇宙・科学ラボ"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🔭 最新宇宙観測",
+      "narration": "宇宙最初の星は、いつ生まれたのか？NASAのジェイムズ・ウェッブ宇宙望遠鏡が、その手がかりをまた1つ積み上げました。",
+      "telop": "宇宙最初の星は、\nいつ生まれたのか？",
+      "highlight": "宇宙最初の星",
+      "visual_type": "hook_space",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "title_card": {
+        "eyebrow": "🔭 NASAの最新観測",
+        "line1": "宇宙最初の星は、",
+        "line2": "いつ生まれたのか？",
+        "accent": "4.4億年後の天体"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "✨ 観測された天体",
+      "narration": "注目されたのは「Hebe（ヘベ）」と呼ばれる天体です。なんとビッグバンからわずか4億4000万年後の時代に存在していたことが示されました。",
+      "telop": "天体の名前は「Hebe」\nビッグバンから4億4000万年後",
+      "highlight": "4億4000万年後",
+      "visual_type": "orbit_diagram",
+      "image": "images/space/bg_space_night_sky.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "🌌 見つかった場所",
+      "narration": "Hebeが見つかったのは、遠く離れた巨大銀河「GN-z11」のハローと呼ばれる領域。宇宙誕生から間もない時期に形成された、最も初期の星々の詳細を捉える手がかりになっています。",
+      "telop": "巨大銀河「GN-z11」のハロー\n初期の星々の手がかりを捉える",
+      "highlight": "GN-z11",
+      "visual_type": "size_compare",
+      "image": "images/space/bg_space_night_sky.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "🕰 130億年超の光",
+      "narration": "今の宇宙の年齢と比べると、ほんの赤ちゃんのころに放たれた光です。ウェッブ望遠鏡の目が、宇宙の夜明けに少しずつ近づいています。",
+      "telop": "宇宙の「夜明け」の時代\n遠方観測が歴史を塗り替える",
+      "highlight": "宇宙の「夜明け」",
+      "visual_type": "sky_guide",
+      "image": "images/space/bg_space_night_sky.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.05,
+    "pitchScale": 0.0,
+    "intonationScale": 1.06,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.22
+  }
+}

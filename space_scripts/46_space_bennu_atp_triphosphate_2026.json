@@ -1,0 +1,76 @@
+{
+  "video_meta": {
+    "id": "space_bennu_atp_triphosphate_2026",
+    "title": "ベンヌの砂から「生命のエネルギーの部品」が揃った意味 #宇宙 #科学 #NASA",
+    "description": "NASAの探査機OSIRIS-RExが持ち帰った小惑星ベンヌのサンプルから「三リン酸」が初検出されました。ATPの部品が揃ったことの意味を、事実ベースで解説します。\n\n出典：NASA / MapMyTimes\nhttps://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/\nhttps://mapmytimes.com/articles/bennu-asteroid-sample-atp-triphosphate-phosphorus-11-december-2026",
+    "tags": [
+      "宇宙",
+      "科学",
+      "小惑星ベンヌ",
+      "NASA",
+      "JAXA",
+      "生命の起源",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true,
+    "series_header": "宇宙・科学ラボ"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "☄️ 小惑星サンプル",
+      "narration": "小惑星ベンヌに、生命の部品はそろった？NASAの探査機が持ち帰った砂から、生命にとって非常に重要なリン化合物が見つかりました。",
+      "telop": "小惑星ベンヌに、\n生命の部品はそろった？",
+      "highlight": "生命の部品",
+      "visual_type": "hook_space",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "title_card": {
+        "eyebrow": "☄️ 最新の分析結果",
+        "line1": "小惑星ベンヌに、",
+        "line2": "生命の部品はそろった？",
+        "accent": "NASAの発表は…"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "🔬 今回見つかったもの",
+      "narration": "2026年12月の論文で、地球外のサンプルから初めて「三リン酸」を検出。これですでに確認済みのアデニン・リボースと合わせ、エネルギー分子ATPの部品がすべてそろいました。",
+      "telop": "地球外サンプルで初の「三リン酸」\nATPの3つの部品が勢ぞろい",
+      "highlight": "三リン酸",
+      "visual_type": "orbit_diagram",
+      "image": "images/space/bg_space_night_sky.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "⚖️ 冷静に見る事実",
+      "narration": "ただしNASAは、完成したATPそのものは見つかっておらず、ベンヌに生命が存在した証拠ではないと強調しています。これまでの分析でも、地球のタンパク質を作るアミノ酸20種のうち14種やDNAの塩基5種は確認されています。",
+      "telop": "※ATP自体は未検出\n生命の証拠ではないが\nアミノ酸14種・塩基5種も検出",
+      "highlight": "ATP自体は未検出",
+      "visual_type": "size_compare",
+      "image": "images/space/bg_space_night_sky.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "🌌 宇宙への視点",
+      "narration": "重要なのは、生命の原材料が宇宙で自然に作られ、初期の太陽系に広く存在した可能性が示されたことです。宇宙のほかの星でも、同じ化学反応が起きていたのかもしれません。",
+      "telop": "生命の材料は宇宙で自然生成\n地球以外の星でも可能性あり？",
+      "highlight": "宇宙で自然生成",
+      "visual_type": "sky_guide",
+      "image": "images/space/bg_space_night_sky.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "style_name": "ノーマル",
+    "speedScale": 1.05,
+    "pitchScale": 0.0,
+    "intonationScale": 1.06,
+    "prePhonemeLength": 0.05,
+    "postPhonemeLength": 0.1,
+    "padding_sec": 0.22
+  }
+}
