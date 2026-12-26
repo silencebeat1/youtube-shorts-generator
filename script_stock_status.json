@@ -1,13 +1,43 @@
 {
-  "checked_at": "2026-12-25 14:33 JST",
+  "checked_at": "2026-12-26 14:30 JST",
   "has_low_stock": true,
-  "low_count": 4,
+  "low_count": 5,
   "channels": [
     {
       "dir": "scripts",
       "label": "Meritor（クルマ系ショート）",
-      "total": 58,
-      "published": 59,
+      "total": 60,
+      "published": 60,
+      "remaining": 1,
+      "threshold": 4,
+      "target_restock": 6,
+      "days_left": 0.5,
+      "is_low": true,
+      "next_script": "54_car_studless_platform_warning.json",
+      "remaining_files": [
+        "54_car_studless_platform_warning.json"
+      ]
+    },
+    {
+      "dir": "long_scripts",
+      "label": "Meritor（クルマ系ロング 16:9）",
+      "total": 11,
+      "published": 10,
+      "remaining": 1,
+      "threshold": 1,
+      "target_restock": 2,
+      "days_left": 2.3,
+      "is_low": true,
+      "next_script": "11_auto_tax_13year_reform_guide_11min.json",
+      "remaining_files": [
+        "11_auto_tax_13year_reform_guide_11min.json"
+      ]
+    },
+    {
+      "dir": "ai_scripts",
+      "label": "1分AI速報ラボ（ショート）",
+      "total": 44,
+      "published": 44,
       "remaining": 0,
       "threshold": 4,
       "target_restock": 6,
@@ -17,50 +47,17 @@
       "remaining_files": []
     },
     {
-      "dir": "long_scripts",
-      "label": "Meritor（クルマ系ロング 16:9）",
-      "total": 11,
-      "published": 9,
-      "remaining": 2,
-      "threshold": 1,
-      "target_restock": 2,
-      "days_left": 4.7,
-      "is_low": false,
-      "next_script": "10_winter_visibility_and_wiper_complete_11min.json",
-      "remaining_files": [
-        "10_winter_visibility_and_wiper_complete_11min.json",
-        "11_auto_tax_13year_reform_guide_11min.json"
-      ]
-    },
-    {
-      "dir": "ai_scripts",
-      "label": "1分AI速報ラボ（ショート）",
-      "total": 44,
-      "published": 43,
-      "remaining": 1,
-      "threshold": 4,
-      "target_restock": 6,
-      "days_left": 0.5,
-      "is_low": true,
-      "next_script": "43_ai_claude_56_visual_3d_2026.json",
-      "remaining_files": [
-        "43_ai_claude_56_visual_3d_2026.json"
-      ]
-    },
-    {
       "dir": "space_scripts",
       "label": "宇宙・科学ラボ（ショート）",
       "total": 46,
-      "published": 45,
-      "remaining": 1,
+      "published": 46,
+      "remaining": 0,
       "threshold": 4,
       "target_restock": 6,
-      "days_left": 0.5,
+      "days_left": 0.0,
       "is_low": true,
-      "next_script": "43_space_supermoon_dec2026.json",
-      "remaining_files": [
-        "43_space_supermoon_dec2026.json"
-      ]
+      "next_script": null,
+      "remaining_files": []
     },
     {
       "dir": "space_long_scripts",
@@ -80,24 +77,25 @@
     {
       "dir": "mystery_scripts",
       "label": "1分ミステリー探偵局（ショート）",
-      "total": 45,
-      "published": 36,
-      "remaining": 9,
+      "total": 50,
+      "published": 38,
+      "remaining": 12,
       "threshold": 4,
       "target_restock": 5,
-      "days_left": 9.0,
+      "days_left": 12.0,
       "is_low": false,
-      "next_script": "36_midnight_train_receipt_lie.json",
+      "next_script": "42_nazotore_kanji_hi_x3.json",
       "remaining_files": [
-        "36_midnight_train_receipt_lie.json",
-        "37_blackout_apt_fridge_clue.json",
-        "38_library_night_bookmark_trick.json",
-        "39_mystery_elevator_puddle_2026.json",
-        "41_nazotore_kanji_hi_plus1.json",
         "42_nazotore_kanji_hi_x3.json",
         "43_nazotore_number_lookandsay.json",
         "44_nazotore_clock_hands.json",
-        "45_nazotore_three_boxes.json"
+        "45_nazotore_three_boxes.json",
+        "46_aha_quiz_park_bench_02.json",
+        "47_nazotore_kanji_kuchi_x3.json",
+        "48_nazotore_matchstick_6_to_9.json",
+        "49_nazotore_kanji_ki_plus1.json",
+        "50_nazotore_month_31days.json",
+        "97_blackout_apt_fridge_clue.json"
       ]
     }
   ]
