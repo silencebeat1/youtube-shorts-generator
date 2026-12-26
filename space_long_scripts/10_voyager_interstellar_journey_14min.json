@@ -41,7 +41,6 @@
       "highlight": "地球から約250億km・往復約46時間",
       "visual_type": "hook_ice",
       "image": "images/space/sp10_gliese445_future_16x9.jpg",
-      "video": "videos/flow_spl01_voyager.mp4",
       "title_card": {
         "eyebrow": "🛸 NASA深宇宙探査ドキュメント",
         "line1": "ボイジャー1号は今どこに？",
@@ -251,7 +250,6 @@
       "highlight": "約4万年後にグリーゼ445へ接近・銀河の旅へ",
       "visual_type": "outro_cta",
       "image": "images/space/sp10_gliese445_future_16x9.jpg",
-      "video": "videos/flow_spl01_starship.mp4",
       "points": [
         "約300年後：オールトの雲に突入（抜けるまで約3万年）",
         "約4万年後：きりん座の赤色矮星「グリーゼ445」から約1.6光年を通過",
