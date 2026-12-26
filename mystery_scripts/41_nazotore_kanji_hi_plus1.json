@@ -3,7 +3,7 @@
     "id": "my41_nazotore_kanji_hi_plus1",
     "series_header": "ミステリー探偵局 ナゾトレ",
     "title": "日に1画足すだけ。3つ言えたらすごい【ナゾトレ】 #脳トレ #漢字クイズ #ナゾトレ",
-    "description": "「日」に1画だけ足して別の漢字にしてみてください！\nあなたは制限時間内に3つ言えますか？\n固定コメントの予想もぜひ参加してくださいね。\n\n#ナゾトレ #漢字 #脳トレ #クイズ #ミステリー探偵局",
+    "description": "「日」に1画だけ足して別の漢字にしてみてください！\nシニアの方にもゆっくり楽しんでいただけるよう、考える時間をたっぷり取りました。\n固定コメントの予想もぜひ参加してくださいね。\n\n#ナゾトレ #漢字 #脳トレ #クイズ #ミステリー探偵局",
     "template": "nazotore",
     "viral_mode": true,
     "fps": 30,
@@ -13,12 +13,12 @@
   "voicevox_config": {
     "speaker_id": 13,
     "speaker_name": "青山龍星",
-    "speedScale": 1.08,
+    "speedScale": 0.90,
     "pitchScale": 0.0,
-    "intonationScale": 1.06,
+    "intonationScale": 1.0,
     "volumeScale": 1.0,
-    "padding_sec": 0.25,
-    "pauseLengthScale": 1.0
+    "padding_sec": 0.8,
+    "pauseLengthScale": 1.32
   },
   "scenes": [
     {
@@ -28,45 +28,61 @@
       "stage": "nz_question",
       "burst_text": "「日」＋ 1画 ＝ ？",
       "sub_text": "別の漢字にできますか？",
-      "telop": "「日」に1画足して、別の漢字にできますか？",
-      "highlight": "1画足して",
-      "narration": "「にち」にいっかく足して、別の漢字にできますか？",
-      "padding_sec": 0.2
+      "telop": "「日」という漢字に、1画だけ足して\n別の漢字にできますか？",
+      "highlight": "1画だけ足して",
+      "narration": "「にち」という漢字に、いっかくだけ足して、別の漢字にできますか？",
+      "padding_sec": 0.8
     },
     {
-      "id": "nz41_02_body",
-      "badge": "問題",
-      "visual_type": "conclusion",
-      "stage": "nz_question",
-      "burst_text": "3つ言えたらすごい！",
-      "points": [
-        "ヒント① 真ん中に足す",
-        "ヒント② 上に足す",
-        "ヒント③ 下に足す"
-      ],
-      "telop": "3つ言えたら、かなりの漢字力です。ヒントは真ん中・上・下！",
-      "highlight": "真ん中・上・下",
-      "narration": "みっつ言えたら、かなりの漢字力です。",
-      "padding_sec": 0.4
-    },
-    {
-      "id": "nz41_03_countdown",
+      "id": "nz41_02_think1",
       "badge": "シンキング",
       "visual_type": "conclusion",
       "stage": "nz_countdown",
-      "burst_text": "コメントで予想！",
+      "burst_text": "3つ言えたらすごい！",
       "points": [
         "① 真ん中 ＋ 1画",
         "② 上 ＋ 1画",
         "③ 下 ＋ 1画"
       ],
-      "telop": "ヒントは、真ん中・上・下。5秒でいくつ浮かびますか？",
-      "highlight": "5秒でいくつ",
-      "narration": "ヒントは、真ん中、上、下。",
-      "padding_sec": 2.4
+      "telop": "3つ言えたら、かなりの漢字力ですよ。\nまずはゆっくり考えてみてくださいね。",
+      "highlight": "ゆっくり考えてみて",
+      "narration": "みっつ言えたら、かなりの漢字力ですよ。まずはゆっくり、考えてみてくださいね。",
+      "padding_sec": 6.0
     },
     {
-      "id": "nz41_04_answer",
+      "id": "nz41_03_hint",
+      "badge": "ヒント",
+      "visual_type": "conclusion",
+      "stage": "nz_countdown",
+      "burst_text": "ヒント：真ん中・上・下！",
+      "points": [
+        "① 真ん中に線を足すと…？",
+        "② 上に突き抜けると…？",
+        "③ 下に突き抜けると…？"
+      ],
+      "telop": "ヒントを出しますね。\n足す場所は、真ん中・上・下の3箇所です。",
+      "highlight": "真ん中・上・下",
+      "narration": "ヒントを出しますね。足す場所は、真ん中、上、下の、みっつの場所です。どの漢字になるか、浮かんできましたか？",
+      "padding_sec": 5.5
+    },
+    {
+      "id": "nz41_04_countdown",
+      "badge": "まもなく正解",
+      "visual_type": "conclusion",
+      "stage": "nz_countdown",
+      "burst_text": "もうすぐ正解発表！",
+      "points": [
+        "① 真ん中 ＋ 1画",
+        "② 上 ＋ 1画",
+        "③ 下 ＋ 1画"
+      ],
+      "telop": "そろそろ答えが決まりましたか？\nコメントで予想してみてくださいね。",
+      "highlight": "答えが決まりましたか？",
+      "narration": "そろそろ答えが決まりましたか？それでは、正解を発表します。",
+      "padding_sec": 2.0
+    },
+    {
+      "id": "nz41_05_answer",
       "badge": "正解",
       "visual_type": "outro_cta",
       "stage": "nz_answer",
@@ -75,10 +91,10 @@
         "正解は「田」「由」「甲（こう）」",
         "ほかにも「申（しん）」「目」など"
       ],
-      "telop": "答えは「田」「由」「甲」、ほかにも「申」「目」など！あなたは何個言えましたか？",
+      "telop": "答えは「田」「由」「甲」、ほかにも「申」「目」など！\nあなたは何個言えましたか？",
       "highlight": "「田」「由」「甲」",
-      "narration": "答えは、真ん中に足して「た」、上に足して「ゆ」、下に足して「こう」。ほかにも「しん」「め」などがあります。あなたは何個言えましたか？",
-      "padding_sec": 0.55
+      "narration": "答えは、真ん中に足して「た」、上に足して「ゆ」、下に足して「こう」です。ほかにも「しん」や「め」などがありますよ。あなたは何個言えましたか？",
+      "padding_sec": 1.2
     }
   ]
 }

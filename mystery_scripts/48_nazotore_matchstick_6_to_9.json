@@ -13,12 +13,12 @@
   "voicevox_config": {
     "speaker_id": 13,
     "speaker_name": "青山龍星",
-    "speedScale": 1.08,
+    "speedScale": 0.9,
     "pitchScale": 0.0,
-    "intonationScale": 1.06,
+    "intonationScale": 1.0,
     "volumeScale": 1.0,
-    "padding_sec": 0.25,
-    "pauseLengthScale": 1.0
+    "padding_sec": 0.8,
+    "pauseLengthScale": 1.32
   },
   "scenes": [
     {
@@ -31,7 +31,7 @@
       "telop": "マッチ棒「6 ＋ 4 ＝ 4」。\n1本だけ動かして正しい式にできますか？",
       "highlight": "1本だけ動かして",
       "narration": "マッチ棒、ろくたすよんはよん。いっぽんだけ動かして、正しい式にできますか？",
-      "padding_sec": 0.2
+      "padding_sec": 0.9
     },
     {
       "id": "nz48_02_choices",
@@ -47,10 +47,10 @@
       "telop": "ヒントは、記号から1本動かすこと。\n①②③どれでしょう？",
       "highlight": "記号から1本動かす",
       "narration": "ヒントは、記号からいっぽん動かすことです。",
-      "padding_sec": 0.35
+      "padding_sec": 4.5
     },
     {
-      "id": "nz48_03_countdown",
+      "id": "nz48_03_countdown_p1",
       "badge": "シンキング",
       "visual_type": "conclusion",
       "stage": "nz_countdown",
@@ -62,7 +62,22 @@
       "telop": "「たす」を「ひく」に変えて、\nその1本をどこに置けばいいでしょう？",
       "highlight": "「たす」を「ひく」に",
       "narration": "「たす」を「ひく」に変えて、そのいっぽんをどこに置けばいいでしょう？",
-      "padding_sec": 2.4
+      "padding_sec": 7.5
+    },
+    {
+      "id": "nz48_03_countdown_p2",
+      "badge": "まもなく正解",
+      "visual_type": "conclusion",
+      "stage": "nz_countdown",
+      "burst_text": "もうすぐ正解発表！",
+      "points": [
+        "6 ＋ 4 ＝ 4",
+        "どこに置けば成り立つ？"
+      ],
+      "telop": "ゆっくり考えてみてくださいね。\nそれでは、まもなく正解を発表します。",
+      "highlight": "まもなく正解を発表",
+      "narration": "ゆっくり考えてみてくださいね。それでは、正解を発表します。",
+      "padding_sec": 3.5
     },
     {
       "id": "nz48_04_answer",
@@ -77,7 +92,7 @@
       "telop": "答えは「＋」の1本を「6」に移して「8 − 4 ＝ 4」！\nほかにも別解がありますか？コメントで教えてね。",
       "highlight": "8 − 4 ＝ 4",
       "narration": "答えは「たす」のたてぼうを「ろく」にうつして、「はちひくよんはよん」でした。別解に気づいた人はコメントで教えてくださいね。",
-      "padding_sec": 0.6
+      "padding_sec": 1.25
     }
   ]
 }

@@ -13,12 +13,12 @@
   "voicevox_config": {
     "speaker_id": 13,
     "speaker_name": "青山龍星",
-    "speedScale": 1.08,
+    "speedScale": 0.9,
     "pitchScale": 0.0,
-    "intonationScale": 1.06,
+    "intonationScale": 1.0,
     "volumeScale": 1.0,
-    "padding_sec": 0.25,
-    "pauseLengthScale": 1.0
+    "padding_sec": 0.8,
+    "pauseLengthScale": 1.32
   },
   "scenes": [
     {
@@ -31,7 +31,7 @@
       "telop": "1年の中で「28日」がある月は、\nいくつあるでしょう？",
       "highlight": "「28日」がある月",
       "narration": "いちねんの中で「28にち」がある月は、いくつあるでしょう？",
-      "padding_sec": 0.2
+      "padding_sec": 0.9
     },
     {
       "id": "nz50_02_choices",
@@ -47,10 +47,10 @@
       "telop": "① 1ヶ月、② 6ヶ月、③ 12ヶ月。\nどれが正解でしょう？",
       "highlight": "① 1ヶ月 ② 6ヶ月 ③ 12ヶ月",
       "narration": "いちばんいっかげつ、にばんろっかげつ、さんばんじゅうにかげつ。",
-      "padding_sec": 0.35
+      "padding_sec": 4.5
     },
     {
-      "id": "nz50_03_countdown",
+      "id": "nz50_03_countdown_p1",
       "badge": "シンキング",
       "visual_type": "conclusion",
       "stage": "nz_countdown",
@@ -63,7 +63,23 @@
       "telop": "「28日しかない月」ではありませんよ！\n①②③どれでしょう？",
       "highlight": "「28日しかない月」ではない",
       "narration": "「28にちしかない月」ではありませんよ。",
-      "padding_sec": 2.4
+      "padding_sec": 7.5
+    },
+    {
+      "id": "nz50_03_countdown_p2",
+      "badge": "まもなく正解",
+      "visual_type": "conclusion",
+      "stage": "nz_countdown",
+      "burst_text": "もうすぐ正解発表！",
+      "points": [
+        "① 1ヶ月",
+        "② 6ヶ月",
+        "③ 12ヶ月"
+      ],
+      "telop": "ゆっくり考えてみてくださいね。\nそれでは、まもなく正解を発表します。",
+      "highlight": "まもなく正解を発表",
+      "narration": "ゆっくり考えてみてくださいね。それでは、正解を発表します。",
+      "padding_sec": 3.5
     },
     {
       "id": "nz50_04_answer",
@@ -78,7 +94,7 @@
       "telop": "答えは③「12ヶ月」！どの月にも28日はあります。\n2月だけだと思った人、正直にコメントを！",
       "highlight": "③ 12ヶ月",
       "narration": "答えはさんばん、じゅうにかげつ。どの月にも28にちはあります。2月だけだと思った人、正直にコメントを。",
-      "padding_sec": 0.6
+      "padding_sec": 1.25
     }
   ]
 }

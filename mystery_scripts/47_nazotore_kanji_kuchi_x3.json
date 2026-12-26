@@ -13,12 +13,12 @@
   "voicevox_config": {
     "speaker_id": 13,
     "speaker_name": "青山龍星",
-    "speedScale": 1.08,
+    "speedScale": 0.9,
     "pitchScale": 0.0,
-    "intonationScale": 1.06,
+    "intonationScale": 1.0,
     "volumeScale": 1.0,
-    "padding_sec": 0.25,
-    "pauseLengthScale": 1.0
+    "padding_sec": 0.8,
+    "pauseLengthScale": 1.32
   },
   "scenes": [
     {
@@ -31,7 +31,7 @@
       "telop": "「口」を3つ集めると、\nどんな漢字になるでしょうか？",
       "highlight": "「口」を3つ集める",
       "narration": "「くち」をみっつ集めると、どんな漢字になるでしょうか？",
-      "padding_sec": 0.2
+      "padding_sec": 0.9
     },
     {
       "id": "nz47_02_choices",
@@ -47,10 +47,10 @@
       "telop": "①「品」、②「呂」、③「器」。\nどれが正解でしょう？",
       "highlight": "①「品」 ②「呂」 ③「器」",
       "narration": "いちばん「ひん」、にばん「ろ」、さんばん「うつわ」。",
-      "padding_sec": 0.35
+      "padding_sec": 4.5
     },
     {
-      "id": "nz47_03_countdown",
+      "id": "nz47_03_countdown_p1",
       "badge": "シンキング",
       "visual_type": "conclusion",
       "stage": "nz_countdown",
@@ -63,7 +63,23 @@
       "telop": "毎日使う身近な漢字です。\n①②③どれだと思いましたか？",
       "highlight": "毎日使う身近な漢字",
       "narration": "毎日使う身近な漢字です。",
-      "padding_sec": 2.6
+      "padding_sec": 7.5
+    },
+    {
+      "id": "nz47_03_countdown_p2",
+      "badge": "まもなく正解",
+      "visual_type": "conclusion",
+      "stage": "nz_countdown",
+      "burst_text": "もうすぐ正解発表！",
+      "points": [
+        "① 品",
+        "② 呂",
+        "③ 器"
+      ],
+      "telop": "ゆっくり考えてみてくださいね。\nそれでは、まもなく正解を発表します。",
+      "highlight": "まもなく正解を発表",
+      "narration": "ゆっくり考えてみてくださいね。それでは、正解を発表します。",
+      "padding_sec": 3.5
     },
     {
       "id": "nz47_04_answer",
@@ -78,7 +94,7 @@
       "telop": "答えは①「品」でした！\nでは「女」を3つ集めると何になるでしょう？",
       "highlight": "①「品」",
       "narration": "答えはいちばん「しな」の「ひん」でした。では、「おんな」をみっつ集めると何になるでしょう？",
-      "padding_sec": 0.6
+      "padding_sec": 1.25
     }
   ]
 }

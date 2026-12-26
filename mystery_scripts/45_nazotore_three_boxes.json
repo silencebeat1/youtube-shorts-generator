@@ -13,12 +13,12 @@
   "voicevox_config": {
     "speaker_id": 13,
     "speaker_name": "青山龍星",
-    "speedScale": 1.08,
+    "speedScale": 0.9,
     "pitchScale": 0.0,
-    "intonationScale": 1.06,
+    "intonationScale": 1.0,
     "volumeScale": 1.0,
-    "padding_sec": 0.25,
-    "pauseLengthScale": 1.0
+    "padding_sec": 0.8,
+    "pauseLengthScale": 1.32
   },
   "scenes": [
     {
@@ -31,7 +31,7 @@
       "telop": "宝物は1つの箱だけ。ヒントは1つだけ正しい。",
       "highlight": "ヒントは1つだけ正しい",
       "narration": "宝物はひとつの箱だけ。ヒントはひとつだけ正しい。",
-      "padding_sec": 0.2
+      "padding_sec": 0.9
     },
     {
       "id": "nz45_02_choices",
@@ -47,10 +47,10 @@
       "telop": "A「宝物はここ」B「宝物はAにない」C「宝物はここにない」。",
       "highlight": "正しいヒントは1つ",
       "narration": "エー「宝物はここ」、ビー「宝物はエーにない」、シー「宝物はここにない」。正しいヒントはひとつだけです。",
-      "padding_sec": 0.25
+      "padding_sec": 4.5
     },
     {
-      "id": "nz45_03_countdown",
+      "id": "nz45_03_countdown_p1",
       "badge": "シンキング",
       "visual_type": "conclusion",
       "stage": "nz_countdown",
@@ -63,7 +63,23 @@
       "telop": "① A、② B、③ C。どの箱に入っているでしょう？",
       "highlight": "① A ② B ③ C",
       "narration": "いちばんエー、にばんビー、さんばんシー。",
-      "padding_sec": 2.6
+      "padding_sec": 7.5
+    },
+    {
+      "id": "nz45_03_countdown_p2",
+      "badge": "まもなく正解",
+      "visual_type": "conclusion",
+      "stage": "nz_countdown",
+      "burst_text": "もうすぐ正解発表！",
+      "points": [
+        "① A",
+        "② B",
+        "③ C"
+      ],
+      "telop": "ゆっくり考えてみてくださいね。\nそれでは、まもなく正解を発表します。",
+      "highlight": "まもなく正解を発表",
+      "narration": "ゆっくり考えてみてくださいね。それでは、正解を発表します。",
+      "padding_sec": 3.5
     },
     {
       "id": "nz45_04_answer",
@@ -78,7 +94,7 @@
       "telop": "答えは③ C！Cにあれば、正しいのはBの「Aにない」だけです。30秒以内に分かりましたか？",
       "highlight": "③ C",
       "narration": "答えはさんばんシー。宝物がシーにあれば、正しいのはビーの「エーにない」だけで、エーとシーの言葉は外れます。30秒以内に分かりましたか？",
-      "padding_sec": 0.55
+      "padding_sec": 1.25
     }
   ]
 }
