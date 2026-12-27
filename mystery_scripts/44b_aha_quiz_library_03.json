@@ -1,0 +1,91 @@
+{
+  "video_meta": {
+    "id": "my44b_aha_quiz_library_03",
+    "series_header": "【脳トレ】アハ体験",
+    "title": "【1分脳トレ】夜の図書館、1箇所だけ少しずつ変わります！気づける？ #脳トレ #アハ体験 #クイズ",
+    "description": "見ているだけで脳が活性化する「1分アハ体験クイズ」第3弾！\n静かな夜の図書館の絵の中で、1箇所だけ少しずつ変化していきます。\n何秒で気づけたか、コメントで教えてくださいね！\n\n#脳トレ #アハ体験 #間違い探し #クイズ #ミステリー探偵局",
+    "template": "aha_quiz",
+    "viral_mode": true,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 0.9,
+    "pitchScale": 0.0,
+    "intonationScale": 1.05,
+    "volumeScale": 1.0,
+    "padding_sec": 2.3,
+    "pauseLengthScale": 1.32
+  },
+  "scenes": [
+    {
+      "id": "aha44b_01_hook",
+      "badge": "第1問",
+      "visual_type": "hook_ice",
+      "stage": "aha_morph",
+      "image": "images/mystery/bg_library_night.jpg",
+      "foreground_image": "images/mystery/bg_library_night_aha_after.jpg",
+      "burst_text": "どこが変わる？",
+      "telop": "この絵、1箇所だけ少しずつ変化しています。\n気づけますか？",
+      "highlight": "1箇所だけ少しずつ変化",
+      "narration": "この絵、1箇所だけ少しずつ変化しています。ゆっくり見て、気づけますか？",
+      "padding_sec": 1.2
+    },
+    {
+      "id": "aha44b_02_think1",
+      "badge": "観察中",
+      "visual_type": "conclusion",
+      "stage": "aha_morph",
+      "image": "images/mystery/bg_library_night.jpg",
+      "foreground_image": "images/mystery/bg_library_night_aha_after.jpg",
+      "burst_text": "目を離さずに注目！",
+      "telop": "静かな夜の図書館です。\n本棚や机の上まで、じっくり見てみてくださいね。",
+      "highlight": "本棚や机の上まで",
+      "narration": "静かな夜の図書館です。本棚や机の上まで、じっくり見てみてくださいね。",
+      "padding_sec": 9.5
+    },
+    {
+      "id": "aha44b_03_hint",
+      "badge": "ヒント",
+      "visual_type": "conclusion",
+      "stage": "aha_morph",
+      "image": "images/mystery/bg_library_night.jpg",
+      "foreground_image": "images/mystery/bg_library_night_aha_after.jpg",
+      "burst_text": "ヒント：机の上の色！",
+      "telop": "ヒントは、机の上に置かれたものです。\n少しずつ色が変わっていますよ。",
+      "highlight": "少しずつ色が変わって",
+      "narration": "ヒントは、机の上に置かれたものです。少しずつ色が変わっていますよ。",
+      "padding_sec": 8.5
+    },
+    {
+      "id": "aha44b_04_countdown",
+      "badge": "まもなく正解",
+      "visual_type": "conclusion",
+      "stage": "aha_morph",
+      "image": "images/mystery/bg_library_night.jpg",
+      "foreground_image": "images/mystery/bg_library_night_aha_after.jpg",
+      "burst_text": "もうわかりましたか？",
+      "telop": "3、2、1……\n変化したのは、どこだったでしょうか？",
+      "highlight": "どこだったでしょうか",
+      "narration": "3、2、1。変化したのは、どこだったでしょうか。",
+      "padding_sec": 1.8
+    },
+    {
+      "id": "aha44b_05_reveal",
+      "badge": "正解発表",
+      "visual_type": "outro_cta",
+      "stage": "aha_reveal",
+      "image": "images/mystery/bg_library_night.jpg",
+      "foreground_image": "images/mystery/bg_library_night_aha_after.jpg",
+      "burst_text": "ランプが赤色に変わった！",
+      "sub_text": "box:36,57,23,8",
+      "telop": "机の上のランプが、緑から赤色に変わっていました！\n何秒で気づけたか、コメントで教えてくださいね。",
+      "highlight": "緑から赤色に変わって",
+      "narration": "正解は、机の上のランプが緑から赤色に変わっていました。何秒で気づけたか、コメントで教えてくださいね。",
+      "padding_sec": 1.2
+    }
+  ]
+}

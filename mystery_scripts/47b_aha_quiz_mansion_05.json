@@ -1,0 +1,91 @@
+{
+  "video_meta": {
+    "id": "my47b_aha_quiz_mansion_05",
+    "series_header": "【脳トレ】アハ体験",
+    "title": "【1分脳トレ】雨の日の玄関、1箇所だけ少しずつ変わります！気づける？ #脳トレ #アハ体験 #クイズ",
+    "description": "見ているだけで脳が活性化する「1分アハ体験クイズ」第5弾！\n雨の日の静かな玄関の絵の中で、1箇所だけ少しずつ変化していきます。\n何秒で気づけたか、コメントで教えてくださいね！\n\n#脳トレ #アハ体験 #間違い探し #クイズ #ミステリー探偵局",
+    "template": "aha_quiz",
+    "viral_mode": true,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920
+  },
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 0.9,
+    "pitchScale": 0.0,
+    "intonationScale": 1.05,
+    "volumeScale": 1.0,
+    "padding_sec": 2.3,
+    "pauseLengthScale": 1.32
+  },
+  "scenes": [
+    {
+      "id": "aha47b_01_hook",
+      "badge": "第1問",
+      "visual_type": "hook_ice",
+      "stage": "aha_morph",
+      "image": "images/mystery/bg_mansion_entrance.jpg",
+      "foreground_image": "images/mystery/bg_mansion_entrance_aha_after.jpg",
+      "burst_text": "どこが変わる？",
+      "telop": "この絵、1箇所だけ少しずつ変化しています。\n気づけますか？",
+      "highlight": "1箇所だけ少しずつ変化",
+      "narration": "この絵、1箇所だけ少しずつ変化しています。ゆっくり見て、気づけますか？",
+      "padding_sec": 1.2
+    },
+    {
+      "id": "aha47b_02_think1",
+      "badge": "観察中",
+      "visual_type": "conclusion",
+      "stage": "aha_morph",
+      "image": "images/mystery/bg_mansion_entrance.jpg",
+      "foreground_image": "images/mystery/bg_mansion_entrance_aha_after.jpg",
+      "burst_text": "目を離さずに注目！",
+      "telop": "雨の日の玄関です。\n天井から床まで、ゆっくり見渡してみてくださいね。",
+      "highlight": "天井から床まで",
+      "narration": "雨の日の玄関です。天井から床まで、ゆっくり見渡してみてくださいね。",
+      "padding_sec": 9.5
+    },
+    {
+      "id": "aha47b_03_hint",
+      "badge": "ヒント",
+      "visual_type": "conclusion",
+      "stage": "aha_morph",
+      "image": "images/mystery/bg_mansion_entrance.jpg",
+      "foreground_image": "images/mystery/bg_mansion_entrance_aha_after.jpg",
+      "burst_text": "ヒント：天井のあたり！",
+      "telop": "ヒントは、天井から下がっているものです。\n光の色が少しずつ変わっていますよ。",
+      "highlight": "光の色が少しずつ変わって",
+      "narration": "ヒントは、天井から下がっているものです。光の色が少しずつ変わっていますよ。",
+      "padding_sec": 8.5
+    },
+    {
+      "id": "aha47b_04_countdown",
+      "badge": "まもなく正解",
+      "visual_type": "conclusion",
+      "stage": "aha_morph",
+      "image": "images/mystery/bg_mansion_entrance.jpg",
+      "foreground_image": "images/mystery/bg_mansion_entrance_aha_after.jpg",
+      "burst_text": "もうわかりましたか？",
+      "telop": "3、2、1……\n変化したのは、どこだったでしょうか？",
+      "highlight": "どこだったでしょうか",
+      "narration": "3、2、1。変化したのは、どこだったでしょうか。",
+      "padding_sec": 1.8
+    },
+    {
+      "id": "aha47b_05_reveal",
+      "badge": "正解発表",
+      "visual_type": "outro_cta",
+      "stage": "aha_reveal",
+      "image": "images/mystery/bg_mansion_entrance.jpg",
+      "foreground_image": "images/mystery/bg_mansion_entrance_aha_after.jpg",
+      "burst_text": "玄関灯が青色に変わった！",
+      "sub_text": "box:49,13,18,13",
+      "telop": "天井の玄関灯が、暖かい色から青色に変わっていました！\n何秒で気づけたか、コメントで教えてくださいね。",
+      "highlight": "暖かい色から青色に変わって",
+      "narration": "正解は、天井の玄関灯が暖かい色から青色に変わっていました。何秒で気づけたか、コメントで教えてくださいね。",
+      "padding_sec": 1.2
+    }
+  ]
+}
