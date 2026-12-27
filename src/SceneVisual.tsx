@@ -461,7 +461,7 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader, viralMode = 
               filter: 'brightness(0.95) contrast(1.06)',
             }}
           />
-          <AmbientMotionOverlay theme={isAiLab ? 'ai' : 'space'} />
+          <AmbientMotionOverlay theme={isSpace ? 'space' : isAiLab ? 'ai' : 'car'} />
           <div
             style={{
               position: 'absolute',
@@ -556,20 +556,28 @@ export const SceneVisual: React.FC<Props> = ({ scene, seriesHeader, viralMode = 
           overflow: 'hidden',
         }}
       >
-        {/* 上下を包む背景（宇宙＝深宇宙星空 / AI＝サイバー背景） */}
+        {/* 上下を包む背景（宇宙＝深宇宙星空 / AI＝サイバー背景 / クルマ＝自シーン写真の暗めぼかし） */}
         <Img
           src={staticFile(
-            isAiLab ? 'images/ai_lab/bg_ai_agent_hub.jpg' : 'images/space/bg_space_night_sky.jpg'
+            isSpace
+              ? 'images/space/bg_space_night_sky.jpg'
+              : isAiLab
+                ? 'images/ai_lab/bg_ai_agent_hub.jpg'
+                : scene.image || 'images/photo_summer_highway.jpg'
           )}
           style={{
             width: '100%',
             height: '100%',
             objectFit: 'cover',
-            filter: isAiLab ? 'brightness(0.32) blur(8px)' : 'brightness(0.46) contrast(1.12)',
+            filter: isSpace
+              ? 'brightness(0.46) contrast(1.12)'
+              : isAiLab
+                ? 'brightness(0.32) blur(8px)'
+                : 'brightness(0.28) blur(12px) contrast(1.08)',
             transform: `scale(${1.04 + (zoom - 1) * 0.5})`,
           }}
         />
-        <AmbientMotionOverlay theme={isAiLab ? 'ai' : 'space'} />
+        <AmbientMotionOverlay theme={isSpace ? 'space' : isAiLab ? 'ai' : 'car'} />
 
         {/* 画面ど真ん中の 16:9 集中ビジュアル＆図解ウィンドウ（UIと一切被らない黄金領域） */}
         {(() => {
