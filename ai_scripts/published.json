@@ -44,6 +44,7 @@
     "ai_scripts/41_amazon_ergo_open_coding_model.json",
     "ai_scripts/42_nvidia_nemotron35_decision_agents.json",
     "ai_scripts/43_ai_claude_56_visual_3d_2026.json",
-    "ai_scripts/44_ai_openai_finance_safety_dec23_2026.json"
+    "ai_scripts/44_ai_openai_finance_safety_dec23_2026.json",
+    "ai_scripts/45_ai_chatgpt_sound_generation_2026.json"
   ]
 }
