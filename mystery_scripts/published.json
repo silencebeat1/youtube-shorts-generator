@@ -40,6 +40,7 @@
     "mystery_scripts/41_nazotore_kanji_hi_plus1.json",
     "mystery_scripts/42_nazotore_kanji_hi_x3.json",
     "mystery_scripts/43_nazotore_number_lookandsay.json",
-    "mystery_scripts/43b_aha_quiz_park_bench_02.json"
+    "mystery_scripts/43b_aha_quiz_park_bench_02.json",
+    "mystery_scripts/44_nazotore_clock_hands.json"
   ]
 }
