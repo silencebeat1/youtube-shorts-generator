@@ -1,0 +1,72 @@
+{
+  "video_meta": {
+    "id": "space_europa_clipper_earth_flyby_2026",
+    "title": "エウロパ・クリッパーが地球へ戻ってきた理由。29億kmの旅路 #宇宙 #木星 #NASA",
+    "description": "木星の氷の衛星エウロパを目指すNASAの探査機「エウロパ・クリッパー」が、2026年12月3日に地球スイングバイを実施し赤外線画像を撮影しました。その仕組みを解説します。\n\n出典：NASA JPL / NASA Science\nhttps://www.jpl.nasa.gov/news/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/\nhttps://science.nasa.gov/mission/europa-clipper/earth-flyby/",
+    "tags": [
+      "宇宙",
+      "科学",
+      "エウロパクリッパー",
+      "NASA",
+      "木星",
+      "スイングバイ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🪐 探査機の旅路",
+      "narration": "木星へ行く探査機は、なぜ地球に戻る？NASAの探査機「エウロパ・クリッパー」は、2026年12月3日に地球へ一時帰還しました。",
+      "telop": "木星へ行く探査機は、\nなぜ地球に戻る？",
+      "highlight": "なぜ地球に戻る？",
+      "visual_type": "hook_space",
+      "image": "images/space/bg_space_spaceship.jpg",
+      "title_card": {
+        "eyebrow": "🪐 NASAのミッション",
+        "line1": "木星へ行く探査機は、",
+        "line2": "なぜ地球に戻る？",
+        "accent": "29億kmの旅"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "🚀 重力アシスト",
+      "narration": "目的は、木星までの総飛行距離29億kmを走り切るための「加速」です。地球の重力を利用するスイングバイで軌道を変え、スピードを一気に上げました。",
+      "telop": "木星まで総距離 約29億km\n地球の重力（スイングバイ）で\n軌道変更＆一気に加速",
+      "highlight": "約29億km",
+      "visual_type": "orbit_diagram",
+      "image": "images/space/bg_space_spaceship.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "📸 本番前のテスト",
+      "narration": "通過の際、探査機は9つの観測機器の練習も実施。赤外線装置「E-THEMIS」で地球の熱放射を撮影し、南アメリカ大陸の姿もはっきり捉えました。",
+      "telop": "9つの科学機器をテスト\n赤外線装置「E-THEMIS」で\n地球の熱放射を撮影",
+      "highlight": "E-THEMIS",
+      "visual_type": "size_compare",
+      "image": "images/space/bg_space_spaceship.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "🧊 エウロパへ",
+      "narration": "エウロパに到着すれば、この装置で氷の表面の温度を測り、地下に水がありそうな「暖かい場所」を探します。2025年3月の火星に続く、大きな一歩です。",
+      "telop": "次は氷の衛星「エウロパ」へ\n氷の下の「水」の痕跡を調査",
+      "highlight": "氷の下の「水」",
+      "visual_type": "sky_guide",
+      "image": "images/space/bg_space_spaceship.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 1.03,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "volumeScale": 1.0
+  }
+}

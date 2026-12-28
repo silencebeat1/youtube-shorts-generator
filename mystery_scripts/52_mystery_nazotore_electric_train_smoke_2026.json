@@ -1,0 +1,87 @@
+{
+  "video_meta": {
+    "id": "mystery_nazotore_electric_train_smoke_2026",
+    "title": "北へ走る電車の煙はどっちに流れる？引っかかる人続出【ナゾトレ】 #ミステリー #クイズ #Shorts",
+    "description": "急いで答えると意外と引っかかる15秒ナゾトレ。答えを見る前に①②③のどれだと思ったかコメントで教えてください！\n\n固定コメント案：答えを見る前に、①②③どれだと思った？\n画面仕様：縦9:16・15〜20秒・紺の探偵事務所風×金装飾・白の特大文字",
+    "tags": [
+      "ミステリー",
+      "ナゾトレ",
+      "クイズ",
+      "謎解き",
+      "ひっかけ問題",
+      "Shorts"
+    ],
+    "pinned_comment": "答えを見る前に、①②③どれだと思った？",
+    "reading_notes": "「時速60km」は「じそくろくじゅっきろ」、「東」は「ひがし」、「南」は「みなみ」、「西」は「にし」、「北」は「きた」。",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true,
+    "template": "nazotore",
+    "series_header": "【脳トレ】ナゾトレ"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🔎 ナゾトレ（0〜2秒）",
+      "narration": "北へ走る電車の煙、どっちに流れる？",
+      "telop": "北へ走る電車の煙、\nどっちに流れる？",
+      "highlight": "どっちに流れる？",
+      "visual_type": "hook_nazotore",
+      "image": "images/mystery/bg_elevator_night.jpg",
+      "title_card": {
+        "eyebrow": "🔎 15秒ナゾトレ",
+        "line1": "北へ走る電車の煙、",
+        "line2": "どっちに流れる？",
+        "accent": "①②③で予想！"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "❓ 問題・選択肢（2〜8秒）",
+      "narration": "時速60キロで北へ走る電車。風は東から吹いています。① 南、② 西、③ どこにも流れない。",
+      "telop": "時速60kmで北へ走行中\n風は東から吹いている\n① 南 ② 西 ③ 流れない",
+      "highlight": "電車",
+      "visual_type": "choices_3",
+      "image": "images/mystery/bg_elevator_night.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "⏱ カウントダウン（8〜13秒）",
+      "narration": "方角に惑わされないでください。5秒で予想をどうぞ。",
+      "telop": "5秒で予想！\n① 南 ② 西 ③ 流れない\nコメントに番号を！",
+      "highlight": "5秒で予想",
+      "visual_type": "countdown",
+      "silent_sec": 5.0,
+      "image": "images/mystery/bg_elevator_night.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "💡 正解（13〜18秒）",
+      "narration": "答えは、③のどこにも流れない。電気で動く「電車」なので、そもそも煙が出ないからです。",
+      "telop": "正解は ③ どこにも流れない！\n電気で動く「電車」なので\nそもそも煙は出ない！",
+      "highlight": "③ どこにも流れない",
+      "visual_type": "reveal_answer",
+      "image": "images/mystery/bg_elevator_night.jpg"
+    },
+    {
+      "id": "s5",
+      "badge": "🔁 ループ締め",
+      "narration": "①や②で真剣に考えた人、正直にコメントへ。では、北へ走る電車の煙、どっちに流れる？",
+      "telop": "①や②を選んだ人、コメントへ！\n北へ走る電車の煙、\nどっちに流れる？",
+      "highlight": "正直にコメント",
+      "visual_type": "loop_cta",
+      "image": "images/mystery/bg_elevator_night.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 0.9,
+    "pitchScale": 0.0,
+    "intonationScale": 1.05,
+    "volumeScale": 1.0,
+    "padding_sec": 0.75,
+    "pauseLengthScale": 1.32
+  }
+}

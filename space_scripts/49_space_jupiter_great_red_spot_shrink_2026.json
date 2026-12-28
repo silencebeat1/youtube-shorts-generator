@@ -1,0 +1,72 @@
+{
+  "video_meta": {
+    "id": "space_jupiter_great_red_spot_shrink_2026",
+    "title": "木星の大赤斑が年933kmペースで縮小中？NASA観測データ #宇宙 #木星 #NASA",
+    "description": "木星を象徴する巨大な嵐「大赤斑」。300年以上も存在してきた嵐が、NASAのハッブル宇宙望遠鏡の観測で縮小し続けていることが分かりました。\n\n出典：NASA Science / Mission Juno\nhttps://science.nasa.gov/missions/hubble/hubble-shows-that-jupiters-great-red-spot-is-smaller-than-ever-seen-before/\nhttps://www.missionjuno.swri.edu/jupiter/great-red-spot/",
+    "tags": [
+      "宇宙",
+      "科学",
+      "木星",
+      "大赤斑",
+      "NASA",
+      "ハッブル",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🟠 巨大惑星の謎",
+      "narration": "木星の大赤斑は、いつか消えるのか？地球よりはるかに巨大なこの嵐に、実は驚くべき変化が起きています。",
+      "telop": "木星の大赤斑は、\nいつか消えるのか？",
+      "highlight": "いつか消える？",
+      "visual_type": "hook_space",
+      "image": "images/space/bg_space_night_sky.jpg",
+      "title_card": {
+        "eyebrow": "🟠 NASAの観測",
+        "line1": "木星の大赤斑は、",
+        "line2": "いつか消えるのか？",
+        "accent": "年933kmの縮小"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "🌪 嵐のスケール",
+      "narration": "大赤斑は300年以上観測されてきた巨大な高気圧性の嵐。最盛期は地球の約2倍もの幅があり、外側の風速は時速430〜680kmにも達します。",
+      "telop": "観測歴300年以上の嵐\n幅は最大で地球の約2倍\n風速：時速430〜680km",
+      "highlight": "時速430〜680km",
+      "visual_type": "size_compare",
+      "image": "images/space/bg_space_night_sky.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "📉 進む縮小",
+      "narration": "ところがNASAのハッブル宇宙望遠鏡によると、2012年ごろから縮小ペースが加速。幅が毎年580マイル、およそ933kmずつ小さくなり、形も楕円から円に近づいています。",
+      "telop": "2012年から縮小が加速！\n毎年580マイル（約933km）縮小\n楕円 → 円形へ変化中",
+      "highlight": "約933km縮小",
+      "visual_type": "orbit_diagram",
+      "image": "images/space/bg_space_night_sky.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "🔭 まだ解けぬ謎",
+      "narration": "小さな渦が嵐に流れ込んでいる様子は見つかっていますが、縮小する本当の原因はまだ解明されていません。太陽系の名物も、永遠ではないのかもしれません。",
+      "telop": "縮小の本当の原因は未解明\n宇宙の嵐も姿を変え続ける",
+      "highlight": "原因は未解明",
+      "visual_type": "sky_guide",
+      "image": "images/space/bg_space_night_sky.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 1.03,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "volumeScale": 1.0
+  }
+}

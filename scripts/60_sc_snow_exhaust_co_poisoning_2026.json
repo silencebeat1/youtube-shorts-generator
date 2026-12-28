@@ -1,0 +1,73 @@
+{
+  "video_meta": {
+    "id": "sc_snow_exhaust_co_poisoning_2026",
+    "title": "大雪の立ち往生。エンジンをかけ続ける前に掘るべき場所 #車 #冬 #Meritor",
+    "description": "大雪で車が立ち往生した際、マフラー周辺が雪で埋まると車内の一酸化炭素濃度がどう変化するか、JAFのユーザーテストをもとに解説します。\n\n出典：JAF ユーザーテスト / クルマ何でも質問箱\nhttps://jaf.or.jp/common/safety-drive/car-learning/user-test/snow/snow_car_environment\nhttps://jaf.or.jp/common/kuruma-qa/category-natural/subcategory-snow/faq255",
+    "tags": [
+      "車",
+      "大雪",
+      "立ち往生",
+      "一酸化炭素",
+      "マフラー",
+      "JAF",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "⚠️ 意外な事実",
+      "narration": "大雪で車内にいると、16分で危険です。マフラーの周りが雪で埋まったままエンジンをかけ続けると、取り返しのつかない事態になります。",
+      "telop": "大雪で車内にいると、\n16分で危険です。",
+      "highlight": "16分で危険",
+      "visual_type": "hook_ice",
+      "image": "images/photo_winter_icy_road.jpg",
+      "title_card": {
+        "eyebrow": "⚠️ 意外な事実",
+        "line1": "大雪で車内にいると、",
+        "line2": "16分で危険です。",
+        "accent": "理由は3秒後…"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "📊 JAF実験データ",
+      "narration": "JAFのテストでは、雪に埋もれたガソリン車でエアコンを内気循環にしていたにもかかわらず、16分後に一酸化炭素濃度が400ppmに上昇。22分後には1,000ppmに達しました。",
+      "telop": "JAF実験（内気循環でも流入）\n16分後：400ppm\n22分後：1,000ppm",
+      "highlight": "1,000ppm",
+      "visual_type": "stat_bar",
+      "image": "images/photo_winter_icy_road.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "💨 なぜ車内に入る？",
+      "narration": "1,000ppmは、3時間ほどで死に至る非常に危険な数値です。内気循環にしても、車体のわずかな隙間などから排ガスが入り込むおそれがあります。",
+      "telop": "3時間ほどで命に関わる数値\n車体の隙間から排ガスが流入\n除雪した車はほぼ検知されず",
+      "highlight": "車体の隙間",
+      "visual_type": "cause_diagram",
+      "image": "images/photo_winter_icy_road.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "✅ 命を守る行動",
+      "narration": "大雪で止まったら、まずマフラー周辺の雪をこまめに除雪することが鉄則です。あなたの車には、冬のスコップを積んでいますか？",
+      "telop": "まずマフラー周辺をこまめに除雪\n車にスコップ、積んでる？",
+      "highlight": "マフラー周辺を除雪",
+      "visual_type": "checklist",
+      "image": "images/photo_winter_icy_road.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "speedScale": 1.05,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "volumeScale": 1.0
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "video_meta": {
+    "id": "ai_google_blocks_cryptanalysis_2026",
+    "title": "AIが暗号を破れないようにする最新制限。12月27日発表 #AI #最新ニュース #Shorts",
+    "description": "2026年12月27日にGoogle DeepMindが発表した、最新モデルでの「暗号解読」制限について、何が禁止され何が使えるままかを整理します。\n\n出典：Pasquale Pillitteri\nhttps://pasqualepillitteri.it/en/news/48565/google-blocks-cryptanalysis-gemini-4-carbon-neon",
+    "tags": [
+      "AI",
+      "最新ニュース",
+      "Google",
+      "Gemini",
+      "セキュリティ",
+      "暗号",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🚀 最新AIニュース",
+      "narration": "AIによる暗号解読が、ブロックされます。2026年12月27日、Google DeepMindが最新モデル「Gemini 4 Carbon」と「Neon」に新たな安全対策を展開すると発表しました。",
+      "telop": "AIによる暗号解読が、\nブロックされます。",
+      "highlight": "ブロックされます",
+      "visual_type": "hook_ai",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "title_card": {
+        "eyebrow": "🚀 セキュリティ最新動向",
+        "line1": "AIによる暗号解読が、",
+        "line2": "ブロックされます。",
+        "accent": "防御用途は継続"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "🛡 何が止まる？",
+      "narration": "ブロック対象は、広く使われている暗号方式を破ろうとする依頼や、その数学的な前提を弱体化させる作業。影響するリクエストはごく一部と見込まれています。",
+      "telop": "ブロック対象：\n・既存の暗号方式の解読\n・数学的根拠の弱体化",
+      "highlight": "既存の暗号方式の解読",
+      "visual_type": "feature_list",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "✅ 使えるままの用途",
+      "narration": "一方で、量子コンピュータに備える「ポスト量子暗号」への移行作業や、システムを守るための暗号ライブラリ活用、数学の証明チェックなど防御側の利用は引き続き許可されます。",
+      "telop": "継続OK：\n・ポスト量子暗号への移行支援\n・数学的証明の確認",
+      "highlight": "ポスト量子暗号",
+      "visual_type": "compare_cards",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "💬 コメント質問",
+      "narration": "AIが賢くなるほど、守る側と攻める側の線引きが重要になっています。AIの安全制限について、あなたは「厳しめ」と「自由め」のどちらが良いと思いますか？",
+      "telop": "AIの安全制限、\n「厳しめ」or「自由め」どっち派？",
+      "highlight": "どっち派？",
+      "visual_type": "cta_summary",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 14,
+    "speaker_name": "冥鳴ひまり",
+    "speedScale": 1.06,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "volumeScale": 1.0
+  }
+}

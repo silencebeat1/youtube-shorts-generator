@@ -1,0 +1,73 @@
+{
+  "video_meta": {
+    "id": "sc_highway_tire_burst_standing_wave_2026",
+    "title": "年末年始の高速道路で急増する「ある現象」の正体 #車 #冬 #Meritor",
+    "description": "JAFの2025年度ロードサービス統計をもとに、一般道路と比べて高速道路で2倍以上に増えるタイヤトラブルと「スタンディングウェーブ現象」を解説します。\n\n出典：JAF（よくあるロードサービス出動理由）\nhttps://jaf.or.jp/common/about-road-service/frequency",
+    "tags": [
+      "車",
+      "高速道路",
+      "タイヤ",
+      "バースト",
+      "年末年始",
+      "JAF",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "⚠️ 意外な事実",
+      "narration": "高速道路のトラブル、約40%がタイヤです。一般道路でのタイヤトラブルは約20%なので、実に2倍以上の割合になります。",
+      "telop": "高速道路のトラブル、\n約40%がタイヤです。",
+      "highlight": "約40%がタイヤ",
+      "visual_type": "hook_ice",
+      "image": "images/photo_winter_icy_road.jpg",
+      "title_card": {
+        "eyebrow": "⚠️ 意外な事実",
+        "line1": "高速道路のトラブル、",
+        "line2": "約40%がタイヤです。",
+        "accent": "理由は3秒後…"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "📊 JAF公式データ",
+      "narration": "JAFに寄せられる救援要請は年間230万件超、およそ13.7秒に1件のペース。特に高速道路では、タイヤの破裂「バースト」が目立つのが特徴です。",
+      "telop": "JAF年間出動：230万件超\n（約13.7秒に1件）\n高速道路は「バースト」に注意",
+      "highlight": "230万件超",
+      "visual_type": "stat_bar",
+      "image": "images/photo_winter_icy_road.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "🔥 破裂のメカニズム",
+      "narration": "原因のひとつが「スタンディングウェーブ現象」。空気圧が低いまま高速で走り続けるとタイヤのたわみが大きくなり、発熱して最後にはバーストにつながります。",
+      "telop": "スタンディングウェーブ現象\n空気圧不足×高速走行\n→ たわみ発熱 → バースト",
+      "highlight": "スタンディングウェーブ",
+      "visual_type": "cause_diagram",
+      "image": "images/photo_winter_icy_road.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "✅ 帰省前のチェック",
+      "narration": "年末年始の長距離ドライブに出る前は、タイヤの空気圧と溝・ヒビを必ず確認しておきましょう。今年の年末年始は、車で遠出する予定がありますか？",
+      "telop": "遠出前に「空気圧・溝・ヒビ」点検\n今年の年末年始、長距離運転ある？",
+      "highlight": "遠出前に点検",
+      "visual_type": "checklist",
+      "image": "images/photo_winter_icy_road.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "speedScale": 1.05,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "volumeScale": 1.0
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "video_meta": {
+    "id": "space_venus_day_longer_than_year_2026",
+    "title": "金星の1日は243日、1年は225日？時間が狂う逆回転の星 #宇宙 #金星 #NASA",
+    "description": "太陽系で唯一「1日が1年より長い」惑星、金星。NASAの公式データをもとに、超スローな逆回転と太陽の昇る方角を解説します。\n\n出典：NASA Space Place\nhttps://spaceplace.nasa.gov/all-about-venus/",
+    "tags": [
+      "宇宙",
+      "科学",
+      "金星",
+      "NASA",
+      "惑星",
+      "太陽系",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🌕 惑星のふしぎ",
+      "narration": "1年より1日が長い惑星って、本当にある？実は地球のお隣にある「金星」が、まさにそんな常識外れの星なんです。",
+      "telop": "1年より1日が長い\n惑星って、本当にある？",
+      "highlight": "1年より1日が長い",
+      "visual_type": "hook_space",
+      "image": "images/space/bg_space_venus_surface.jpg",
+      "title_card": {
+        "eyebrow": "🌕 NASAの惑星データ",
+        "line1": "1年より1日が長い",
+        "line2": "惑星って、本当にある？",
+        "accent": "お隣の金星！"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "⏳ 逆転する日数",
+      "narration": "NASAのデータによると、金星が1回転する「1日」は地球の約243日。一方、太陽の周りを1周する「1年」は約225日しかありません。",
+      "telop": "金星の1日（自転）：約243日\n金星の1年（公転）：約225日\n→ 1日の方が長い！",
+      "highlight": "243日 ＞ 225日",
+      "visual_type": "size_compare",
+      "image": "images/space/bg_space_venus_surface.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "🔄 太陽が西から昇る",
+      "narration": "さらに金星は、地球やほとんどの惑星とは「逆向き」に自転しています。そのため金星では、太陽が西から昇って東に沈むんです。",
+      "telop": "地球とは逆向きの「逆回転」\n太陽は「西」から昇り\n「東」に沈む！",
+      "highlight": "逆回転",
+      "visual_type": "orbit_diagram",
+      "image": "images/space/bg_space_venus_surface.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "🌅 日の出の間隔",
+      "narration": "公転と逆回転が重なるため、金星で次の日の出が来るまでは約117日。お隣の星なのに、カレンダーの感覚は別世界ですね。",
+      "telop": "次の日の出まで 約117日\n1年の間に2回、日が昇る星",
+      "highlight": "約117日",
+      "visual_type": "sky_guide",
+      "image": "images/space/bg_space_venus_surface.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 1.03,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "volumeScale": 1.0
+  }
+}

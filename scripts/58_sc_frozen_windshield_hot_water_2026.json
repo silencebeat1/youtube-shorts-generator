@@ -1,0 +1,73 @@
+{
+  "video_meta": {
+    "id": "sc_frozen_windshield_hot_water_2026",
+    "title": "冬の朝のフロントガラス凍結。一番速くて安全な溶かし方 #車 #冬 #Meritor",
+    "description": "急いでいる冬の朝、凍ったフロントガラスにお湯をかけるのが危険な理由と、JAFの実験で分かった解氷剤・デフロスターの所要時間を解説します。\n\n出典：大目自動車（JAF実験データ紹介）\nhttps://oome.jp/blog/car-inspection/fukuyama-winter-glass.html",
+    "tags": [
+      "車",
+      "冬",
+      "フロントガラス凍結",
+      "解氷スプレー",
+      "デフロスター",
+      "JAF",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "⚠️ 意外な事実",
+      "narration": "凍ったガラスにお湯は、絶対にダメです。急いでいる冬の朝、ついやりたくなる対処ですが、実はかなり危険なんです。",
+      "telop": "凍ったガラスにお湯は、\n絶対にダメです。",
+      "highlight": "絶対にダメ",
+      "visual_type": "hook_ice",
+      "image": "images/photo_winter_icy_road.jpg",
+      "title_card": {
+        "eyebrow": "⚠️ 意外な事実",
+        "line1": "凍ったガラスにお湯は、",
+        "line2": "絶対にダメです。",
+        "accent": "理由は3秒後…"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "💥 割れる危険",
+      "narration": "冷え切ったフロントガラスに熱いお湯をかけると、急激な温度差でガラスが割れてしまいます。さらに、流れたお湯が再び凍って視界が悪化することもあります。",
+      "telop": "急激な温度差で\nガラスが割れる危険あり\n再凍結で視界悪化も",
+      "highlight": "ガラスが割れる",
+      "visual_type": "cause_diagram",
+      "image": "images/photo_winter_icy_road.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "⏱ 溶かす時間比較",
+      "narration": "JAFの実験では、氷を溶かすまでにかかった時間は、デフロスターが約10分。一方、市販の解氷剤を使えば約1分で視界がクリアになりました。",
+      "telop": "JAFの実験データ\nデフロスター：約10分\n解氷剤：約1分",
+      "highlight": "約1分",
+      "visual_type": "stat_bar",
+      "image": "images/photo_winter_icy_road.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "✅ 冬の朝の備え",
+      "narration": "車に解氷スプレーを1本積んでおくと、寒い朝も安心です。あなたは冬の朝、凍結対策にいつも何を使っていますか？",
+      "telop": "解氷スプレーを常備すると安心\nあなたの凍結対策は？",
+      "highlight": "解氷スプレー",
+      "visual_type": "checklist",
+      "image": "images/photo_winter_icy_road.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "speedScale": 1.05,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "volumeScale": 1.0
+  }
+}
