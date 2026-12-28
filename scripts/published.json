@@ -62,6 +62,7 @@
     "scripts/53_car_winter_wiper_frost_damage.json",
     "scripts/54_car_studless_platform_warning.json",
     "scripts/55_sc_auto_tax_weight_2026.json",
-    "scripts/56_sc_black_ice_braking_distance_2026.json"
+    "scripts/56_sc_black_ice_braking_distance_2026.json",
+    "scripts/57_sc_winter_tire_pressure_drop_2026.json"
   ]
 }
