@@ -1,0 +1,72 @@
+{
+  "video_meta": {
+    "id": "space_moon_drifting_away_2026",
+    "title": "月は毎年3.8cmずつ地球から遠ざかっている？NASAが測った驚きの事実 #宇宙 #月 #NASA",
+    "description": "アポロ計画で月面に残された反射鏡へのレーザー計測により、月が毎年約3.8cmずつ地球から遠ざかっていることが分かっています。潮の満ち引きと地球の自転に与える影響を解説します。\n\n出典：NASA Science (Moon)\nhttps://science.nasa.gov/moon/",
+    "tags": [
+      "宇宙",
+      "科学",
+      "月",
+      "地球",
+      "NASA",
+      "アポロ",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🌕 宇宙の最新計測",
+      "narration": "実は月が、毎年地球から遠ざかっています。しかもその距離は、アポロ計画の装置を使ってミリ単位で正確に測られています。",
+      "telop": "実は月が、\n毎年地球から遠ざかっている。",
+      "highlight": "毎年遠ざかっている",
+      "visual_type": "hook_space",
+      "image": "images/space/nasa_earth_blue_marble.jpg",
+      "title_card": {
+        "eyebrow": "🌕 NASAレーザー計測",
+        "line1": "月は毎年少しずつ、",
+        "line2": "地球から離れている。",
+        "accent": "年3.8cmの謎"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "📡 どうやって測る？",
+      "narration": "1969年のアポロ11号などが月面に置いた反射鏡に、地球からレーザー光を当てて往復時間を計測。その結果、月は毎年約3.8センチずつ離れていると判明しました。",
+      "telop": "月面の反射鏡へレーザー照射\n毎年 約3.8cmずつ離れている",
+      "highlight": "毎年 約3.8cm",
+      "visual_type": "size_compare",
+      "image": "images/space/long_space_earth_voyager_16x9.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "🌊 なぜ離れるのか？",
+      "narration": "原因は海の潮の満ち引き。月の引力で生じる潮汐の摩擦が地球の自転にブレーキをかけ、その分のエネルギーが月を外側の軌道へ押し出しているのです。",
+      "telop": "原因は海の潮の満ち引き\n地球の自転にブレーキがかかり\n月が外側へ押し出される",
+      "highlight": "潮の満ち引き",
+      "visual_type": "orbit_diagram",
+      "image": "images/space/nasa_earth_blue_marble.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "⏳ 1日の長さも変化",
+      "narration": "そのため地球の1日も、100年あたり約1.7ミリ秒ずつ長くなっています。遠い未来には皆既日食が見られなくなる日も来るかもしれません。",
+      "telop": "地球の1日も少しずつ延長\n遠い未来、皆既日食は消える？",
+      "highlight": "皆既日食は消える？",
+      "visual_type": "sky_guide",
+      "image": "images/space/long_space_earth_voyager_16x9.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 1.03,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "volumeScale": 1.0
+  }
+}
