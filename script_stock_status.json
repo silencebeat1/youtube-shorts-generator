@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28 14:49 JST",
+  "checked_at": "2026-12-29 15:49 JST",
   "has_low_stock": true,
   "low_count": 5,
   "channels": [
@@ -7,16 +7,14 @@
       "dir": "scripts",
       "label": "Meritor（クルマ系ショート）",
       "total": 66,
-      "published": 64,
-      "remaining": 3,
+      "published": 66,
+      "remaining": 1,
       "threshold": 4,
       "target_restock": 6,
-      "days_left": 1.5,
+      "days_left": 0.5,
       "is_low": true,
-      "next_script": "58_sc_frozen_windshield_hot_water_2026.json",
+      "next_script": "60_sc_snow_exhaust_co_poisoning_2026.json",
       "remaining_files": [
-        "58_sc_frozen_windshield_hot_water_2026.json",
-        "59_sc_highway_tire_burst_standing_wave_2026.json",
         "60_sc_snow_exhaust_co_poisoning_2026.json"
       ]
     },
@@ -24,31 +22,27 @@
       "dir": "long_scripts",
       "label": "Meritor（クルマ系ロング 16:9）",
       "total": 11,
-      "published": 10,
-      "remaining": 1,
+      "published": 11,
+      "remaining": 0,
       "threshold": 1,
       "target_restock": 2,
-      "days_left": 2.3,
+      "days_left": 0.0,
       "is_low": true,
-      "next_script": "11_auto_tax_13year_reform_guide_11min.json",
-      "remaining_files": [
-        "11_auto_tax_13year_reform_guide_11min.json"
-      ]
+      "next_script": null,
+      "remaining_files": []
     },
     {
       "dir": "ai_scripts",
       "label": "1分AI速報ラボ（ショート）",
       "total": 50,
-      "published": 47,
-      "remaining": 3,
+      "published": 49,
+      "remaining": 1,
       "threshold": 4,
       "target_restock": 6,
-      "days_left": 1.5,
+      "days_left": 0.5,
       "is_low": true,
-      "next_script": "47_ai_bbva_password_ban_2026.json",
+      "next_script": "49_ai_chatgpt_amazon_citations_drop_2026.json",
       "remaining_files": [
-        "47_ai_bbva_password_ban_2026.json",
-        "48_ai_google_blocks_cryptanalysis_2026.json",
         "49_ai_chatgpt_amazon_citations_drop_2026.json"
       ]
     },
@@ -56,17 +50,14 @@
       "dir": "space_scripts",
       "label": "宇宙・科学ラボ（ショート）",
       "total": 52,
-      "published": 50,
-      "remaining": 2,
+      "published": 52,
+      "remaining": 0,
       "threshold": 4,
       "target_restock": 6,
-      "days_left": 1.0,
+      "days_left": 0.0,
       "is_low": true,
-      "next_script": "49_space_jupiter_great_red_spot_shrink_2026.json",
-      "remaining_files": [
-        "49_space_jupiter_great_red_spot_shrink_2026.json",
-        "50_space_venus_day_longer_than_year_2026.json"
-      ]
+      "next_script": null,
+      "remaining_files": []
     },
     {
       "dir": "space_long_scripts",
@@ -85,16 +76,14 @@
       "dir": "mystery_scripts",
       "label": "1分ミステリー探偵局（ショート）",
       "total": 55,
-      "published": 42,
-      "remaining": 13,
+      "published": 44,
+      "remaining": 11,
       "threshold": 4,
       "target_restock": 5,
-      "days_left": 13.0,
+      "days_left": 11.0,
       "is_low": false,
-      "next_script": "44b_aha_quiz_library_03.json",
+      "next_script": "45b_aha_quiz_convenience_04.json",
       "remaining_files": [
-        "44b_aha_quiz_library_03.json",
-        "45_nazotore_three_boxes.json",
         "45b_aha_quiz_convenience_04.json",
         "47_nazotore_kanji_kuchi_x3.json",
         "47b_aha_quiz_mansion_05.json",
@@ -102,7 +91,9 @@
         "49_nazotore_kanji_ki_plus1.json",
         "50_nazotore_month_31days.json",
         "51_mystery_nazotore_28days_months_2026.json",
-        "52_mystery_nazotore_electric_train_smoke_2026.json"
+        "52_mystery_nazotore_electric_train_smoke_2026.json",
+        "97_blackout_apt_fridge_clue.json",
+        "98_library_night_bookmark_trick.json"
       ]
     }
   ]
