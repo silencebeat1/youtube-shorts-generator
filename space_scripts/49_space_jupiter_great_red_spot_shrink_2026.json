@@ -25,7 +25,7 @@
       "telop": "木星の大赤斑は、\nいつか消えるのか？",
       "highlight": "いつか消える？",
       "visual_type": "hook_space",
-      "image": "images/space/bg_space_night_sky.jpg",
+      "image": "images/space/sp49_hubble_jupiter_16x9.jpg",
       "title_card": {
         "eyebrow": "🟠 NASAの観測",
         "line1": "木星の大赤斑は、",
@@ -40,7 +40,7 @@
       "telop": "観測歴300年以上の嵐\n幅は最大で地球の約2倍\n風速：時速430〜680km",
       "highlight": "時速430〜680km",
       "visual_type": "size_compare",
-      "image": "images/space/bg_space_night_sky.jpg"
+      "image": "images/space/sp49_grs_vs_earth_16x9.jpg"
     },
     {
       "id": "s3",
@@ -49,7 +49,7 @@
       "telop": "2012年から縮小が加速！\n毎年580マイル（約933km）縮小\n楕円 → 円形へ変化中",
       "highlight": "約933km縮小",
       "visual_type": "orbit_diagram",
-      "image": "images/space/bg_space_night_sky.jpg"
+      "image": "images/space/sp49_grs_shrink_closeup_16x9.jpg"
     },
     {
       "id": "s4",
@@ -58,7 +58,7 @@
       "telop": "縮小の本当の原因は未解明\n宇宙の嵐も姿を変え続ける",
       "highlight": "原因は未解明",
       "visual_type": "sky_guide",
-      "image": "images/space/bg_space_night_sky.jpg"
+      "image": "images/space/nasa_jupiter.jpg"
     }
   ],
   "voicevox_config": {
