@@ -1,0 +1,71 @@
+{
+  "video_meta": {
+    "id": "ai_chatgpt_openai_cash_burn_2026",
+    "title": "ChatGPTの料金や無料枠はどうなる？OpenAI現金135億ドル減の衝撃 #ChatGPT #OpenAI #AI",
+    "description": "2026年12月28日に英フィナンシャル・タイムズが報じた、OpenAIの10〜12月期の現金減少（135億ドル）と「売上・効率優先」への方針転換を解説します。\n\n出典：note（2026年12月29日 AIニュースまとめ）\nhttps://note.com/hirokimiyano/n/nee0578a2bc8a",
+    "tags": [
+      "ChatGPT",
+      "OpenAI",
+      "AI",
+      "最新ニュース",
+      "料金",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🚀 最新AIニュース",
+      "narration": "AIの無料枠や料金が、変わるかも。英フィナンシャル・タイムズは12月28日、OpenAIの10〜12月期の業績が社内目標を下回り、3カ月で135億ドルの現金が減ったと報じました。",
+      "telop": "AIの無料枠や料金が、\n変わるかも。",
+      "highlight": "135億ドル",
+      "visual_type": "hook_ai",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg",
+      "title_card": {
+        "eyebrow": "🚀 気になるお金の話",
+        "line1": "AIの無料枠や料金が、",
+        "line2": "変わるかも。",
+        "accent": "目標未達を報道"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "💸 1日約1.5億ドル減",
+      "narration": "1日あたりに直すと約1億5,000万ドルのペースです。2030年までに計算設備へ約6,000億ドルを投じる計画は残っており、コスト負担の大きさが浮き彫りになりました。",
+      "telop": "3カ月で現金135億ドル減\n（1日あたり約1.5億ドル）\n2030年までに約6,000億ドル投資計画",
+      "highlight": "1日約1.5億ドル",
+      "visual_type": "feature_list",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "🔄 方針の転換",
+      "narration": "報道によると、グレッグ・ブロックマン社長は社員に対し、利用者数よりも「売上の伸びと効率」を優先すると伝達。上場は2027年前半を目指しているとも伝えられています。",
+      "telop": "最優先が変化：\n「利用者数」→「売上・効率」\n広告・無料枠・料金に影響も",
+      "highlight": "売上・効率",
+      "visual_type": "compare_cards",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "💬 コメント質問",
+      "narration": "ChatGPTを仕事で毎日使っている人は、条件が変わった時の代替ツールも1つ決めておくと安心です。あなたは今、どのAIに課金していますか？",
+      "telop": "いざという時の代替AIも準備\nあなたはどのAIに課金中？",
+      "highlight": "どのAIに課金中？",
+      "visual_type": "cta_summary",
+      "image": "images/ai_lab/bg_ai_agent_hub.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 14,
+    "speaker_name": "冥鳴ひまり",
+    "speedScale": 1.06,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "volumeScale": 1.0
+  }
+}

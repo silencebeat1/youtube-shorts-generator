@@ -1,0 +1,72 @@
+{
+  "video_meta": {
+    "id": "space_saturn_rings_thinness_2026",
+    "title": "土星の環は幅28万kmなのに厚さ約10m？地球から消える理由 #宇宙 #土星 #NASA",
+    "description": "巨大な土星のリング（環）が、なぜ地球から見ると一時的に消えたように見えるのか。幅約28万kmと厚さ約10mという驚きのバランスを解説します。\n\n出典：Quartz（NASA Saturn facts） / Hong Kong Space Museum\nhttps://qz.com/saturn-facts-rings-nasa",
+    "tags": [
+      "宇宙",
+      "科学",
+      "土星",
+      "土星の環",
+      "NASA",
+      "惑星",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🪐 土星のミステリー",
+      "narration": "土星のリングは、横から見ると消える？実はあの巨大な環は、想像を絶するほど「ペラペラ」に薄いんです。",
+      "telop": "土星のリングは、\n横から見ると消える？",
+      "highlight": "横から見ると消える？",
+      "visual_type": "hook_space",
+      "image": "images/space/nasa_cassini_saturn_titan_blue.jpg",
+      "title_card": {
+        "eyebrow": "🪐 衝撃のスケール",
+        "line1": "土星のリングは、",
+        "line2": "横から見ると消える？",
+        "accent": "厚さたった10m"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "📐 幅と厚さのギャップ",
+      "narration": "土星の環は幅が約28万2,000キロメートルもあるのに対し、明るい主環の厚さは平均わずか約10メートル。小さなビル3階分ほどの厚みしかありません。",
+      "telop": "土星の環のバランス\n幅：約28万2,000km\n厚さ：平均わずか約10m！",
+      "highlight": "厚さ約10m",
+      "visual_type": "size_compare",
+      "image": "images/space/nasa_cassini_saturn_titan_blue.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "📄 紙と同じ錯覚",
+      "narration": "土星をバスケットボールの大きさに縮めると、リングは1枚の紙よりさらに薄い計算です。だから地球から真横の角度に重なると、リングが消えたように見えるのです。",
+      "telop": "土星＝バスケットボールなら\n環は「1枚の紙より薄い」！\n真横に重なると消えて見える",
+      "highlight": "紙より薄い",
+      "visual_type": "orbit_diagram",
+      "image": "images/space/nasa_cassini_saturn_titan_blue.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "✨ 次の消失タイミング",
+      "narration": "この現象は2025年にも起きましたが、次に地球から真横になるのは2038年から2039年。宇宙の遠近法が生み出す不思議な現象ですね。",
+      "telop": "次の真横チャンス：2038〜2039年\n望遠鏡でぜひ確かめたい光景",
+      "highlight": "2038〜2039年",
+      "visual_type": "sky_guide",
+      "image": "images/space/nasa_cassini_saturn_titan_blue.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 1.03,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "volumeScale": 1.0
+  }
+}

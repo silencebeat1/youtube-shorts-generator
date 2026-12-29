@@ -1,0 +1,72 @@
+{
+  "video_meta": {
+    "id": "sc_winter_washer_fluid_dilution_2026",
+    "title": "冬用ウォッシャー液を入れたのに凍る意外な理由 #車 #冬 #Meritor",
+    "description": "「-40℃対応」の冬用ウォッシャー液を入れても、タンクに残った液で薄まると凍結温度が大きく上がる仕組みと正しい入れ替え方を解説します。\n\n出典：キャンピングカー・車中泊ジャーナル\nhttps://campingcarjournal.com/shachuhaku/washer-fluid-winter/",
+    "tags": [
+      "車",
+      "冬",
+      "ウォッシャー液",
+      "凍結",
+      "メンテナンス",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "⚠️ 意外な事実",
+      "narration": "冬用ウォッシャー液、継ぎ足すと凍ります。マイナス40℃対応の商品でも、入れ方を間違えると性能が激減します。",
+      "telop": "冬用ウォッシャー液、\n継ぎ足すと凍ります。",
+      "highlight": "継ぎ足すと凍ります",
+      "visual_type": "hook_ice",
+      "image": "images/photo_washer_fluid_jp.jpg",
+      "title_card": {
+        "eyebrow": "⚠️ 意外な事実",
+        "line1": "冬用ウォッシャー液、",
+        "line2": "継ぎ足すと凍ります。",
+        "accent": "理由は3秒後…"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "🌡 薄まると激変",
+      "narration": "原液でマイナス40℃まで対応している液でも、タンクに残った水や夏用液で2倍に薄まるとマイナス15℃、3倍に薄まるとマイナス9℃まで凍結温度が上がってしまいます。",
+      "telop": "凍結温度の変化（例）\n原液：-40℃\n2倍希釈：-15℃ ／ 3倍希釈：-9℃",
+      "highlight": "-40℃ → -15℃",
+      "visual_type": "stat_bar",
+      "image": "images/photo_washer_fluid_jp.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "🚰 正しい入れ替え",
+      "narration": "メーカーの説明書では、先に今の液を噴射してタンクを空にしてから、原液を注ぐ手順が案内されています。寒冷地では薄めずに原液のまま使うのが安心です。",
+      "telop": "① 今入っている液を出し切る\n② タンクが空になってから注ぐ\n寒冷地は「原液」が安心",
+      "highlight": "タンクを空にしてから",
+      "visual_type": "cause_diagram",
+      "image": "images/photo_washer_fluid_jp.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "✅ 冬支度チェック",
+      "narration": "冬にフロントガラスが汚れた瞬間、液が出ないと本当に焦りますよね。あなたの車、ウォッシャー液は冬用に入れ替え済みですか？",
+      "telop": "いざという時の視界確保に\n冬用ウォッシャー液、入れ替え済み？",
+      "highlight": "入れ替え済み？",
+      "visual_type": "checklist",
+      "image": "images/photo_washer_fluid_jp.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "speedScale": 1.05,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "volumeScale": 1.0
+  }
+}

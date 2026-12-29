@@ -1,0 +1,73 @@
+{
+  "video_meta": {
+    "id": "sc_rainy_windshield_fog_recirc_2026",
+    "title": "冬の雨で窓が曇ったとき、押すべきエアコン設定とは？ #車 #冬 #Meritor",
+    "description": "フロントガラスが曇ったときのエアコン設定について、乾燥した冬と雨天時で「外気導入」と「内気循環」を使い分ける理由をJAF公式案内をもとに解説します。\n\n出典：JAF（クルマ何でも質問箱）\nhttps://jaf.or.jp/common/kuruma-qa/category-drive/subcategory-safety/faq276",
+    "tags": [
+      "車",
+      "冬",
+      "フロントガラス",
+      "曇り止め",
+      "エアコン",
+      "JAF",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "⚠️ 意外な事実",
+      "narration": "雨の日の曇り取り、外気導入は逆効果。実は、天候によって押すべきボタンが真逆になるんです。",
+      "telop": "雨の日の曇り取り、\n外気導入は逆効果。",
+      "highlight": "外気導入は逆効果",
+      "visual_type": "hook_ice",
+      "image": "images/photo_ac_defogger_jp.jpg",
+      "title_card": {
+        "eyebrow": "⚠️ 意外な事実",
+        "line1": "雨の日の曇り取り、",
+        "line2": "外気導入は逆効果。",
+        "accent": "理由は3秒後…"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "💧 雨の日の罠",
+      "narration": "JAFの案内によると、雨の日は外の空気そのものの湿度が高いため、外気導入にすると湿った空気を取り込んでしまい、曇りが取れにくくなります。",
+      "telop": "雨の日は外気が高湿度！\n外気導入＝湿気を車内へ\n→ 曇りが取れにくい",
+      "highlight": "外気が高湿度",
+      "visual_type": "cause_diagram",
+      "image": "images/photo_ac_defogger_jp.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "🔘 正しい使い分け",
+      "narration": "雨天時は「内気循環」と「A/C（エアコン）」を併用するのが基本。一方、乾燥した冬の晴れの日なら「外気導入」の方が効率よく除湿できます。",
+      "telop": "・雨の日：内気循環 ＋ A/C\n・乾燥した冬：外気導入 ＋ A/C\n（デフロスター併用で速い）",
+      "highlight": "内気循環 ＋ A/C",
+      "visual_type": "stat_bar",
+      "image": "images/photo_ac_defogger_jp.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "✅ 視界を守るコツ",
+      "narration": "内側のガラスが汚れていると水滴がつきやすいので、定期的な拭き掃除も効果的です。あなたは普段、内気循環と外気導入のどちらをよく使いますか？",
+      "telop": "内窓の汚れ落としも曇り予防\n普段、内気と外気どっち派？",
+      "highlight": "どっち派？",
+      "visual_type": "checklist",
+      "image": "images/photo_ac_defogger_jp.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "speedScale": 1.05,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "volumeScale": 1.0
+  }
+}

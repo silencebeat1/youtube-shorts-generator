@@ -1,0 +1,87 @@
+{
+  "video_meta": {
+    "id": "mystery_nazotore_10_candles_2026",
+    "title": "ろうそく10本のうち2本消えた。最後に残るのは何本？【ナゾトレ】 #ミステリー #クイズ #Shorts",
+    "description": "急いで計算すると引っかかる15秒ナゾトレ。答えを見る前に①②③のどれだと思ったかコメントで教えてください！\n\n固定コメント案：答えを見る前に、①②③どれだと思った？\n画面仕様：縦9:16・15〜20秒・紺の探偵事務所風×金装飾・白の特大文字",
+    "tags": [
+      "ミステリー",
+      "ナゾトレ",
+      "脳トレ",
+      "クイズ",
+      "ひっかけ問題",
+      "Shorts"
+    ],
+    "pinned_comment": "答えを見る前に、①②③どれだと思った？",
+    "reading_notes": "「10本」は「じゅっぽん」、「2本」は「にほん」、「8本」は「はっぽん」、「0本」は「ぜろほん」。",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true,
+    "template": "nazotore",
+    "series_header": "【脳トレ】ナゾトレ"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🔎 ナゾトレ（0〜2秒）",
+      "narration": "火が消えた2本と8本、残るのは？",
+      "telop": "火が消えた2本と8本、\n残るのは？",
+      "highlight": "残るのは？",
+      "visual_type": "hook_nazotore",
+      "image": "images/mystery/bg_elevator_night.jpg",
+      "title_card": {
+        "eyebrow": "🔎 15秒ナゾトレ",
+        "line1": "火が消えた2本と8本、",
+        "line2": "残るのは？",
+        "accent": "①②③で予想！"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "❓ 問題・選択肢（2〜8秒）",
+      "narration": "ろうそくが10本燃えています。風で2本消えました。最後に残るのは何本？① 8本、② 2本、③ 0本。",
+      "telop": "火のついたろうそく10本\n風で2本消えた！\n① 8本 ② 2本 ③ 0本",
+      "highlight": "最後に残る",
+      "visual_type": "choices_3",
+      "image": "images/mystery/bg_elevator_night.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "⏱ カウントダウン（8〜13秒）",
+      "narration": "引き算ではありません。5秒で考えてください。",
+      "telop": "5秒で予想！\n① 8本 ② 2本 ③ 0本\nコメントに番号を！",
+      "highlight": "5秒で予想",
+      "visual_type": "countdown",
+      "silent_sec": 5.0,
+      "image": "images/mystery/bg_elevator_night.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "💡 正解（13〜18秒）",
+      "narration": "答えは、②の2本。火がついた8本は燃え尽きて溶けますが、消えた2本だけが残るからです。",
+      "telop": "正解は ② 2本！\n火のついた8本は燃え尽きる\n消えた2本だけが残る！",
+      "highlight": "② 2本",
+      "visual_type": "reveal_answer",
+      "image": "images/mystery/bg_elevator_night.jpg"
+    },
+    {
+      "id": "s5",
+      "badge": "🔁 ループ締め",
+      "narration": "①の8本で引っかかった人、正直にコメントへ。では、火が消えた2本と8本、残るのは？",
+      "telop": "①と思った人、正直にコメント！\n火が消えた2本と8本、\n残るのは？",
+      "highlight": "正直にコメント",
+      "visual_type": "loop_cta",
+      "image": "images/mystery/bg_elevator_night.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 0.9,
+    "pitchScale": 0.0,
+    "intonationScale": 1.05,
+    "volumeScale": 1.0,
+    "padding_sec": 0.75,
+    "pauseLengthScale": 1.32
+  }
+}

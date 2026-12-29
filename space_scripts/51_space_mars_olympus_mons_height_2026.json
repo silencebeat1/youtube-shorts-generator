@@ -1,0 +1,72 @@
+{
+  "video_meta": {
+    "id": "space_mars_olympus_mons_height_2026",
+    "title": "火星のオリンポス山はエベレストの2.5倍？NASAが測った高さ #宇宙 #火星 #NASA",
+    "description": "太陽系で最大の火山とされる火星の「オリンポス山」。NASAの公式観測データをもとに、エベレストとの圧倒的な高さの違いを解説します。\n\n出典：NASA Science（Mars: Facts） / Wikipedia（MOLA計測値）\nhttps://science.nasa.gov/mars/facts/",
+    "tags": [
+      "宇宙",
+      "科学",
+      "火星",
+      "オリンポス山",
+      "エベレスト",
+      "NASA",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🔴 太陽系最大の山",
+      "narration": "エベレストの2.5倍の山、どこにある？実は地球のお隣の「火星」に、太陽系で最も巨大な火山がそびえ立っています。",
+      "telop": "エベレストの2.5倍の山、\nどこにある？",
+      "highlight": "2.5倍の山",
+      "visual_type": "hook_space",
+      "image": "images/space/sp09_mars_vs_earth_water_16x9.jpg",
+      "title_card": {
+        "eyebrow": "🔴 NASAの観測",
+        "line1": "エベレストの2.5倍の山、",
+        "line2": "どこにある？",
+        "accent": "火星の怪物火山"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "📏 高さの比較",
+      "narration": "名前は「オリンポス山」。高さは約21.3キロメートルあり、地球最高峰エベレストの8,848メートルと比べると、実に約2.5倍もの高さになります。",
+      "telop": "オリンポス山：約21.3km\nエベレスト：8,848m\n→ 高さ約2.5倍！",
+      "highlight": "約21.3km",
+      "visual_type": "size_compare",
+      "image": "images/space/sp09_mars_vs_earth_water_16x9.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "🌍 なぜそこまで高い？",
+      "narration": "不思議なことに、火星の直径は地球の約半分しかありません。それでも山だけが桁違いに大きく成長した、太陽系屈指のスケールを持つ火山です。",
+      "telop": "火星の大きさは地球の約半分\nそれでも山だけ桁違い！\nまさに太陽系最大の火山",
+      "highlight": "地球の約半分",
+      "visual_type": "orbit_diagram",
+      "image": "images/space/sp09_mars_vs_earth_water_16x9.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "🔭 宇宙のスケール",
+      "narration": "もし火星に旅行できる時代が来たら、この山頂から見る景色はどんな風に見えるのでしょうね。",
+      "telop": "火星に行ったら見てみたい？\n標高21km超えからの景色",
+      "highlight": "標高21km超え",
+      "visual_type": "sky_guide",
+      "image": "images/space/sp09_mars_vs_earth_water_16x9.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 1.03,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "volumeScale": 1.0
+  }
+}
