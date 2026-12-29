@@ -65,6 +65,7 @@
     "scripts/56_sc_black_ice_braking_distance_2026.json",
     "scripts/57_sc_winter_tire_pressure_drop_2026.json",
     "scripts/58_sc_frozen_windshield_hot_water_2026.json",
-    "scripts/59_sc_highway_tire_burst_standing_wave_2026.json"
+    "scripts/59_sc_highway_tire_burst_standing_wave_2026.json",
+    "scripts/60_sc_snow_exhaust_co_poisoning_2026.json"
   ]
 }
