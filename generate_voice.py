@@ -216,7 +216,8 @@ def normalize_for_voicevox(text: str) -> str:
     return s
 
 
-def http_post(url: str, params: dict | None = None, json_body: dict | None = None, timeout: int = 30) -> bytes:
+def http_post(url: str, params: dict | None = None, json_body: dict | None = None, timeout: int = 60, retries: int = 3) -> bytes:
+    import time
     if params:
         query = urllib.parse.urlencode(params)
         url = f"{url}?{query}"
@@ -227,9 +228,17 @@ def http_post(url: str, params: dict | None = None, json_body: dict | None = Non
         data = json.dumps(json_body).encode("utf-8")
         headers["Content-Type"] = "application/json"
 
-    req = urllib.request.Request(url, data=data, headers=headers, method="POST")
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read()
+    last_err = None
+    for attempt in range(retries):
+        try:
+            req = urllib.request.Request(url, data=data, headers=headers, method="POST")
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read()
+        except Exception as e:
+            last_err = e
+            if attempt < retries - 1:
+                time.sleep(2 * (attempt + 1))
+    raise last_err
 
 
 def synthesize_voicevox(
@@ -261,7 +270,7 @@ def synthesize_voicevox(
         f"{voicevox_url}/synthesis",
         params={"speaker": speaker_id},
         json_body=query_data,
-        timeout=60,
+        timeout=180,
     )
 
     with open(wav_path, "wb") as wf:
