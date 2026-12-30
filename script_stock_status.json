@@ -1,21 +1,21 @@
 {
-  "checked_at": "2026-12-29 15:49 JST",
+  "checked_at": "2026-12-30 14:52 JST",
   "has_low_stock": true,
   "low_count": 5,
   "channels": [
     {
       "dir": "scripts",
       "label": "Meritor（クルマ系ショート）",
-      "total": 66,
-      "published": 66,
+      "total": 68,
+      "published": 68,
       "remaining": 1,
       "threshold": 4,
       "target_restock": 6,
       "days_left": 0.5,
       "is_low": true,
-      "next_script": "60_sc_snow_exhaust_co_poisoning_2026.json",
+      "next_script": "62_sc_winter_washer_fluid_dilution_2026.json",
       "remaining_files": [
-        "60_sc_snow_exhaust_co_poisoning_2026.json"
+        "62_sc_winter_washer_fluid_dilution_2026.json"
       ]
     },
     {
@@ -34,30 +34,32 @@
     {
       "dir": "ai_scripts",
       "label": "1分AI速報ラボ（ショート）",
-      "total": 50,
-      "published": 49,
+      "total": 52,
+      "published": 51,
       "remaining": 1,
       "threshold": 4,
       "target_restock": 6,
       "days_left": 0.5,
       "is_low": true,
-      "next_script": "49_ai_chatgpt_amazon_citations_drop_2026.json",
+      "next_script": "51_ai_claude_desktop_device_check_2026.json",
       "remaining_files": [
-        "49_ai_chatgpt_amazon_citations_drop_2026.json"
+        "51_ai_claude_desktop_device_check_2026.json"
       ]
     },
     {
       "dir": "space_scripts",
       "label": "宇宙・科学ラボ（ショート）",
-      "total": 52,
-      "published": 52,
-      "remaining": 0,
+      "total": 55,
+      "published": 54,
+      "remaining": 1,
       "threshold": 4,
       "target_restock": 6,
-      "days_left": 0.0,
+      "days_left": 0.5,
       "is_low": true,
-      "next_script": null,
-      "remaining_files": []
+      "next_script": "53_space_moon_drifting_away_2026.json",
+      "remaining_files": [
+        "53_space_moon_drifting_away_2026.json"
+      ]
     },
     {
       "dir": "space_long_scripts",
@@ -75,25 +77,25 @@
     {
       "dir": "mystery_scripts",
       "label": "1分ミステリー探偵局（ショート）",
-      "total": 55,
-      "published": 44,
-      "remaining": 11,
+      "total": 56,
+      "published": 46,
+      "remaining": 10,
       "threshold": 4,
       "target_restock": 5,
-      "days_left": 11.0,
+      "days_left": 10.0,
       "is_low": false,
-      "next_script": "45b_aha_quiz_convenience_04.json",
+      "next_script": "47b_aha_quiz_mansion_05.json",
       "remaining_files": [
-        "45b_aha_quiz_convenience_04.json",
-        "47_nazotore_kanji_kuchi_x3.json",
         "47b_aha_quiz_mansion_05.json",
         "48_nazotore_matchstick_6_to_9.json",
         "49_nazotore_kanji_ki_plus1.json",
         "50_nazotore_month_31days.json",
         "51_mystery_nazotore_28days_months_2026.json",
         "52_mystery_nazotore_electric_train_smoke_2026.json",
+        "53_mystery_nazotore_10_candles_2026.json",
         "97_blackout_apt_fridge_clue.json",
-        "98_library_night_bookmark_trick.json"
+        "98_library_night_bookmark_trick.json",
+        "99_mystery_elevator_puddle_2026.json"
       ]
     }
   ]
