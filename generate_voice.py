@@ -211,6 +211,9 @@ def normalize_for_voicevox(text: str) -> str:
     s = s.replace("・", "")
     # カギカッコ「」『』がVOICEVOXで不自然な息継ぎ（ポーズ）を生むのを防止（画面テロップには影響なし）
     s = s.replace("「", "").replace("」", "").replace("『", "").replace("』", "")
+    # 語尾の「ですか〜」「ますかー」等の棒読み長音を自然な疑問・語りかけへ整形
+    s = re.sub(r"(ですか|ますか|でしょうか|かな|よね|だね|ですね)[〜ー]+([？?！!。.]?)", r"\1\2", s)
+    s = re.sub(r"[〜ー]+([？?！!。.])$", r"\1", s)
     # 連続読点を整理
     s = re.sub(r"、{2,}", "、", s)
     return s
@@ -241,12 +244,45 @@ def http_post(url: str, params: dict | None = None, json_body: dict | None = Non
     raise last_err
 
 
+def apply_expressive_ending(query_data: dict, text: str, is_last_scene: bool) -> None:
+    """語尾の「〜ですか？」「〜でしょうか？」等が棒読みにならないよう、最後の抑揚と長さを自然に調整"""
+    phrases = query_data.get("accent_phrases")
+    if not phrases:
+        return
+    stripped = text.strip()
+    is_question = stripped.endswith(("？", "?")) or any(
+        stripped.endswith(suf) for suf in ("ですか", "ますか", "でしょうか", "でしたか", "ますよね", "ですよね")
+    )
+    if not (is_last_scene or is_question):
+        return
+
+    last_phrase = phrases[-1]
+    moras = last_phrase.get("moras", [])
+    voiced = [m for m in moras if float(m.get("pitch", 0.0)) > 0.0]
+    if not voiced:
+        return
+
+    if is_question:
+        last_phrase["is_interrogative"] = True
+        if len(voiced) >= 2:
+            # 「す」をわずかに下げて「か」を自然に上げ、棒読みの平坦さを解消
+            voiced[-2]["pitch"] = round(max(3.5, float(voiced[-2]["pitch"]) - 0.08), 3)
+        voiced[-1]["pitch"] = round(float(voiced[-1]["pitch"]) + 0.28, 3)
+        if float(voiced[-1].get("vowel_length", 0.0)) > 0.20:
+            voiced[-1]["vowel_length"] = 0.20
+    elif is_last_scene:
+        voiced[-1]["pitch"] = round(float(voiced[-1]["pitch"]) + 0.14, 3)
+        if float(voiced[-1].get("vowel_length", 0.0)) > 0.22:
+            voiced[-1]["vowel_length"] = 0.22
+
+
 def synthesize_voicevox(
     voicevox_url: str,
     text: str,
     speaker_id: int,
     config: dict,
     wav_path: str,
+    is_last_scene: bool = False,
 ) -> float:
     text = normalize_for_voicevox(text)
     # 1. 音声合成用のクエリ作成
@@ -256,14 +292,17 @@ def synthesize_voicevox(
     )
     query_data = json.loads(query_bytes.decode("utf-8"))
 
-    # 話速・イントネーション・前後の無音調整
+    # 話速・イントネーション・前後の無音調整（最終シーンは少し感情・抑揚を強める）
+    base_intonation = float(config.get("intonationScale", 1.08))
     query_data["speedScale"] = config.get("speedScale", 1.12)
     query_data["pitchScale"] = config.get("pitchScale", 0.0)
-    query_data["intonationScale"] = config.get("intonationScale", 1.08)
+    query_data["intonationScale"] = max(base_intonation, 1.24) if is_last_scene else base_intonation
     query_data["prePhonemeLength"] = config.get("prePhonemeLength", 0.08)
     query_data["postPhonemeLength"] = config.get("postPhonemeLength", 0.15)
     if "pauseLengthScale" in query_data:
         query_data["pauseLengthScale"] = config.get("pauseLengthScale", 0.78)
+
+    apply_expressive_ending(query_data, text, is_last_scene)
 
     # 2. 音声合成（WAVバイナリ取得）
     wav_bytes = http_post(
@@ -385,7 +424,7 @@ def generate_voice(script_path: str, voicevox_url: str, speaker_override: int | 
                 if mock:
                     audio_sec = synthesize_mock_wav(text, scene_config.get("speedScale", 1.18), wav_path)
                 else:
-                    audio_sec = synthesize_voicevox(voicevox_url, text, speaker_id, scene_config, wav_path)
+                    audio_sec = synthesize_voicevox(voicevox_url, text, speaker_id, scene_config, wav_path, is_last_scene=is_last_scene)
             except urllib.error.URLError as e:
                 print(
                     f"\n[エラー] VOICEVOX Engine ({voicevox_url}) に接続できませんでした: {e}\n"
