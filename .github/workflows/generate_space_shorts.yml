@@ -28,6 +28,12 @@ jobs:
       - name: Select Space & Science script file
         id: pick
         run: |
+          JST_DATE=$(TZ=Asia/Tokyo date +%Y-%m-%d)
+          if [ -z "${{ github.event.inputs.script_file }}" ] && [[ "$JST_DATE" > "2026-12-31" ]] && [[ "$JST_DATE" < "2027-01-08" ]]; then
+            echo "宇宙系動画はMuseへの1週間お任せ期間中（2027-01-01〜2027-01-07 JST）のためスキップします。"
+            echo "script_file=" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           if [ -n "${{ github.event.inputs.script_file }}" ]; then
             SCRIPT="${{ github.event.inputs.script_file }}"
           else
