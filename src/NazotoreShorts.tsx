@@ -243,6 +243,147 @@ export const NazotoreShorts: React.FC<Props> = ({ timeline }) => {
   );
 };
 
+
+const SEVEN_SEG_MAP: Record<string, string[]> = {
+  '0': ['a', 'b', 'c', 'd', 'e', 'f'],
+  '1': ['b', 'c'],
+  '2': ['a', 'b', 'g', 'e', 'd'],
+  '3': ['a', 'b', 'g', 'c', 'd'],
+  '4': ['f', 'g', 'b', 'c'],
+  '5': ['a', 'f', 'g', 'c', 'd'],
+  '6': ['a', 'f', 'g', 'e', 'c', 'd'],
+  '7': ['a', 'b', 'c'],
+  '8': ['a', 'b', 'c', 'd', 'e', 'f', 'g'],
+  '9': ['a', 'b', 'c', 'd', 'f', 'g'],
+};
+
+const SEG_LINES: Record<string, [number, number, number, number]> = {
+  a: [18, 12, 62, 12],
+  b: [68, 18, 68, 62],
+  c: [68, 74, 68, 118],
+  d: [18, 124, 62, 124],
+  e: [12, 74, 12, 118],
+  f: [12, 18, 12, 62],
+  g: [18, 68, 62, 68],
+};
+
+const DotSegment: React.FC<{
+  x1: number;
+  y1: number;
+  x2: number;
+  y2: number;
+  color: string;
+  ghost?: boolean;
+}> = ({ x1, y1, x2, y2, color, ghost = false }) => {
+  const dots = 4;
+  return (
+    <g opacity={ghost ? 0.22 : 1}>
+      {Array.from({ length: dots }).map((_, idx) => {
+        const t = dots === 1 ? 0.5 : idx / (dots - 1);
+        const cx = x1 + (x2 - x1) * t;
+        const cy = y1 + (y2 - y1) * t;
+        return (
+          <circle
+            key={idx}
+            cx={cx}
+            cy={cy}
+            r={ghost ? 5 : 6.8}
+            fill={color}
+          />
+        );
+      })}
+    </g>
+  );
+};
+
+const MatchstickEquationCard: React.FC<{
+  equation: string;
+  isAnswer?: boolean;
+}> = ({ equation, isAnswer = false }) => {
+  const normalized = equation
+    .replace(/＋/g, '+')
+    .replace(/[−ー-]/g, '-')
+    .replace(/＝/g, '=')
+    .replace(/\s+/g, '');
+  const chars = normalized.split('');
+
+  return (
+    <div
+      style={{
+        display: 'inline-flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        gap: 22,
+        padding: '28px 40px',
+        borderRadius: 28,
+        backgroundColor: 'rgba(6, 14, 36, 0.92)',
+        border: isAnswer ? '4px solid #4ade80' : '4px solid #facc15',
+        boxShadow: '0 14px 36px rgba(0,0,0,0.75)',
+        margin: '0 auto',
+      }}
+    >
+      {chars.map((ch, idx) => {
+        if (ch === '+' || ch === '-' || ch === '=') {
+          return (
+            <svg key={idx} width={64} height={136} viewBox="0 0 64 136">
+              {ch === '+' && (
+                <>
+                  <DotSegment x1={10} y1={68} x2={54} y2={68} color="#fde047" />
+                  <DotSegment x1={32} y1={42} x2={32} y2={94} color="#fde047" />
+                </>
+              )}
+              {ch === '-' && (
+                <>
+                  <DotSegment x1={10} y1={68} x2={54} y2={68} color="#fde047" />
+                  {isAnswer && (
+                    <DotSegment x1={32} y1={42} x2={32} y2={94} color="#94a3b8" ghost />
+                  )}
+                </>
+              )}
+              {ch === '=' && (
+                <>
+                  <DotSegment x1={10} y1={52} x2={54} y2={52} color="#38bdf8" />
+                  <DotSegment x1={10} y1={84} x2={54} y2={84} color="#38bdf8" />
+                </>
+              )}
+            </svg>
+          );
+        }
+        const segs = SEVEN_SEG_MAP[ch] || [];
+        return (
+          <svg key={idx} width={80} height={136} viewBox="0 0 80 136">
+            {Object.entries(SEG_LINES).map(([segKey, [x1, y1, x2, y2]]) => {
+              const active = segs.includes(segKey);
+              if (!active) {
+                return (
+                  <DotSegment key={segKey} x1={x1} y1={y1} x2={x2} y2={y2} color="#334155" ghost />
+                );
+              }
+              const isMovedSeg = isAnswer && idx === 0 && ch === '8' && segKey === 'b';
+              return (
+                <DotSegment
+                  key={segKey}
+                  x1={x1}
+                  y1={y1}
+                  x2={x2}
+                  y2={y2}
+                  color={isMovedSeg ? '#4ade80' : '#ffffff'}
+                />
+              );
+            })}
+          </svg>
+        );
+      })}
+    </div>
+  );
+};
+
+const extractMatchstickEq = (txt?: string): string | null => {
+  if (!txt) return null;
+  const m = txt.match(/[0-9]\s*[＋+−ー\-]\s*[0-9]\s*[＝=]\s*[0-9]/);
+  return m ? m[0] : null;
+};
+
 const NazotoreSceneBody: React.FC<{ scene: TimelineScene; fps: number }> = ({ scene, fps }) => {
   const localFrame = useCurrentFrame();
   const pop = spring({
@@ -267,18 +408,42 @@ const NazotoreSceneBody: React.FC<{ scene: TimelineScene; fps: number }> = ({ sc
             transform: `scale(${scale})`,
           }}
         >
-          <div
-            style={{
-              color: isAnswer ? '#fde047' : '#ffffff',
-              fontSize: scene.burst_text.length > 16 ? 56 : 68,
-              fontWeight: 900,
-              lineHeight: 1.3,
-              textShadow:
-                '0 5px 0 #020617, 0 -4px 0 #020617, 4px 0 0 #020617, -4px 0 0 #020617, 0 12px 30px rgba(0,0,0,0.95)',
-            }}
-          >
-            {scene.burst_text}
-          </div>
+          {(() => {
+            const eq = extractMatchstickEq(scene.burst_text);
+            if (eq) {
+              return (
+                <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 18 }}>
+                  {isAnswer && (
+                    <div
+                      style={{
+                        color: '#4ade80',
+                        fontSize: 48,
+                        fontWeight: 900,
+                        textShadow: '0 4px 12px rgba(0,0,0,0.95)',
+                      }}
+                    >
+                      正解！
+                    </div>
+                  )}
+                  <MatchstickEquationCard equation={eq} isAnswer={isAnswer} />
+                </div>
+              );
+            }
+            return (
+              <div
+                style={{
+                  color: isAnswer ? '#fde047' : '#ffffff',
+                  fontSize: scene.burst_text.length > 16 ? 56 : 68,
+                  fontWeight: 900,
+                  lineHeight: 1.3,
+                  textShadow:
+                    '0 5px 0 #020617, 0 -4px 0 #020617, 4px 0 0 #020617, -4px 0 0 #020617, 0 12px 30px rgba(0,0,0,0.95)',
+                }}
+              >
+                {scene.burst_text}
+              </div>
+            );
+          })()}
           {scene.sub_text && (
             <div
               style={{
@@ -309,28 +474,38 @@ const NazotoreSceneBody: React.FC<{ scene: TimelineScene; fps: number }> = ({ sc
             gap: 24,
           }}
         >
-          {scene.points.map((pt, i) => (
-            <div
-              key={i}
-              style={{
-                padding: '26px 34px',
-                borderRadius: 22,
-                backgroundColor: isAnswer && i === 0
-                  ? 'rgba(234, 179, 8, 0.22)'
-                  : 'rgba(10, 22, 52, 0.88)',
-                border: isAnswer && i === 0
-                  ? '3px solid #facc15'
-                  : '2px solid rgba(250, 204, 21, 0.58)',
-                boxShadow: '0 10px 26px rgba(0,0,0,0.55)',
-                color: '#ffffff',
-                fontSize: 44,
-                fontWeight: 900,
-                lineHeight: 1.35,
-              }}
-            >
-              {pt}
-            </div>
-          ))}
+          {scene.points.map((pt, i) => {
+            const ptEq = !isAnswer && i === 0 ? extractMatchstickEq(pt) : null;
+            if (ptEq && pt.trim() === ptEq.trim()) {
+              return (
+                <div key={i} style={{ display: 'flex', justifyContent: 'center', marginBottom: 6 }}>
+                  <MatchstickEquationCard equation={ptEq} isAnswer={false} />
+                </div>
+              );
+            }
+            return (
+              <div
+                key={i}
+                style={{
+                  padding: '26px 34px',
+                  borderRadius: 22,
+                  backgroundColor: isAnswer && i === 0
+                    ? 'rgba(234, 179, 8, 0.22)'
+                    : 'rgba(10, 22, 52, 0.88)',
+                  border: isAnswer && i === 0
+                    ? '3px solid #facc15'
+                    : '2px solid rgba(250, 204, 21, 0.58)',
+                  boxShadow: '0 10px 26px rgba(0,0,0,0.55)',
+                  color: '#ffffff',
+                  fontSize: 44,
+                  fontWeight: 900,
+                  lineHeight: 1.35,
+                }}
+              >
+                {pt}
+              </div>
+            );
+          })}
         </div>
       )}
 
