@@ -1,0 +1,90 @@
+{
+  "video_meta": {
+    "id": "mystery_nazotore_3_sisters_1_brother_2026",
+    "title": "女の子3人にそれぞれ兄が1人。子どもは全部で何人？【ナゾトレ】 #ミステリー #クイズ #Shorts",
+    "description": "急いで掛け算や足し算をすると引っかかる15秒ナゾトレ。答えを見る前に①②③のどれだと思ったかコメントで教えてください！\n\n固定コメント案：答えを見る前に、①②③どれだと思った？\n画面仕様：縦9:16・15〜20秒・紺の探偵事務所風×金装飾・白の特大文字",
+    "tags": [
+      "ミステリー",
+      "ナゾトレ",
+      "脳トレ",
+      "クイズ",
+      "ひっかけ問題",
+      "Shorts",
+      "高齢者",
+      "毎日クイズ",
+      "簡単"
+    ],
+    "pinned_comment": "答えを見る前に、①②③どれだと思った？",
+    "reading_notes": "「3人」は「さんにん」、「1人」は「ひとり」、「4人」は「よにん」、「5人」は「ごにん」、「6人」は「ろくにん」。",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true,
+    "template": "nazotore",
+    "series_header": "【脳トレ】毎日クイズ"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🔎 ナゾトレ（0〜2秒）",
+      "narration": "姉妹3人に兄1人ずつ、子どもは何人？",
+      "telop": "姉妹3人に兄1人ずつ、\n子どもは何人？",
+      "highlight": "子どもは何人？",
+      "visual_type": "hook_nazotore",
+      "image": "images/mystery/bg_elevator_night.jpg",
+      "title_card": {
+        "eyebrow": "🔎 15秒ナゾトレ",
+        "line1": "姉妹3人に兄1人ずつ、",
+        "line2": "子どもは何人？",
+        "accent": "①②③で予想！"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "❓ 問題・選択肢（2〜8秒）",
+      "narration": "ある家族に女の子が3人います。それぞれの女の子にお兄ちゃんが1人います。子どもは全部で何人？① 6人、② 4人、③ 5人。",
+      "telop": "女の子3人に、それぞれ兄が1人\n子どもは全部で何人？\n① 6人 ② 4人 ③ 5人",
+      "highlight": "それぞれ兄が1人",
+      "visual_type": "choices_3",
+      "image": "images/mystery/bg_elevator_night.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "⏱ カウントダウン（8〜13秒）",
+      "narration": "そのまま足し算しないでください。5秒で予想をどうぞ。",
+      "telop": "5秒で予想！\n① 6人 ② 4人 ③ 5人\nコメントに番号を！",
+      "highlight": "5秒で予想",
+      "visual_type": "countdown",
+      "silent_sec": 5.0,
+      "image": "images/mystery/bg_elevator_night.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "💡 正解（13〜18秒）",
+      "narration": "答えは、②の4人。3人の姉妹に「共通のお兄ちゃん」が1人いるだけなので、3たす1で4人です。",
+      "telop": "正解は ② 4人！\n姉妹3人に「共通の兄」が1人\n3＋1＝4人！",
+      "highlight": "② 4人",
+      "visual_type": "reveal_answer",
+      "image": "images/mystery/bg_elevator_night.jpg"
+    },
+    {
+      "id": "s5",
+      "badge": "🔁 ループ締め",
+      "narration": "①の6人だと思った人、正直にコメントへ。では、姉妹3人に兄1人ずつ、子どもは何人？",
+      "telop": "①と思った人、正直にコメント！\n姉妹3人に兄1人ずつ、\n子どもは何人？",
+      "highlight": "正直にコメント",
+      "visual_type": "loop_cta",
+      "image": "images/mystery/bg_elevator_night.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 0.9,
+    "pitchScale": 0.0,
+    "intonationScale": 1.05,
+    "volumeScale": 1.0,
+    "padding_sec": 0.75,
+    "pauseLengthScale": 1.32
+  }
+}

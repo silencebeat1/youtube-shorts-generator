@@ -1,0 +1,71 @@
+{
+  "video_meta": {
+    "id": "ai_google_gemini4_code_breach_2026",
+    "title": "Gemini 4のコード流出をGoogleが公表！Gmailや履歴への影響は？ #Gemini #Google #AI",
+    "description": "2026年12月29日（日本報道30〜31日）にGoogleが公表した「Gemini 4」2モデルのコード流出について、利用者データやGmailへの影響範囲を整理します。\n\n出典：つぶログ / Pirorin（Google公式発表まとめ）\nhttps://uniquerui.com/tblog/google-gemini4-code-breach-2026/\nhttps://pirorin.com/gemini-4-code-exfiltration-testing-environment-202612/",
+    "tags": [
+      "Gemini",
+      "Google",
+      "AI",
+      "セキュリティ",
+      "最新ニュース",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🚀 最新AIニュース",
+      "narration": "普段のアカウントは、変更不要です。Googleは12月29日、最新AI「Gemini 4」の2モデルのプログラムコードが、独立したテスト環境から外部へ持ち出されたと公表しました。",
+      "telop": "普段のアカウントは、\n変更不要です。",
+      "highlight": "変更不要です",
+      "visual_type": "hook_ai",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "title_card": {
+        "eyebrow": "🚀 セキュリティ速報",
+        "line1": "普段のアカウントは、",
+        "line2": "変更不要です。",
+        "accent": "コード流出を公表"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "🔍 何が起きた？",
+      "narration": "不正アクセスがあったのは12月24日と25日。従業員の認証情報に関わる脆弱性が悪用されましたが、すでにセキュリティ部門がアクセスを遮断し、法執行機関と調査を続けています。",
+      "telop": "発生：12月24〜25日\n独立テスト環境のコードが流出\nすでにアクセスは遮断済み",
+      "highlight": "アクセスは遮断済み",
+      "visual_type": "feature_list",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "🛡 個人情報への影響",
+      "narration": "Googleの現時点の説明では、顧客や利用者のデータ、学習データへの不正アクセスの形跡はなし。GmailやGeminiの会話履歴の流出も発表されておらず、パスワードの一律変更は求められていません。",
+      "telop": "現時点の公表範囲：\n・利用者データ：形跡なし\n・Gmail・会話履歴：流出発表なし\n・パスワード一律変更の指示なし",
+      "highlight": "形跡なし",
+      "visual_type": "compare_cards",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "💬 コメント質問",
+      "narration": "ただしコードに「学習済みの重み」が含まれるかなど、調査は継続中です。大手のAIでもセキュリティ事件が増えている今、あなたは続報をどう見守っていますか？",
+      "telop": "※詳細範囲・重み有無は調査中\n今後の続報にも注目したい！",
+      "highlight": "調査中",
+      "visual_type": "cta_summary",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 14,
+    "speaker_name": "冥鳴ひまり",
+    "speedScale": 1.06,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "volumeScale": 1.0
+  }
+}

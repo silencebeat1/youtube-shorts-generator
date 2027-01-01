@@ -1,0 +1,72 @@
+{
+  "video_meta": {
+    "id": "ai_us_congress_5_ceos_hearing_2027",
+    "title": "OpenAI・Google・Anthropicトップ5人が2月米議会へ！ChatGPT・Geminiの規制議論 #ChatGPT #Gemini #AI",
+    "description": "米国議会が2027年2月9日にOpenAI・Google・Anthropic・Meta・SpaceXの経営トップを招集し、AIの安全性や規制について証言を求める予定のニュースを整理します。\n\n出典：note（2027年1月1日 AI最新ニュース）\nhttps://note.com/the_spot/n/nce78d88592f4",
+    "tags": [
+      "ChatGPT",
+      "Gemini",
+      "OpenAI",
+      "Google",
+      "Anthropic",
+      "AI規制",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🚀 最新AIニュース",
+      "narration": "AIのルールが、2月に大きく動くかも。米国議会が2月9日に、主要AI企業5社の経営トップを公聴会へ招集する予定だとAP通信が報じました。",
+      "telop": "AIのルールが、2月に\n大きく動くかも。",
+      "highlight": "2月に大きく動く",
+      "visual_type": "hook_ai",
+      "image": "images/ai_lab/ai_long02_three_ai_spheres_16x9.jpg",
+      "title_card": {
+        "eyebrow": "🚀 2027年2月注目",
+        "line1": "AIのルールが、2月に",
+        "line2": "大きく動くかも。",
+        "accent": "トップ5人が証言"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "👥 出席予定の5社",
+      "narration": "出席を予定しているのは、OpenAI・Google・Anthropic・Meta・SpaceXの経営者たち。まさに今のAI業界を動かす顔ぶれが勢ぞろいします。",
+      "telop": "2月9日 出席予定の5社：\nOpenAI ／ Google ／ Anthropic\nMeta ／ SpaceX",
+      "highlight": "主要AI企業5社",
+      "visual_type": "feature_list",
+      "image": "images/ai_lab/bg_ai_3way_compare.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "⚖️ 何が話し合われる？",
+      "narration": "焦点は、AIの安全性や規制のあり方、そしてトラブルが起きたときの企業責任。ただの審議予定で、まだ規制が決まったわけではありませんが、今後の流れを左右する注目イベントです。",
+      "telop": "議論の焦点：\n・AIの安全性と規制\n・企業の責任範囲\n（※まだ法成立前の審議予定）",
+      "highlight": "安全性・規制・責任",
+      "visual_type": "compare_cards",
+      "image": "images/ai_lab/ai_long02_three_ai_spheres_16x9.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "💬 コメント質問",
+      "narration": "ChatGPTやGemini、Claudeを毎日使う私たちにも、ルール作りは他人事ではありませんね。AIの規制は「強めるべき」と「緩めるべき」、どちら派ですか？",
+      "telop": "AIの規制、あなたはどっち派？\n「安全重視で強める」vs「自由重視」",
+      "highlight": "どっち派？",
+      "visual_type": "cta_summary",
+      "image": "images/ai_lab/bg_ai_3way_compare.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 14,
+    "speaker_name": "冥鳴ひまり",
+    "speedScale": 1.06,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "volumeScale": 1.0
+  }
+}

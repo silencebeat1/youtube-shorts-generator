@@ -1,0 +1,73 @@
+{
+  "video_meta": {
+    "id": "sc_winter_parking_brake_freeze_2027",
+    "title": "寒冷地で一晩駐車するとき、サイドブレーキを引くと起きること #車 #冬 #Meritor",
+    "description": "寒冷地や大雪の日に長時間駐車する際、パーキングブレーキ（サイドブレーキ）を使わない方がよい理由と安全な停め方をJAF公式Q&Aをもとに解説します。\n\n出典：JAF（クルマ何でも質問箱）\nhttps://jaf.or.jp/common/kuruma-qa/category-natural/subcategory-snow/faq154",
+    "tags": [
+      "車",
+      "冬",
+      "寒冷地",
+      "サイドブレーキ",
+      "凍結",
+      "JAF",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "⚠️ 意外な事実",
+      "narration": "雪国の駐車、サイドブレーキはNG。普段どおりのつもりで引いて一晩おくと、翌朝まったく動かせなくなることがあります。",
+      "telop": "雪国の駐車、\nサイドブレーキはNG。",
+      "highlight": "サイドブレーキはNG",
+      "visual_type": "hook_ice",
+      "image": "images/photo_4wd_snow_braking_jp.jpg",
+      "title_card": {
+        "eyebrow": "⚠️ 意外な事実",
+        "line1": "雪国の駐車、",
+        "line2": "サイドブレーキはNG。",
+        "accent": "理由は3秒後…"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "❄️ 凍結のメカニズム",
+      "narration": "JAFの案内によると、氷点下になる寒冷地や大雪時の長時間駐車では、パーキングブレーキのワイヤーが凍結して戻らなくなるおそれがあります。",
+      "telop": "寒冷地・大雪での長時間駐車\nワイヤーが凍結して\n解除できなくなるおそれ！",
+      "highlight": "ワイヤーが凍結",
+      "visual_type": "cause_diagram",
+      "image": "images/photo_dashboard_warning_lights_jp.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "🅿️ 安全な停め方",
+      "narration": "平らな場所であれば、パーキングブレーキは使わずに、オートマ車はシフトを「P」、マニュアル車は「1速」または「R（リバース）」に入れて輪止めを併用するのが基本です。",
+      "telop": "パーキングブレーキは使わず\nAT車：「P」／ MT車：「1速 or R」\n（可能なら輪止めを併用）",
+      "highlight": "「P」＋輪止め",
+      "visual_type": "stat_bar",
+      "image": "images/photo_4wd_snow_braking_jp.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "✅ 冬のお出かけメモ",
+      "narration": "スキー場や雪国へ旅行に行くときは、車種ごとの取扱説明書で凍結時の駐車方法をチェックしておくと安心です。初詣や帰省で雪道を走る予定はありますか？",
+      "telop": "※車種により取扱説明書で確認！\n雪道へ行く予定、ありますか？",
+      "highlight": "取扱説明書で確認",
+      "visual_type": "checklist",
+      "image": "images/photo_dashboard_warning_lights_jp.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "speedScale": 1.05,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "volumeScale": 1.0
+  }
+}

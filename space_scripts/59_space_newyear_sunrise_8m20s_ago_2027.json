@@ -1,0 +1,72 @@
+{
+  "video_meta": {
+    "id": "space_newyear_sunrise_8m20s_ago_2027",
+    "title": "初日の出は「8分20秒前の過去」？太陽から地球まで光が届く時間 #宇宙 #太陽 #NASA",
+    "description": "元日の初日の出で見ている太陽光が、実は約8分20秒前（1月初旬の近日点では約8分10秒前）に太陽を出発した光であることをNASAのデータをもとに解説します。\n\n出典：NASA Science（Voyager 1: What Is a Light-Day）\nhttps://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/",
+    "tags": [
+      "宇宙",
+      "科学",
+      "太陽",
+      "初日の出",
+      "光速",
+      "NASA",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🌅 お正月の宇宙豆知識",
+      "narration": "今見ている初日の出、何分前の光？実は私たちが目で見ている太陽は、「今の瞬間」の姿ではありません。",
+      "telop": "今見ている初日の出、\n何分前の光？",
+      "highlight": "何分前の光？",
+      "visual_type": "hook_space",
+      "image": "images/space/sp15_9x16_sun_surface_earth.jpg",
+      "title_card": {
+        "eyebrow": "🌅 太陽と光の秘密",
+        "line1": "今見ている初日の出、",
+        "line2": "何分前の光？",
+        "accent": "実は過去の姿！"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "⏱ 約8分20秒の旅",
+      "narration": "NASAのデータによると、太陽から地球までは平均およそ1億5,000万キロ。宇宙最速の光であっても、届くまでに平均「8分20秒」かかります。",
+      "telop": "太陽〜地球：平均 約1億5,000万km\n光の到達時間：平均 約8分20秒\n（約8.3光分！）",
+      "highlight": "約8分20秒",
+      "visual_type": "size_compare",
+      "image": "images/space/sp15_9x16_sun_surface_earth.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "📅 1月は少し速い！",
+      "narration": "さらに地球の軌道は楕円形なので、太陽に最も近づく1月初旬は、少し短い「約8分10秒」で光が届きます。冬のほうが実は太陽に近いというのも意外ですよね。",
+      "telop": "地球が太陽に最も近い1月初旬：\n光の到達時間は 約8分10秒！\n（一番遠い7月は約8分27秒）",
+      "highlight": "1月初旬は約8分10秒",
+      "visual_type": "orbit_diagram",
+      "image": "images/space/sp15_9x16_sun_surface_earth.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "✨ 2027年の始まりに",
+      "narration": "もし今日、太陽を見上げることがあったら、8分ちょっと前の太陽からの光だと思い出してみてくださいね。",
+      "telop": "初日の出＝約8分前の太陽の便り\n2027年もよい一年を！",
+      "highlight": "約8分前の光",
+      "visual_type": "sky_guide",
+      "image": "images/space/sp15_9x16_sun_surface_earth.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 1.03,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "volumeScale": 1.0
+  }
+}

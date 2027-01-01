@@ -1,0 +1,72 @@
+{
+  "video_meta": {
+    "id": "ai_chatgpt_gemini_claude_video_watch_2026",
+    "title": "ChatGPT・Gemini・Claudeで動画認識に差？使い分けのコツ #ChatGPT #Gemini #AI",
+    "description": "2026年12月30日に公開された比較記事をもとに、ChatGPT・Gemini・Claudeの3大AIに動画を読ませたときの見え方の違いを整理します。\n\n出典：Eddie AI（Can ChatGPT, Claude or Gemini Watch a Video?）\nhttps://www.heyeddie.ai/learn/fundamentals/can-chatgpt-or-claude-watch-a-video",
+    "tags": [
+      "ChatGPT",
+      "Gemini",
+      "Claude",
+      "動画",
+      "AI",
+      "比較",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🚀 最新AIニュース",
+      "narration": "AIに動画を見せると、反応が違います。12月30日に公開された検証記事によると、同じ動画でも「ChatGPT」「Gemini」「Claude」では受け取り方が異なります。",
+      "telop": "AIに動画を見せると、\n反応が違います。",
+      "highlight": "反応が違います",
+      "visual_type": "hook_ai",
+      "image": "images/ai_lab/bg_ai_3way_compare.jpg",
+      "title_card": {
+        "eyebrow": "🚀 3大AIの実用比較",
+        "line1": "AIに動画を見せると、",
+        "line2": "反応が違います。",
+        "accent": "見え方の違い！"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "🎬 動画の見え方",
+      "narration": "記事のまとめでは、ChatGPTとGeminiは動画データそのものを部分的に解析できますが、Claudeは動画を「静止画の切り出し」として受け取る仕組みになっています。",
+      "telop": "動画入力の受け取り方：\n・ChatGPT / Gemini：動画を一部解析\n・Claude：静止画として認識",
+      "highlight": "静止画として認識",
+      "visual_type": "compare_cards",
+      "image": "images/ai_lab/bg_ai_3way_compare.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "💡 賢い使い分け",
+      "narration": "動きや流れをまとめて相談したいときは動画対応のAIへ。構成案やテロップ推敲、細かい画面チェックはClaudeに静止画を添えて頼むと、それぞれの強みが活かせます。",
+      "telop": "使い分けの目安：\n流れの確認 → ChatGPT / Gemini\n構成・文字のチェック → Claude",
+      "highlight": "強みが活かせる",
+      "visual_type": "feature_list",
+      "image": "images/ai_lab/bg_ai_3way_compare.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "💬 コメント質問",
+      "narration": "1つのAIに全部任せるより、得意分野で使い分けるのが今のトレンドです。あなたが普段一番よく使うAIはどれですか？",
+      "telop": "得意分野でAIを使い分け！\n一番よく使うAI、どれ？",
+      "highlight": "一番よく使うAI",
+      "visual_type": "cta_summary",
+      "image": "images/ai_lab/bg_ai_3way_compare.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 14,
+    "speaker_name": "冥鳴ひまり",
+    "speedScale": 1.06,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "volumeScale": 1.0
+  }
+}

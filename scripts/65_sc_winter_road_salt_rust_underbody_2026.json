@@ -1,0 +1,73 @@
+{
+  "video_meta": {
+    "id": "sc_winter_road_salt_rust_underbody_2026",
+    "title": "冬の高速道路を走った後に放置すると危険な「白い粉」 #車 #冬 #Meritor",
+    "description": "冬の道路や高速道路にまかれる融雪剤（凍結防止剤）が車の下回りをサビさせる理由と、春まで放置しないための下回り洗浄のポイントを解説します。\n\n出典：車旅ナビ / Poitto\nhttps://www.kurumatabi-navi.com/yusetsuzai-sabi-shitamawari-sensha/\nhttps://poitto.jp/blog/underbody-rust-winter-2026",
+    "tags": [
+      "車",
+      "冬",
+      "融雪剤",
+      "塩カル",
+      "下回り洗浄",
+      "サビ対策",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "⚠️ 意外な事実",
+      "narration": "雪のない都会でも、車の下がサビます。冬の間、気づかないうちに愛車のボディ裏にびっしり付着しているものがあります。",
+      "telop": "雪のない都会でも、\n車の下がサビます。",
+      "highlight": "車の下がサビます",
+      "visual_type": "hook_ice",
+      "image": "images/long/long_rust_underbody_wash_16x9.jpg",
+      "title_card": {
+        "eyebrow": "⚠️ 意外な事実",
+        "line1": "雪のない都会でも、",
+        "line2": "車の下がサビます。",
+        "accent": "理由は3秒後…"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "🧂 白い粉の正体",
+      "narration": "正体は、道路にまかれる融雪剤・凍結防止剤。成分は塩化ナトリウムなどの「塩」の仲間で、実は関東の高速道路や首都高でも散布されています。",
+      "telop": "正体：融雪剤（塩の仲間）\n雪国だけでなく関東の高速道路や\n首都高でも散布されている！",
+      "highlight": "塩の仲間",
+      "visual_type": "cause_diagram",
+      "image": "images/photo_winter_car_wash_clean_jp.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "🚿 放置はNG",
+      "narration": "タイヤが跳ね上げた塩分が車体の下回りに付いたまま春まで放置すると、サビの原因になります。洗車機の「下回り洗浄」やコイン洗車場の高圧洗浄でしっかり洗い流すのが有効です。",
+      "telop": "春まで放置＝サビの原因\n洗車機の「下回り洗浄」や\n高圧洗浄で早めに流そう！",
+      "highlight": "下回り洗浄",
+      "visual_type": "stat_bar",
+      "image": "images/long/long_rust_underbody_wash_16x9.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "✅ 冬ドライブ後の習慣",
+      "narration": "帰省やスキーで高速道路を走った後は、ボディだけでなく「下回り」までケアしておきたいですね。今年の冬、もう下回り洗車はしましたか？",
+      "telop": "高速走行後は「下回り」も洗おう\n今年の冬、洗車もう済んだ？",
+      "highlight": "下回りも洗おう",
+      "visual_type": "checklist",
+      "image": "images/photo_winter_car_wash_clean_jp.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "speedScale": 1.05,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "volumeScale": 1.0
+  }
+}

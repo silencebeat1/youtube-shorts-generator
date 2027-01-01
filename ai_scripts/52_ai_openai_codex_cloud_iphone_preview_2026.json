@@ -1,0 +1,72 @@
+{
+  "video_meta": {
+    "id": "ai_openai_codex_cloud_iphone_preview_2026",
+    "title": "OpenAI「Codex」がiPhoneアプリ試作をブラウザ対応！何がすごい？ #ChatGPT #OpenAI #AI",
+    "description": "OpenAIの「Codex Cloud」で、iPhone・iPadアプリの操作テストをブラウザ上で行える公開機能について、できることと注意点を整理します。\n\n出典：note（12/30 今朝のAIニュース6選）\nhttps://note.com/asalab/n/n59d06ae8b6ba",
+    "tags": [
+      "ChatGPT",
+      "OpenAI",
+      "Codex",
+      "iPhone",
+      "アプリ開発",
+      "AI",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🚀 最新AIニュース",
+      "narration": "スマホアプリ試作が、ブラウザだけでOK。OpenAIの「Codex Cloud」では、対象プランならiPhoneやiPadアプリの操作をブラウザ内で確認できるようになっています。",
+      "telop": "スマホアプリ試作が、\nブラウザだけでOK。",
+      "highlight": "ブラウザだけでOK",
+      "visual_type": "hook_ai",
+      "image": "images/ai_lab/bg_ai_chrome_ext.jpg",
+      "title_card": {
+        "eyebrow": "🚀 アプリ制作の変化",
+        "line1": "スマホアプリ試作が、",
+        "line2": "ブラウザだけでOK。",
+        "accent": "画面遷移を即確認"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "📱 対象とできること",
+      "narration": "対象はCodex CloudにアクセスできるPlus・Pro・Businessプラン。企画の段階でボタンの動きや画面遷移を手軽にチェックできるのが魅力です。",
+      "telop": "対象：Plus / Pro / Business\nブラウザ上で画面遷移を確認\n（※Android・Watchは対象外）",
+      "highlight": "画面遷移を確認",
+      "visual_type": "feature_list",
+      "image": "images/ai_lab/bg_ai_spaces_app.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "⚠️ ここは要注意",
+      "narration": "ただし、実際のiPhoneにインストールするためのビルドや署名には、引き続きMacとXcodeが必要です。試作と本番テストは分けて考えましょう。",
+      "telop": "実機へのビルド・署名：\n引き続きMacとXcodeが必要\nカメラ権限等は実機で確認",
+      "highlight": "MacとXcodeが必要",
+      "visual_type": "compare_cards",
+      "image": "images/ai_lab/bg_ai_chrome_ext.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "💬 コメント質問",
+      "narration": "プログラミングの知識がなくても、アイデアをすぐ画面で試せる時代になりましたね。もし自分でスマホアプリを作るなら、どんな機能を作ってみたいですか？",
+      "telop": "アイデアをすぐ形にできる時代！\n自分用のアプリ、何を作ってみたい？",
+      "highlight": "何を作ってみたい？",
+      "visual_type": "cta_summary",
+      "image": "images/ai_lab/bg_ai_spaces_app.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 14,
+    "speaker_name": "冥鳴ひまり",
+    "speedScale": 1.06,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "volumeScale": 1.0
+  }
+}

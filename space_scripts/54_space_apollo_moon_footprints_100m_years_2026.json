@@ -1,0 +1,72 @@
+{
+  "video_meta": {
+    "id": "space_apollo_moon_footprints_100m_years_2026",
+    "title": "アポロ計画の「月の足跡」が1億年近く消えない理由と弱点 #宇宙 #月 #NASA",
+    "description": "1969年から1972年のアポロ計画で残された宇宙飛行士の足跡が、なぜ何千万年も消えずに残るのか、そして何がそれを消し去るのかを解説します。\n\n出典：Space.com / NASA Science（Moon Facts）\nhttps://www.space.com/12846-apollo-moon-landing-sites-flags-footprints.html\nhttps://science.nasa.gov/moon/facts/",
+    "tags": [
+      "宇宙",
+      "科学",
+      "月",
+      "アポロ計画",
+      "足跡",
+      "NASA",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🌙 月面のミステリー",
+      "narration": "月の足跡って、いつまで残るの？1969年から1972年のアポロ計画で残された宇宙飛行士の足跡は、今も月に刻まれたままです。",
+      "telop": "月の足跡って、\nいつまで残るの？",
+      "highlight": "いつまで残るの？",
+      "visual_type": "hook_space",
+      "image": "images/space/long_space_earth_voyager_16x9.jpg",
+      "title_card": {
+        "eyebrow": "🌙 アポロ計画の軌跡",
+        "line1": "月の足跡って、",
+        "line2": "いつまで残るの？",
+        "accent": "まさかの年数"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "⏳ 消えない理由",
+      "narration": "地球と違って月には厚い大気がなく、風も雨もありません。そのため浸食がほとんど起きず、自然のままなら1,000万年から1億年近く残る可能性があると考えられています。",
+      "telop": "月＝風も雨もない世界\n浸食がほとんど起きず\n1,000万〜1億年残る可能性！",
+      "highlight": "1,000万〜1億年",
+      "visual_type": "size_compare",
+      "image": "images/space/nasa_earth_blue_marble.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "☄️ 唯一の弱点",
+      "narration": "ただし、永遠ではありません。月には宇宙から「微小隕石」が時速5万3,000キロもの超高速で絶えず降り注いでおり、長い年月をかけて少しずつ表面を削っていくのです。",
+      "telop": "唯一の敵は「微小隕石」\n時速約5万3,000kmで衝突！\n少しずつ粉々になって消える",
+      "highlight": "微小隕石",
+      "visual_type": "orbit_diagram",
+      "image": "images/space/long_space_earth_voyager_16x9.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "🚀 未来の月面",
+      "narration": "人間の時間感覚ではほぼ永遠ですが、宇宙の時計ではいつかは消える足跡。次に人類が月へ降り立つ日も、すぐそこまで来ています。",
+      "telop": "人間の感覚ではほぼ永遠\n次に月へ残る足跡はいつ？",
+      "highlight": "次の足跡",
+      "visual_type": "sky_guide",
+      "image": "images/space/nasa_earth_blue_marble.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 1.03,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "volumeScale": 1.0
+  }
+}

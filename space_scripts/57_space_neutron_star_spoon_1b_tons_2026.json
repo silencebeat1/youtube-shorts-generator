@@ -1,0 +1,71 @@
+{
+  "video_meta": {
+    "id": "space_neutron_star_spoon_1b_tons_2026",
+    "title": "中性子星のスプーン1杯が約10億トン？密度がバグった天体の正体 #宇宙 #科学 #NASA",
+    "description": "超新星爆発のあとに残る超高密度の天体「中性子星」。大さじ1杯で約10億トンともいわれる驚異の密度と、もし地球に持ってきたらどうなるかを解説します。\n\n出典：Astronomy.com / Medium（Did You Know…）\nhttps://www.astronomy.com/science/what-would-happen-if-tablespoonful-neutron-star-was-brought-to-earth/",
+    "tags": [
+      "宇宙",
+      "科学",
+      "中性子星",
+      "超新星爆発",
+      "物理",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "✨ 常識外れの密度",
+      "narration": "スプーン1杯で山と同じ重さの星？大げさな冗談のように聞こえますが、宇宙には本当にそんな異常な重さの天体が存在します。",
+      "telop": "スプーン1杯で\n山と同じ重さの星？",
+      "highlight": "山と同じ重さ",
+      "visual_type": "hook_space",
+      "image": "images/space/sp_ns_pulsar_distant_9x16.jpg",
+      "title_card": {
+        "eyebrow": "✨ 宇宙の怪物天体",
+        "line1": "スプーン1杯で",
+        "line2": "山と同じ重さの星？",
+        "accent": "中性子星の秘密"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "⚖️ 驚異の10億トン",
+      "narration": "正体は、巨大な星が超新星爆発を起こした後に残る「中性子星」。もし物質を大さじ1杯すくって地球に置いたら、その重さは10億トン以上、エベレスト山にも匹敵するといわれています。",
+      "telop": "正体：超高密度の「中性子星」\n大さじ1杯で「10億トン超」\n（エベレスト山に匹敵！）",
+      "highlight": "10億トン超",
+      "visual_type": "size_compare",
+      "image": "images/space/sp_ns_closeup_lensing_9x16.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "💥 なぜそんなに重い？",
+      "narration": "普段の物質の中はほとんど隙間だらけですが、中性子星では猛烈な重力で原子がつぶれ、隙間が消えています。直径わずか約20キロの街サイズに、太陽以上の質量が押し込められているのです。",
+      "telop": "直径わずか約20kmの街サイズ\nなのに「太陽以上」の質量！\n原子の隙間が完全に消滅",
+      "highlight": "直径約20km",
+      "visual_type": "orbit_diagram",
+      "image": "images/space/sp_ns_pulsar_distant_9x16.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "🚨 地球に来たら？",
+      "narration": "もっとも、地球にはそれだけの重力がないため、持ってきた瞬間に圧力が解放されて大爆発してしまいます。宇宙のスケールはやっぱり桁違いですね。",
+      "telop": "※地球の重力では抑えきれず\n持ってきた瞬間に大爆発！",
+      "highlight": "瞬間に大爆発",
+      "visual_type": "sky_guide",
+      "image": "images/space/sp_ns_closeup_lensing_9x16.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 1.03,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "volumeScale": 1.0
+  }
+}

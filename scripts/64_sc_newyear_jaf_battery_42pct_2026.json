@@ -1,0 +1,73 @@
+{
+  "video_meta": {
+    "id": "sc_newyear_jaf_battery_42pct_2026",
+    "title": "年末年始の帰省で一番多い車のトラブルとは？JAF最新統計 #車 #冬 #Meritor",
+    "description": "JAFの年末年始ロードサービス統計（2025年12月27日〜2026年1月5日）をもとに、一般道の救援依頼の42.48%を占めたトラブルと事前の点検ポイントを解説します。\n\n出典：車旅ナビ / 大目自動車（JAF統計紹介）\nhttps://www.kurumatabi-navi.com/nenmatsu-nenshi-kuruma-trouble-jaf/\nhttps://oome.jp/blog/car-inspection/fukuyama-fuyu-battery.html",
+    "tags": [
+      "車",
+      "冬",
+      "年末年始",
+      "バッテリー上がり",
+      "JAF",
+      "帰省",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "⚠️ 意外な事実",
+      "narration": "年末年始の故障1位、4割超がアレ。帰省やお出かけの直前に、一気に救援依頼が急増する定番トラブルです。",
+      "telop": "年末年始の故障1位、\n4割超がアレ。",
+      "highlight": "4割超がアレ",
+      "visual_type": "hook_ice",
+      "image": "images/photo_car_battery_jp.jpg",
+      "title_card": {
+        "eyebrow": "⚠️ 意外な事実",
+        "line1": "年末年始の故障1位、",
+        "line2": "4割超がアレ。",
+        "accent": "理由は3秒後…"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "📊 JAF年末年始データ",
+      "narration": "前回の年末年始10日間で、一般道路の救援依頼は8万3,720件。そのうち42.48%が「過放電バッテリー」、破損や劣化を含めると実に半分以上がバッテリー関連でした。",
+      "telop": "JAF年末年始10日間（一般道）\n救援依頼：83,720件\n過放電バッテリー：42.48%！",
+      "highlight": "42.48%",
+      "visual_type": "stat_bar",
+      "image": "images/long/long_battery_jumpstart_16x9.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "❄️ なぜ冬に起きる？",
+      "narration": "冬の寒さでバッテリーの性能が落ちるうえ、暖房・シートヒーター・ライトの使用増、さらに渋滞や短距離移動が重なることで充電が追いつかなくなります。",
+      "telop": "冬の3重苦：\n・寒さによる性能低下\n・暖房＆ライトで電力増\n・渋滞やちょい乗りで充電不足",
+      "highlight": "充電が追いつかない",
+      "visual_type": "cause_diagram",
+      "image": "images/photo_car_battery_jp.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "✅ 出発前のチェック",
+      "narration": "エンジンの掛かりが少し重く感じたら、すでに弱っているサイン。年末年始は整備工場も休みのところが多いので、早めに点検しておきましょう。",
+      "telop": "始動が重い＝バッテリー劣化サイン\n最後に交換したの、いつですか？",
+      "highlight": "最後に交換したの",
+      "visual_type": "checklist",
+      "image": "images/long/long_battery_jumpstart_16x9.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "speedScale": 1.05,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "volumeScale": 1.0
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "video_meta": {
+    "id": "mystery_nazotore_direction_east_right_back_2027",
+    "title": "【脳トレ・簡単】東を向いて右、さらに後ろを向くと？毎日クイズ #脳トレ #クイズ #Shorts",
+    "description": "シニア・高齢者の方も毎日気軽に楽しめる簡単脳トレ・方角クイズ！アハ体験や間違い探しと交互に毎日クイズをお届けします。答えを見る前に①②③のどれだと思ったかコメントで教えてください！\n\n固定コメント案：答えを見る前に、①②③どれだと思った？\n画面仕様：縦9:16・15〜20秒・紺の探偵事務所風×金装飾・白の特大文字",
+    "tags": [
+      "脳トレ",
+      "高齢者",
+      "クイズ",
+      "間違い探し",
+      "簡単",
+      "毎日クイズ",
+      "ナゾトレ",
+      "Shorts"
+    ],
+    "pinned_comment": "答えを見る前に、①②③どれだと思った？",
+    "reading_notes": "「東」は「ひがし」、「右」は「みぎ」、「後ろ」は「うしろ」、「北」は「きた」、「南」は「みなみ」、「西」は「にし」。",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true,
+    "template": "nazotore",
+    "series_header": "【脳トレ】毎日クイズ"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🔎 毎日脳トレ（簡単）",
+      "narration": "東→右→後ろ、今どっちを向いてる？",
+      "telop": "東→右→後ろ、\n今どっちを向いてる？",
+      "highlight": "どっちを向いてる？",
+      "visual_type": "hook_nazotore",
+      "image": "images/mystery/bg_elevator_night.jpg",
+      "title_card": {
+        "eyebrow": "🔎 毎日クイズ・簡単",
+        "line1": "東→右→後ろ、",
+        "line2": "今どっちを向いてる？",
+        "accent": "①②③で予想！"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "❓ 問題・選択肢（2〜8秒）",
+      "narration": "朝、東を向いて立ちました。右を向いて、さらに後ろを向きました。今向いているのは？① 北、② 南、③ 西。",
+      "telop": "最初：東 → 右を向く → 後ろを向く\n今向いている方角は？\n① 北 ② 南 ③ 西",
+      "highlight": "今向いている方角",
+      "visual_type": "choices_3",
+      "image": "images/mystery/bg_elevator_night.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "⏱ カウントダウン（8〜13秒）",
+      "narration": "頭の中で体ごと回してみましょう。5秒でどうぞ。",
+      "telop": "5秒で予想！\n① 北 ② 南 ③ 西\nコメントに番号を！",
+      "highlight": "5秒で予想",
+      "visual_type": "countdown",
+      "silent_sec": 5.0,
+      "image": "images/mystery/bg_elevator_night.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "💡 正解（13〜18秒）",
+      "narration": "答えは、①の北。東の右が南、その真後ろを向くと北になります。",
+      "telop": "正解は ① 北！\n東 → 右で「南」\n→ 真後ろで「北」！",
+      "highlight": "① 北",
+      "visual_type": "reveal_answer",
+      "image": "images/mystery/bg_elevator_night.jpg"
+    },
+    {
+      "id": "s5",
+      "badge": "🔁 ループ締め",
+      "narration": "パッと当たったら脳が冴えています。明日も毎日クイズでお会いしましょう！では、東→右→後ろ、今どっちを向いてる？",
+      "telop": "当たった人、コメントで教えて！\n東→右→後ろ、\n今どっちを向いてる？",
+      "highlight": "毎日クイズ",
+      "visual_type": "loop_cta",
+      "image": "images/mystery/bg_elevator_night.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 0.9,
+    "pitchScale": 0.0,
+    "intonationScale": 1.05,
+    "volumeScale": 1.0,
+    "padding_sec": 0.75,
+    "pauseLengthScale": 1.32
+  }
+}

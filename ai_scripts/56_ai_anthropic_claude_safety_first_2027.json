@@ -1,0 +1,71 @@
+{
+  "video_meta": {
+    "id": "ai_anthropic_claude_safety_first_2027",
+    "title": "Claude開発元Anthropicが2027年は「守り」を最優先？新方針の狙い #Claude #AI #Shorts",
+    "description": "生成AI「Claude」を開発するAnthropicのCEOが、2027年は開発速度が落ちてもセキュリティ対策と安全性を最優先する方針を示したニュースを解説します。\n\n出典：note（2027年1月1日 AI最新ニュース）\nhttps://note.com/the_spot/n/nce78d88592f4\nhttps://note.com/hirokimiyano/n/nc0b7a56c8d83",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "AI",
+      "セキュリティ",
+      "最新ニュース",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🚀 最新AIニュース",
+      "narration": "AI開発競争、2027年はブレーキ役へ。生成AI「Claude」を開発するAnthropicのCEOが、新年はセキュリティ対策を最優先にする方針を示しました。",
+      "telop": "AI開発競争、2027年は\nブレーキ役へ。",
+      "highlight": "ブレーキ役へ",
+      "visual_type": "hook_ai",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg",
+      "title_card": {
+        "eyebrow": "🚀 2027年の方針転換",
+        "line1": "AI開発競争、2027年は",
+        "line2": "ブレーキ役へ。",
+        "accent": "守り最優先を表明"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "🛡 遅れても「守り」",
+      "narration": "モデルの開発速度が落ちたとしても、安全性への投資を強化するとしています。AIが高性能になるほど、悪用された時のダメージも大きくなるためです。",
+      "telop": "開発速度が落ちても\n「安全性・セキュリティ」を優先\n高性能化＝悪用リスクも増大",
+      "highlight": "安全性・セキュリティ",
+      "visual_type": "feature_list",
+      "image": "images/ai_lab/bg_ai_memory_focus.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "🏢 2027年の勝負軸",
+      "narration": "これまでは「どれくらい賢いか」の競争でしたが、2027年は「どれだけ安心して仕事や生活に任せられるか」が選ばれる大きな基準になりそうです。",
+      "telop": "これからのAI選びの軸：\n「性能」だけでなく\n「安全性・信頼性」の時代へ",
+      "highlight": "安全性・信頼性",
+      "visual_type": "compare_cards",
+      "image": "images/ai_lab/bg_ai_privacy_shield.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "💬 コメント質問",
+      "narration": "スピードよりも安心を取る選択、あなたはどう思いますか？AIを選ぶときに一番重視するポイントを教えてください。",
+      "telop": "AIを選ぶとき一番重視するのは？\n「賢さ」「速さ」「安全性」どれ？",
+      "highlight": "一番重視するのは？",
+      "visual_type": "cta_summary",
+      "image": "images/ai_lab/bg_ai_memory_focus.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 14,
+    "speaker_name": "冥鳴ひまり",
+    "speedScale": 1.06,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "volumeScale": 1.0
+  }
+}

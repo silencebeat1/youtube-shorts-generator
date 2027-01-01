@@ -1,0 +1,72 @@
+{
+  "video_meta": {
+    "id": "sc_tire_chain_rule_drive_wheels_2026",
+    "title": "チェーン規制でスタッドレス車が止められる理由と装着位置 #車 #冬 #Meritor",
+    "description": "「チェーン規制」の区間ではスタッドレスタイヤ装着車でもチェーンが必須になる点と、FF・FR・4WD別の正しい装着位置（駆動輪）を解説します。\n\n出典：ベストカーWeb / ONEZ\nhttps://bestcarweb.jp/feature/column/1703132\nhttps://onez.co.jp/blog/tire-chain-tsukekata",
+    "tags": [
+      "車",
+      "冬",
+      "タイヤチェーン",
+      "チェーン規制",
+      "スタッドレス",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "⚠️ 意外な事実",
+      "narration": "スタッドレスでも、チェーン必須の道。大雪のときに発令される「チェーン規制」では、冬タイヤを履いていても通過できない場合があります。",
+      "telop": "スタッドレスでも、\nチェーン必須の道。",
+      "highlight": "チェーン必須",
+      "visual_type": "hook_ice",
+      "image": "images/photo_snow_chain_jp.jpg",
+      "title_card": {
+        "eyebrow": "⚠️ 意外な事実",
+        "line1": "スタッドレスでも、",
+        "line2": "チェーン必須の道。",
+        "accent": "理由は3秒後…"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "🚧 規制の使い分け",
+      "narration": "通常の「冬用タイヤ規制」ならスタッドレスで通れますが、異例の大雪などで出る「チェーン規制」区間では、スタッドレス車にもチェーンの装着が義務付けられます。",
+      "telop": "・冬用タイヤ規制：スタッドレスOK\n・チェーン規制：スタッドレスも\n チェーン装着が必須！",
+      "highlight": "装着が必須",
+      "visual_type": "stat_bar",
+      "image": "images/photo_snow_chain_jp.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "🛞 付けるタイヤに注意",
+      "narration": "さらに、チェーンは必ず「駆動輪」に装着するのが基本。FF車は前輪、FR車は後輪に付けます。4WD車は車種によって前輪か後輪かが異なるので取扱説明書を確認しましょう。",
+      "telop": "装着位置は「駆動輪」が基本\n・FF車 → 前輪\n・FR車 → 後輪\n・4WD車 → 取説で確認",
+      "highlight": "駆動輪",
+      "visual_type": "cause_diagram",
+      "image": "images/photo_snow_chain_jp.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "✅ 事前テストのすすめ",
+      "narration": "雪の中でぶっつけ本番は大変なので、晴れた日に一度装着の練習をしておくと安心です。あなたは愛車の駆動方式、すぐ言えますか？",
+      "telop": "晴れた日に1回練習しておくと安心\n愛車の駆動方式、すぐ言える？",
+      "highlight": "愛車の駆動方式",
+      "visual_type": "checklist",
+      "image": "images/photo_snow_chain_jp.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "speedScale": 1.05,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "volumeScale": 1.0
+  }
+}

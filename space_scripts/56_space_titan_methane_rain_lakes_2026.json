@@ -1,0 +1,72 @@
+{
+  "video_meta": {
+    "id": "space_titan_methane_rain_lakes_2026",
+    "title": "タイタンに降り注ぐ「液体メタンの雨」とは？NASAカッシーニ観測 #宇宙 #タイタン #NASA",
+    "description": "土星最大の衛星「タイタン」。地球以外で唯一、表面に液体・雨・川・湖が存在する不思議な世界をNASAの公式データをもとに解説します。\n\n出典：NASA Science（Titan: Facts） / Wikipedia\nhttps://science.nasa.gov/saturn/moons/titan/facts/\nhttps://en.wikipedia.org/wiki/Lakes_and_rivers_of_Titan",
+    "tags": [
+      "宇宙",
+      "科学",
+      "タイタン",
+      "土星",
+      "NASA",
+      "宇宙探索",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🟠 もうひとつの雨の星",
+      "narration": "雨が降り、湖がある星は地球だけ？実は太陽系にもうひとつ、雲から雨が降り、川や海まである不思議な天体が存在します。",
+      "telop": "雨が降り、湖がある星は\n地球だけ？",
+      "highlight": "地球だけ？",
+      "visual_type": "hook_space",
+      "image": "images/space/nasa_cassini_saturn_titan_blue.jpg",
+      "title_card": {
+        "eyebrow": "🟠 NASAの観測",
+        "line1": "雨が降り、湖がある星は",
+        "line2": "地球だけ？",
+        "accent": "液体メタンの海"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "🌧 水じゃない雨",
+      "narration": "その名は、土星最大の衛星「タイタン」。ただし降っているのは水ではなく、液体の「メタン」や「エタン」。極寒の世界で、地球の水循環そっくりのサイクルが動いているんです。",
+      "telop": "土星最大の衛星「タイタン」\n雨・川・海の正体は\n水ではなく「液体メタン」！",
+      "highlight": "液体メタン",
+      "visual_type": "orbit_diagram",
+      "image": "images/space/nasa_cassini_saturn_titan_blue.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "🌊 惑星より大きい衛星",
+      "narration": "タイタンは月の仲間なのに、惑星の水星よりも大きな天体。北極域には「クラーケン海」や深さ約170メートルもの「リゲイア海」が広がっています。",
+      "telop": "大きさは「水星」以上！\n厚い大気を持つ唯一の衛星\nリゲイア海は深さ約170m",
+      "highlight": "水星以上",
+      "visual_type": "size_compare",
+      "image": "images/space/nasa_cassini_saturn_titan_blue.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "🚁 今後の探査",
+      "narration": "NASAは将来、探査機「ドラゴンフライ」をタイタンへ送る計画を進めています。空から眺めるメタンの湖、一度見てみたいですね。",
+      "telop": "NASA「ドラゴンフライ」計画\n地球に似た別世界を探査予定",
+      "highlight": "ドラゴンフライ",
+      "visual_type": "sky_guide",
+      "image": "images/space/nasa_cassini_saturn_titan_blue.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 1.03,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "volumeScale": 1.0
+  }
+}

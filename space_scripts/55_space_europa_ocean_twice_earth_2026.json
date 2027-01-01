@@ -1,0 +1,72 @@
+{
+  "video_meta": {
+    "id": "space_europa_ocean_twice_earth_2026",
+    "title": "エウロパの氷の下に地球の2倍以上の海？NASAが比較した数値 #宇宙 #エウロパ #NASA",
+    "description": "木星の氷の衛星エウロパの地下にあるとされる巨大な塩水の海。NASAの公式比較データをもとに、地球の全海洋との驚くべき体積差を解説します。\n\n出典：NASA Science（Europa: Water World Infographic）\nhttps://science.nasa.gov/missions/europa-clipper/europa-clipper-resources/europa-water-world-infographic/",
+    "tags": [
+      "宇宙",
+      "科学",
+      "エウロパ",
+      "木星",
+      "海",
+      "NASA",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "🌊 氷の下の海",
+      "narration": "地球より小さいのに、海は2倍の星？木星の衛星「エウロパ」には、そんな常識を覆す水が隠されている可能性があります。",
+      "telop": "地球より小さいのに、\n海は2倍の星？",
+      "highlight": "海は2倍の星？",
+      "visual_type": "hook_space",
+      "image": "images/space/bg_space_water_planet.jpg",
+      "title_card": {
+        "eyebrow": "🌊 NASAの水比較",
+        "line1": "地球より小さいのに、",
+        "line2": "海は2倍の星？",
+        "accent": "氷の下に眠る海"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "📊 驚きの比較データ",
+      "narration": "NASAの資料によると、エウロパの直径は約3,120キロで地球の約4分の1。それなのに、氷の下の海は平均の深さが約100キロもあり、体積は約30億立方キロメートルと推定されています。",
+      "telop": "直径：地球12,742km ／ エウロパ3,120km\n海の深さ：地球約4km ／ エウロパ約100km\n水量：地球約14億km³ ／ エウロパ約30億km³",
+      "highlight": "約30億立方km",
+      "visual_type": "size_compare",
+      "image": "images/space/long_space_frozen_earth_16x9.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "🧊 なぜ氷の下に？",
+      "narration": "表面は厚さ3〜30キロともいわれる分厚い氷の殻。しかし磁場の観測から、その下に電気を通す「塩水の海」が全球規模で広がっている強い証拠が見つかっています。",
+      "telop": "氷の殻：厚さ3〜30km\n磁場の観測が示す決定的な証拠\n→ 地球の全海の「2倍以上」！",
+      "highlight": "2倍以上",
+      "visual_type": "orbit_diagram",
+      "image": "images/space/bg_space_water_planet.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "🧬 生命への期待",
+      "narration": "地球の深海にも光のない場所で生きる生物がいます。もしエウロパの海の底にも熱水があれば、どんな世界が広がっているのでしょうね。",
+      "telop": "暗い深海にも生命はいる\nエウロパの海、探査が楽しみ！",
+      "highlight": "生命への期待",
+      "visual_type": "sky_guide",
+      "image": "images/space/long_space_frozen_earth_16x9.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 1.03,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "volumeScale": 1.0
+  }
+}

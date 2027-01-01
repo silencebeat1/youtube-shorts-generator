@@ -1,0 +1,72 @@
+{
+  "video_meta": {
+    "id": "space_diamond_rain_neptune_uranus_2027",
+    "title": "天王星と海王星で「ダイヤモンドの雨」が降る？NASAが語る仕組み #宇宙 #科学 #NASA",
+    "description": "太陽系の氷の巨大惑星である天王星と海王星の内部で「ダイヤモンドの雨」が降る可能性がある仕組みを、NASAの解説をもとに紹介します。\n\n出典：NASA（Gravity Assist） / Google Arts & Culture\nhttps://www.nasa.gov/podcasts/gravity-assist/gravity-assist-its-raining-diamonds-on-these-planets/\nhttps://artsandculture.google.com/story/diamond-rain-on-uranus-and-neptune/jgWh_HTWXggajA?hl=en",
+    "tags": [
+      "宇宙",
+      "科学",
+      "天王星",
+      "海王星",
+      "ダイヤモンド",
+      "NASA",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "💎 宝石の天気",
+      "narration": "ダイヤの雨が降る惑星、太陽系にある？信じられない話ですが、NASAの天体物理学者も研究している本格的な現象なんです。",
+      "telop": "ダイヤの雨が降る惑星、\n太陽系にある？",
+      "highlight": "ダイヤの雨",
+      "visual_type": "hook_space",
+      "image": "images/space/bg_space_diamond_rain.jpg",
+      "title_card": {
+        "eyebrow": "💎 太陽系のふしぎ",
+        "line1": "ダイヤの雨が降る惑星、",
+        "line2": "太陽系にある？",
+        "accent": "100万気圧の世界"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "🪐 天王星と海王星",
+      "narration": "舞台は、太陽系で「氷の巨大惑星」と呼ばれる天王星と海王星の深い内部。大気の奥では圧力が地球の100万気圧以上にも達します。",
+      "telop": "舞台：天王星 ＆ 海王星\n内部圧力は地球の100万気圧超！\n水・アンモニア・メタンが超高密度に",
+      "highlight": "100万気圧超",
+      "visual_type": "orbit_diagram",
+      "image": "images/space/bg_space_diamond_rain.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "🔬 ダイヤになる瞬間",
+      "narration": "このすさまじい圧力と高温でメタンが分解され、炭素原子が押しつぶされてダイヤモンドに結晶化。重くなると、まるで雨のように内部へ降り注ぐと推測されています。",
+      "telop": "メタンの炭素が超高圧で圧縮\n→ ダイヤモンドの結晶に！\n数百万年でメートル級との試算も",
+      "highlight": "炭素が結晶化",
+      "visual_type": "size_compare",
+      "image": "images/space/bg_space_diamond_rain.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "⚠️ 取りに行ける？",
+      "narration": "残念ながら、あまりの高温と高圧で人間が近づいて拾うことは不可能です。宇宙には、人間の想像を超える気象があるんですね。",
+      "telop": "※超高温・超高圧のため採取は不可能\n太陽系のロマンを感じる現象！",
+      "highlight": "採取は不可能",
+      "visual_type": "sky_guide",
+      "image": "images/space/bg_space_diamond_rain.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 13,
+    "speaker_name": "青山龍星",
+    "speedScale": 1.03,
+    "pitchScale": 0.0,
+    "intonationScale": 1.08,
+    "volumeScale": 1.0
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "video_meta": {
+    "id": "sc_snow_downhill_engine_brake_2027",
+    "title": "雪道の下り坂でフットブレーキに頼りすぎると危険な理由 #車 #冬 #Meritor",
+    "description": "凍結した雪道の下り坂で、急ブレーキを避けながら「エンジンブレーキ」を併用する大切さをJAF Mateの安全運転解説をもとに紹介します。\n\n出典：JAF Mate（ブラックアイスバーン対策）\nhttps://jafmate.jp/safety/kantei_20251109.html",
+    "tags": [
+      "車",
+      "冬",
+      "雪道",
+      "エンジンブレーキ",
+      "下り坂",
+      "JAF",
+      "Meritor",
+      "Shorts"
+    ],
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "viral_mode": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "⚠️ 意外な事実",
+      "narration": "雪道の下り坂、ブレーキ踏みすぎ危険。いつもの感覚でフットブレーキを強く踏むと、逆に止まらなくなることがあります。",
+      "telop": "雪道の下り坂、\nブレーキ踏みすぎ危険。",
+      "highlight": "ブレーキ踏みすぎ危険",
+      "visual_type": "hook_ice",
+      "image": "images/photo_snow_downhill_shift_jp.jpg",
+      "title_card": {
+        "eyebrow": "⚠️ 意外な事実",
+        "line1": "雪道の下り坂、",
+        "line2": "ブレーキ踏みすぎ危険。",
+        "accent": "理由は3秒後…"
+      }
+    },
+    {
+      "id": "s2",
+      "badge": "🧊 急操作は厳禁",
+      "narration": "凍結路面やブラックアイスバーンの下り坂では、急ブレーキや急ハンドルがタイヤのグリップ限界を簡単に超えてしまい、滑ってコントロールを失う原因になります。",
+      "telop": "雪道・凍結路の鉄則：\n「急ブレーキ・急ハンドル」厳禁！\nグリップ限界を超えやすい",
+      "highlight": "グリップ限界",
+      "visual_type": "cause_diagram",
+      "image": "images/photo_snow_downhill_shift_jp.jpg"
+    },
+    {
+      "id": "s3",
+      "badge": "⚙️ エンジンブレーキ併用",
+      "narration": "JAF Mateの解説でも、下り坂ではフットブレーキだけでなく「エンジンブレーキ」を使って速度をコントロールする運転が推奨されています。早めの減速と十分な車間距離がポイントです。",
+      "telop": "下り坂はエンジンブレーキ活用\n＋ 早めの減速\n＋ 普段より広い車間距離",
+      "highlight": "エンジンブレーキ",
+      "visual_type": "stat_bar",
+      "image": "images/photo_snow_downhill_shift_jp.jpg"
+    },
+    {
+      "id": "s4",
+      "badge": "✅ 安全運転チェック",
+      "narration": "冬道は「急」のつく操作をやめるだけで安心感がぐっと上がります。あなたは下り坂でエンジンブレーキ、よく使っていますか？",
+      "telop": "「急」のつく操作を封印！\n下り坂でエンブレ使ってる？",
+      "highlight": "エンブレ使ってる？",
+      "visual_type": "checklist",
+      "image": "images/photo_snow_downhill_shift_jp.jpg"
+    }
+  ],
+  "voicevox_config": {
+    "speaker_id": 52,
+    "speaker_name": "雀松朱司",
+    "speedScale": 1.05,
+    "pitchScale": 0.0,
+    "intonationScale": 1.1,
+    "volumeScale": 1.0
+  }
+}
