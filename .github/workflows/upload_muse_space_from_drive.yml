@@ -1,0 +1,57 @@
+name: Auto-Upload Muse Space Videos from Google Drive
+
+on:
+  schedule:
+    # 毎日 12:15 JST (03:15 UTC) と 16:00 JST (07:00 UTC) に Muse_Space_AutoUpload をチェック
+    - cron: '15 3 * * *'
+    - cron: '0 7 * * *'
+  workflow_dispatch:
+    inputs:
+      max_upload:
+        description: "1回の実行でアップロードする最大本数（デフォルト 1）"
+        required: false
+        default: "1"
+      privacy:
+        description: "公開設定（public / unlisted / private）"
+        required: false
+        default: "public"
+
+permissions:
+  contents: write
+
+jobs:
+  upload-from-drive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python & install gdown
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet gdown
+
+      - name: Check Muse_Space_AutoUpload & upload to Space YouTube
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN_SPACE }}
+        run: |
+          python3 upload_muse_space_drive.py \
+            --folder-id "1QVT7ZdB8soSutIpaUdo_gSVkZBoOqiiN" \
+            --max-upload "${{ github.event.inputs.max_upload || '1' }}" \
+            --privacy "${{ github.event.inputs.privacy || 'public' }}"
+
+      - name: Record uploaded Muse videos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add space_scripts/muse_published.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Record uploaded Muse space video(s)"
+            git pull --rebase --autostash origin main
+            git push
+          fi
