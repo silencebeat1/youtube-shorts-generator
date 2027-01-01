@@ -1,20 +1,25 @@
 {
-  "checked_at": "2026-12-31 14:54 JST",
+  "checked_at": "2027-01-01 15:19 JST",
   "has_low_stock": true,
-  "low_count": 5,
+  "low_count": 3,
   "channels": [
     {
       "dir": "scripts",
       "label": "Meritor（クルマ系ショート）",
-      "total": 68,
-      "published": 69,
-      "remaining": 0,
+      "total": 73,
+      "published": 70,
+      "remaining": 4,
       "threshold": 4,
       "target_restock": 6,
-      "days_left": 0.0,
+      "days_left": 2.0,
       "is_low": true,
-      "next_script": null,
-      "remaining_files": []
+      "next_script": "64_sc_newyear_jaf_battery_42pct_2026.json",
+      "remaining_files": [
+        "64_sc_newyear_jaf_battery_42pct_2026.json",
+        "65_sc_winter_road_salt_rust_underbody_2026.json",
+        "66_sc_winter_parking_brake_freeze_2027.json",
+        "67_sc_snow_downhill_engine_brake_2027.json"
+      ]
     },
     {
       "dir": "long_scripts",
@@ -32,28 +37,42 @@
     {
       "dir": "ai_scripts",
       "label": "1分AI速報ラボ（ショート）",
-      "total": 52,
-      "published": 52,
-      "remaining": 0,
+      "total": 58,
+      "published": 53,
+      "remaining": 5,
       "threshold": 4,
       "target_restock": 6,
-      "days_left": 0.0,
-      "is_low": true,
-      "next_script": null,
-      "remaining_files": []
+      "days_left": 2.5,
+      "is_low": false,
+      "next_script": "53_ai_google_search_ai_mode_new_year_2026.json",
+      "remaining_files": [
+        "53_ai_google_search_ai_mode_new_year_2026.json",
+        "54_ai_google_gemini4_code_breach_2026.json",
+        "55_ai_chatgpt_gemini_claude_video_watch_2026.json",
+        "56_ai_anthropic_claude_safety_first_2027.json",
+        "57_ai_us_congress_5_ceos_hearing_2027.json"
+      ]
     },
     {
       "dir": "space_scripts",
       "label": "宇宙・科学ラボ（ショート）",
-      "total": 55,
+      "total": 62,
       "published": 55,
-      "remaining": 0,
+      "remaining": 7,
       "threshold": 4,
       "target_restock": 6,
-      "days_left": 0.0,
-      "is_low": true,
-      "next_script": null,
-      "remaining_files": []
+      "days_left": 3.5,
+      "is_low": false,
+      "next_script": "54_space_apollo_moon_footprints_100m_years_2026.json",
+      "remaining_files": [
+        "54_space_apollo_moon_footprints_100m_years_2026.json",
+        "55_space_europa_ocean_twice_earth_2026.json",
+        "56_space_titan_methane_rain_lakes_2026.json",
+        "57_space_neutron_star_spoon_1b_tons_2026.json",
+        "58_space_diamond_rain_neptune_uranus_2027.json",
+        "59_space_newyear_sunrise_8m20s_ago_2027.json",
+        "muse_published.json"
+      ]
     },
     {
       "dir": "space_long_scripts",
@@ -71,21 +90,21 @@
     {
       "dir": "mystery_scripts",
       "label": "1分ミステリー探偵局（ショート）",
-      "total": 56,
-      "published": 47,
+      "total": 58,
+      "published": 49,
       "remaining": 9,
       "threshold": 4,
       "target_restock": 5,
       "days_left": 9.0,
       "is_low": false,
-      "next_script": "48_nazotore_matchstick_6_to_9.json",
+      "next_script": "50_nazotore_month_31days.json",
       "remaining_files": [
-        "48_nazotore_matchstick_6_to_9.json",
-        "49_nazotore_kanji_ki_plus1.json",
         "50_nazotore_month_31days.json",
         "51_mystery_nazotore_28days_months_2026.json",
         "52_mystery_nazotore_electric_train_smoke_2026.json",
         "53_mystery_nazotore_10_candles_2026.json",
+        "54_mystery_nazotore_3_sisters_1_brother_2026.json",
+        "55_mystery_nazotore_direction_east_right_back_2027.json",
         "97_blackout_apt_fridge_clue.json",
         "98_library_night_bookmark_trick.json",
         "99_mystery_elevator_puddle_2026.json"
