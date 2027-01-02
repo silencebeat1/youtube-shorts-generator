@@ -71,6 +71,7 @@
     "scripts/62_sc_winter_washer_fluid_dilution_2026.json",
     "scripts/63_sc_tire_chain_rule_drive_wheels_2026.json",
     "scripts/64_sc_newyear_jaf_battery_42pct_2026.json",
-    "scripts/65_sc_winter_road_salt_rust_underbody_2026.json"
+    "scripts/65_sc_winter_road_salt_rust_underbody_2026.json",
+    "scripts/66_sc_winter_parking_brake_freeze_2027.json"
   ]
 }
